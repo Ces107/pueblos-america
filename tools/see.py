@@ -1,5 +1,5 @@
 """A sheet of towns to look at.    python tools/see.py out.jpg id id ...      id@x,y,half = a piece, metres"""
-import sys
+import os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from data import *
@@ -22,7 +22,7 @@ def rings(b, h, at):
 
 
 def draw(a, W=560):
-    id, _, at_ = a.partition('@'); b, h, at = open_(ROOT / 'pack' / id[:2] / (id + '.bin')); S, can = rings(b, h, at); cx, cy, r = map(float, at_.split(',')) if at_ else (0, 0, h['r'] * 1.02); K = 2; w = W * K; q = w / 2 / r
+    id, _, at_ = a.partition('@'); b, h, at = open_(pathlib.Path(os.environ.get('PACK', ROOT / 'pack')) / id[:2] / (id + '.bin')); S, can = rings(b, h, at); cx, cy, r = map(float, at_.split(',')) if at_ else (0, 0, h['r'] * 1.02); K = 2; w = W * K; q = w / 2 / r
     im = Image.new('RGB', (w, w), '#0b0d0f'); d = ImageDraw.Draw(im); T = lambda c: [(w / 2 + (x - cx) * q, w / 2 - (y - cy) * q) for x, y in c]; f = ImageFont.truetype('arial.ttf', 13 * K); g = ImageFont.truetype('arial.ttf', 9 * K)
     for nm, c in h['water']: d.polygon(T(np.reshape(c, (-1, 2))), fill='#1d4a70')
     for nm, wd, c in h['streets']: d.line(T(np.reshape(c, (-1, 2))), fill='#30363c' if nm else '#23272b', width=max(1, round(wd * q * .8)))
