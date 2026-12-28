@@ -37,10 +37,12 @@ def main():
         p = ROOT / 'rows' / (c + '.jsonl')
         if p.exists():
             for r in map(json.loads, p.read_text('utf8').splitlines()): F[r['id']] = r
+    p = ROOT / 'lists/not-towns.tsv'; nott = {l.split('\t')[0]: l.split('\t')[2] for l in p.read_text('utf8').splitlines()[1:]} if p.exists() else {}   # prisons and companies that the census counts as places
     P = {}; old = []
     for id, r in F.items():
         f = ROOT / 'pack' / id[:2] / (id + '.bin')
-        if notes.get(id, '').startswith('left out'): f.unlink(missing_ok=True); continue
+        if id in nott: notes[id] = nott[id]
+        if id in nott or notes.get(id, '').startswith('left out'): f.unlink(missing_ok=True); continue
         if r.get('n') and f.exists():
             b, h, at = open_(f); a = at_.get(id)
             if a and (abs(h['lat'] - a[0]) > 2e-5 or abs(h['lon'] - a[1]) > 2e-5 or abs(h['r'] - a[2]) > 1): old.append(id)
