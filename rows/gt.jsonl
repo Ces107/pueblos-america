@@ -1,8 +1,0 @@
-{"id": "gt-3589626", "n": 9493, "r": 2410, "cut": true, "bytes": 153526, "raw": 20880, "names": 25, "marks": 16, "water": 1, "src": {"Google Open Buildings": 19409, "OpenStreetMap": 1471}, "med": 82, "big": 3}
-{"id": "gt-3589643", "n": 8140, "r": 1828, "cut": false, "bytes": 111810, "raw": 11851, "names": 28, "marks": 18, "water": 4, "src": {"OpenStreetMap": 6679, "Google Open Buildings": 5172}, "med": 71, "big": 5}
-{"id": "gt-3590973", "n": 2134, "r": 918, "cut": false, "bytes": 33122, "raw": 3099, "names": 21, "marks": 13, "water": 1, "src": {"OpenStreetMap": 484, "Microsoft ML Buildings": 719, "Google Open Buildings": 1896}, "med": 99, "big": 1}
-{"id": "gt-3591517", "n": 751, "r": 600, "cut": false, "bytes": 10613, "raw": 1209, "names": 0, "marks": 1, "water": 0, "src": {"OpenStreetMap": 954, "Google Open Buildings": 255}, "med": 56, "big": 0}
-{"id": "gt-3595403", "n": 1156, "r": 745, "cut": false, "bytes": 15612, "raw": 1599, "names": 0, "marks": 2, "water": 0, "src": {"OpenStreetMap": 1109, "Google Open Buildings": 344, "Microsoft ML Buildings": 146}, "med": 78, "big": 0}
-{"id": "gt-3595778", "n": 1157, "r": 600, "cut": false, "bytes": 17516, "raw": 2067, "names": 1, "marks": 8, "water": 0, "src": {"Google Open Buildings": 1927, "Microsoft ML Buildings": 135, "OpenStreetMap": 5}, "med": 87, "big": 0}
-{"id": "gt-3597772", "n": 2528, "r": 1291, "cut": false, "bytes": 37034, "raw": 4456, "names": 1, "marks": 3, "water": 5, "src": {"OpenStreetMap": 3026, "Google Open Buildings": 1430}, "med": 82, "big": 0}
-{"id": "gt-3599633", "n": 1306, "r": 1372, "cut": false, "bytes": 19618, "raw": 1741, "names": 4, "marks": 6, "water": 0, "src": {"Google Open Buildings": 1224, "OpenStreetMap": 162, "Microsoft ML Buildings": 355}, "med": 87, "big": 0}

@@ -7,6 +7,7 @@ import numpy as np
 from data import *
 
 LOOK = 4200.   # metres around the point of the list
+FAR = 16000.   # as far as this a point of the same name is believed
 RMIN, RMAX = 300., 2500.
 CELL = 45.
 
@@ -39,62 +40,70 @@ def pick(x, y, lab, px, py):
     w = np.bincount(lab, np.exp(-(d / 180.) ** 2)); return lab == (w.argmax() if w.max() >= .5 else lab[d.argmin()])
 
 
-def frame(t, x, y, same, others):
-    """x, y: houses in metres from the point of the list; same: points of the same name [(x, y, people)]; others: points of other towns -> x, y, r, houses of its group, note"""
-    note = ''; px = py = 0.; pop = t['pop']; need = max(40, pop / 4) if pop else 40
-    if len(x) < 5: return px, py, RMIN, len(x), 'empty'
+def frame(t, x, y, same, others, again=False):
+    """x, y: houses in metres from the point of the list; same: points of the same name [(x, y)]; others: points of other towns -> x, y, r, houses, note; or only (x, y): look again around that point"""
+    px = py = 0.; pop = t['pop']; need = max(40, pop / 4) if pop else 40
+    far = [v for v in same if math.hypot(*v) >= LOOK - 700]
+    if len(x) < 5: return min(far, key=lambda v: math.hypot(*v)) if far and not again else (px, py, RMIN, len(x), 'left out: no houses')
     lab = groups(x, y); size = np.bincount(lab)
 
     def worth(p):
         m = pick(x, y, lab, *p); return 0 if m is None else int((np.hypot(x[m] - p[0], y[m] - p[1]) < 1500).sum())
-    have = worth((px, py))
-    if have < .25 * need or have < 25:
-        best = have, (px, py), ''
-        for a, b, _ in same:
-            h = worth((a, b))
-            if h > 2 * best[0] and h >= 25: best = h, (a, b), 'moved to its name, %d m' % math.hypot(a, b)
-        if not best[2]:   # a good group of houses nearby that is nearer to this town than to any other
-            good = 0
-            for g in np.nonzero(size >= max(25, 3 * have))[0]:
-                m = lab == g; dd = float(np.hypot(x[m], y[m]).min()); cx, cy = float(np.median(x[m])), float(np.median(y[m])); s = min(size[g], need) * math.exp(-dd / 700.)
-                if dd > 2500 or s < max(good, 8) or any(math.hypot(cx - a, cy - b) < math.hypot(cx, cy) for a, b in others): continue
-                good = s; best = int(size[g]), (cx, cy), 'moved to the houses, %d m' % math.hypot(cx, cy)
-        (px, py), note = best[1], best[2]
+    have = worth((px, py)); low = have < .25 * need or have < 25; best = have, (px, py), ''
+    for a, b in same:   # the point of the same name in Overture
+        d = math.hypot(a, b); h = worth((a, b)) if d < LOOK - 700 else 0
+        if h >= 25 and h > best[0] * (2 if low else 3) and (low or have < .5 * need and d > 700): best = h, (a, b), 'moved to its name, %d m' % d
+    far = [v for v in same if math.hypot(*v) >= LOOK - 700]
+    if low and not best[2] and far and not again: return min(far, key=lambda v: math.hypot(*v))   # look there
+    if low and not best[2]:   # a good group of houses nearby that is nearer to this town than to any other
+        good = 0
+        for g in np.nonzero(size >= max(25, 3 * have))[0]:
+            m = lab == g; dd = float(np.hypot(x[m], y[m]).min()); cx, cy = float(np.median(x[m])), float(np.median(y[m])); v = min(size[g], need) * math.exp(-dd / 700.)
+            if dd > 1500 or math.hypot(cx, cy) > 2200 or v < max(good, 8) or any(math.hypot(cx - a, cy - b) < math.hypot(cx, cy) for a, b in others): continue
+            good = v; best = int(size[g]), (cx, cy), 'moved to the houses, %d m' % math.hypot(cx, cy)
+    (px, py), note = best[1], best[2]
     m = pick(x, y, lab, px, py)
-    if m is None: return px, py, RMIN, 0, 'no houses at the point'
+    if m is None: return px, py, RMIN, 0, 'left out: no houses at the point'
     X, Y = x[m], y[m]; n = len(X); most = widest(max(pop, 0)); bx, by = [(np.quantile(v, .015) + np.quantile(v, .985)) / 2 for v in (X, Y)]; r = float(np.quantile(np.hypot(X - bx, Y - by), .985)) + 60; dens = n / (math.pi * (r / 100) ** 2)
-    if r <= 1.35 * most and r <= RMAX and (dens > 2.5 or r < 450): cx, cy = float(bx), float(by)   # the whole town fits: it is shown whole
-    else:                                                                  # a part of it: around the point, moved to where the houses are thickest
-        cx, cy = px, py
-        for s in (450., 400., 350., 350.):
-            g = np.exp(-((X - cx) ** 2 + (Y - cy) ** 2) / s ** 2)
-            if g.sum() < 1e-6: break
-            cx, cy = float((X * g).sum() / g.sum()), float((Y * g).sum() / g.sum())
-        r = most
+    hx, hy = px, py   # the heart: from the point to where the houses are thickest
+    for s in (450., 400., 350., 350.):
+        g = np.exp(-((X - hx) ** 2 + (Y - hy) ** 2) / s ** 2)
+        if g.sum() < 1e-6: break
+        hx, hy = float((X * g).sum() / g.sum()), float((Y * g).sum() / g.sum())
+    off = math.hypot(bx - hx, by - hy)
+    if r <= 1.35 * most and r <= RMAX and (dens > 2.5 or r < 450) and n < 13000 and (off < .36 * r or r < 400): cx, cy = float(bx), float(by)   # the whole town fits: it is shown whole
+    else:                                                                  # a part of it around the heart, moved a little towards the rest
+        whole = r <= 1.35 * most and n < 13000; k = min(1., .25 * min(r, most) / max(1., off)) if whole else 0.; cx, cy = hx + (bx - hx) * k, hy + (by - hy) * k; r = max(most, min(r, RMAX)) if whole else most
         near = np.sort(np.hypot(X - cx, Y - cy)); near = near[near <= r]
         if len(near) > 20: r = min(r, float(np.quantile(near, .97)) + 60)
     r = max(RMIN, min(RMAX, r)); d = np.hypot(x - cx, y - cy); k = int((d <= r).sum())
     if k < 60: r = max(r, min(700., float(np.sort(d)[min(59, len(d) - 1)]) + 25)); k = int((d <= r).sum())   # farms far apart: a wider piece
-    if k < .12 * need or k < 40: note = (note + '; ' if note else '') + 'few houses'
+    if k < 25 or k < .03 * need: note = 'left out: %d houses' % k
+    elif k < .12 * need or k < 40: note = (note + '; ' if note else '') + 'few houses'
     return cx, cy, r, k, note
 
 
 def run(T, out, ALL):
-    O = Overture(); rows = []; t0 = time.time(); G = collections.defaultdict(list)
+    O = Overture(); rows = []; t0 = time.time(); G = collections.defaultdict(list); later = []
     for t in ALL: G[int(t['lat'] / .1), int(t['lon'] / .1)].append(t)
-    for B in compact(T, 60):
+
+    def batch(B, again):
         P = [box(t['id'], t['lat'], t['lon'], LOOK) for t in B]; H = collections.defaultdict(list); N = collections.defaultdict(list)
         for id, a, b, c, d in O.near('building', P, 'b.bbox.xmin, b.bbox.ymin, b.bbox.xmax, b.bbox.ymax'): H[id].append((a, b, c, d))
-        for id, nm, x, y, p in O.near('division', [box(t['id'], t['lat'], t['lon'], 9000.) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry), population', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y, p or 0))
+        for id, nm, x, y in O.near('division', [box(t['id'], t['lat'], t['lon'], FAR) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry)', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y))
         for t in B:
-            k = kx(t['lat']); names = {flat(v) for v in [t['name'], *t['other'].split('|')] if v}; same = [((x - t['lon']) * k, (y - t['lat']) * KY, p) for nm, x, y, p in N[t['id']] if flat(nm) in names]
-            gy, gx = int(t['lat'] / .1), int(t['lon'] / .1); others = [((u['lon'] - t['lon']) * k, (u['lat'] - t['lat']) * KY) for i in (-1, 0, 1) for j in (-1, 0, 1) for u in G.get((gy + i, gx + j), ()) if u['id'] != t['id']]
+            k = kx(t['lat']); names = {flat(v) for v in [t['name'], *t['other'].split('|')] if v}; near = [((u['lon'] - t['lon']) * k, (u['lat'] - t['lat']) * KY, u) for i in (-2, -1, 0, 1, 2) for j in (-2, -1, 0, 1, 2) for u in G.get((int(t['lat'] / .1) + i, int(t['lon'] / .1) + j), ()) if u['id'] != t['id']]
+            same = [((x - t['lon']) * k, (y - t['lat']) * KY) for nm, x, y in N[t['id']] if flat(nm) in names]; twins = [(a, b) for a, b, u in near if flat(u['name']) in names]
+            same = [v for v in same if math.hypot(*v) < FAR and not any(math.hypot(v[0] - a, v[1] - b) < min(1500., math.hypot(*v)) for a, b in twins)]   # the point of another town of the list with this name is not ours
             h = np.array(H[t['id']], float).reshape(-1, 4); q = (h[:, 2] - h[:, 0]) * k * (h[:, 3] - h[:, 1]) * KY >= 25; h = h[q]; x, y = ((h[:, 0] + h[:, 2]) / 2 - t['lon']) * k, ((h[:, 1] + h[:, 3]) / 2 - t['lat']) * KY
-            cx, cy, r, n, note = frame(t, x, y, [s for s in same if math.hypot(s[0], s[1]) < LOOK - 500], others)
-            far = min((math.hypot(s[0], s[1]) for s in same), default=0)
-            if 'few' in note or note in ('empty', 'no houses at the point'): note += '; same name at %s' % (', '.join('%.4f %.4f' % (t['lat'] + s[1] / KY, t['lon'] + s[0] / k) for s in same[:3]) or 'no place')
-            rows.append((t['id'], '%.6f' % (t['lat'] + cy / KY), '%.6f' % (t['lon'] + cx / k), '%d' % round(r), str(n), '%d' % math.hypot(cx, cy), note))
-        print(len(rows), 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
+            f = frame(t, x, y, same, [(a, b) for a, b, _ in near], again)
+            if len(f) == 2: later.append(dict(t, lat=t['lat'] + f[1] / KY, lon=t['lon'] + f[0] / k, was=math.hypot(*f))); continue
+            cx, cy, r, n, note = f; far = math.hypot(cx, cy)
+            if again: far = t['was']; note = 'moved to its name, %d m' % far + ('; ' + note if note else '') if not note.startswith('left') else note
+            rows.append((t['id'], '%.6f' % (t['lat'] + cy / KY), '%.6f' % (t['lon'] + cx / k), '%d' % round(r), str(n), '%d' % far, note))
+    for B in compact(T, 60): batch(B, False); print(len(rows), 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
+    L, later = later, []; print(len(L), 'to look for at their name', flush=True)
+    for B in compact(L, 60): batch(B, True)
     out.parent.mkdir(exist_ok=True); out.write_text('id\tlat\tlon\tradius\tpieces\tmoved\tnote\n' + ''.join('\t'.join(r) + '\n' for r in rows), encoding='utf8', newline='\n')
 
 

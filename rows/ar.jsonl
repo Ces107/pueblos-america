@@ -1,4 +1,0 @@
-{"id": "ar-3427602", "n": 9494, "r": 1447, "cut": true, "bytes": 168871, "raw": 24457, "names": 164, "marks": 15, "water": 1, "src": {"Microsoft ML Buildings": 10239, "Google Open Buildings": 13281, "OpenStreetMap": 937}, "med": 132, "big": 18}
-{"id": "ar-3429426", "n": 578, "r": 831, "cut": false, "bytes": 9723, "raw": 917, "names": 22, "marks": 4, "water": 13, "src": {"Google Open Buildings": 600, "OpenStreetMap": 83, "Microsoft ML Buildings": 234}, "med": 118, "big": 3}
-{"id": "ar-3434095", "n": 9334, "r": 2138, "cut": false, "bytes": 148664, "raw": 15666, "names": 61, "marks": 17, "water": 24, "src": {"Google Open Buildings": 15630, "OpenStreetMap": 36}, "med": 92, "big": 4}
-{"id": "ar-3866214", "n": 1403, "r": 812, "cut": false, "bytes": 21380, "raw": 1903, "names": 36, "marks": 6, "water": 0, "src": {"Google Open Buildings": 1247, "Microsoft ML Buildings": 626, "OpenStreetMap": 30}, "med": 92, "big": 0}

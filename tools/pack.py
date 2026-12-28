@@ -62,8 +62,9 @@ SMALL = set('de del la las los el y e a en para con da do das dos'.split())
 
 
 def tidy(s):
-    s = re.sub(r'\s+', ' ', re.sub(r'[\"“”«»]', '', s or '')).strip(' .,-|'); w = s.split()
+    s = re.sub(r'\s+', ' ', re.sub('[\"“”„‟″«»`´]|\'\'', '', s or '')).strip(' .,-|'); w = s.split()
     if s.isupper() and len(s) > 5: s = ' '.join(v.lower() if i and v.lower() in SMALL else v if len(v) < 3 or re.fullmatch('[IVXLC]+', v) else v.capitalize() for i, v in enumerate(w))
+    s = ' '.join(v.lower() if i and v.lower() in SMALL else v.capitalize() if len(v) > 3 and v.isupper() and v.isalpha() and not re.fullmatch('[IVXLC]+', v) and ' ' in s else v for i, v in enumerate(s.split()))
     s = re.sub(r'^(Esc|Col|Inst|Parr|Hosp|Secc?|Prim)\. ?', lambda m: {'Esc': 'Escuela', 'Col': 'Colegio', 'Inst': 'Instituto', 'Parr': 'Parroquia', 'Hosp': 'Hospital', 'Sec': 'Secundaria', 'Secc': 'Sección', 'Prim': 'Primaria'}[m[1]] + ' ', s)
     return s[:1].upper() + s[1:]
 
@@ -72,6 +73,8 @@ SAYS = dict(c=r'iglesia|parroquia|templo|capilla|catedral|bas[ií]lica|santuario
             s=r'escuela|colegio|liceo|instituto|primaria|secundaria|jard[ií]n de (ni|inf)|preparatoria|bachiller|universidad|unidad educativa|centro educativo|preescolar|kinder|cobae|conalep|cecyt|telesecundaria|escola|col[ée]gio|n[uú]cleo educativo',
             a=r'^(ilustre |honorable |h\. ?|gobierno )?(municipalidad|municipio de|alcald[ií]a|ayuntamiento|palacio municipal|presidencia municipal|intendencia|gobierno municipal|gobierno parroquial|prefeitura|c[âa]mara municipal)',
             h=r'hospital|cl[ií]nica|centro de salud|puesto de salud|sanatorio', m=r'mercado|plaza de mercado', p=r'parque|plaza|z[óo]calo|alameda|jard[ií]n|pra[çc]a', k=r'cementerio|pante[óo]n|camposanto|cemit[ée]rio', d=r'estadio|cancha|coliseo|gimnasio|deportiv|est[áa]dio')
+NOT = r'super ?mercado|hiper ?mercado|mini ?m[ae]r|auto ?escuela|escuela de (manejo|f[uú]t|danza|baile|m[uú]sica|belleza|conduc)|veterinari|dental|parqueadero|parque industrial|cerrad[oa]|farmacia|zapater|agencia'
+PLAIN = set('iglesia escuela colegio instituto primaria secundaria jardin ninos templo capilla parroquia catedral hospital clinica centro salud publica general urbana rural federal estatal municipal educativa unidad cristiana catolica parque plaza principal'.split())
 MOST = dict(c=4, s=5, a=1, h=2, m=1, p=4, k=1, d=2)
 FIRST = r'parroquia|catedral|bas[ií]lica|santuario|templo de|convento|matriz|san |santa |santo |nuestra se|virgen|inmaculada|asunci'
 
@@ -87,7 +90,7 @@ def landmarks(L, r, town):
     G = collections.defaultdict(list)
     for k, nm, x, y, sure in L:
         nm = tidy(nm); d = math.hypot(x, y)
-        if not k or d > r or not (3 < len(nm) <= 48) or not re.search(SAYS[k], nm, re.I) or re.search(r'https?:|www\.|@|\d{5}|[^\x00-\u024f\u2018\u2019\u2013º°ª]', nm): continue
+        if not k or d > r or not (3 < len(nm) <= 48) or not re.search(SAYS[k], nm, re.I) or re.search(NOT, nm, re.I) or re.search(r'https?:|www\.|@|\d{5}|[^\x00-\u024f\u2018\u2019\u2013º°ª]', nm): continue
         if k == 'c': sure += .5 * bool(re.search(FIRST, nm, re.I)) + .4 * ('catedral' in nm.lower())
         if flat(nm) in (flat(w) for w in ('Iglesia', 'Escuela', 'Colegio', 'Parque', 'Plaza', 'Templo', 'Capilla', 'Hospital', 'Clínica', 'Cancha', 'Jardín', 'Instituto')): sure -= .45   # it says what it is, not which
         G[k].append((sure - .25 * d / r, nm, x, y))
@@ -95,8 +98,8 @@ def landmarks(L, r, town):
     for k, v in G.items():
         have = []
         for s, nm, x, y in sorted(v, key=lambda a: (-a[0], a[1])):
-            f = set(flat(nm).split()) - SMALL - set(flat(town).split())
-            if len(have) >= MOST[k] or any(math.hypot(x - a, y - b) < 60 or f == g and math.hypot(x - a, y - b) < 400 for _, a, b, g in have): continue
+            f = set(flat(nm).split()) - SMALL - PLAIN - set(flat(town).split())
+            if len(have) >= MOST[k] or any(math.hypot(x - a, y - b) < 60 or f == g and (f or math.hypot(x - a, y - b) < 400) for _, a, b, g in have): continue
             have.append((nm, x, y, f))
         out += [(k, nm, x, y) for nm, x, y, _ in have]
     return out
@@ -168,9 +171,9 @@ def town(t, f, got):
         if sub in ('river', 'stream', 'canal', 'lake', 'reservoir', 'ocean', 'pond', 'water') and cl not in ('swimming_pool', 'ditch', 'drain', 'fountain'):
             g_ = geo(w)
             if 'Polygon' in g_.geom_type:
-                g_ = shapely.intersection(shapely.make_valid(g_), circle)
-                if g_.area < 300: continue
-                W += [(tidy(nm), 1, shapely.get_exterior_ring(q)) for q in shapely.get_parts(g_) if q.geom_type == 'Polygon']
+                g_ = shapely.make_valid(g_)
+                if shapely.intersection(g_, circle).area < 300: continue
+                W += [(tidy(nm), 1, shapely.get_exterior_ring(q)) for q in shapely.get_parts(g_) if q.geom_type == 'Polygon']   # the banks
             elif 'Line' in g_.geom_type: W.append((tidy(nm), 0, g_))
     head = dict(id=t['id'], name=t['name'], lat=lat, lon=lon, r=int(r), n=len(P), mon=mon, marks=marks, streets=streets, water=[[a, c] for a, _, c in lines(W, circle, 3, 60)])
     b = write(ROOT / 'pack' / t['cc'] / (t['id'] + '.bin'), head, P); src = collections.Counter(v[5] for v in B)
