@@ -1,0 +1,86 @@
+"""The main square of the towns that do not fit in a file (more than 9,000 houses): where the town hall, the cathedral and the square stand together.
+    python tools/squares.py <part> <parts>  -> rows/part-sq-*.tsv        python tools/squares.py join  -> lists/square.tsv, and their middles in frames/
+Only for them: a smaller town is shown whole, whatever its middle is."""
+import collections, sys, time
+import numpy as np
+from data import *
+
+FAR_ = 2800.; BIG = 9000
+NO = r'evang|cristian|pentec|adventis|(iglesia|templo|misi[oó]n)( \w+)? bautista|metodis|mormon|\bfe\b|milagro|gloria|avivam|restaura|poder (de|judicial)|bendici|catedral de la familia|adoraci|museo|polic|delegaci|secretar|direcci|oficina|\bex\b|^antigu|estaciona|parking|hotel|restauran|caf[eé]|tienda|farmacia|sub ?alcald|comisar|juzgado|registro|deport|infantil|biblioteca|juegos|dif\b'
+HALL = r'^(el |la |h\.? ?)?(palacio (municipal|de gobierno|de la municipalidad|consistorial|del ayuntamiento)|presidencia municipal|gobierno municipal|(honorable |ilustre |i\. )?(ayuntamiento|municipalidad|municipio)|alcald[ií]a|intendencia|casa consistorial|cabildo)'
+CATH = r'^(la |santa |s\.? ?)?(iglesia )?(bas[ií]lica )?(catedral|iglesia matriz|iglesia catedral|bas[ií]lica menor|bas[ií]lica)\b|\bcatedral (de|del|metropolitana|bas)'
+PARISH = r'^(la )?(parroquia|templo parroquial|iglesia parroquial|santuario|convento|iglesia (de )?(san|santa|santo|la|el|nuestra|inmaculada))\b'
+MAIN = r'^(la |el )?(z[oó]calo|(plaza|parque|jard[ií]n|plazuela)( p[uú]blic[oa])?( de| del| de la| la)? ?(armas|principal|central|mayor|constituci|bol[ií]var|san mart[ií]n|independencia|25 de mayo|hidalgo|libertad|matriz|municipal|ju[aá]rez|santander|moraz[aá]n|rep[uú]blica|centro|h[eé]roes|catedral|los m[aá]rtires|vicente guerrero|benito|mart[ií]))'
+SQUARE = r'^(la |el )?(plaza|plazuela)\b'
+RX = [(k, re.compile(p, re.I), w, cap) for k, p, w, cap in (('hall', HALL, 2., 3.), ('cathedral', CATH, 2.5, 3.), ('square', MAIN, 2., 3.), ('church', PARISH, 1., 1.5), ('plaza', SQUARE, .5, 1.))]; NO = re.compile(NO, re.I); CAP = dict([(k, c) for k, _, _, c in RX] + [('name', 1.5)])
+
+
+def frames():
+    F = {}
+    for c in SPANISH:
+        for r in csv.DictReader(open(ROOT / 'frames' / (c + '.tsv'), encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): F[r['id']] = r
+    return F
+
+
+def best(t, P):
+    """P: [(name, x, y, sure)] metres from the middle of now, and ('', x, y, 1) the point of its name -> x, y, how much, what is there"""
+    L = []; seen = set()
+    for nm, x, y, s in P:
+        if math.hypot(x, y) > FAR_: continue
+        if nm == '': L.append(('name', x, y, 1.5, 'point of the name')); continue
+        if NO.search(nm): continue
+        k = next(((k, w) for k, rx, w, _ in RX if rx.search(nm)), None)
+        if not k or (k[0], round(x / 40), round(y / 40)) in seen: continue
+        seen.add((k[0], round(x / 40), round(y / 40))); own = k[0] == 'hall' and flat(t['name']) in flat(nm); L.append((k[0], x, y, k[1] * s * (1.3 if own else 1), nm))
+    if not L: return None
+    X = np.array([[l[1], l[2]] for l in L]); W = np.array([l[3] for l in L]); top = None
+    for i in range(len(L)):
+        g = np.exp(-((X - X[i]) ** 2).sum(1) / 160 ** 2); by = collections.defaultdict(float)
+        for j in range(len(L)): by[L[j][0]] += W[j] * g[j]
+        v = sum(min(CAP[k], q) for k, q in by.items()) - .5 * math.hypot(*X[i]) / 1000
+        if top is None or v > top[0]: near = g > .3; top = v, (X[near] * (W * g)[near, None]).sum(0) / (W * g)[near].sum(), [L[j][4] for j in np.argsort(-W * g)[:4] if g[j] > .3], [k for k, q in by.items() if q > .5]
+    return top
+
+
+def run(k, n):
+    F = frames(); T = [t for t in towns(SPANISH) if t['id'] in F and int(F[t['id']]['pieces']) > BIG and not (F[t['id']]['note'] or '').startswith('left')]; S = compact(T, 40); T = [t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s]; O = Overture(); t0 = time.time(); out = []
+    for B in compact(T, 40):
+        for t in B: t['la'], t['lo'] = float(F[t['id']]['lat']), float(F[t['id']]['lon'])
+        box_ = [box(t['id'], t['la'], t['lo'], FAR_) for t in B]; by = {t['id']: t for t in B}; P = collections.defaultdict(list); m = lambda id, x, y: ((x - by[id]['lo']) * kx(by[id]['la']), (y - by[id]['la']) * KY)
+        for id, nm, s, x, y, st in O.near('place', box_, 'b.names.primary, b.confidence, ST_X(b.geometry), ST_Y(b.geometry), b.operating_status', "names.primary IS NOT NULL AND confidence > 0.3"):
+            if (st or 'open') == 'open': P[id].append((nm, *m(id, x, y), .5 + .5 * s))
+        for id, nm, x, y in O.near('land_use', box_, 'b.names.primary, ST_X(ST_Centroid(b.geometry)), ST_Y(ST_Centroid(b.geometry))', "names.primary IS NOT NULL AND subtype IN ('park', 'pedestrian', 'recreation')"): P[id].append((nm, *m(id, x, y), 1.))
+        for id, nm, x, y, land, sub in O.near('division', box_, 'b.names.primary, ST_X(b.geometry), ST_Y(b.geometry), b.country, b.subtype', "names.primary IS NOT NULL AND subtype IN ('locality', 'localadmin', 'borough', 'macrohood', 'neighborhood')"):
+            t = by[id]
+            if land == id[:2].upper() and flat(nm) in {flat(v) for v in [t['name'], *t['other'].split('|')] if v}: P[id].append(('', *m(id, x, y), 1.))
+        for t in B:
+            b = best(t, P[t['id']])
+            if b: v, (x, y), what, kinds = b; out.append('%s\t%.6f\t%.6f\t%.1f\t%d\t%s\t%s\t%s' % (t['id'], t['la'] + y / KY, t['lo'] + x / kx(t['la']), v, math.hypot(x, y), '+'.join(kinds), t['name'], ' | '.join(what).replace('\t', ' ')))
+        print(len(out), 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
+    (ROOT / 'rows').mkdir(exist_ok=True); (ROOT / f'rows/part-sq-{k:03d}.tsv').write_text('\n'.join(out) + '\n', encoding='utf8', newline='\n')
+
+
+def good(v): return float(v[3]) >= 4 and len(set(v[5].split('+')) - {'name', 'plaza'}) >= 2 or float(v[3]) >= 3.2 and 'name' in v[5] and '+' in v[5]
+
+
+def apply():
+    """the middle of these towns is their square"""
+    p = ROOT / 'lists/square.tsv'
+    if not p.exists(): return []
+    Q = {v[0]: v for v in (l.split('\t') for l in p.read_text('utf8').splitlines()[1:]) if good(v)}; done = []
+    for c in SPANISH:
+        f = ROOT / 'frames' / (c + '.tsv'); L = f.read_text('utf8').splitlines()
+        for i, l in enumerate(L):
+            r = l.split('\t')
+            if r[0] in Q and int(r[4]) > BIG and r[1:3] != Q[r[0]][1:3]: r[1:3] = Q[r[0]][1:3]; r[6] = 'its square'; L[i] = '\t'.join(r); done.append(r[0])
+        f.write_text('\n'.join(L) + '\n', encoding='utf8', newline='\n')
+    return done
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'join':
+        R = [l for p in sorted((ROOT / 'rows').glob('part-sq-*.tsv')) for l in p.read_text('utf8').splitlines() if l]
+        if R: (ROOT / 'lists/square.tsv').write_text('id\tlat\tlon\thow sure\tmetres from the middle of before\tkinds\tname\twhat stands there\n' + '\n'.join(sorted(R)) + '\n', encoding='utf8', newline='\n')
+        for p in (ROOT / 'rows').glob('part-sq-*.tsv'): p.unlink()
+        print(len(R), 'squares')
+    else: run(int(sys.argv[1]), int(sys.argv[2]))

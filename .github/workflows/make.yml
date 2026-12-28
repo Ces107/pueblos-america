@@ -2,7 +2,7 @@ name: make
 on:
   workflow_dispatch:
     inputs:
-      what: { description: 'frames, pack, or both (only for ids)', required: true, default: pack }
+      what: { description: 'frames, squares, pack, or both (only for ids)', required: true, default: pack }
       parts: { description: 'how many machines', required: true, default: '1' }
       who: { description: 'countries (mx gt), ids after the word ids, or changed (pack only)', required: true, default: 'mx' }
 permissions: { contents: write }
@@ -28,7 +28,7 @@ jobs:
       - run: pip install -q duckdb==2.0.1 shapely==2.1.2 numpy
       - env: { WHAT: '${{ inputs.what }}', WHO: '${{ inputs.who }}', K: '${{ matrix.k }}', N: '${{ inputs.parts }}' }
         run: |
-          case "$WHAT" in frames|pack) ;; both) python -u tools/frames.py $WHO; cp frames/part-ids.tsv keep.tsv; python tools/join.py frames --again; cp keep.tsv frames/part-ids.tsv; WHAT=pack;; *) exit 1;; esac
+          case "$WHAT" in frames|pack|squares) ;; both) python -u tools/frames.py $WHO; cp frames/part-ids.tsv keep.tsv; python tools/join.py frames --again; cp keep.tsv frames/part-ids.tsv; WHAT=pack;; *) exit 1;; esac
           case "$WHO" in ids\ *) python -u "tools/$WHAT.py" $WHO;; *) python -u "tools/$WHAT.py" "$K" "$N" $WHO;; esac
       - uses: actions/upload-artifact@v5
         with: { name: 'part-${{ matrix.k }}', path: "pack\nrows/part-*\nframes/part-*", compression-level: 1, retention-days: 5 }
@@ -48,10 +48,10 @@ jobs:
         with: { path: ., merge-multiple: true }
       - env: { WHAT: '${{ inputs.what }}' }
         run: |
-          if [ "$WHAT" != pack ]; then python tools/join.py frames --again; fi
-          if [ "$WHAT" != frames ]; then python tools/join.py rows; python tools/index.py; fi
+          case "$WHAT" in squares) python tools/squares.py join;; frames|both) python tools/join.py frames --again;; esac
+          if [ "$WHAT" = pack ] || [ "$WHAT" = both ]; then python tools/join.py rows; python tools/index.py; fi
           git config user.name Ces107; git config user.email 145301084+Ces107@users.noreply.github.com
-          if [ "$WHAT" != frames ]; then
+          if [ "$WHAT" = pack ] || [ "$WHAT" = both ]; then
             export GIT_INDEX_FILE=$RUNNER_TEMP/site-index
             git add -f pack index.html README.md LICENSE .nojekyll .gitattributes
             c=$(git commit-tree "$(git write-tree)" -m "The houses of the towns, release 2026-12-16.0")
