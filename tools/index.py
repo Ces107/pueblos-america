@@ -45,7 +45,7 @@ def main():
         if id in nott or notes.get(id, '').startswith('left out'): f.unlink(missing_ok=True); continue
         if r.get('n') and f.exists():
             b, h, at = open_(f); a = at_.get(id)
-            if a and (abs(h['lat'] - a[0]) > 2e-5 or abs(h['lon'] - a[1]) > 2e-5 or abs(h['r'] - a[2]) > 1): old.append(id)
+            if a and (abs(h['lat'] - a[0]) > 2e-5 or abs(h['lon'] - a[1]) > 2e-5 or h['r'] - a[2] > 1 or a[2] - h['r'] > 1 and h['n'] < 9000): old   # a file with too many houses has a smaller radius.append(id)
             P[id] = [f, h['lat'], h['lon'], h['r'], h['n'], T[id]['pop'], bytes(b[at + 2 * h['n']:at + 3 * h['n']])]
     print(len(old), 'files made with another middle than the one in frames/', old[:20])
     G = collections.defaultdict(list)
@@ -61,6 +61,8 @@ def main():
                         if d < r + P[u][3]: o.append((u, x, y, P[u][3], d))
         return o
     p = ROOT / 'lists/same.tsv'; told = {r['id']: r['the same town as'] for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE)} if p.exists() else {}   # a second point of a town, in the wrong place
+    NEAR = ROOT / 'lists/near.tsv'; before = {l.split('\t')[0]: l.split('\t')[1] for l in NEAR.read_text('utf8').splitlines()[1:]} if NEAR.exists() else {}   # found here in an earlier run: their files are gone, so they would not be found again
+    told = {**{a: b for a, b in before.items() if a not in P}, **told}
     same = {a: b for a, b in told.items() if b in P}; key = lambda u: (-P[u][5], -P[u][4], int(u[3:]))   # the one with most people stays
     for id in sorted(P, key=key):
         if id in same: continue
@@ -82,6 +84,7 @@ def main():
     for u in list(same):
         while same[u] in same: same[u] = same[same[u]]
         if u in P: P[u][0].unlink()
+    p = ROOT / 'lists/same.tsv'; hand = {l.split('\t')[0] for l in p.read_text('utf8').splitlines()} if p.exists() else set(); NEAR.write_text('id\tthe same town as\tname\n' + ''.join('%s\t%s\t%s\n' % (u, same[u], T[u]['name']) for u in sorted(same) if u not in hand), encoding='utf8', newline='\n')
     p = ROOT / 'lists/doubt.tsv'; doubt = {l.split('\t')[0] for l in p.read_text('utf8').splitlines()[1:]} if p.exists() else set()   # few houses and no place of this name around in Overture: perhaps a wrong point
     # a town that has nearly no house of its own is told apart, but its file stays
     for c in SPANISH:

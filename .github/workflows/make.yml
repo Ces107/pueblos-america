@@ -58,6 +58,6 @@ jobs:
             unset GIT_INDEX_FILE
             git push -q --force origin "$c:refs/heads/site"
           fi
-          git add frames rows
+          git add frames rows lists
           git diff --cached --quiet || git commit -qm "$WHAT: made on GitHub"
           for i in 1 2 3; do git push -q && break; git pull -q --rebase --autostash; done
