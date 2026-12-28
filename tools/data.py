@@ -5,7 +5,7 @@ import duckdb
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KY = 110574.
 SPANISH = 'mx gt sv co ar ec pe hn ni cr pa ve bo py uy cl cu do pr'.split()
-CREDIT = '© OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps contributors · Overture Maps Foundation · ODbL'
+CREDIT = '© OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps contributors, TomTom · Overture Maps Foundation · ODbL'
 kx = lambda lat: 111320 * math.cos(math.radians(lat))
 
 

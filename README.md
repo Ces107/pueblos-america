@@ -12,7 +12,7 @@ The files are in the branch `site`, which is always one commit; the tools, the l
 ## Licence and credit
 The files in `pack/` are a database under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (text in `LICENSE`). Anybody may use them, also to earn money, with the credit below, and a database made from them must be offered under the same licence.
 
-**© OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps contributors · Overture Maps Foundation · ODbL** (release 2026-12-16.0). Google Open Buildings and Esri Community Maps: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names of towns: [GeoNames](https://www.geonames.org/), CC BY 4.0.
+**© OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps contributors, TomTom · Overture Maps Foundation · ODbL** (release 2026-12-16.0). Google Open Buildings and Esri Community Maps: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names of churches, schools and squares: OpenStreetMap, and from Overture's places Meta and Microsoft (CDLA Permissive 2.0), AllThePlaces (CC0) and Foursquare ([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0); Copyright 2024 Foursquare Labs, Inc. All rights reserved.). Names of towns: [GeoNames](https://www.geonames.org/), CC BY 4.0.
 
 What was changed: pieces of roof that are one house were joined, bits under 20 m² that stand alone were left out, outlines were simplified to 25 cm, and only the part around the middle of each town was kept.
 
