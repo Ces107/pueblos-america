@@ -58,13 +58,14 @@ def write(path, head, P):
 
 
 # ---------- what helps to find a house
+SHORT = r'[IVXLC]+|[^AEIOU]+|COBA\w*|CONALEP|CE[CB]\w*|CBT\w*|IMSS|ISSSTE\w*|SENA|INE\w|INTECAP|CESFAM|EPJA|IES?|ESBA\w*|EST|UMF|ESE|EAP'
 SMALL = set('de del la las los el y e a en para con da do das dos'.split())
 
 
 def tidy(s):
     s = re.sub(r'\s+', ' ', re.sub('[\"“”„‟″«»`´]|\'\'', '', s or '')).strip(' .,-|'); w = s.split()
-    if s.isupper() and len(s) > 5: s = ' '.join(v.lower() if i and v.lower() in SMALL else v if len(v) < 3 or re.fullmatch('[IVXLC]+', v) else v.capitalize() for i, v in enumerate(w))
-    s = ' '.join(v.lower() if i and v.lower() in SMALL else v.capitalize() if len(v) > 3 and v.isupper() and v.isalpha() and not re.fullmatch('[IVXLC]+', v) and ' ' in s else v for i, v in enumerate(s.split()))
+    if s.isupper() and len(s) > 5: s = ' '.join(v.lower() if i and v.lower() in SMALL else v if len(v) < 3 or re.fullmatch(SHORT, v) else v.capitalize() for i, v in enumerate(w))
+    s = ' '.join(v.lower() if i and v.lower() in SMALL else v.capitalize() if len(v) > 3 and v.isupper() and v.isalpha() and not re.fullmatch(SHORT, v) and ' ' in s else v for i, v in enumerate(s.split()))
     s = re.sub(r'^(Esc|Col|Inst|Parr|Hosp|Secc?|Prim)\. ?', lambda m: {'Esc': 'Escuela', 'Col': 'Colegio', 'Inst': 'Instituto', 'Parr': 'Parroquia', 'Hosp': 'Hospital', 'Sec': 'Secundaria', 'Secc': 'Sección', 'Prim': 'Primaria'}[m[1]] + ' ', s)
     return s[:1].upper() + s[1:]
 

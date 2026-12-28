@@ -30,7 +30,7 @@ def groups(x, y, link=2):
 
 def widest(pop):
     """a town of 4,500 people a km2, with room to spare"""
-    return min(RMAX, max(600., 1700. * math.sqrt(pop / 4500. / math.pi))) if pop else 900.
+    return min(RMAX, max(800., 1700. * math.sqrt(pop / 4500. / math.pi))) if pop else 900.
 
 
 def pick(x, y, lab, px, py):
