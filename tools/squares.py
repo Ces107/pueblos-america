@@ -15,6 +15,7 @@ SQUARE = r'^(la |el )?(plaza|plazuela)\b'
 RX = [(k, re.compile(p, re.I), w, cap) for k, p, w, cap in (('hall', HALL, 2., 3.), ('cathedral', CATH, 2.5, 3.), ('square', MAIN, 2., 3.), ('church', PARISH, 1., 1.5), ('plaza', SQUARE, .5, 1.))]; NO = re.compile(NO, re.I); CAP = dict([(k, c) for k, _, _, c in RX] + [('name', 1.5)])
 
 
+ONLY = re.compile(r'(la |el )?(plaza (simon )?bolivar|plaza (de armas|principal|mayor)|parque (central|principal)|zocalo)( de| del)?$')   # there is one in a town
 HERS = re.compile(r'armas|principal|central|mayor', re.I); COMMON = {'centro', 'central', 'independencia', 'constitucion', 'libertad', 'libertador', 'hidalgo', 'juarez', 'benito juarez', 'bolivar', 'morelos', 'la merced', 'la catedral', 'el centro'}
 
 
@@ -81,7 +82,13 @@ def run(k, n):
     (ROOT / 'rows').mkdir(exist_ok=True); (ROOT / f'rows/part-sq-{k:03d}.tsv').write_text('\n'.join(out) + '\n', encoding='utf8', newline='\n')
 
 
-def good(v): return float(v[3]) >= 4 and len(set(v[5].split('+')) - {'name', 'plaza'}) >= 2 or float(v[3]) >= 3.2 and 'name' in v[5] and '+' in v[5]
+def good(v):
+    """v: a row of lists/square.tsv. Two strong things together, or one that cannot be anything else"""
+    s = float(v[3]); K = set(v[5].split('+')); me = flat(v[6]); W = [(w, flat(w)) for w in v[7].split(' | ')]; mine = re.compile(r'\b' + re.escape(me) + r'\b')
+    if s >= 4 and len(K - {'name', 'plaza'}) >= 2 or s >= 3.2 and 'name' in K and len(K) > 1: return True
+    if s >= 2.4 and len(K) > 1 and any(k in K and dict((a, b) for a, b, *_ in RX)[k].search(w) and mine.search(f) for k in ('hall', 'cathedral') for w, f in W): return True
+    if s >= 2.5 and 'square' in K and K & {'hall', 'cathedral'} or s >= 3.4 and {'square', 'church'} <= K: return True
+    return s >= 1.8 and 'square' in K and any(ONLY.match(mine.sub('', f).strip()) for _, f in W)
 
 
 def apply():
