@@ -2,6 +2,8 @@
 import numpy as np, shapely
 
 TOUCH = .5      # metres: pieces this close are touching
+PIECE = 45.     # m2: only a piece smaller than this belongs to the house it touches; two larger ones that touch are two houses of a row
+BLOCK = 1500.   # m2: an outline this large with several houses inside is a plot or a block, not a house
 LEAST = 20.     # m2: a bit smaller than this, alone, is a shed or an error
 MOST = 250.     # m2: joined pieces never grow above this
 
@@ -12,8 +14,8 @@ def poly(g):
     return p[0] if len(p) == 1 else shapely.multipolygons(p) if p else None
 
 
-def houses(G, piece=1e9):
-    """G: outlines in metres -> list of (outline, [positions in G it is made of]). piece: only a piece smaller than this is joined to its neighbour"""
+def houses(G, piece=PIECE):
+    """G: outlines in metres -> list of (outline, [positions in G it is made of])."""
     G = [poly(g) for g in G]; at = [i for i, g in enumerate(G) if g is not None]; g = np.array([G[i] for i in at], object); n = len(at)
     if not n: return []
     A = shapely.area(g); own = np.arange(n)
@@ -24,7 +26,9 @@ def houses(G, piece=1e9):
     i, j = shapely.STRtree(g).query(g, 'dwithin', TOUCH); m = i < j; i, j = i[m], j[m]; size = A.copy(); gone = np.zeros(n, bool)
     if len(i):
         both = shapely.area(shapely.intersection(g[i], g[j])); small = np.minimum(A[i], A[j])
-        for a, b in zip(i[both > .4 * small], j[both > .4 * small]):   # the same roof drawn twice: the larger drawing stays
+        twice = [(a, b) if A[a] < A[b] else (b, a) for a, b in zip(i[both > .4 * small], j[both > .4 * small])]; inside = np.bincount([b for _, b in twice], minlength=n) if twice else gone
+        gone |= (A > BLOCK) & (inside >= 2)
+        for a, b in twice:   # the same roof drawn twice: the larger drawing stays
             if not gone[a] and not gone[b]: gone[a if A[a] < A[b] else b] = True
         # how long the wall is that they share: what is left of one outline near the other
         wall = shapely.length(shapely.intersection(shapely.boundary(g[i]), shapely.buffer(g[j], TOUCH, quad_segs=1))); order = np.lexsort((j, i, -np.round(wall / np.sqrt(small), 2)))
