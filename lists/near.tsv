@@ -1,18 +1,24 @@
 id	the same town as	name
 ar-12035901	ar-3857012	El Quebachal
+ar-3832712	ar-13452524	Villa Krause
 ar-8521759	ar-3832376	Río Turbio
 bo-3904328	bo-3911409	Siglo XX
 bo-3923644	bo-9129422	Ascensión
 cl-3871286	cl-3871276	San Vicente
 cl-3887636	cl-3868988	Huepil
+cl-3896924	cl-3950116	Cañete
 co-3669857	co-3688840	San Francisco
 co-3684860	co-3672761	El Bordo
 co-3689551	co-9179918	Guayabal
+co-6941779	co-3688689	La Candelaria
+co-7504627	co-3688689	Santa Fé
+cr-13450529	cr-3621849	Catedral
 cr-3621505	cr-6612154	San Vicente
 cr-3623961	cr-3622610	Daniel Flores
 cr-3624066	cr-3622718	Corredor
 cu-3543282	cu-3545841	Numero 1 - Pastelillo - Tarafa
 cu-3546023	cu-3549905	Nicaro-Levisa
+do-3509578	do-3492908	Ciudad Nueva
 ec-3652362	ec-3659592	Ricaurte
 gt-3589247	gt-3589433	Santa María Visitación
 hn-3603649	hn-3603330	Pimienta Vieja
@@ -26,6 +32,7 @@ mx-3522795	mx-3525948	Natívitas
 mx-3524848	mx-8859145	Cantón las Delicias
 mx-3526858	mx-3827414	Huixquilucan de Degollado
 mx-3529932	mx-8858235	Cuetzalan
+mx-3531865	mx-3531862	Cadereyta
 mx-3532779	mx-8858281	Aquiles Serdán
 mx-3533393	mx-3532588	Altzayanca
 mx-3800813	mx-3516929	Santa María Yucuhiti
@@ -69,6 +76,7 @@ mx-8858732	mx-8858712	Francisco I. Madero
 mx-8858751	mx-3531311	Villas Fundadores [Fraccionamiento]
 mx-8858785	mx-3516755	Caparroso
 mx-8858822	mx-8858753	Olintepec
+mx-8858832	mx-3515993	Monte Calvario
 mx-8858845	mx-8858477	Colonia Militar
 mx-8858974	mx-3523040	Santa Lucía Potrerillo
 mx-8859008	mx-3514179	Los Cristales (Talican)
