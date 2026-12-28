@@ -89,7 +89,7 @@ def frame(t, x, y, same, others, again=False):
     r = max(RMIN, min(RMAX, r)); d = np.hypot(x - cx, y - cy); k = int((d <= r).sum())
     if k < 60: r = max(r, min(700., float(np.sort(d)[min(59, len(d) - 1)]) + 25)); k = int((d <= r).sum())   # farms far apart: a wider piece
     known = again or any(math.hypot(a - cx, b - cy) < max(r, 1000) for a, b in same)
-    if k < 25 or k < .03 * need or pop > 1000 and k < min(600, pop / 30): note = 'left out: %d houses' % k
+    if k < 25 or k < .03 * need or not known and pop > 1000 and k < min(600, pop / 30): note = 'left out: %d houses' % k   # the people of a council are often written beside its small main town, so only where the name is not in Overture
     elif k < 120 and not known and max(int((np.hypot(x - a, y - b) < 200).sum()) for a, b in zip(x[d <= r], y[d <= r])) < 15: note = 'left out: %d houses far apart, and nobody else has this name here' % k
     elif k < .12 * need or k < 40: note = (note + '; ' if note else '') + 'few houses'
     return cx, cy, r, k, note
