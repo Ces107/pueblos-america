@@ -1,0 +1,348 @@
+id	name	region	lat	lon	people	other names
+cl-3871336	Santiago de Chile	Metropolitana de Santiago de Chile	-33.4569	-70.6483	4837295	CiudadSantiago
+cl-3875024	Puente Alto	Metropolitana de Santiago de Chile	-33.6117	-70.5758	568106	
+cl-3880980	Maipú	Metropolitana de Santiago de Chile	-33.5142	-70.7651	503635	
+cl-3899539	Antofagasta	Antofagasta	-23.6509	-70.3975	401096	
+cl-3885937	La Florida	Metropolitana de Santiago de Chile	-33.5204	-70.6006	366916	Florida|El Rincon de la Florida|Rincon de la Florida
+cl-3868121	Viña del Mar	Valparaíso	-33.0246	-71.5518	334248	
+cl-3868626	Valparaíso	Valparaíso	-33.036	-71.6296	282448	Ciudad de Valparaíso
+cl-3878431	Ñuñoa	Metropolitana de Santiago de Chile	-33.4474	-70.5828	255823	
+cl-3872348	San Bernardo	Metropolitana de Santiago de Chile	-33.5922	-70.6996	249858	
+cl-3874960	Puerto Montt	Los Lagos	-41.4693	-72.9424	245902	Port Montt|Ciudad de Puerto Montt
+cl-3899361	Arica	Arica y Parinacota	-18.4755	-70.3006	241653	
+cl-3876682	Peñalolén	Metropolitana de Santiago de Chile	-33.4684	-70.5341	241599	
+cl-3870011	Temuco	Araucanía	-38.7363	-72.5974	238129	Ciudad Temuco
+cl-3893894	Concepción	Biobío	-36.827	-73.0498	223574	Ciudad de Concepcion
+cl-3873775	Rancagua	Libertador General Bernardo O'Higgins	-34.1691	-70.7405	212695	
+cl-3874212	Quilicura	Metropolitana de Santiago de Chile	-33.368	-70.7139	210410	
+cl-7281017	La Pintana	Metropolitana de Santiago de Chile	-33.5833	-70.6342	201178	
+cl-3887127	Iquique	Tarapacá	-20.2133	-70.1503	199587	
+cl-3870294	Talca	Maule	-35.4232	-71.6497	197479	
+cl-3897347	Calama	Antofagasta	-22.4567	-68.9237	166334	
+cl-3893629	Coquimbo	Coquimbo	-29.9533	-71.3395	161317	Ciudad de Coquimbo
+cl-7114244	Recoleta	Metropolitana de Santiago de Chile	-33.4021	-70.6429	157851	
+cl-3884373	La Serena	Coquimbo	-29.9059	-71.2501	154521	
+cl-3870282	Talcahuano	Biobío	-36.7249	-73.1168	150499	
+cl-3895088	Chillán	Ñuble	-36.6066	-72.1034	150396	
+cl-3873454	Renca	Metropolitana de Santiago de Chile	-33.4019	-70.7062	147151	
+cl-3894242	Colina	Metropolitana de Santiago de Chile	-33.2044	-70.6747	146207	
+cl-3899887	Alto Hospicio	Tarapacá	-20.2687	-70.1049	142086	
+cl-3877949	Osorno	Los Lagos	-40.574	-73.1335	135773	
+cl-3868707	Valdivia	Los Ríos	-39.8142	-73.2459	133419	Ciudad de Valdivía
+cl-11947989	Villa Mercedes	Biobío	-37.4042	-71.9795	131936	
+cl-3874096	Quilpué	Valparaíso	-33.0475	-71.4425	130263	
+cl-3893656	Copiapó	Atacama	-27.3674	-70.3322	129280	
+cl-3882428	Los Ángeles	Biobío	-37.4697	-72.3537	125430	Ciudad de Los Anjeles|Angeles|Los Anjeles
+cl-6693576	San Pedro de la Paz	Biobío	-36.839	-73.1003	121631	
+cl-3874787	Punta Arenas	Magallanes y de la Antártica Chilena	-53.1628	-70.9092	117430	Magallanes
+cl-3881068	Macul	Metropolitana de Santiago de Chile	-33.4822	-70.5992	116534	
+cl-3893532	Coronel	Biobío	-37.0339	-73.1402	107759	
+cl-7281020	Lo Prado	Metropolitana de Santiago de Chile	-33.4443	-70.7255	104316	
+cl-3882797	Lo Barnechea	Metropolitana de Santiago de Chile	-33.3616	-70.5052	103092	Barnechea
+cl-3892870	Curicó	Maule	-34.9828	-71.2394	102438	
+cl-3885273	Lampa	Metropolitana de Santiago de Chile	-33.2863	-70.8756	102234	
+cl-3889867	Lo Espejo	Metropolitana de Santiago de Chile	-33.5251	-70.6945	98804	Espejo
+cl-3868192	Villa Alemana	Valparaíso	-33.0482	-71.3729	97320	
+cl-3884806	La Reina	Metropolitana de Santiago de Chile	-33.4423	-70.5433	92787	Reina
+cl-3872395	San Antonio	Valparaíso	-33.5947	-71.6075	87675	
+cl-3887781	Hualpén	Biobío	-36.7891	-73.1017	86639	Gualpencillo
+cl-3876685	Peñaflor	Metropolitana de Santiago de Chile	-33.6063	-70.8765	85671	
+cl-3895138	Chiguayante	Biobío	-36.9256	-73.0284	84718	
+cl-3882233	Cerrillos	Metropolitana de Santiago de Chile	-33.4880	-70.7031	80832	Los Cerrillos
+cl-3877918	Ovalle	Coquimbo	-30.6011	-71.199	77138	
+cl-3877793	Padre Las Casas	Araucanía	-38.7608	-72.5982	72892	Padre de las Casas
+cl-3877739	Paine	Metropolitana de Santiago de Chile	-33.808	-70.7411	72759	Villa Alegre de Paine
+cl-3883167	Linares	Maule	-35.8467	-71.5931	69535	
+cl-3874119	Quillota	Valparaíso	-32.8834	-71.2488	67779	
+cl-3897774	Buin	Metropolitana de Santiago de Chile	-33.7326	-70.7428	63419	
+cl-3877794	Padre Hurtado	Metropolitana de Santiago de Chile	-33.5684	-70.8058	63250	Marruecoa|Estación Padre Hurtado|Marruecos|Padre Huartado
+cl-3880107	Melipilla	Metropolitana de Santiago de Chile	-33.6891	-71.2153	63100	Mellipilla
+cl-3882434	Los Andes	Valparaíso	-32.8337	-70.5983	63009	Andes|Ciudad Los Andes
+cl-3872255	San Felipe	Valparaíso	-32.7498	-70.7258	59294	
+cl-7576314	San Fernando	Libertador General Bernardo O'Higgins	-34.5838	-70.9891	58367	
+cl-3870306	Talagante	Metropolitana de Santiago de Chile	-33.6639	-70.9273	57323	
+cl-3869657	Tomé	Biobío	-36.6176	-72.9559	53219	
+cl-3886405	La Calera	Valparaíso	-32.7868	-71.198	50221	Calera
+cl-3868158	Villarrica	Araucanía	-39.2857	-72.2279	49184	
+cl-3888214	Hacienda La Calera	Valparaíso	-32.7833	-71.2167	49106	Calera
+cl-3881276	Lota	Biobío	-37.0899	-73.1577	47339	
+cl-3883214	Limache	Valparaíso	-33.0133	-71.2608	46121	
+cl-3876664	Penco	Biobío	-36.7407	-72.9953	46091	Ciudad de Penco|Peñon
+cl-3894426	Coyhaique	Aysén del General Carlos Ibáñez del Campo	-45.5752	-72.0662	45787	Coihaique
+cl-3868633	Vallenar	Atacama	-28.5762	-70.7594	44895	
+cl-3899629	Angol	Araucanía	-37.7952	-72.7164	44856	
+cl-3871276	San Vicente de Tagua Tagua	Libertador General Bernardo O'Higgins	-34.4386	-71.0775	44046	San Vicente de Taguatagua|San Vicente
+cl-3881102	Machalí	Libertador General Bernardo O'Higgins	-34.1808	-70.6493	42572	
+cl-3900190	Alerce	Los Lagos	-41.3942	-72.9146	42267	Abtao
+cl-3893865	Concón	Valparaíso	-32.922	-71.5162	42152	
+cl-3896218	Castro	Los Lagos	-42.4721	-73.7732	41667	
+cl-3893726	Constitución	Maule	-35.3332	-72.4116	41207	
+cl-3899695	Ancud	Los Lagos	-41.8707	-73.8162	40819	
+cl-3879627	Molina	Maule	-35.1143	-71.2823	40329	
+cl-3872154	San Javier	Maule	-35.5952	-71.7292	40189	San Javier de Loncomilla
+cl-3872306	San Clemente	Maule	-35.5378	-71.487	39538	
+cl-3875684	Placilla	Valparaíso	-33.1144	-71.5681	39344	Placilla de Peñuelas
+cl-3896105	Cauquenes	Maule	-35.9671	-72.3225	38522	De Cauquenes
+cl-3873441	Rengo	Libertador General Bernardo O'Higgins	-34.4064	-70.8583	38100	
+cl-3874930	Puerto Varas	Los Lagos	-41.3195	-72.9854	37561	
+cl-3886460	Labranza	Araucanía	-38.7652	-72.753	35893	
+cl-3871616	Santa Cruz	Libertador General Bernardo O'Higgins	-34.6388	-71.3658	34914	
+cl-3883615	Lautaro	Araucanía	-38.5307	-72.4365	34268	
+cl-3895061	Chimbarongo	Libertador General Bernardo O'Higgins	-34.7125	-71.0434	33446	
+cl-3897334	Calbuco	Los Lagos	-41.7734	-73.1305	32963	
+cl-3877348	Panguipulli	Los Ríos	-39.6435	-72.3327	32525	
+cl-3868326	Victoria	Araucanía	-38.2329	-72.3329	32448	
+cl-3885456	La Ligua	Valparaíso	-32.4524	-71.2311	32131	
+cl-3892892	Curanilahue	Biobío	-37.4779	-73.3449	32000	
+cl-3950116	Cañete	Biobío	-37.8	-73.3833	31805	
+cl-3872326	San Carlos	Ñuble	-36.4248	-71.958	31517	
+cl-3873145	Río Bueno	Los Ríos	-40.3349	-72.9556	31366	Ciudad de Río Bueno
+cl-6458708	Las Animas	Los Ríos	-39.8087	-73.2182	30000	
+cl-3878456	Nueva Imperial	Araucanía	-38.7445	-72.9502	29366	
+cl-3895079	Chillán Viejo	Ñuble	-36.623	-72.1319	28735	
+cl-3882559	Longaví	Maule	-35.965	-71.6836	28499	
+cl-3868308	Vicuña	Coquimbo	-30.0354	-70.7127	27771	
+cl-3897557	Cabrero	Biobío	-37.0339	-72.4047	27595	Carrero
+cl-3879200	Mulchén	Biobío	-37.7189	-72.241	27557	
+cl-3875070	Pucón	Araucanía	-39.2822	-71.9543	26953	
+cl-3877146	Parral	Maule	-36.1431	-71.826	26904	
+cl-3879123	Nacimiento	Biobío	-37.5025	-72.6731	26523	
+cl-3890949	El Monte	Metropolitana de Santiago de Chile	-33.6797	-70.9848	26459	
+cl-3883629	La Unión	Los Ríos	-40.2931	-73.0817	26298	Ciudad La Union
+cl-3869716	Tocopilla	Antofagasta	-22.092	-70.1979	25400	
+cl-3894406	Coihueco	Ñuble	-36.6279	-71.8307	25159	
+cl-3899462	Arauco	Biobío	-37.2463	-73.3175	24659	
+cl-3896410	Casablanca	Valparaíso	-33.3171	-71.4031	24537	
+cl-3896774	Carahue	Araucanía	-38.7112	-73.161	24377	Carahuo
+cl-3888523	Hualqui	Biobío	-36.9727	-72.9356	24333	Gualqui
+cl-3894177	Collipulli	Araucanía	-37.9545	-72.4344	23321	
+cl-3888749	Graneros	Libertador General Bernardo O'Higgins	-34.0686	-70.7275	23301	
+cl-3887344	Illapel	Coquimbo	-31.6335	-71.1697	22816	
+cl-3883035	Llaillay	Valparaíso	-32.8404	-70.9562	22659	Llaillai|Llay-Llay
+cl-3871286	San Vicente	Libertador General Bernardo O'Higgins	-34.4333	-71.0833	22572	
+cl-3868210	Vilcún	Araucanía	-38.6688	-72.2257	22499	
+cl-3889322	Freire	Araucanía	-38.9525	-72.6265	22390	
+cl-3883457	Lebu	Biobío	-37.6082	-73.6536	22345	Puerto Lebu|Ciudad de Lebu
+cl-3873983	Quintero	Valparaíso	-32.7859	-71.5322	22174	
+cl-3875746	Pitrufquén	Araucanía	-38.9864	-72.6372	21981	
+cl-3874943	Quellón	Los Lagos	-43.1182	-73.6166	21823	Puerto Quellón
+cl-3882582	Loncoche	Araucanía	-39.3671	-72.6309	21458	
+cl-3874579	Purranque	Los Lagos	-40.913	-73.1591	20705	
+cl-3896924	Cañete	Biobío	-37.8013	-73.3962	20158	
+cl-3882460	Los Álamos	Biobío	-37.628	-73.4601	19494	
+cl-3897595	Cabildo	Valparaíso	-32.4313	-71.0717	19315	
+cl-3877744	Paillaco	Los Ríos	-40.0682	-72.8794	19088	
+cl-3874958	Puerto Natales	Magallanes y de la Antártica Chilena	-51.7299	-72.506	18505	
+cl-3892934	Curacaví	Metropolitana de Santiago de Chile	-33.3976	-71.1271	18378	
+cl-3881285	Los Vilos	Coquimbo	-31.9129	-71.5005	18275	
+cl-3896433	Cartagena	Valparaíso	-33.5538	-71.6076	17978	
+cl-3894319	Colbún	Maule	-35.6949	-71.4057	17619	
+cl-3872648	Sagrada Familia	Maule	-34.9992	-71.3842	17569	
+cl-3874122	Quillón	Ñuble	-36.7455	-72.4748	17485	
+cl-3886176	La Cruz	Valparaíso	-32.8275	-71.2263	17310	
+cl-3869381	Traiguén	Araucanía	-38.2496	-72.6703	17164	
+cl-3872264	San Esteban	Valparaíso	-32.7987	-70.5807	17090	
+cl-3890596	El Quisco	Valparaíso	-33.3977	-71.6939	16967	
+cl-3874997	Puerto Aysén	Aysén del General Carlos Ibáñez del Campo	-45.403	-72.6918	16936	
+cl-3875235	Pozo Almonte	Tarapacá	-20.2558	-69.7863	16878	
+cl-3898597	Batuco	Metropolitana de Santiago de Chile	-33.2328	-70.8092	16784	
+cl-3895165	Chicureo	Metropolitana de Santiago de Chile	-33.2838	-70.6533	16520	
+cl-3882957	Llanquihue	Los Lagos	-41.256	-73.0065	16249	
+cl-3897322	Caldera	Atacama	-27.0681	-70.8192	16150	
+cl-3894446	Coelemu	Ñuble	-36.4874	-72.7032	15711	
+cl-3892981	Cunco	Araucanía	-38.9318	-72.0315	15628	
+cl-3880302	Maullín	Los Lagos	-41.6178	-73.5983	15580	
+cl-3869967	Teodoro Schmidt	Araucanía	-38.9944	-73.0893	15504	
+cl-3874570	Putaendo	Valparaíso	-32.6264	-70.7184	15361	
+cl-3889262	Frutillar	Los Lagos	-41.1216	-73.0581	15034	
+cl-7874740	Villa Presidente Frei	Metropolitana de Santiago de Chile	-33.4607	-70.5802	15000	
+cl-3868194	Villa Alegre	Maule	-35.673	-71.7443	14695	
+cl-3888892	Gorbea	Araucanía	-39.1016	-72.676	14414	
+cl-3880143	Mejillones	Antofagasta	-23.1	-70.447	14084	
+cl-3879429	Monte Patria	Coquimbo	-30.695	-70.9577	13945	
+cl-3892454	Diego de Almagro	Atacama	-26.3902	-70.0456	13925	
+cl-3876256	Pichilemu	Libertador General Bernardo O'Higgins	-34.3833	-72.0	13916	
+cl-3889221	Futrono	Los Ríos	-40.1295	-72.3854	13736	
+cl-3885577	La Islita	Metropolitana de Santiago de Chile	-33.75	-70.8667	13645	
+cl-3893962	Combarbalá	Coquimbo	-31.1786	-71.003	13605	
+cl-3868988	Tucapel	Biobío	-37.2908	-71.9493	13427	
+cl-3871655	Santa Bárbara	Biobío	-37.6682	-72.0225	13405	
+cl-3897243	Calle Larga	Valparaíso	-32.8547	-70.626	13366	
+cl-3896161	Catemu	Valparaíso	-32.6333	-71.0333	13285	
+cl-3872594	Salamanca	Coquimbo	-31.7792	-70.9639	13265	
+cl-3871524	Santa Juana	Biobío	-37.1751	-72.9433	13228	
+cl-3887072	Isla de Maipo	Metropolitana de Santiago de Chile	-33.7468	-70.8977	13207	
+cl-3892760	Dalcahue	Los Lagos	-42.3785	-73.6501	13076	
+cl-3894871	Chonchi	Los Lagos	-42.6239	-73.775	12959	
+cl-3869877	Tierra Amarilla	Atacama	-27.4663	-70.2626	12898	
+cl-3892935	Curacautín	Araucanía	-38.4406	-71.8892	12837	
+cl-3897724	Bulnes	Ñuble	-36.7423	-72.2985	12715	
+cl-3878075	Olmué	Valparaíso	-32.9958	-71.1914	12499	
+cl-3889153	Galvarino	Araucanía	-38.4136	-72.7815	12469	
+cl-3891707	El Carmen	Ñuble	-36.8983	-72.0261	12277	
+cl-11965860	El Carmen	Biobío	-36.2913	-72.0371	12277	
+cl-3872205	San Francisco de Mostazal	Libertador General Bernardo O'Higgins	-33.9822	-70.7104	12010	
+cl-3874612	Purén	Araucanía	-38.0334	-73.0714	11815	
+cl-3873414	Requínoa	Libertador General Bernardo O'Higgins	-34.2856	-70.8168	11452	
+cl-3881179	Lumaco	Araucanía	-38.1649	-72.9055	11405	
+cl-3874937	Saavedra	Araucanía	-38.787	-73.3971	11384	
+cl-3889310	Fresia	Los Lagos	-41.1536	-73.421	11366	
+cl-3867616	Yungay	Ñuble	-37.1198	-72.0198	11177	
+cl-3870243	Taltal	Antofagasta	-25.4071	-70.4855	11132	
+cl-3885509	Laja	Biobío	-37.2841	-72.7111	11113	
+cl-3867625	Yumbel	Biobío	-37.0982	-72.5608	11111	
+cl-3899680	Andacollo	Coquimbo	-30.2345	-71.0853	11093	
+cl-3871781	San Pedro de Atacama	Antofagasta	-22.9111	-68.2011	10960	
+cl-3875882	Pinto	Ñuble	-36.7036	-71.8923	10673	
+cl-3874815	Punitaqui	Coquimbo	-30.8345	-71.2586	10418	
+cl-3900138	Algarrobo	Valparaíso	-33.3695	-71.6765	10217	
+cl-3888011	Hijuelas	Valparaíso	-32.7983	-71.1463	10005	
+cl-3872079	San José de la Mariquina	Los Ríos	-39.5363	-72.9657	9999	
+cl-3891046	El Melón	Valparaíso	-32.6841	-71.2207	9808	Melón
+cl-3890639	El Principal	Metropolitana de Santiago de Chile	-33.7211	-70.5511	9667	Principal
+cl-3873668	Rauco	Maule	-34.9255	-71.3172	9543	
+cl-3878898	Negrete	Biobío	-37.5867	-72.5283	9394	
+cl-3868482	Ventanas	Valparaíso	-32.7418	-71.4884	9314	Las Ventanas
+cl-3876353	Pica	Tarapacá	-20.4913	-69.3312	9296	
+cl-3881976	Los Lagos	Los Ríos	-39.8635	-72.8091	9277	
+cl-3896951	Canela	Coquimbo	-31.5833	-70.85	9182	
+cl-3890338	El Tabo	Valparaíso	-33.4555	-71.6668	9133	
+cl-3887636	Huepil	Biobío	-37.2394	-71.9416	9092	
+cl-3879062	Nancagua	Libertador General Bernardo O'Higgins	-34.6519	-71.1972	9007	
+cl-3895492	Chanco	Maule	-35.7367	-72.5331	9003	
+cl-3882589	Lo Miranda	Libertador General Bernardo O'Higgins	-34.1896	-70.8907	9000	
+cl-3887758	Huasco	Atacama	-28.466	-71.2228	8977	
+cl-3885935	Florida	Biobío	-36.824	-72.661	8916	
+cl-3873249	Rinconada de Los Andes	Valparaíso	-32.8332	-70.6884	8839	
+cl-3876383	Peumo	Libertador General Bernardo O'Higgins	-34.3869	-71.1756	8667	
+cl-3878575	Nogales	Valparaíso	-32.7167	-71.2333	8547	
+cl-3890015	Ercilla	Araucanía	-38.0632	-72.3743	8466	
+cl-3884580	Las Cabras	Libertador General Bernardo O'Higgins	-34.2903	-71.3062	8374	
+cl-3876729	Pemuco	Ñuble	-36.9779	-72.0961	8300	
+cl-3872900	Romeral	Maule	-34.9613	-71.1235	8295	
+cl-3873958	Quirihue	Ñuble	-36.28	-72.5412	8000	
+cl-3871760	San Rafael	Maule	-35.3062	-71.5191	7964	
+cl-3876667	Pencahue	Maule	-35.3935	-71.8005	7924	
+cl-3881703	Los Muermos	Los Lagos	-41.3956	-73.4624	7876	
+cl-3868188	Catemu	Valparaíso	-32.7784	-70.9633	7772	Villa de Catemu
+cl-3876800	Pelarco	Maule	-35.3844	-71.4451	7632	
+cl-3873999	Quinta de Tilcoco	Libertador General Bernardo O'Higgins	-34.3555	-70.9653	7626	
+cl-3871476	Santa María	Valparaíso	-32.7473	-70.6567	7603	
+cl-3885251	Lanco	Los Ríos	-39.4525	-72.7712	7550	
+cl-3878253	María Elena	Antofagasta	-22.3445	-69.6618	7530	
+cl-3892272	Doñihue	Libertador General Bernardo O'Higgins	-34.2263	-70.9648	7525	
+cl-3897301	Calera de Tango	Metropolitana de Santiago de Chile	-33.6224	-70.7991	7448	
+cl-3880312	Maule	Maule	-35.5225	-71.6889	7366	
+cl-4030754	Hanga Roa	Valparaíso	-27.1525	-109.4244	7322	
+cl-3894464	Codegua	Libertador General Bernardo O'Higgins	-34.0356	-70.6688	7290	
+cl-3881357	Los Sauces	Araucanía	-37.9812	-72.8339	7169	
+cl-3899931	Alto Jahuel	Metropolitana de Santiago de Chile	-33.7320	-70.6843	7000	Alto de Jahuel
+cl-12525020	La Punta	Libertador General Bernardo O'Higgins	-34.0100	-70.6486	6990	Punta
+cl-3869979	Teno	Maule	-34.8706	-71.1622	6858	
+cl-3877310	Panquehue	Valparaíso	-32.7714	-70.8361	6837	
+cl-3875367	Porvenir	Magallanes y de la Antártica Chilena	-53.296	-70.3663	6809	
+cl-3872988	Santo Domingo	Valparaíso	-33.6362	-71.6272	6696	
+cl-3892884	Curarrehue	Araucanía	-39.3602	-71.5875	6624	
+cl-3873459	Renaico	Araucanía	-37.6714	-72.5841	6576	
+cl-3879476	Monte Águila	Biobío	-37.0879	-72.4385	6574	
+cl-3895262	Chépica	Libertador General Bernardo O'Higgins	-34.7273	-71.2729	6237	
+cl-3890849	El Palqui	Coquimbo	-30.7680	-70.9433	6175	Palqui
+cl-3950062	Loncura	Valparaíso	-32.7878	-71.5056	6174	
+cl-3887821	Hospital	Metropolitana de Santiago de Chile	-33.8660	-70.7470	6122	
+cl-3889317	Freirina	Atacama	-28.5092	-71.0812	6038	
+cl-3890417	El Salvador	Atacama	-26.2462	-69.6260	6032	Salvador
+cl-3893690	Contulmo	Biobío	-38.0156	-73.2299	5838	
+cl-3893999	Coltauco	Libertador General Bernardo O'Higgins	-34.2885	-71.0837	5755	
+cl-3874982	Puerto Cisnes	Aysén del General Carlos Ibáñez del Campo	-44.7474	-72.697	5739	
+cl-3872073	San José de Maipo	Metropolitana de Santiago de Chile	-33.6391	-70.3532	5675	
+cl-3873372	Retiro	Maule	-36.0517	-71.7577	5670	
+cl-3869821	Tiltil	Metropolitana de Santiago de Chile	-33.0831	-70.9292	5632	
+cl-3887788	Hualañe	Maule	-34.9754	-71.8025	5594	
+cl-3869640	Tongoy	Coquimbo	-30.2572	-71.4929	5552	
+cl-3888243	Gultro	Libertador General Bernardo O'Higgins	-34.2032	-70.7556	5423	Guntro
+cl-3875080	Puchuncaví	Valparaíso	-32.7257	-71.4151	5353	
+cl-12469550	Bollenar	Metropolitana de Santiago de Chile	-33.5697	-71.2120	5308	
+cl-3871865	San Pablo	Los Lagos	-40.4135	-73.0109	5279	
+cl-3878630	Ninhue	Ñuble	-36.3942	-72.3987	5268	
+cl-3876272	Pichidegua	Libertador General Bernardo O'Higgins	-34.355	-71.2883	5227	
+cl-3893516	Corral	Los Ríos	-39.8873	-73.431	5084	
+cl-3894526	Cobquecura	Ñuble	-36.1325	-72.794	5043	
+cl-3899924	Alto del Carmen	Atacama	-28.7595	-70.4865	5034	
+cl-3876556	Peralillo	Libertador General Bernardo O'Higgins	-34.478	-71.4804	5024	
+cl-11894622	Entre Lagos	Los Lagos	-40.6836	-72.6040	4993	
+cl-3890475	Rosario	Libertador General Bernardo O'Higgins	-34.3453	-70.8365	4593	El Rosario
+cl-3887696	Huelquén	Metropolitana de Santiago de Chile	-33.8326	-70.6425	4589	
+cl-3892470	Dichato	Biobío	-36.5482	-72.9352	4486	
+cl-3892993	Cumpeo	Maule	-35.2816	-71.2587	4295	Cumpeu
+cl-3885682	La Higuera	Coquimbo	-29.5119	-71.2019	4285	
+cl-3877770	Paiguano	Coquimbo	-30.0288	-70.5171	4256	
+cl-3890121	Empedrado	Maule	-35.5916	-72.2776	4253	
+cl-3881046	Máfil	Los Ríos	-39.6660	-72.9521	4239	
+cl-3868191	Villa Alhué	Metropolitana de Santiago de Chile	-34.0327	-71.1003	4085	
+cl-3877251	Papudo	Valparaíso	-32.508	-71.4436	4015	
+cl-11945652	Los Laureles	Araucanía	-38.2582	-73.0594	4010	
+cl-3878683	Niebla	Los Ríos	-39.8705	-73.4005	3989	
+cl-3874535	Puyehue	Los Ríos	-40.6594	-72.6017	3932	
+cl-3894504	Cochamó	Los Lagos	-41.4975	-72.3079	3908	
+cl-3894894	Cholchol	Araucanía	-38.6018	-72.8457	3908	
+cl-3899525	Antuco	Biobío	-37.3301	-71.6747	3862	
+cl-3874272	Quilaco	Biobío	-37.6837	-71.9995	3850	
+cl-3873116	Río Negro	Los Lagos	-40.7964	-73.2155	3779	
+cl-3882534	Lonquimay	Araucanía	-38.4539	-71.3705	3677	
+cl-3876480	Perquenco	Araucanía	-38.4218	-72.3773	3654	
+cl-3894375	Coinco	Libertador General Bernardo O'Higgins	-34.2699	-70.9516	3407	
+cl-3892878	Curepto	Maule	-35.0937	-72.0181	3368	
+cl-3895642	Chaitén	Los Lagos	-42.916	-72.7063	3347	
+cl-12525023	Litueche	Libertador General Bernardo O'Higgins	-34.1154	-71.7297	3312	
+cl-3883262	Licantén	Maule	-34.9857	-71.9846	3309	
+cl-3900700	Achao	Los Lagos	-42.4710	-73.4881	3196	Achau
+cl-3867668	Yerbas Buenas	Maule	-35.7482	-71.5853	3169	
+cl-3872175	San Ignacio	Ñuble	-36.7997	-72.0315	2990	
+cl-3894483	Cochrane	Aysén del General Carlos Ibáñez del Campo	-47.2557	-72.5695	2867	
+cl-3887766	Huara	Tarapacá	-19.9963	-69.772	2858	
+cl-3884428	Las Cruces	Valparaíso	-33.4997	-71.6239	2781	Cruces
+cl-3874552	Putre	Arica y Parinacota	-18.1982	-69.5607	2765	
+cl-3880108	Melipeuco	Araucanía	-38.8524	-71.6933	2733	
+cl-3871875	San Nicolás	Ñuble	-36.5012	-72.2155	2722	
+cl-3868164	Villa Prat	Maule	-35.0881	-71.6087	2671	
+cl-3878101	Olivar	Libertador General Bernardo O'Higgins	-34.2097	-70.8194	2646	
+cl-3896833	Capitán Pastene	Araucanía	-38.1936	-72.9925	2610	
+cl-3876416	Petorca	Valparaíso	-32.2523	-70.9348	2548	
+cl-3880827	Rinconada de Malloa	Libertador General Bernardo O'Higgins	-34.4397	-70.9418	2508	
+cl-3895113	Chile Chico	Aysén del General Carlos Ibáñez del Campo	-46.541	-71.7237	2500	
+cl-3893338	Coya	Libertador General Bernardo O'Higgins	-34.2056	-70.5314	2493	
+cl-3874391	Quemchi	Los Lagos	-42.1445	-73.4736	2492	
+cl-3869674	Nueva Toltén	Araucanía	-39.1785	-73.1645	2482	
+cl-3882653	Lolol	Libertador General Bernardo O'Higgins	-34.737	-71.6107	2419	
+cl-3869765	Tirúa	Biobío	-38.3418	-73.4915	2404	
+cl-3889223	Futaleufú	Los Lagos	-43.1849	-71.8672	2297	
+cl-3874453	Queilen	Los Lagos	-42.8899	-73.4721	2287	
+cl-3880534	Marchihue	Libertador General Bernardo O'Higgins	-34.3975	-71.6194	2269	
+cl-3877599	Palmilla	Libertador General Bernardo O'Higgins	-34.5926	-71.3637	2268	
+cl-3880954	Maitencillo	Valparaíso	-32.6442	-71.4329	2228	
+cl-3875811	Pirque	Metropolitana de Santiago de Chile	-33.6364	-70.5736	2157	
+cl-3874951	Puerto Octay	Los Lagos	-40.9728	-72.8842	2049	
+cl-3874141	Quilleco	Biobío	-37.4702	-71.9816	2043	
+cl-3874926	Puerto Williams	Magallanes y de la Antártica Chilena	-54.9335	-67.6096	2000	
+cl-3875595	Lago Ranco	Los Ríos	-40.3227	-72.4805	1984	
+cl-3880486	María Pinto	Metropolitana de Santiago de Chile	-33.5172	-71.122	1948	
+cl-3877187	Paredones	Libertador General Bernardo O'Higgins	-34.6481	-71.8992	1838	
+cl-3877644	Palena	Los Lagos	-43.6188	-71.8043	1773	
+cl-3894309	Colchane	Tarapacá	-19.2759	-68.6376	1728	
+cl-6458705	Las Gaviotas	Los Ríos	-39.8665	-73.1883	1500	
+cl-3867553	Zapallar	Valparaíso	-32.5528	-71.4588	1414	
+cl-3876601	Peor Es Nada	Libertador General Bernardo O'Higgins	-34.7824	-71.0405	1391	
+cl-3897143	Camiña	Tarapacá	-19.3129	-69.4261	1335	
+cl-3886055	La Ensenada	Los Lagos	-41.2075	-72.5384	1300	
+cl-3887650	Huentelauquén	Coquimbo	-31.5844	-71.5343	1290	
+cl-3950166	Puerto Chacabuco	Aysén del General Carlos Ibáñez del Campo	-45.4667	-72.8167	1243	
+cl-3969755	La Junta	Aysén del General Carlos Ibáñez del Campo	-43.9743	-72.4055	1200	
+cl-3870907	Sierra Gorda	Antofagasta	-22.8906	-69.3196	1069	
+cl-3898793	Baquedano	Antofagasta	-23.3337	-69.8405	858	
+cl-3892797	Cuya	Arica y Parinacota	-19.1606	-70.1795	166	
+cl-3872257	San Fabián de Alico	Ñuble	-36.5195	-71.5861	0	
+cl-3875139	Providencia	Metropolitana de Santiago de Chile	-33.4311	-70.6045	0	
+cl-3895554	Chañaral	Atacama	-26.343	-70.6165	0	
+cl-3897148	Cámeron	Magallanes y de la Antártica Chilena	-53.6399	-69.6469	0	
+cl-8259949	Vallenar	Atacama	-28.5158	-70.2555	0	
+cl-3882530	Lontué	Maule	-35.0549	-71.2746	0	

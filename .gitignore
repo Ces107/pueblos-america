@@ -1,0 +1,4 @@
+_try/
+__pycache__/
+frames/part-*
+rows/part-*

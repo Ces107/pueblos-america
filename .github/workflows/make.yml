@@ -1,0 +1,52 @@
+name: make
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: 'frames or pack', required: true, default: pack }
+      parts: { description: 'how many machines', required: true, default: '1' }
+      who: { description: 'countries (mx gt) or ids after the word ids', required: true, default: 'mx' }
+permissions: { contents: write }
+concurrency: { group: make, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { parts: '${{ steps.p.outputs.parts }}' }
+    steps:
+      - id: p
+        env: { N: '${{ inputs.parts }}' }
+        run: echo "parts=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
+  part:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { k: '${{ fromJSON(needs.plan.outputs.parts) }}' } }
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: "tools\nlists\nframes" }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: pip install -q duckdb==2.0.1 shapely==2.1.2 numpy
+      - env: { WHAT: '${{ inputs.what }}', WHO: '${{ inputs.who }}', K: '${{ matrix.k }}', N: '${{ inputs.parts }}' }
+        run: |
+          case "$WHAT" in frames|pack) ;; *) exit 1;; esac
+          case "$WHO" in ids\ *) python -u "tools/$WHAT.py" $WHO;; *) python -u "tools/$WHAT.py" "$K" "$N" $WHO;; esac
+      - uses: actions/upload-artifact@v5
+        with: { name: 'part-${{ matrix.k }}', path: "pack\nrows/part-*\nframes/part-*", compression-level: 1, retention-days: 5 }
+  join:
+    needs: part
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: pip install -q duckdb==2.0.1 numpy
+      - uses: actions/download-artifact@v6
+        with: { path: ., merge-multiple: true }
+      - env: { WHAT: '${{ inputs.what }}' }
+        run: |
+          if [ "$WHAT" = frames ]; then python tools/join.py frames; else python tools/join.py rows; python tools/index.py; fi
+          git config user.name Ces107; git config user.email 145301084+Ces107@users.noreply.github.com
+          git add -A frames rows pack 2>/dev/null || git add -A
+          git diff --cached --quiet || git commit -qm "$WHAT: made on GitHub"
+          for i in 1 2 3; do git push && break; git pull --rebase; done

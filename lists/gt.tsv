@@ -1,0 +1,371 @@
+id	name	region	lat	lon	people	other names
+gt-3598132	Ciudad de Guatemala	Guatemala	14.6407	-90.5133	994938	Santiago de Guatimala|Nueva Guatemala de la Asunción|Nueva Guatemala|Ciudad Guatemala|Guate|New Guatemala
+gt-3587902	Villa Nueva	Guatemala	14.5251	-90.5854	618397	
+gt-3592519	Mixco	Guatemala	14.6308	-90.6071	465773	
+gt-3598119	Cobán	Alta Verapaz	15.4703	-90.3745	212047	Santo Domingo de Cobán
+gt-3590979	Quetzaltenango	Quetzaltenango	14.8446	-91.5232	180706	Quezaltenango|Quexaltenango
+gt-3595237	Jalapa	Jalapa	14.6354	-89.9911	159840	
+gt-3595803	Escuintla	Escuintla	14.301	-90.7882	156313	Esquintla
+gt-3587923	Villa Canales	Guatemala	14.4828	-90.5343	155423	Villa Anales
+gt-3595069	Jutiapa	Jutiapa	14.2849	-89.888	145880	Juliapa
+gt-3598655	Chichicastenango	Quiché	14.9433	-91.1112	141567	Santo Tomás Chichicastenango
+gt-3589885	San Juan Sacatepéquez	Guatemala	14.7189	-90.6442	136886	
+gt-3591415	Petapa	Guatemala	14.5019	-90.562	135447	San Miguel Petapa
+gt-3589289	Santa Lucía Cotzumalguapa	Escuintla	14.3351	-91.0234	112780	Santa Lucía
+gt-3598465	Chiquimula	Chiquimula	14.8009	-89.5464	111505	La Perla de Oriente|Ciudad Prócer
+gt-3598122	Coatepeque	Quetzaltenango	14.7041	-91.8643	105415	
+gt-3598529	Chinautla	Guatemala	14.7029	-90.4998	104972	Santa Cruz de Chinautla|Chignautla
+gt-3588258	Totonicapán	Totonicapán	14.9119	-91.3605	103952	
+gt-3591062	Puerto Barrios	Izabal	15.7272	-88.5979	100593	
+gt-3598572	Chimaltenango	Chimaltenango	14.6588	-90.8216	96985	Santa Ana Chimaltenango
+gt-3592753	Malacatán	San Marcos	14.9113	-92.0579	92816	
+gt-3590858	Retalhuleu	Retalhuleu	14.5358	-91.6785	90505	Retalhuleo|Retalhuley
+gt-3589452	Santa Catarina Pinula	Guatemala	14.5705	-90.4993	80582	
+gt-3589977	San José Pinula	Guatemala	14.546	-90.4129	79844	
+gt-3595416	Huehuetenango	Huehuetenango	15.321	-91.47	79426	
+gt-3589404	Santa Cruz del Quiché	Quiché	15.0299	-91.1488	78279	
+gt-3592609	Mazatenango	Suchitepéquez	14.5341	-91.5031	77431	
+gt-3591676	Panzos	Alta Verapaz	15.3986	-89.6415	71846	
+gt-3599735	Amatitlán	Guatemala	14.4774	-90.6349	71836	San Juan Amatitlán
+gt-3591833	Palín	Escuintla	14.4036	-90.6966	65873	
+gt-3590616	Salamá	Baja Verapaz	15.1021	-90.3191	65275	
+gt-3598678	Chicacao	Suchitepéquez	14.5429	-91.3264	60735	
+gt-3587587	Zacapa	Zacapa	14.9687	-89.5273	60424	
+gt-3598025	Comitancillo	San Marcos	15.0894	-91.7497	59489	Comitacillo
+gt-3595714	Fraijanes	Guatemala	14.4653	-90.4408	58922	
+gt-3589646	San Pedro Ayampuc	Guatemala	14.7794	-90.4532	58609	
+gt-3591512	Patzún	Chimaltenango	14.6819	-91.014	58240	
+gt-3590219	San Francisco El Alto	Totonicapán	14.9449	-91.4431	57894	San Francisco
+gt-3591997	Ostuncalco	Quetzaltenango	14.869	-91.6214	51828	San Juan Ostuncalco
+gt-3588694	Soloma	Huehuetenango	15.6584	-91.4299	49030	San Pedro Soloma
+gt-3599639	Asunción Mita	Jutiapa	14.3337	-89.7109	48297	Mita|Asuncion
+gt-3598073	Colomba	Quetzaltenango	14.7073	-91.7317	47544	
+gt-3599582	Barberena	Santa Rosa	14.3074	-90.3616	47093	Barbarena
+gt-3589805	San Marcos	San Marcos	14.9644	-91.7949	47063	La Union|San Marcos La Union
+gt-3599699	Antigua Guatemala	Sacatepéquez	14.5564	-90.7332	46054	Santiago de los Caballeros de Guatemala|Antigua
+gt-3588698	Sololá	Sololá	14.7707	-91.1834	45373	
+gt-3592642	Masagua	Escuintla	14.2031	-90.8481	45323	
+gt-3599069	Cantel	Quetzaltenango	14.8115	-91.4554	42142	
+gt-3597804	Cuilapa	Santa Rosa	14.2754	-90.2986	41359	Cuajiniquilapa
+gt-3591541	Patulul	Suchitepéquez	14.4232	-91.1605	40683	
+gt-3589626	San Pedro Sacatepéquez	San Marcos	14.9681	-91.7617	40021	San Pedro|San Pedra
+gt-3592105	Nuevo San Carlos	Retalhuleu	14.593	-91.6939	39565	
+gt-3595248	Jacaltenango	Huehuetenango	15.6666	-91.7118	37171	
+gt-3587636	Yepocapa	Chimaltenango	14.502	-90.954	34948	San Pedro Yepocapa
+gt-3588476	Tecpán Guatemala	Chimaltenango	14.7618	-90.9925	34519	Tecpam|Tecpán
+gt-3598128	Ciudad Vieja	Sacatepéquez	14.524	-90.7631	33405	
+gt-3589105	Santiago Atitlán	Sololá	14.6382	-91.229	33309	Atitlán|Santiago
+gt-3598034	Comalapa	Chimaltenango	14.7409	-90.8876	32312	
+gt-3592483	Momostenango	Totonicapán	15.0444	-91.4086	31739	
+gt-3590389	San Benito	Petén	16.9168	-89.919	30764	
+gt-3589101	Santiago Sacatepéquez	Sacatepéquez	14.6351	-90.6765	29238	Santiago
+gt-3589548	San Sebastián	Retalhuleu	14.5618	-91.6487	29167	
+gt-3595232	Jalpatagua	Jutiapa	14.1369	-90.0091	28832	
+gt-3588653	Sumpango	Sacatepéquez	14.6462	-90.7343	28488	
+gt-3592286	Nahualá	Sololá	14.8429	-91.318	27690	
+gt-3590529	San Andrés Itzapa	Chimaltenango	14.6222	-90.8431	24992	Itzapa
+gt-3596421	Guastatoya	El Progreso	14.8544	-90.0699	24831	Progreso|El Progreso|Gusfatoya
+gt-3589822	San Luis Jilotepeque	Jalapa	14.6472	-89.7246	24679	Jilotepeque|San Luis
+gt-3590288	San Felipe	Retalhuleu	14.623	-91.595	24446	
+gt-3587543	Zaragoza	Chimaltenango	14.6497	-90.8903	24022	
+gt-3594575	La Gomera	Escuintla	14.0821	-91.0538	24001	
+gt-3599788	Alotenango	Sacatepéquez	14.4858	-90.8044	23986	San Juan Alotenango
+gt-3591060	Puerto San José	Escuintla	13.9222	-90.8191	23887	Puerto de San José|San José|San José de Guatemala
+gt-3592237	Nebaj	Quiché	15.4061	-91.1468	23301	
+gt-3599287	Cabricán	Quetzaltenango	15.0748	-91.648	23033	
+gt-3590197	San Francisco Zapotitlán	Suchitepéquez	14.5894	-91.5214	22533	
+gt-3589253	Santa María de Jesús	Sacatepéquez	14.4945	-90.7104	21795	Santa María
+gt-3591523	Patzicía	Chimaltenango	14.6319	-90.9266	21249	
+gt-3589852	San Lucas Sacatepéquez	Sacatepéquez	14.6107	-90.6568	20723	San Lucas
+gt-3595783	Esquipulas	Chiquimula	14.5657	-89.3517	20674	
+gt-3597078	El Estor	Izabal	15.5322	-89.3311	20489	
+gt-3595725	Flores	Petén	16.9226	-89.8994	20464	Flores Petén
+gt-3589671	San Pablo Jocopilas	Suchitepéquez	14.5888	-91.4519	20433	San Pablo
+gt-3590316	San Cristóbal Verapaz	Alta Verapaz	15.3666	-90.4783	19664	
+gt-3590605	Salcajá	Quetzaltenango	14.8796	-91.457	19434	
+gt-3595560	Gualán	Zacapa	15.1195	-89.3572	19354	
+gt-3592362	Morales	Izabal	15.4723	-88.8407	18994	
+gt-3595503	Guazacapán	Santa Rosa	14.0742	-90.4167	18855	
+gt-3591851	Palencia	Guatemala	14.6671	-90.3572	18574	
+gt-3591093	Tiquisate	Escuintla	14.2836	-91.3606	18189	
+gt-3593376	Lívingston	Izabal	15.8283	-88.7504	17923	
+gt-3595171	Jocotenango	Sacatepéquez	14.5781	-90.738	17918	
+gt-3597587	El Asintal	Retalhuleu	14.5963	-91.7274	17388	
+gt-3591181	Poptún	Petén	16.3311	-89.4169	17320	
+gt-3589475	Santa Bárbara	Suchitepéquez	14.4356	-91.2268	17172	
+gt-3598415	Chisec	Alta Verapaz	15.8131	-90.289	17018	
+gt-3594703	La Esperanza	Quetzaltenango	14.8717	-91.5614	16461	
+gt-3589643	San Pedro Carchá	Alta Verapaz	15.4774	-90.311	16353	
+gt-3590406	Sanarate	El Progreso	14.7883	-90.1988	15843	
+gt-3596041	El Tejar	Chimaltenango	14.6468	-90.7912	15639	
+gt-3593311	Lo de Fuentes	Guatemala	14.6770	-90.5433	15256	
+gt-3596644	El Palmar	Quetzaltenango	14.6508	-91.578	15167	
+gt-3590924	Rabinal	Baja Verapaz	15.0853	-90.4925	15157	
+gt-3589384	Santa Elena	Petén	16.9131	-89.8957	15121	
+gt-3590520	San Andrés Xecul	Totonicapán	14.9048	-91.4831	15074	
+gt-3589458	Santa Catarina Ixtahuacán	Sololá	14.798	-91.3587	14734	
+gt-3589850	San Lucas Tolimán	Sololá	14.5947	-91.1466	14545	
+gt-3589627	San Pedro Sacatepéquez	Guatemala	14.6861	-90.6425	14315	
+gt-3587510	Zunil	Quetzaltenango	14.7846	-91.4835	14118	
+gt-3599575	Barillas	Huehuetenango	15.8036	-91.3158	14100	
+gt-3589730	San Miguel Chicaj	Baja Verapaz	15.0947	-90.3944	13747	
+gt-3589677	San Pablo	San Marcos	14.9327	-92.0041	13668	
+gt-3590412	San Antonio Suchitepéquez	Suchitepéquez	14.5394	-91.4144	13666	
+gt-3592477	Monjas	Jalapa	14.5031	-89.8725	13541	
+gt-3594753	La Democracia	Escuintla	14.2292	-90.9481	13400	
+gt-3589917	San Juan Chamelco	Alta Verapaz	15.4243	-90.3304	13264	
+gt-3589770	San Mateo Ixtatán	Huehuetenango	15.8319	-91.4781	13213	
+gt-3595148	Joyabaj	Quiché	14.9931	-90.8016	13164	
+gt-3598462	Chiquimulilla	Santa Rosa	14.0838	-90.3855	12842	
+gt-3591574	Pastores	Sacatepéquez	14.5943	-90.7547	12621	
+gt-3599793	Almolonga	Quetzaltenango	14.8159	-91.4946	12299	
+gt-3589285	Santa Lucía Milpas Altas	Sacatepéquez	14.5765	-90.6763	12234	
+gt-3600008	Acatenango	Chimaltenango	14.5545	-90.9437	12136	
+gt-3596389	El Quetzal	San Marcos	14.7686	-91.8176	12122	
+gt-3590690	Sacapulas	Quiché	15.288	-91.0891	12088	
+gt-3588858	Senahú	Alta Verapaz	15.4164	-89.8221	12084	
+gt-8285520	Rio Dulce	Izabal	15.6627	-89.0111	12000	
+gt-3595721	Flores Costa Cuca	Quetzaltenango	14.6324	-91.8634	11984	
+gt-3592770	Magdalena Milpas Altas	Sacatepéquez	14.548	-90.6748	11856	
+gt-12040714	El Porvenir	Guatemala	14.5393	-90.5096	11843	Porvenir
+gt-3598804	Chajul	Quiché	15.4852	-91.0352	11657	
+gt-3599633	Atescatempa	Jutiapa	14.1755	-89.7418	11543	
+gt-3598131	Ciudad Melchor de Mencos	Petén	17.0661	-89.1523	11457	
+gt-3598129	Ciudad Tecún Umán	San Marcos	14.6774	-92.1404	11432	
+gt-3591750	Panajachel	Sololá	14.7418	-91.1568	11142	
+gt-3592145	Nueva Concepción	Escuintla	14.2	-91.3	11121	
+gt-3589913	San Juan Cotzal	Quiché	15.4337	-91.0348	11046	
+gt-3597750	Cuyotenango	Suchitepéquez	14.5401	-91.5718	10825	
+gt-3589456	Santa Catarina Mita	Jutiapa	14.4513	-89.7429	10817	
+gt-3597837	Cubulco	Baja Verapaz	15.1045	-90.6287	10681	
+gt-3597722	Dolores	Petén	16.5118	-89.417	10604	
+gt-3590547	San Agustín Acasaguastlán	El Progreso	14.945	-89.9697	10335	
+gt-3592019	Oratorio	Santa Rosa	14.2281	-90.1758	10155	
+gt-3592126	Nueva Santa Rosa	Santa Rosa	14.3811	-90.2761	10130	
+gt-11449731	Nuevo León	Huehuetenango	15.7937	-91.0924	10000	
+gt-3591064	Puerta Parada	Guatemala	14.5635	-90.4632	10000	
+gt-3595406	Huitán	Quetzaltenango	15.0492	-91.6394	9958	
+gt-3598787	Champerico	Retalhuleu	14.2921	-91.9134	9941	
+gt-3589780	San Martín Jilotepeque	Chimaltenango	14.7801	-90.7926	9846	
+gt-3589637	San Pedro La Laguna	Sololá	14.693	-91.272	9681	
+gt-3591629	Parramos	Chimaltenango	14.6089	-90.803	9613	
+gt-3589507	Santa Ana	Petén	16.8058	-89.8271	9523	
+gt-3587578	Zacualpa	Quiché	15.0268	-90.8782	9241	
+gt-3590323	San Cristóbal Cucho	San Marcos	14.905	-91.7812	9152	
+gt-3588984	Sayaxché	Petén	16.5245	-90.188	9100	
+gt-3588603	Tactic	Alta Verapaz	15.3222	-90.3545	8999	
+gt-3590567	Samayac	Quetzaltenango	14.5808	-91.4613	8994	
+gt-3595757	Estanzuela	Zacapa	14.9978	-89.5729	8937	
+gt-3598005	Concepción Huista	Huehuetenango	15.6238	-91.6652	8925	
+gt-3595929	El Tumbador	San Marcos	14.8637	-91.9342	8856	
+gt-3589072	Santo Domingo Xenacoj	Sacatepéquez	14.6806	-90.7001	8791	
+gt-3589569	San Raimundo	Guatemala	14.7646	-90.5949	8689	
+gt-3594422	La Libertad	Petén	16.7885	-90.117	8646	
+gt-3598692	Chiantla	Huehuetenango	15.3548	-91.4581	8465	
+gt-3589727	San Miguel Dueñas	Sacatepéquez	14.5224	-90.7994	8424	
+gt-3597772	Cunén	Quiché	15.3363	-91.0278	8400	
+gt-3595181	Jocotán	Chiquimula	14.8207	-89.3899	8387	
+gt-3591885	Pajapita	San Marcos	14.7215	-92.0352	8164	
+gt-3592322	Moyuta	Jutiapa	14.0386	-90.0808	8145	
+gt-3592108	Nuevo Progreso	San Marcos	14.7917	-91.9195	8113	
+gt-3590114	San Jerónimo	Baja Verapaz	15.0603	-90.2405	8093	
+gt-3597993	Concepción Chiquirichapa	Quetzaltenango	14.8551	-91.6236	8080	
+gt-3589367	Santa Elena Barillas	Guatemala	14.4061	-90.5446	7851	Barillas
+gt-3589408	Santa Cruz Balanyá	Chimaltenango	14.6852	-90.9191	7825	
+gt-3590475	San Antonio Aguas Calientes	Sacatepéquez	14.5468	-90.7805	7811	
+gt-3590449	San Antonio La Paz	El Progreso	14.7589	-90.2849	7781	
+gt-3598968	Casillas	Santa Rosa	14.4192	-90.2433	7698	
+gt-3590804	Río Bravo	Suchitepéquez	14.4004	-91.3171	7568	
+gt-3589706	San Miguel Sigüilá	Quetzaltenango	14.8955	-91.6146	7551	
+gt-3592635	Mataquescuintla	Jalapa	14.5292	-90.1842	7539	
+gt-3598825	Chahal	Alta Verapaz	15.7912	-89.6052	7465	
+gt-3596423	El Progreso	Jutiapa	14.356	-89.8485	7350	
+gt-3588724	Sipacate	Escuintla	13.9302	-91.1472	7279	
+gt-3590537	San Andrés	Petén	16.9686	-89.9118	7235	
+gt-3589036	San Vicente Pacaya	Escuintla	14.4147	-90.6361	7162	
+gt-3598277	Chuarrancho	Guatemala	14.8179	-90.5157	7149	
+gt-3589062	Santo Tomás La Unión	Suchitepéquez	14.6322	-91.4107	7081	
+gt-3589256	Santa María Chiquimula	Totonicapán	15.0299	-91.3292	6980	
+gt-3590347	San Carlos Sija	Quetzaltenango	14.9844	-91.5491	6831	
+gt-3589841	San Luis	Petén	16.1989	-89.4403	6776	
+gt-3588043	Uspantán	Quiché	15.3467	-90.8705	6664	
+gt-3588491	Taxisco	Santa Rosa	14.0672	-90.4679	6518	
+gt-3594423	La Libertad	Huehuetenango	15.5142	-91.8694	6439	
+gt-3588612	Tacaná	San Marcos	15.2406	-92.0672	6438	
+gt-3588469	Teculután	Zacapa	14.989	-89.7194	6407	
+gt-3590053	San José Acatempa	Jutiapa	14.2653	-90.1269	6367	
+gt-3589074	Santo Domingo Suchitepéquez	Suchitepéquez	14.479	-91.4833	6270	
+gt-3590393	San Bartolomé Milpas Altas	Sacatepéquez	14.6069	-90.6781	6261	
+gt-3589398	Santa Cruz Naranjo	Santa Rosa	14.3881	-90.3697	6254	
+gt-3589669	San Pablo La Laguna	Sololá	14.7209	-91.2724	6186	
+gt-3597976	Concepción Tutuapa	San Marcos	15.2394	-91.8446	6006	
+gt-3590788	Río Hondo	Zacapa	15.045	-89.5852	5997	
+gt-3589975	San José Poaquil	Chimaltenango	14.8181	-90.9125	5987	
+gt-3589159	Santa Rosa de Lima	Santa Rosa	14.3881	-90.2956	5984	
+gt-3589395	Santa Cruz Verapaz	Alta Verapaz	15.3734	-90.4286	5843	
+gt-3593985	Las Cruces	Petén	16.6592	-90.2914	5673	Cruces
+gt-3590458	San Antonio Huista	Huehuetenango	15.6501	-91.7716	5669	
+gt-3599912	Aguacatán	Huehuetenango	15.3422	-91.3114	5572	
+gt-3589774	San Mateo	Quetzaltenango	14.858	-91.59	5534	
+gt-3590384	San Bernardino	Suchitepéquez	14.5424	-91.4581	5501	
+gt-3592688	Maraxcó	Chiquimula	14.8510	-89.5781	5447	
+gt-3588457	Telemán	Alta Verapaz	15.3400	-89.7379	5406	
+gt-3591028	Purulhá	Baja Verapaz	15.2357	-90.2357	5370	
+gt-3596710	El Naranjo	Petén	17.2300	-90.8057	5333	Naranjo|Naranja
+gt-3589433	Santa Clara La Laguna	Sololá	14.7151	-91.3036	5306	
+gt-3595366	Ipala	Chiquimula	14.6199	-89.6194	5283	
+gt-3590522	San Andrés Villa Seca	Retalhuleu	14.578	-91.5854	5102	
+gt-3588040	Usumatlán	Zacapa	14.9478	-89.7771	4987	
+gt-3589355	Santa Eulalia	Huehuetenango	15.7306	-91.4585	4921	
+gt-3590030	San José del Golfo	Guatemala	14.7641	-90.3723	4908	
+gt-3594143	La Reforma	San Marcos	14.801	-91.8223	4905	
+gt-3589990	San José Nacahuil	Guatemala	14.7643	-90.4814	4820	Nacahuil|San José Nacagüil
+gt-3588206	Tucurú	Alta Verapaz	15.294	-90.1192	4772	
+gt-3590530	San Andrés Huista	Huehuetenango	15.7244	-91.7336	4724	San Andrés Huehuetenango|San Andrés
+gt-3599298	Cabañas	Zacapa	14.9333	-89.8	4678	
+gt-3599265	Cahabón	Alta Verapaz	15.6066	-89.8117	4671	
+gt-3589896	San Juan La Laguna	Sololá	14.6945	-91.2867	4608	
+gt-3595224	Jerez	Jutiapa	14.0908	-89.7511	4421	
+gt-3589776	San Martín Zapotitlán	Retalhuleu	14.6079	-91.6061	4419	
+gt-3592086	Ocós	San Marcos	14.51	-92.193	4417	
+gt-3588588	Tajumulco	San Marcos	15.0835	-91.9223	4329	
+gt-3589577	San Rafael Pie de la Cuesta	San Marcos	14.9305	-91.9139	4320	
+gt-3596940	El Jícaro	El Progreso	14.9133	-89.8965	4242	
+gt-3591092	Pueblo Nuevo Viñas	Santa Rosa	14.2258	-90.4761	4211	
+gt-3590318	San Cristóbal Totonicapán	Totonicapán	14.9168	-91.4406	4191	
+gt-3590973	Quezaltepeque	Chiquimula	14.6355	-89.4424	4126	
+gt-3590195	San Gabriel	Suchitepéquez	14.5108	-91.5075	4118	
+gt-3593787	Las Mercedes	Quetzaltenango	14.7051	-91.7647	4066	Mercedes|Finca Las Mercedes
+gt-3595255	Iztapa	Escuintla	13.9333	-90.7075	4020	
+gt-3590249	San Francisco	Petén	16.7978	-89.9351	3954	
+gt-3591210	Pochuta	Chimaltenango	14.5445	-91.089	3879	
+gt-3589554	Sansare	El Progreso	14.7457	-90.1162	3792	
+gt-3595674	Génova	Quetzaltenango	14.6222	-91.8358	3744	
+gt-3595282	Ixtahuacán	Huehuetenango	15.4169	-91.7693	3708	
+gt-3593500	La Unión	Zacapa	14.9666	-89.2902	3682	
+gt-3589720	San Miguel Ixtahuacán	San Marcos	15.2725	-91.7478	3662	
+gt-3589778	San Martín Sacatepéquez	Quetzaltenango	14.8244	-91.6419	3658	
+gt-3589249	Santa María Ixhuatán	Santa Rosa	14.19	-90.2747	3634	
+gt-3590424	San Antonio Palopó	Sololá	14.6923	-91.1164	3588	
+gt-3589632	San Pedro Necta	Huehuetenango	15.4914	-91.7655	3554	
+gt-3593235	Los Amates	Izabal	15.2564	-89.0972	3417	
+gt-3597966	Conguaco	Jutiapa	14.0442	-90.0311	3415	
+gt-3599618	Ayarza	Santa Rosa	14.4135	-90.0658	3396	
+gt-3599300	Caballo Blanco	Retalhuleu	14.4952	-91.8498	3314	
+gt-3589629	San Pedro Pinula	Jalapa	14.6635	-89.8462	3302	
+gt-3598006	Concepción	Sololá	14.7842	-91.1475	3292	
+gt-3588308	Todos Santos Cuchumatán	Huehuetenango	15.5085	-91.6038	3289	
+gt-3589460	Santa Catarina Barahona	Sacatepéquez	14.5513	-90.786	3214	
+gt-3594370	La Mesilla	Huehuetenango	15.6406	-91.9808	3196	Mesilla|Mesía|La Mesía
+gt-3591106	Pueblo Nuevo	Suchitepéquez	14.6471	-91.5395	3116	
+gt-3598958	Catarina	San Marcos	14.8535	-92.0768	3040	
+gt-3587593	Yupiltepeque	Jutiapa	14.1971	-89.7926	3028	
+gt-3589103	Santiago Chimaltenango	Huehuetenango	15.4766	-91.6966	3020	
+gt-3589454	Santa Catarina Palopó	Sololá	14.7233	-91.1343	2948	
+gt-3599253	Cajolá	Quetzaltenango	14.9221	-91.6148	2927	
+gt-3595554	Guanagazapa	Escuintla	14.226	-90.6433	2842	
+gt-3599972	Agua Blanca	Jutiapa	14.498	-89.6496	2776	
+gt-3589734	San Miguel Acatán	Huehuetenango	15.704	-91.5977	2773	
+gt-3587506	Zunilito	Suchitepéquez	14.6126	-91.5098	2745	
+gt-3595403	Huité	Zacapa	14.9279	-89.7163	2712	
+gt-3589400	Santa Cruz Muluá	Retalhuleu	14.5815	-91.6244	2706	
+gt-3598513	Chinique	Quiché	15.0415	-91.0259	2693	
+gt-3589795	San Marcos La Laguna	Sololá	14.725	-91.2584	2681	
+gt-3589923	San Juan Bautista	Suchitepéquez	14.4227	-91.179	2680	
+gt-3588460	Tejutla	San Marcos	15.1225	-91.8063	2653	
+gt-3589812	San Manuel Chaparrón	Jalapa	14.5199	-89.7692	2624	
+gt-3590524	San Andrés Semetabaj	Sololá	14.745	-91.1334	2605	
+gt-3589592	San Rafael Las Flores	Santa Rosa	14.476	-90.1786	2572	
+gt-3592349	Morazán	El Progreso	14.9328	-90.1431	2554	
+gt-3589900	San Juan Ixcoy	Huehuetenango	15.6002	-91.4464	2535	
+gt-3592217	Nentón	Huehuetenango	15.8011	-91.7542	2530	
+gt-3590029	San José El Ídolo	Suchitepéquez	14.4502	-91.4222	2412	
+gt-3598659	Chiché	Quiché	15.0089	-91.0638	2406	
+gt-3589480	Santa Apolonia	Chimaltenango	14.7905	-90.9727	2396	
+gt-3597301	El Chol	Baja Verapaz	14.9605	-90.488	2391	
+gt-3590017	San José La Arada	Chiquimula	14.7227	-89.586	2361	
+gt-3591955	Pachalum	Quiché	14.9247	-90.6628	2344	
+gt-3597676	El Adelanto	Jutiapa	14.171	-89.8272	2341	
+gt-3595329	Ixchiguán	San Marcos	15.1638	-91.9326	2263	
+gt-3590987	Quesada	Jutiapa	14.2703	-90.0403	2250	
+gt-3589880	San Juan Tecuaco	Santa Rosa	14.0836	-90.2665	2210	
+gt-3590325	San Cristóbal Acasaguastlán	El Progreso	14.9248	-89.8743	2171	
+gt-3589869	San Lorenzo	Suchitepéquez	14.4861	-91.5126	2165	
+gt-3592751	Malacatancito	Huehuetenango	15.2446	-91.499	2121	
+gt-3598670	Chicamán	Quiché	15.3479	-90.7997	2090	
+gt-3589709	San Miguel Panán	Suchitepéquez	14.5287	-91.3673	2024	
+gt-3590456	San Antonio Ilotenango	Quiché	15.0547	-91.2299	2021	
+gt-3594315	Lanquín	Alta Verapaz	15.5757	-89.9808	2006	
+gt-3589498	Santa Ana Huista	Huehuetenango	15.6808	-91.82	2004	
+gt-3590526	San Andrés Sajcabajá	Quiché	15.176	-90.9422	1988	
+gt-3589925	San Juan Atitán	Huehuetenango	15.4289	-91.624	1910	
+gt-3596249	El Rodeo	San Marcos	14.9145	-91.9763	1887	
+gt-3591618	Pasaco	Jutiapa	13.9772	-90.2064	1873	
+gt-3597802	Cuilco	Huehuetenango	15.4072	-91.9467	1713	
+gt-3599094	Canillá	Quiché	15.1655	-90.8526	1698	
+gt-3591841	Palestina de los Altos	Quetzaltenango	14.9334	-91.694	1691	
+gt-3592035	Olopa	Chiquimula	14.6923	-89.35	1690	
+gt-3598041	Colotenango	Huehuetenango	15.406	-91.7127	1690	
+gt-3590419	San Antonio Sacatepéquez	San Marcos	14.9606	-91.7315	1658	
+gt-3588760	Sibinal	San Marcos	15.1496	-92.0489	1657	
+gt-3589903	San Juan Ermita	Chiquimula	14.7647	-89.4301	1623	
+gt-3590395	San Bartolomé Jocotenango	Quiché	15.1915	-91.0781	1620	
+gt-3587546	Zapotitlán	Jutiapa	14.1392	-89.8263	1617	
+gt-3599181	Camotán	Chiquimula	14.8202	-89.3722	1597	
+gt-3595778	Esquipulas Palo Gordo	San Marcos	14.9413	-91.8256	1533	
+gt-3589579	San Rafael Petzal	Huehuetenango	15.4049	-91.6645	1525	
+gt-3590127	San Jacinto	Chiquimula	14.6769	-89.5027	1519	
+gt-3598031	Comapa	Jutiapa	14.1128	-89.9147	1493	
+gt-3589247	Santa María Visitación	Sololá	14.7172	-91.3084	1487	
+gt-3589402	Santa Cruz La Laguna	Sololá	14.7442	-91.2072	1422	
+gt-3589287	Santa Lucia La Reforma	Totonicapán	15.1282	-91.2362	1406	
+gt-3589541	San Sebastián Huehuetenango	Huehuetenango	15.3877	-91.6153	1311	
+gt-3589282	Santa Lucía Utatlán	Sololá	14.7713	-91.267	1305	
+gt-3597985	Concepción Las Minas	Chiquimula	14.5217	-89.4572	1295	
+gt-3590399	San Bartolo	Totonicapán	15.0844	-91.4561	1290	
+gt-3589983	San José Ojetenán	San Marcos	15.2167	-91.9667	1269	
+gt-3590069	San José	Petén	16.9833	-89.9	1201	
+gt-3588762	Sibilia	Quetzaltenango	14.9939	-91.6237	1180	
+gt-3590213	San Francisco la Unión	Quetzaltenango	14.9235	-91.5416	1170	
+gt-3589595	San Rafael La Independencia	Huehuetenango	15.7015	-91.5355	1059	
+gt-3589640	San Pédro Jocopilas	Quiché	15.0953	-91.1513	1040	
+gt-3588554	Tamahú	Alta Verapaz	15.3089	-90.236	1012	
+gt-3591517	Patzité	Quiché	14.9643	-91.2079	1003	
+gt-3589865	San Lorenzo	San Marcos	15.0309	-91.7353	945	
+gt-3595631	Granados	Baja Verapaz	14.9165	-90.5229	937	
+gt-3589468	Santa Bárbara	Huehuetenango	15.3162	-91.6328	888	
+gt-3590041	San José Chacayá	Sololá	14.771	-91.2156	839	
+gt-3590814	Río Blanco	San Marcos	15.0382	-91.6846	829	
+gt-3589543	San Sebastián Coatán	Huehuetenango	15.7358	-91.5628	801	
+gt-3588474	Tectitán	Huehuetenango	15.3063	-92.0605	743	
+gt-3588726	Sipacapa	San Marcos	15.2125	-91.6342	661	
+gt-3590312	San Diego	Zacapa	14.7898	-89.7764	557	
+gt-3590188	San Gaspar Ixchil	Huehuetenango	15.388	-91.7256	551	
+gt-3588057	Unión	Huehuetenango	15.9218	-91.7765	0	
+gt-3588720	Siquinalá	Escuintla	14.3068	-90.9671	0	
+gt-3589985	San José Ojetenam	San Marcos	15.2344	-91.9732	0	
+gt-3590090	San Jorge	Zacapa	14.9259	-89.5888	0	
+gt-3590355	San Carlos Alzatate	Jalapa	14.4978	-90.0603	0	
+gt-3590881	Raxruhá	Alta Verapaz	15.8659	-90.0406	0	
+gt-3591216	Playa Grande	Quiché	15.9855	-90.7729	0	
+gt-3592041	Olintepeque	Quetzaltenango	14.886	-91.5147	0	
+gt-3593542	La Tinta	Alta Verapaz	15.3167	-89.8833	0	
+gt-3594754	La Democracia	Huehuetenango	15.6254	-91.8867	0	
+gt-3594989	La Blanca	San Marcos	14.5789	-92.1414	0	
+gt-3597339	El Chal	Petén	16.6425	-89.6529	0	
+gt-9975222	San Juan Ostuncalco	Quetzaltenango	14.8733	-91.6897	0	
+gt-9975226	La Máquina	Suchitepéquez	14.3019	-91.567	0	
+gt-9980863	Fray Bartolomé de Las Casas	Alta Verapaz	15.8051	-89.8605	0	
+gt-12021454	Nuevo Palmar	Retalhuleu	14.6467	-91.5559	0	El Nuevo Palmar
+gt-12108834	Santo Tomás de Castilla	Izabal	15.6866	-88.6119	0	
+gt-3588180	Tulate	Retalhuleu	14.1579	-91.7130	0	El Tulate
+gt-3589039	San Vicente Buenabaj	Quetzaltenango	15.0297	-91.5822	0	San Vicente
+gt-3590319	San Cristóbal Frontera	Jutiapa	14.1864	-89.6691	0	Frontera|San Cristóbal
+gt-3591412	Petatán	Huehuetenango	15.6245	-91.7315	0	Santiago Petatán
+gt-3591754	Panacté	Alta Verapaz	15.3103	-89.6006	0	
+gt-3592372	Montúfar	Guatemala	14.7996	-90.6396	0	
+gt-3596381	El Rancho	El Progreso	14.9160	-90.0065	0	Rancho
+gt-3597705	Don Justo	Guatemala	14.5421	-90.4543	0	
+gt-3598130	Ciudad Pedro de Alvarado	Jutiapa	13.8718	-90.0941	0	
+gt-3598589	Chilascó	Baja Verapaz	15.1222	-90.1161	0	
+gt-3599447	Boca del Monte	Guatemala	14.5460	-90.5270	0	Boca Monte

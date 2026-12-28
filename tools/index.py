@@ -1,0 +1,88 @@
+"""Which town each house belongs to, and the list of each country.    python tools/index.py
+A house that stands in the circles of several towns can be lit in one of them only: the one whose middle is nearest, measured in radii. In the files of the others its `homes` is 0.
+Two rows of the list that are the same town become one: `same` in the list says which file to open.
+Writes pack/<cc>.json: {release, at, t: [[id, name, region, lat, lon, houses that can be lit, houses in the file, radius, people]], same: {id: id}, left: {id: why}}, most people first."""
+import collections, gzip, json, math, os, sys, time, zlib
+import numpy as np
+from data import *
+
+
+def nums(b, k):
+    a = np.frombuffer(b, np.uint8); end = np.nonzero(a < 128)[0][:k]; a = a[:end[-1] + 1] if len(end) else a[:0]; s = np.concatenate([[0], end[:-1] + 1]).astype(np.int64)
+    return np.add.reduceat((a & 127).astype(np.int64) << (7 * (np.arange(len(a)) - np.repeat(s, end - s + 1))), s)
+
+
+def open_(p):
+    b = bytearray(gzip.decompress(p.read_bytes())); assert b[:2] == b'T3', p; hl = int.from_bytes(b[2:6], 'little'); return b, json.loads(b[6:6 + hl]), 6 + hl
+
+
+def middles(b, h, at):
+    """the middle of the box of each house, metres"""
+    n = h['n']; a = np.frombuffer(bytes(b[at:]), np.uint8); k = int((a < 128).sum()); v = nums(bytes(b[at:]), k); p = 7 * n; owner = []; size = []
+    v_ = v.tolist()
+    for i in range(n):
+        q = v_[p]; p += 1
+        for _ in range(q):
+            m = v_[p]; p += 1; size += v_[p:p + m]; owner += [i] * m; p += m
+    size = np.array(size); N = int(size.sum()); z = lambda c: np.cumsum(np.where(c % 2, -(c + 1) // 2, c // 2)) / 5.; x, y = z(v[p:p + N]), z(v[p + N:p + 2 * N]); o = np.repeat(np.array(owner), size); s = np.nonzero(np.r_[True, np.diff(o) > 0])[0]
+    return tuple((np.minimum.reduceat(c, s) + np.maximum.reduceat(c, s)) / 2 for c in (x, y))
+
+
+def main():
+    T = {t['id']: t for t in towns(SPANISH)}; F = {}; notes = {}
+    for c in SPANISH:
+        p = ROOT / 'frames' / (c + '.tsv')
+        if p.exists():
+            for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): notes[r['id']] = r['note'] or ''
+        p = ROOT / 'rows' / (c + '.jsonl')
+        if p.exists():
+            for r in map(json.loads, p.read_text('utf8').splitlines()): F[r['id']] = r
+    P = {}
+    for id, r in F.items():
+        f = ROOT / 'pack' / id[:2] / (id + '.bin')
+        if r.get('n') and f.exists():
+            b, h, at = open_(f); P[id] = [f, h['lat'], h['lon'], h['r'], h['n'], T[id]['pop'], bytes(b[at + 2 * h['n']:at + 3 * h['n']])]
+    G = collections.defaultdict(list)
+    for id, v in P.items(): G[int(v[1] / .06), int(v[2] / .06)].append(id)
+
+    def beside(id):
+        f, la, lo, r, *_ = P[id]; k = kx(la); o = []
+        for i in (-1, 0, 1):
+            for j in (-1, 0, 1):
+                for u in G[int(la / .06) + i, int(lo / .06) + j]:
+                    if u != id:
+                        x, y = (P[u][2] - lo) * k, (P[u][1] - la) * KY; d = math.hypot(x, y)
+                        if d < r + P[u][3]: o.append((u, x, y, P[u][3], d))
+        return o
+    same = {}; key = lambda u: (-P[u][5], -P[u][4], int(u[3:]))   # the one with most people stays
+    for id in sorted(P, key=key):
+        if id in same: continue
+        for u, x, y, r, d in beside(id):
+            if u not in same and key(u) > key(id) and (d < 250 or d < .22 * max(r, P[id][3]) and min(r, P[id][3]) > .75 * max(r, P[id][3])): same[u] = id
+    can = {}; changed = 0; t0 = time.time()
+    for id, (f, la, lo, r, n, pop, was) in P.items():
+        if id in same: continue
+        near = [v for v in beside(id) if v[0] not in same]
+        if near:
+            b, h, at = open_(f); x, y = middles(b, h, at); mine = np.hypot(x, y) / r; ok = np.ones(n, bool)
+            for u, a, c, q, _ in near:
+                d = np.hypot(x - a, y - c); ok &= ~((d < q - 1) & ((d / q < mine) | (d / q == mine) & (u < id)))
+            now = ok.astype(np.uint8).tobytes()
+            if now != was:
+                b[at + 2 * n:at + 3 * n] = now; c = zlib.compressobj(9, zlib.DEFLATED, 31, 9); f.write_bytes(c.compress(bytes(b)) + c.flush()); changed += 1
+            can[id] = int(ok.sum())
+        else: can[id] = n
+    for u in same: P[u][0].unlink()
+    # a town that has nearly no house of its own is told apart, but its file stays
+    for c in SPANISH:
+        L = [i for i in T if i[:2] == c and i in F]
+        if not L: continue
+        t = [[i, T[i]['name'], T[i]['region'], round(P[i][1], 5), round(P[i][2], 5), can[i], P[i][4], P[i][3], T[i]['pop']] for i in L if i in can and can[i] > 0]; t.sort(key=lambda a: (-a[8], -a[5], a[0]))
+        left = {i: F[i].get('error') or notes.get(i) or 'no houses' for i in L if i not in can and i not in same}; left.update({i: 'every house belongs to a nearer town' for i in can if i[:2] == c and not can[i]})
+        left.update({i: n for i, n in notes.items() if i[:2] == c and n.startswith('left out')})
+        (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit='© OpenStreetMap contributors, Microsoft, Google, Esri · Overture Maps Foundation', t=t, same={i: same[i] for i in L if i in same}, left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
+        print(c, len(t), 'towns', sum(a[5] for a in t), 'houses', len([i for i in L if i in same]), 'the same as another', len(left), 'left out', '%.1f MB' % (sum(P[i][0].stat().st_size for i in L if i in can) / 1e6), 'own under 60:', sum(a[5] < 60 for a in t))
+    print('files with houses of a neighbour changed', changed, '%.0f s' % (time.time() - t0))
+
+
+if __name__ == '__main__': main()

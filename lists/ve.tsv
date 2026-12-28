@@ -1,0 +1,1379 @@
+id	name	region	lat	lon	people	other names
+ve-3646738	Caracas	Federal	10.488	-66.8792	3000000	Santiago de León de Caracas
+ve-3633009	Maracaibo	Zulia	10.6423	-71.6109	1752602	
+ve-3625549	Valencia	Estado Carabobo	10.1615	-68.0004	1619470	
+ve-3648522	Barquisimeto	Estado Lara	10.0647	-69.357	1240714	Barquisimito
+ve-3645528	Ciudad Guayana	Estado Bolívar	8.3512	-62.641	978202	San Tomé|Guayana City|San Tomé de Guayana|Ciudad Guiana|Santo Tomé de Guayana|San Félix de Guayana
+ve-3648559	Barcelona	Anzoátegui	10.1384	-64.6877	815141	
+ve-3778045	Maturín	Estado Monagas	9.7457	-63.1832	647459	
+ve-3632998	Maracay	Estado Aragua	10.2497	-67.5948	464700	
+ve-3628407	San Félix	Estado Bolívar	8.3475	-62.6471	438773	Las Tablas|Tablas|Puerto Tablas|Seccion San Felix|San Felis
+ve-3629655	Puerto Ordaz	Estado Bolívar	8.2750	-62.7558	438773	Puerto de Ordaz|Puerto Ordaz and San Felix
+ve-3645532	Ciudad Bolívar	Estado Bolívar	8.1237	-63.5469	412619	Angostura
+ve-3644768	Cumaná	Estado Sucre	10.4639	-64.1786	405626	
+ve-3648546	Barinas	Estado Barinas	8.6206	-70.231	397279	
+ve-3629672	Puerto La Cruz	Anzoátegui	10.2138	-64.6328	370000	Puerto de La Cruz|Puerto Cruz
+ve-3630297	Petare	Estado Miranda	10.4768	-66.8079	364684	
+ve-3647651	Cabimas	Zulia	10.3991	-71.4521	351736	Caramas
+ve-3625829	Turmero	Estado Aragua	10.2286	-67.4742	344700	
+ve-3632308	Mérida	Estado Mérida	8.579	-71.1692	300000	
+ve-3628473	San Cristóbal	Táchira	7.7659	-72.2358	289852	
+ve-3487903	Alto Barinas	Estado Barinas	8.5931	-70.2261	284289	
+ve-3627047	Santa Teresa del Tuy	Estado Miranda	10.2329	-66.6647	278890	Santa Teresa
+ve-3633622	Los Teques	Estado Miranda	10.3495	-67.0427	252242	
+ve-3640049	Guarenas	Estado Miranda	10.4703	-66.6193	248588	
+ve-3645213	Coro	Estado Falcón	11.4077	-69.6782	246657	Santa Ana de Coro
+ve-3625542	Valera	Estado Trujillo	9.3178	-70.6036	244708	
+ve-3648439	Baruta	Estado Miranda	10.4342	-66.8756	244216	Nuestra Señora del Rosario de Baruta
+ve-3645527	Ciudad Ojeda	Zulia	10.2016	-71.3148	240283	
+ve-3805673	San Fernando de Apure	Estado Apure	7.8896	-67.4718	229197	San Fernando|San Fernando Apure
+ve-3639898	Guatire	Estado Miranda	10.474	-66.5424	227666	
+ve-3641351	El Tigre	Anzoátegui	8.889	-64.2527	222450	
+ve-3629965	Porlamar	Nueva Esparta	10.9577	-63.8697	216234	
+ve-3628423	San Felipe	Yaracuy	10.3401	-68.743	206270	
+ve-3640465	Guacara	Estado Carabobo	10.2261	-67.877	198883	
+ve-3649833	Acarigua	Portuguesa	9.5545	-69.1956	188278	
+ve-3644918	Cúa	Estado Miranda	10.1624	-66.8825	182558	
+ve-3649017	Araure	Portuguesa	9.5814	-69.2385	181820	
+ve-3637012	Lander	Estado Miranda	10.1833	-66.7	176346	
+ve-3629706	Puerto Cabello	Estado Carabobo	10.4731	-68.0125	174000	
+ve-3647444	Calabozo	Estado Guárico	8.9242	-67.4293	168605	
+ve-3646382	Carúpano	Estado Sucre	10.6652	-63.2539	167187	
+ve-3631412	Ocumare del Tuy	Estado Miranda	10.1182	-66.7751	166072	Ocumare
+ve-3641099	El Vigía	Estado Mérida	8.6135	-71.657	162289	
+ve-3628053	San Juan de Los Morros	Estado Guárico	9.9125	-67.354	160868	San Juan de los Moros
+ve-3625515	Valle de La Pascua	Estado Guárico	9.2155	-66.0073	153136	Valle de Pascua
+ve-3642833	El Limón	Estado Aragua	10.3059	-67.6321	148247	
+ve-3629576	Punto Fijo	Estado Falcón	11.6915	-70.1992	141729	
+ve-3486270	Anaco	Anzoátegui	9.4296	-64.4643	139397	
+ve-3626402	Táriba	Táchira	7.8212	-72.2233	138402	
+ve-3633444	Machiques	Zulia	10.0608	-72.5521	132734	
+ve-3645854	Charallave	Estado Miranda	10.2425	-66.8572	129182	
+ve-3630932	Palo Negro	Estado Aragua	10.1739	-67.5419	128875	
+ve-3634922	La Victoria	Estado Aragua	10.2268	-67.3312	126721	
+ve-3628489	San Carlos del Zulia	Zulia	9.001	-71.9268	126353	Del Zulia|San Carlos
+ve-3629710	Puerto Ayacucho	Amazonas	5.6605	-67.5834	125840	
+ve-3646487	Carora	Estado Lara	10.1728	-70.081	121741	
+ve-3644417	Ejido	Estado Mérida	8.5466	-71.2409	120978	Egido
+ve-3638371	La Concepción	Zulia	10.6192	-71.8381	120478	
+ve-3628503	San Carlos	Estado Cojedes	9.6641	-68.5866	120375	
+ve-3647549	Cagua	Estado Aragua	10.1863	-67.4594	119033	
+ve-3632929	Mariara	Estado Carabobo	10.2953	-67.7177	116142	
+ve-3626219	Tinaquillo	Estado Cojedes	9.9186	-68.3047	115937	
+ve-3629614	Punta Cardón	Estado Falcón	11.6581	-70.215	113999	Cardon|Puerto Cardon|El Cardón|Cordon
+ve-3625207	Yaritagua	Yaracuy	10.0808	-69.1242	113343	
+ve-3625710	Upata	Estado Bolívar	8.0162	-62.4056	112617	
+ve-3640226	Guanare	Portuguesa	9.0393	-69.7336	112286	
+ve-3646190	Catia La Mar	Estado La Guaira	10.6054	-67.0324	106822	
+ve-3647637	Cabudare	Estado Lara	10.0266	-69.262	102686	
+ve-3649417	Los Puertos de Altagracia	Zulia	10.7149	-71.5217	101527	Altagracia
+ve-3633677	Los Rastrojos	Estado Lara	10.0259	-69.2417	100497	Rastrojo|Rastrojos
+ve-3625929	Tucupita	Territorio Delta Amacuro	9.0626	-62.0521	99778	
+ve-3625341	Villa de Cura	Estado Aragua	10.0386	-67.4894	99669	
+ve-3628952	Rubio	Táchira	7.7016	-72.3555	93197	
+ve-3638374	Concepción	Zulia	10.4119	-71.6892	92463	La Concepción
+ve-3628066	San Juan Bautista	Nueva Esparta	11.0124	-63.9441	90387	San Juan
+ve-13591749	Vista Al Sol	Estado Bolívar	8.3353	-62.6124	88364	
+ve-3628142	San José de Guanipa	Anzoátegui	8.8872	-64.1651	83092	El Tigrito
+ve-3628966	La Villa del Rosario	Zulia	10.3258	-72.3134	82766	Villa del Rosario|Rosario
+ve-3627034	San Timoteo	Zulia	9.7901	-71.0708	81017	
+ve-3639747	Güigüe	Estado Carabobo	10.0834	-67.778	80627	
+ve-3803449	El Cafetal	Estado Miranda	10.4654	-66.8295	80029	
+ve-3648279	Biruaca	Estado Apure	7.8448	-67.5168	76553	
+ve-3638295	La Cruz	Estado Monagas	9.6879	-63.2816	75687	Cruz|Cruz de la Paloma
+ve-3641275	El Tocuyo	Estado Lara	9.7871	-69.7929	74829	Tocuyo
+ve-3625066	Zaraza	Estado Guárico	9.3503	-65.3245	74017	
+ve-3648071	Boquerón	Estado Monagas	9.8114	-63.2113	73800	
+ve-3626764	Socopó	Estado Barinas	8.2306	-70.822	72352	
+ve-3625979	Trujillo	Estado Trujillo	9.3659	-70.4366	71362	
+ve-3645671	Chivacoa	Yaracuy	10.1595	-68.8945	70298	
+ve-3628267	San Joaquín	Estado Carabobo	10.2606	-67.7935	69894	
+ve-3627420	Santa Cruz de Mara	Zulia	10.7927	-71.6851	69781	Santa Cruz
+ve-3646062	Tacarigua	Estado Carabobo	10.0862	-67.9198	69636	Central Tacariqua|Central Tacarigua
+ve-3648132	Boconó	Estado Trujillo	9.2538	-70.2511	68990	
+ve-3646869	Cantaura	Anzoátegui	9.3057	-64.3584	68885	Cantura
+ve-3649408	Altagracia de Orituco	Estado Guárico	9.86	-66.3814	68207	
+ve-3631878	Morón	Estado Carabobo	10.4871	-68.2008	68084	
+ve-3647537	Caicara del Orinoco	Estado Bolívar	7.635	-66.1681	67277	Caicara|Caicara de Orinoco
+ve-3628549	San Antonio del Táchira	Táchira	7.8112	-72.4444	66392	San Antonio de Táchira|San Antonio
+ve-3630893	Pampatar	Nueva Esparta	11.0008	-63.793	64983	Pompatar|Panpatar
+ve-3645981	Chacao	Estado Miranda	10.4958	-66.8537	64609	Municipio Chacao
+ve-3804949	Guasdualito	Estado Apure	7.2424	-70.7323	64608	Guasdalito
+ve-3628550	San Antonio de Los Altos	Estado Miranda	10.3885	-66.9518	63873	
+ve-3628060	Colón	Táchira	8.0312	-72.2605	62513	San Juan de Colón
+ve-3795152	La Fría	Táchira	8.2152	-72.2489	61568	
+ve-3629606	Punta de Mata	Estado Monagas	9.6913	-63.6092	61080	Punta de Mota
+ve-3632399	Mene Grande	Zulia	9.8464	-70.9266	60580	
+ve-3630896	Pampán	Estado Trujillo	9.4452	-70.4756	59657	
+ve-3634184	Los Dos Caminos	Estado Miranda	10.4939	-66.8286	58168	Dos Caminos
+ve-3643031	El Hatillo	Estado Miranda	10.4241	-66.8258	57591	Municipio El Hatillo|El Hatillo Municipality
+ve-3803651	La Dolorita	Estado Miranda	10.4883	-66.7861	56846	
+ve-3625655	Ureña	Táchira	7.9216	-72.444	56509	
+ve-3627713	San Rafael	Zulia	10.962	-71.7303	55810	El Moján|San Rafael del Moján|Moján|San Rafael de el Mojan|San Rafael de Moján|San Rafael del Meján
+ve-3625346	Villa Bruzual	Portuguesa	9.3319	-69.1197	55244	Turén
+ve-3758764	San Josecito	Táchira	7.6611	-72.2201	54669	San Josesito
+ve-3631507	Nirgua	Yaracuy	10.1504	-68.5648	54080	
+ve-3645469	Cocorote	Yaracuy	10.3195	-68.783	52803	
+ve-3633341	Maiquetía	Estado La Guaira	10.5945	-66.9562	52564	
+ve-3646169	Caucagüito	Estado Miranda	10.4867	-66.738	52556	Caucaguita
+ve-3645531	Ciudad Bolivia	Estado Barinas	8.353	-70.5712	52476	
+ve-3645525	Ciudad Piar	Estado Bolívar	7.4521	-63.3199	51967	
+ve-3648540	Barinitas	Estado Barinas	8.7617	-70.412	51556	
+ve-3629419	Quíbor	Estado Lara	9.9287	-69.6201	51377	
+ve-3627968	San Mateo	Estado Aragua	10.213	-67.4236	50401	
+ve-3626047	Tovar	Estado Mérida	8.3301	-71.7528	48395	Municipio Tovar|Tovar Municipality
+ve-3630982	Palmira	Táchira	7.8375	-72.2279	48087	
+ve-3642497	Lecherías	Anzoátegui	10.1917	-64.6921	47778	La Lechería|Lecheria|El Morro de Barcelona
+ve-3627561	Santa Bárbara	Estado Barinas	7.8135	-71.1779	45808	
+ve-3649810	Achaguas	Estado Apure	7.7792	-68.2237	45311	
+ve-3637623	Lagunillas	Zulia	10.1301	-71.2595	44257	
+ve-3630089	Píritu	Portuguesa	9.3708	-69.2103	43746	
+ve-3646534	Caripito	Estado Monagas	10.1113	-63.0999	43448	Carapito
+ve-3635325	Las Tejerías	Estado Aragua	10.2542	-67.1733	43445	Tejerias
+ve-3625944	Tucupido	Estado Guárico	9.273	-65.7715	42633	
+ve-3629790	Pueblo Nuevo El Chivo	Zulia	8.9625	-71.6075	41740	El Chivo|Pueblo Nuevo
+ve-3646581	Cariaco	Estado Sucre	10.4968	-63.5529	41589	
+ve-3639526	Higuerote	Estado Miranda	10.4829	-66.101	41364	
+ve-3630687	Pariaguán	Anzoátegui	8.8436	-64.7105	40751	
+ve-3646451	Carrizal	Estado Miranda	10.3498	-66.9863	40618	Carrizales
+ve-3795218	Capacho Nuevo	Táchira	7.8247	-72.3084	40169	Independencia
+ve-3639725	Güiria	Estado Sucre	10.5772	-62.2984	40000	
+ve-3644440	Duaca	Estado Lara	10.2855	-69.1624	39653	
+ve-3628853	Sabaneta	Estado Barinas	8.7523	-69.9335	39493	
+ve-3626235	Tinaco	Estado Cojedes	9.6989	-68.4327	38172	
+ve-3646767	Caraballeda	Estado La Guaira	10.6122	-66.8519	37824	
+ve-3629653	Puerto Píritu	Anzoátegui	10.059	-65.037	37745	
+ve-3625892	Tumeremo	Estado Bolívar	7.2986	-61.505	37614	
+ve-3795170	La Grita	Táchira	8.1332	-71.9839	37545	
+ve-3640215	Guanarito	Portuguesa	8.6962	-69.2083	37219	
+ve-3626352	Temblador	Estado Monagas	9.0053	-62.6449	36447	El Temblador|Morichal Temblador
+ve-3628545	Sanare	Estado Lara	9.7521	-69.6524	35850	
+ve-3630894	Pampanito	Estado Trujillo	9.4104	-70.5012	35847	
+ve-3648873	Aroa	Yaracuy	10.4395	-68.895	35508	
+ve-3627614	Santa Ana	Táchira	7.6429	-72.2764	35452	Santa Ana del Táchira
+ve-3480908	La Asunción	Nueva Esparta	11.0333	-63.8628	35084	
+ve-3628921	Sabana de Mendoza	Estado Trujillo	9.4349	-70.775	34869	
+ve-3480899	La Guardia	Nueva Esparta	10.9974	-64.0181	34700	
+ve-3634965	La Vela de Coro	Estado Falcón	11.4608	-69.5657	34680	
+ve-3648386	Bejuma	Estado Carabobo	10.1738	-68.2589	34618	
+ve-3625965	Tucacas	Estado Falcón	10.7901	-68.3256	34407	
+ve-3647462	Caja Seca	Zulia	9.1415	-71.0674	34165	
+ve-3649100	Aragua de Barcelona	Anzoátegui	9.4559	-64.8293	34048	Aragua
+ve-3631208	Ospino	Portuguesa	9.2957	-69.4543	33547	
+ve-3632198	Miranda	Estado Carabobo	10.1508	-68.3932	32907	
+ve-3629601	Punta de Piedras	Nueva Esparta	10.9012	-64.0969	31886	Punta de las Piedras
+ve-3627186	Santa Rita	Zulia	10.5364	-71.511	31810	
+ve-3641440	El Sombrero	Estado Guárico	9.3863	-67.0582	31788	
+ve-3646175	Caucagua	Estado Miranda	10.2831	-66.3759	31788	
+ve-3629696	Puerto Cumarebo	Estado Falcón	11.4861	-69.3532	31644	Cumarebo
+ve-3633248	Mamporal	Estado Miranda	10.3656	-66.1339	30918	Manporal
+ve-3627382	Santa Elena	Estado Bolívar	4.6023	-61.1103	29795	
+ve-3626741	Soledad	Anzoátegui	8.1621	-63.5654	29763	La Soledad
+ve-3632072	Montalbán	Estado Carabobo	10.2131	-68.3267	29451	
+ve-3639107	Juan Griego	Nueva Esparta	11.0817	-63.9655	28256	
+ve-3637624	Lagunillas	Estado Mérida	8.5046	-71.3894	28176	
+ve-3641417	Amana	Estado Monagas	9.6448	-63.1234	28157	Tamarindo|El Tamarindo
+ve-3644571	Dabajuro	Estado Falcón	11.0227	-70.6777	28117	
+ve-3639922	Guasipati	Estado Bolívar	7.477	-61.8967	27988	
+ve-3642390	Elorza	Estado Apure	7.0609	-69.4976	27795	Paso del Viento
+ve-3625696	Urachiche	Yaracuy	10.1585	-69.0078	26755	
+ve-3641008	Encontrados	Zulia	9.0598	-72.2346	26121	
+ve-3633471	Macarapana	Estado Sucre	10.6599	-63.2146	25927	
+ve-3644767	Cumanacoa	Estado Sucre	10.2506	-63.9194	25858	
+ve-3631791	Motatán	Estado Trujillo	9.3918	-70.5906	25437	
+ve-3645360	Coloncito	Táchira	8.3261	-72.0874	25352	
+ve-3637721	La Guaira	Estado La Guaira	10.6016	-66.9329	25259	La Guayra
+ve-7909705	Santa Cruz de los Taques	Estado Falcón	11.8235	-70.2564	25047	
+ve-3646296	Casigua El Cubo	Zulia	8.746	-72.5189	24592	Casigua-El Cubo|Colina|Casigua
+ve-3640324	Guama	Yaracuy	10.2664	-68.8199	24570	
+ve-3648506	Barrancas	Estado Barinas	8.7696	-70.1109	24354	
+ve-3628918	Sabana de Parra	Yaracuy	10.1211	-69.0364	24262	
+ve-3625963	Tucaní	Estado Mérida	8.97	-71.2728	24034	
+ve-3626302	Tía Juana	Zulia	10.2593	-71.3634	23714	
+ve-3649005	Araya	Estado Sucre	10.58	-64.2555	23693	
+ve-3647535	Caicara	Estado Monagas	9.8176	-63.6133	23625	Caicara de Maturín
+ve-3626595	Tabay	Estado Mérida	8.6317	-71.0783	23539	
+ve-3639086	Judibana	Estado Falcón	11.7591	-70.1842	23182	Judivana
+ve-3629102	Río Chico	Estado Miranda	10.319	-65.9775	22830	
+ve-3628129	San José de Barlovento	Estado Miranda	10.3012	-65.9905	22352	San José
+ve-3648042	Boraure	Yaracuy	10.2475	-68.7697	21588	Boruare
+ve-3645522	Clarines	Anzoátegui	9.9399	-65.1652	21582	
+ve-3627418	Santa Cruz de Mora	Estado Mérida	8.3993	-71.6408	21209	Santa Cruz de Tovar|Santa Cruz
+ve-3647400	Camaguán	Estado Guárico	8.1073	-67.6074	20791	
+ve-3646316	Casanay	Estado Sucre	10.5042	-63.4173	20609	
+ve-3632260	Michelena	Táchira	7.9564	-72.2424	20539	
+ve-3635260	Las Vegas	Estado Cojedes	9.5372	-68.6302	20172	
+ve-3648685	Bailadores	Estado Mérida	8.2535	-71.8282	20113	
+ve-3626237	Timotes	Estado Mérida	8.9822	-70.7393	20098	
+ve-3647183	Campoma	Estado Sucre	10.5056	-63.6135	20000	
+ve-3765369	El Recreo	Estado Apure	7.8632	-67.4378	20000	Recreo
+ve-3631465	Nueva Bolivia	Estado Mérida	9.1401	-71.0914	19885	
+ve-3648507	Barrancas	Estado Monagas	8.6989	-62.1966	19474	
+ve-3643361	El Dividive	Estado Trujillo	9.4751	-70.7349	19243	
+ve-3627593	Santa Ana	Nueva Esparta	11.0683	-63.9226	19215	
+ve-3632401	Mene de Mauroa	Estado Falcón	10.6809	-71.0361	19174	
+ve-3636861	La Paragua	Estado Bolívar	6.8333	-63.3333	18591	
+ve-3629768	Pueblo Nuevo	Estado Falcón	11.9479	-69.9231	18525	
+ve-3642260	El Pao	Estado Cojedes	9.6393	-68.1292	18520	
+ve-3640956	Escuque	Estado Trujillo	9.2969	-70.6719	18128	
+ve-3648127	Boconoito	Portuguesa	8.8466	-69.9803	18086	
+ve-3645944	Chaguaramas	Estado Guárico	9.3375	-66.2528	17728	
+ve-3631431	Obispos	Estado Barinas	8.607	-70.1049	17440	
+ve-3627680	San Rafael de Onoto	Portuguesa	9.6781	-68.9728	17402	
+ve-3645727	Chiquinquirá	Zulia	10.4433	-71.6472	17271	
+ve-3638904	La Azulita	Estado Mérida	8.7136	-71.4442	17111	
+ve-3636747	La Pica	Estado Monagas	9.7940	-63.0705	16996	Pica
+ve-3643353	El Dorado	Estado Bolívar	6.7158	-61.6374	16100	
+ve-3625155	Yumare	Yaracuy	10.597	-68.6733	15661	
+ve-3796687	San Juan	Estado Sucre	10.3612	-64.1840	15049	
+ve-3625519	Valle de Guanape	Anzoátegui	9.91	-65.674	14983	
+ve-3629593	Punta Gorda	Zulia	10.3341	-71.4135	14855	
+ve-3634696	Lobatera	Táchira	7.93	-72.2468	14041	
+ve-3647579	Cachipo	Estado Monagas	9.9170	-63.1458	13761	
+ve-3625239	Yaguaraparo	Estado Sucre	10.5684	-62.8263	13610	
+ve-3634761	Libertad	Estado Barinas	8.3271	-69.6309	13251	
+ve-3628619	San Antonio	Estado Monagas	10.1191	-63.7253	12522	
+ve-3645806	Chichiriviche	Estado Falcón	10.9287	-68.2728	12500	
+ve-3635125	La Toscana	Estado Monagas	9.8035	-63.3291	12334	Toscana|Las Toscanas|Toscanas
+ve-3628394	San Fernando de Atabapo	Amazonas	4.0456	-67.6993	11929	
+ve-3627969	San Mateo	Anzoátegui	9.74	-64.5494	11670	
+ve-3643226	El Furrial	Estado Monagas	9.6861	-63.4440	11546	Furrial|El Furriai|Furriai
+ve-3626977	San Vicente	Estado Monagas	9.7074	-63.3163	11461	
+ve-3626319	Teresén	Estado Monagas	10.1932	-63.4644	11161	
+ve-3641385	El Tejero	Estado Monagas	9.6364	-63.6701	10953	Tejero
+ve-3648163	Boca de Uchire	Anzoátegui	10.1319	-65.4224	10904	
+ve-3644163	El Baúl	Estado Cojedes	8.9622	-68.2951	10760	
+ve-3648215	Boca de Aroa	Estado Falcón	10.6823	-68.2983	10033	
+ve-3627938	San Miguel	Estado Lara	9.8806	-69.5105	10000	
+ve-3639055	Jusepín	Estado Monagas	9.7570	-63.4644	9518	
+ve-3626150	Tocuyo de La Costa	Estado Falcón	11.0357	-68.3745	9504	
+ve-3648915	Aricagua	Estado Sucre	10.2386	-63.8976	9272	
+ve-3631752	Mucuchíes	Estado Mérida	8.7492	-70.9198	8880	
+ve-3625051	Zea	Estado Mérida	8.3771	-71.784	8713	
+ve-3645950	Chaguaramal	Estado Monagas	9.8394	-63.3864	8393	
+ve-3628025	San Lorenzo	Estado Sucre	10.223	-63.9245	8343	
+ve-3796291	El Morro de Puerto Santo	Estado Sucre	10.7160	-63.1585	8268	Morro de Puerto Santo
+ve-3648231	Bobures	Zulia	9.2417	-71.1751	8012	
+ve-3799972	Manrique	Estado Cojedes	9.8101	-68.5154	8000	
+ve-3785489	La Aguada	Estado Falcón	11.2767	-67.4644	7261	
+ve-3640082	Guarataro	Estado Bolívar	7.4438	-64.8007	7240	
+ve-3628377	San Francisco	Estado Monagas	10.1346	-63.6922	6755	
+ve-3627798	San Pedro de Coche	Nueva Esparta	10.7815	-63.9964	6704	
+ve-3642606	Chaguaramas	Anzoátegui	8.6665	-62.7764	6461	El Merey|Merey
+ve-3648972	Arenas	Estado Sucre	10.2793	-63.9372	6312	
+ve-3647724	Burbusay	Estado Trujillo	9.4196	-70.2691	6000	
+ve-3648943	Areo	Estado Monagas	9.7469	-63.7955	5886	
+ve-3643521	El Corozo	Estado Monagas	9.6916	-63.3715	5689	Corozo
+ve-3640257	Guanaguana	Estado Monagas	10.0779	-63.6107	5231	
+ve-3644872	CUBIRO	Estado Lara	9.7845	-69.5767	5000	
+ve-3809743	La Urbana	Estado Bolívar	7.1349	-66.9354	4710	Urbana
+ve-3625644	Urica	Anzoátegui	9.714	-64.0076	4517	
+ve-3486246	Aragüita	Anzoátegui	9.9125	-65.192	4463	
+ve-3632125	Moitaco	Estado Bolívar	8.0019	-64.3533	4274	
+ve-3626517	Taguaya	Estado Monagas	9.9407	-63.4585	3833	
+ve-3749563	Saucedo	Estado Sucre	10.6191	-63.5324	3376	
+ve-3641806	El Rastro	Estado Guárico	9.0471	-67.4554	3200	Rastro
+ve-3625360	Viento Fresco	Estado Monagas	9.7694	-63.6753	3138	
+ve-3628916	Sabana de Piedra	Estado Monagas	10.2208	-63.5545	2650	
+ve-3777572	Aparicio	Estado Monagas	10.0101	-63.5685	2559	
+ve-3637708	La Guanota	Estado Monagas	10.2131	-63.5245	2544	Guanota|La Guanda|Guanda
+ve-3648989	Aregue	Estado Lara	10.2400	-70.0339	2368	
+ve-3797110	Chacopata	Estado Sucre	10.6770	-63.8178	2189	
+ve-3627633	San Simón	Táchira	8.3502	-71.8511	2085	
+ve-3639049	Kanavayén	Estado Bolívar	5.6333	-61.8	1500	
+ve-3641622	Los Roques	Dependencias Federales	11.9484	-66.6783	1471	
+ve-3645704	Chirgua	Estado Carabobo	10.2059	-68.1818	1000	
+ve-3635281	Las Tunas	Estado Lara	10.1804	-69.2857	700	Tunas
+ve-3481364	Caricuao	Federal	10.4334	-66.9831	0	
+ve-3481456	Tocuyito	Estado Carabobo	10.1135	-68.0678	0	
+ve-3485791	El Chaparro	Anzoátegui	9.152	-65.0173	0	
+ve-3486577	Santa Cruz de Guacas	Estado Barinas	7.4433	-71.3014	0	
+ve-3486692	El Real	Estado Barinas	8.4352	-69.9963	0	
+ve-3486718	Puerto Vivas	Estado Barinas	7.5	-71.8445	0	
+ve-3486930	La Mula	Estado Barinas	8.5708	-70.3752	0	
+ve-3487261	Los Guasimitos	Estado Barinas	8.6644	-70.2322	0	
+ve-3625214	Yaracal	Estado Falcón	10.9698	-68.5465	0	
+ve-3625469	Las Casitas del Vegon de Nutrias	Estado Barinas	8.237	-69.4183	0	
+ve-3625613	Urumaco	Estado Falcón	11.2	-70.2554	0	
+ve-3625693	Uracoa	Estado Monagas	8.9943	-62.352	0	
+ve-3625732	Umuquena	Táchira	8.2665	-72.0643	0	
+ve-3625878	Tunapuy	Estado Sucre	10.5748	-63.1075	0	
+ve-3626074	Torunos	Estado Barinas	8.5001	-70.0806	0	
+ve-3626094	Torondoy	Estado Mérida	9.0346	-71.0141	0	
+ve-3626168	Tocópero	Estado Falcón	11.4995	-69.259	0	
+ve-3626785	Siquisique	Estado Lara	10.5711	-69.7017	0	
+ve-3626809	Sinamaica	Zulia	11.0866	-71.856	0	
+ve-3626921	Seboruco	Táchira	8.1451	-72.0733	0	
+ve-3626960	Sarare	Estado Lara	9.7813	-69.1633	0	
+ve-3627021	Santo Domingo	Estado Mérida	8.8605	-70.6948	0	
+ve-3627148	Santa Rosa	Estado Barinas	8.4403	-69.701	0	
+ve-3627237	Santa María de Ipire	Estado Guárico	8.8156	-65.3225	0	
+ve-3627240	Santa María de Caparo	Estado Mérida	7.7141	-71.4647	0	
+ve-3627296	Santa Lucía	Estado Miranda	10.3049	-66.66	0	
+ve-3627304	Santa Lucía	Estado Barinas	8.1015	-69.7775	0	
+ve-3627334	Santa Isabel	Estado Trujillo	9.6316	-70.8084	0	
+ve-3627360	Santa Inés	Estado Barinas	8.2624	-69.8979	0	
+ve-3627384	Santa Elena de Arenales	Estado Mérida	8.8206	-71.4657	0	
+ve-3627423	Santa Cruz de Bucaral	Estado Falcón	10.8192	-69.2768	0	
+ve-3627457	Santa Cruz	Estado Aragua	10.18	-67.5118	0	
+ve-3627510	Santa Catalina	Estado Barinas	7.9241	-68.9175	0	
+ve-3627549	Santa Bárbara	Estado Monagas	9.6075	-63.6094	0	
+ve-3627576	Santa Apolonia	Estado Trujillo	9.4713	-71.0121	0	
+ve-3627609	Santa Ana	Anzoátegui	9.3056	-64.6548	0	
+ve-3627611	Santa Ana	Táchira	8.117	-72.0217	0	
+ve-3627635	San Silvestre	Estado Barinas	8.2759	-70.1103	0	
+ve-3627683	Carvajal	Estado Trujillo	9.3067	-70.5904	0	
+ve-3627685	San Rafael de Canaguá	Estado Barinas	8.0267	-70.0086	0	
+ve-3627874	San Pablo	Yaracuy	10.2493	-68.8443	0	
+ve-3627997	San Luis	Estado Falcón	11.1203	-69.684	0	
+ve-3628052	San Juan de Manapiare	Amazonas	5.3266	-66.054	0	
+ve-3628055	San Juan de los Cayos	Estado Falcón	11.172	-68.4128	0	
+ve-3628148	San José de Aerocuar	Estado Sucre	10.5997	-63.3285	0	
+ve-3628350	San Francisco de Yare	Estado Miranda	10.1779	-66.7465	0	
+ve-3628374	San Francisco	Zulia	10.5536	-71.7036	0	
+ve-3628462	San Diego	Estado Carabobo	10.2606	-67.9536	0	
+ve-3628487	San Casimiro	Estado Aragua	10.0017	-67.0146	0	
+ve-3628488	San Carlos de Río Negro	Amazonas	1.9203	-67.0609	0	
+ve-3628552	San Antonio del Golfo	Estado Sucre	10.442	-63.7887	0	
+ve-3628657	San Antonio	Estado Barinas	7.9638	-68.4338	0	
+ve-3628904	Sabana Grande	Estado Trujillo	9.4018	-70.7981	0	
+ve-3629107	Río Caribe	Estado Sucre	10.6977	-63.1087	0	
+ve-3629385	Quiriquire	Estado Monagas	9.9795	-63.2199	0	
+ve-3629459	Queniquea	Táchira	7.9185	-72.0161	0	
+ve-3629490	Quebrada Seca	Estado Barinas	8.7002	-70.3194	0	
+ve-3629604	Punta de Piedra	Estado Barinas	7.6176	-71.4916	0	
+ve-3629693	Puerto de Nutrias	Estado Barinas	8.0728	-69.3025	0	
+ve-3629800	Pueblo Llano	Estado Mérida	8.9152	-70.6592	0	
+ve-3629844	Pregonero	Táchira	8.0191	-71.766	0	
+ve-3630086	Píritu	Estado Falcón	11.3665	-69.1381	0	
+ve-3630087	Píritu	Anzoátegui	10.0395	-65.0304	0	
+ve-3630473	Pedregal	Estado Falcón	11.0214	-70.1211	0	
+ve-3630480	Pedraza La Vieja	Estado Barinas	7.9168	-71.0593	0	
+ve-3630490	Pedernales	Territorio Delta Amacuro	9.971	-62.252	0	
+ve-3630761	Paraíso de Chabasquén	Portuguesa	9.4333	-69.9473	0	
+ve-3630778	La Plaza Paraguachi	Nueva Esparta	11.1078	-63.8554	0	
+ve-3630826	Papelón	Portuguesa	8.9411	-69.4602	0	
+ve-3630999	Palmasola	Estado Guárico	9.2333	-66.7167	0	
+ve-3631247	Ortiz	Estado Guárico	9.6217	-67.2905	0	
+ve-3631333	Onoto	Anzoátegui	9.5971	-65.1935	0	
+ve-3631413	Ocumare de la Costa	Estado Aragua	10.4613	-67.7687	0	
+ve-3631612	Naiguatá	Estado La Guaira	10.6203	-66.7383	0	
+ve-3631614	Naguanagua	Estado Carabobo	10.256	-68.0165	0	
+ve-3632051	Monte Carmelo	Estado Trujillo	9.1882	-70.8123	0	
+ve-3632186	Mirimire	Estado Falcón	11.1602	-68.726	0	
+ve-3632836	Masparrito	Estado Barinas	9.0019	-70.3014	0	
+ve-3632867	Maroa	Amazonas	2.7188	-67.5605	0	
+ve-3632890	Maripa	Estado Bolívar	7.4158	-65.1903	0	
+ve-3632910	Marigüitar	Estado Sucre	10.4479	-63.9016	0	
+ve-3633063	Maporal	Estado Barinas	7.645	-70.4198	0	
+ve-3633075	Mapire	Anzoátegui	7.7409	-64.7105	0	
+ve-3633412	Macuto	Estado La Guaira	10.6051	-66.8975	0	
+ve-3634116	Los Guayos	Estado Carabobo	10.1893	-67.9383	0	
+ve-3634760	Libertad	Estado Cojedes	9.3565	-68.6922	0	
+ve-3634762	Canaguá	Estado Mérida	8.1249	-71.4604	0	
+ve-3634763	Capacho Viejo	Táchira	7.8289	-72.3194	0	
+ve-3634816	La Yuca	Estado Barinas	8.7311	-70.1807	0	
+ve-3634973	Veguitas	Estado Barinas	8.8239	-69.9958	0	
+ve-3635064	La Unión	Estado Barinas	8.2157	-67.7665	0	
+ve-3635714	Las Mercedes	Estado Guárico	9.1104	-66.3961	0	
+ve-3636372	La Sabana	Estado La Guaira	10.6187	-66.3819	0	
+ve-3636565	La Quebrada	Estado Trujillo	9.1552	-70.577	0	
+ve-3636682	La Plata	Zulia	10.3202	-71.2721	0	
+ve-3637311	La Luz	Estado Barinas	8.3942	-69.8236	0	
+ve-3638075	La Esmeralda	Amazonas	3.1745	-65.5452	0	
+ve-3638264	La Cruz de Taratara	Estado Falcón	11.063	-69.7129	0	
+ve-3638497	Chameta	Estado Barinas	8.1002	-70.9067	0	
+ve-3638655	Caramuca	Estado Barinas	8.5971	-70.3206	0	
+ve-3639282	Jacura	Estado Falcón	11.0745	-68.8558	0	
+ve-3639350	Irapa	Estado Sucre	10.5701	-62.582	0	
+ve-3639880	Guayabal	Estado Guárico	8.0008	-67.3973	0	
+ve-3640100	Guaraque	Estado Mérida	8.154	-71.7356	0	
+ve-3640179	Guanta	Anzoátegui	10.2345	-64.5971	0	
+ve-3640407	Guadarrama	Estado Barinas	8.5351	-68.0492	0	
+ve-3640853	Farriar	Yaracuy	10.4702	-68.5589	0	
+ve-3641154	El Valle del Espíritu Santo	Nueva Esparta	10.9832	-63.8835	0	
+ve-3641251	El Toro	Zulia	10.9542	-71.6484	0	
+ve-3641460	El Socorro	Estado Guárico	8.9935	-65.7425	0	
+ve-3641775	El Regalo	Estado Barinas	8.4345	-69.1767	0	
+ve-3642031	San Rafael del Piñal	Táchira	7.5299	-71.9592	0	
+ve-3642042	El Pilar	Estado Sucre	10.5478	-63.1542	0	
+ve-3642243	El Paradero	Estado Trujillo	9.7728	-70.6154	0	
+ve-3642292	El Palmer	Estado Bolívar	8.0333	-61.8833	0	
+ve-3642332	El Palmar	Estado Bolívar	8.0108	-61.9071	0	
+ve-3643516	El Corozo	Zulia	10.1206	-71.0442	0	
+ve-3643531	El Corozo	Estado Barinas	8.5675	-70.3578	0	
+ve-3643568	El Consejo	Estado Aragua	10.2378	-67.2701	0	
+ve-3643620	El Cobre	Táchira	8.0343	-72.0578	0	
+ve-3643962	El Cantón	Estado Barinas	7.478	-71.2969	0	
+ve-3644022	El Callao	Estado Bolívar	7.3471	-61.8268	0	
+ve-3644478	Dolores	Estado Barinas	8.2862	-69.5663	0	
+ve-3644646	Curiapo	Territorio Delta Amacuro	8.5806	-60.9978	0	
+ve-3644656	Curbatí	Estado Barinas	8.4544	-70.5544	0	
+ve-3644701	Cúpira	Estado Miranda	10.1613	-65.7001	0	
+ve-3645304	Concepción	Zulia	10.8	-71.7667	0	
+ve-3645387	Cojedes	Estado Cojedes	9.6223	-68.918	0	
+ve-3645529	Ciudad De Nutrias	Estado Barinas	8.0953	-69.308	0	
+ve-3645586	Churuguara	Estado Falcón	10.8123	-69.5373	0	
+ve-3645827	Chejendé	Estado Trujillo	9.6186	-70.3568	0	
+ve-3646537	Caripe	Estado Monagas	10.1733	-63.5005	0	
+ve-3646731	Carache	Estado Trujillo	9.6286	-70.2286	0	
+ve-3646796	Capitanejo	Estado Barinas	8.0117	-71.0046	0	
+ve-3646829	Canape Capatárida	Estado Falcón	11.1755	-70.6207	0	
+ve-3647197	Campo Elías	Estado Trujillo	9.3946	-70.0587	0	
+ve-3647382	Camatagua	Estado Aragua	9.7876	-66.9062	0	
+ve-3647435	Calderas	Estado Barinas	8.9143	-70.4475	0	
+ve-3647636	Cabure	Estado Falcón	11.1453	-69.6119	0	
+ve-3647729	Bum Bum	Estado Barinas	8.2766	-70.7666	0	
+ve-3647931	Bruzual	Estado Apure	8.0505	-69.3326	0	
+ve-3648187	Boca de Río	Nueva Esparta	10.9671	-64.1795	0	
+ve-3648274	Biscucuy	Portuguesa	9.36	-69.983	0	
+ve-3648290	Betijoque	Estado Trujillo	9.3812	-70.7328	0	
+ve-3648580	Barbacoas	Estado Aragua	9.4786	-66.9746	0	
+ve-3648698	Bachaquero	Zulia	9.9621	-71.1238	0	
+ve-3648885	Arismendi	Estado Barinas	8.4797	-68.37	0	
+ve-3648916	Aricagua	Estado Mérida	8.2243	-71.1372	0	
+ve-3649018	Arauquita	Estado Barinas	8.7083	-69.6572	0	
+ve-3649099	Aragua	Estado Monagas	9.9703	-63.4873	0	
+ve-3649403	Altamira	Estado Barinas	8.8236	-70.5024	0	
+ve-3649576	Aguasay	Estado Monagas	9.4249	-63.7308	0	
+ve-3649859	Abejales	Táchira	7.6233	-71.5103	0	
+ve-3738787	Las Mesas	Táchira	8.1712	-72.1595	0	
+ve-3739076	San José de Bolívar	Táchira	7.9124	-71.9725	0	
+ve-3753107	Santa Rita	Estado Aragua	10.2054	-67.5595	0	
+ve-3755947	Isla Ratón	Amazonas	5.0686	-67.813	0	
+ve-3759212	Cordero	Táchira	7.8567	-72.1815	0	
+ve-3762895	Sierra Imataca	Territorio Delta Amacuro	8.3935	-62.4544	0	
+ve-3774127	San José de Guaribe	Estado Guárico	9.8603	-65.8131	0	
+ve-3784154	Palmasola	Estado Falcón	10.5936	-68.5442	0	
+ve-3795119	Delicias	Táchira	7.5655	-72.4479	0	
+ve-3795620	La Tendida	Táchira	8.5073	-71.832	0	
+ve-3797773	Agua Blanca	Portuguesa	9.6621	-69.1068	0	
+ve-3798450	El Playón	Portuguesa	9.1005	-69.0456	0	
+ve-3798818	Arapuey	Estado Mérida	9.2593	-70.9525	0	
+ve-3799319	Macapo	Estado Cojedes	9.8253	-68.4387	0	
+ve-3805700	San Juan de Payara	Estado Apure	7.6464	-67.6072	0	
+ve-3806799	San Sebastián	Estado Aragua	9.9411	-67.1718	0	
+ve-8131509	Independencia	Yaracuy	10.3343	-68.7551	0	
+ve-11915291	El Junko	Estado La Guaira	10.4725	-67.0836	0	
+ve-13156290	Garcia de Hevia Municipality	Táchira	8.3172	-72.2517	0	
+ve-12525824	San Lorenzo	Táchira	7.5694	-72.0164	0	
+ve-12792666	La Tagua	Nueva Esparta	11.0571	-63.9284	0	Tagua
+ve-13591755	La Ceiba	Estado Bolívar	8.2503	-62.9382	0	Ceiba
+ve-13591760	San Jacinto 1	Estado Bolívar	8.1978	-62.9187	0	
+ve-13591834	Palital	Anzoátegui	8.3181	-62.9225	0	
+ve-3480838	Santa María	Nueva Esparta	10.9521	-64.1005	0	
+ve-3480854	Pedro González	Nueva Esparta	11.1113	-63.9196	0	Pedrogonzález|El Valle de Pedro Gonzalez|Valle de Pedro Gonzalez
+ve-3480881	Las Piedras	Nueva Esparta	10.9913	-63.8645	0	Piedras
+ve-3480885	La Giles	Nueva Esparta	10.9523	-64.0312	0	Giles
+ve-3480902	La Cruz del Pastel	Nueva Esparta	10.9433	-63.9533	0	Cruz del Pastel
+ve-3480913	Guayacán	Nueva Esparta	11.1362	-63.9119	0	Guyacán
+ve-3480934	El Piache	Nueva Esparta	10.9553	-63.8779	0	Piache
+ve-3480941	El Guamache	Nueva Esparta	10.8955	-64.0648	0	Guamache
+ve-3480944	El Dátil	Nueva Esparta	10.9607	-63.9683	0	Dátil
+ve-3480948	El Cercado	Nueva Esparta	11.0494	-63.9209	0	Cercado
+ve-3480950	El Cardón	Nueva Esparta	11.1036	-63.8465	0	Cardón|Playa Cardón
+ve-3480986	Apostadero	Nueva Esparta	11.0124	-63.8132	0	
+ve-3481026	El Tigre	Estado La Guaira	10.4675	-67.2430	0	Tigre
+ve-3481076	Las Salinas	Estado La Guaira	10.5721	-67.1173	0	Salinas
+ve-3481400	Bella Vista	Estado La Guaira	10.1237	-67.4468	0	
+ve-3481479	Sanguijuela	Estado Carabobo	10.4629	-68.2937	0	
+ve-3481502	Quebrada Honda	Estado Carabobo	10.2788	-67.9192	0	
+ve-3481514	Pedernales	Estado Carabobo	10.0400	-67.7693	0	
+ve-3481637	La Cabrera	Estado Carabobo	10.2543	-67.6781	0	Cabrera
+ve-3481687	El Palito	Estado Carabobo	10.4776	-68.1105	0	Palito
+ve-3481893	El Tigre	Estado Trujillo	9.6751	-70.8480	0	Tigre
+ve-3481913	Silos de Monay	Estado Trujillo	9.6231	-70.4334	0	
+ve-3481916	El Siete	Estado Trujillo	9.6932	-70.9189	0	Siete
+ve-3482037	San Antonio	Estado Trujillo	9.7248	-70.4464	0	
+ve-3482599	Las Cocuizas	Estado Trujillo	9.4845	-70.7255	0	Cocuizas|Las Coeuizas|Coeuizas
+ve-3482780	El Batatillo	Estado Trujillo	9.7580	-70.4210	0	Batatillo
+ve-3484897	Mundo Nuevo	Anzoátegui	9.9464	-64.0615	0	
+ve-3485792	El Chaparro	Anzoátegui	10.2235	-64.5340	0	Chaparro
+ve-3486502	Tierra Blanca	Estado Barinas	8.6881	-70.2963	0	
+ve-3486948	Morrocoy	Estado Barinas	8.6310	-70.1818	0	
+ve-3487247	Las Guayabitas	Estado Barinas	8.7374	-70.1462	0	Guayabitas
+ve-3487819	La Barinesa	Estado Barinas	8.7690	-70.3701	0	Barinesa
+ve-3625040	Zuata	Estado Aragua	10.1637	-67.3927	0	Suata
+ve-3625042	Zuata	Anzoátegui	8.3606	-65.1943	0	Suata|Zoatá
+ve-3625046	Zona Rica	Estado Trujillo	9.4712	-70.9173	0	
+ve-3625124	Zambrano	Estado Cojedes	9.6543	-68.1755	0	
+ve-3625157	Yuma	Estado Carabobo	10.1051	-67.7004	0	
+ve-3625242	Yaguaracual	Estado Sucre	10.3088	-64.3429	0	
+ve-3625248	Yaguapa	Estado Miranda	10.3880	-66.2911	0	
+ve-3625255	Yagua	Estado Carabobo	10.2599	-67.9040	0	
+ve-3625354	Vigirima	Estado Carabobo	10.3316	-67.8822	0	
+ve-3625407	Verdún	Estado Carabobo	10.0886	-67.8820	0	
+ve-3625504	Valle Morín	Estado Aragua	9.9183	-66.9197	0	Valle de Morín
+ve-3625525	Vallecito	Estado Miranda	10.1782	-66.8158	0	
+ve-3625528	Vallecito	Estado Cojedes	9.8796	-68.4507	0	
+ve-3625540	Valerita	Estado Trujillo	9.6585	-70.5585	0	
+ve-3625587	Uverito	Estado Guárico	8.1301	-67.4789	0	
+ve-3625589	Uverito	Anzoátegui	8.1122	-64.6893	0	Uberito
+ve-3625596	Uveral	Estado Guárico	9.7358	-65.8401	0	
+ve-3625686	Urama	Estado Carabobo	10.4565	-68.3202	0	
+ve-3625738	Ule	Zulia	10.3005	-71.3952	0	Río Ule
+ve-3625857	Turagua	Estado Aragua	10.1378	-67.5134	0	
+ve-3625886	Tuñame	Estado Trujillo	9.0614	-70.6033	0	
+ve-3625939	Tucupido	Estado Falcón	11.5075	-69.3140	0	
+ve-3625945	Tucupido	Portuguesa	8.9512	-69.8457	0	
+ve-3626021	Tres de Febrero	Estado Trujillo	9.5815	-70.9789	0	
+ve-3626045	Colonia Tovar	Estado Aragua	10.4087	-67.2837	0	Tovar
+ve-3626072	Tostós	Estado Trujillo	9.1920	-70.3294	0	
+ve-3626099	Torococo	Estado Trujillo	9.5787	-70.3829	0	Taracoco
+ve-3626149	Todasana	Estado La Guaira	10.6249	-66.4596	0	
+ve-3626155	Tocuyano	Portuguesa	9.5397	-68.9818	0	
+ve-3626160	Tocorón	Estado Miranda	10.1527	-66.7193	0	
+ve-3626161	Tocorón	Estado Aragua	10.0923	-67.5866	0	
+ve-3626298	Tibana	Yaracuy	10.2311	-68.8631	0	
+ve-3626301	Tiara	Estado Aragua	10.1303	-67.1557	0	
+ve-3626396	Tartagal	Yaracuy	10.2058	-68.8255	0	
+ve-3626408	Taratara	Estado Falcón	11.4859	-69.5019	0	
+ve-3626436	Tapipa Grande	Estado Miranda	10.2230	-66.3421	0	
+ve-3626446	Taparones	Zulia	8.8715	-71.7260	0	
+ve-3626484	Tamare	Zulia	10.8617	-71.7651	0	
+ve-3626499	Tamaca	Estado Lara	10.1737	-69.3123	0	
+ve-3626522	Taguay	Estado Aragua	9.7784	-66.6686	0	
+ve-3626529	Taguapire	Estado Sucre	10.6298	-64.0200	0	
+ve-3626534	Taguao	Estado La Guaira	10.5758	-67.1041	0	
+ve-3626547	Tacuato	Estado Falcón	11.7076	-69.8411	0	
+ve-3626558	Tácata	Estado Miranda	10.2025	-67.0012	0	
+ve-3626559	Tacarte	Yaracuy	10.2553	-68.7294	0	
+ve-3626561	Tacarigua de Mamporal	Estado Miranda	10.4014	-66.1519	0	Tacarigua de Maniporal
+ve-3626562	Tacarigua de La Laguna	Estado Miranda	10.3065	-65.8820	0	Tacarigua La Laguna
+ve-3626571	Tacarigua	Nueva Esparta	11.0523	-63.9023	0	Acarigua
+ve-3626575	Tacarigua	Estado Lara	10.1621	-69.2144	0	
+ve-3626578	Tacalito	Estado Guárico	9.3486	-65.4071	0	
+ve-3626585	Taborda	Estado Carabobo	10.4636	-68.1118	0	
+ve-3626654	Súcuta	Estado Miranda	10.1001	-66.7394	0	
+ve-3626665	Sucre	Estado Cojedes	8.9742	-68.3923	0	
+ve-3626694	Sotillo	Estado Miranda	10.3953	-66.0859	0	Pedro Sotillo|Puerto Sotillo
+ve-3626701	Sosa	Estado Guárico	9.3306	-67.2084	0	
+ve-3626712	Soro	Estado Sucre	10.5422	-62.4456	0	
+ve-3626754	Socremo	Yaracuy	10.6232	-68.8026	0	
+ve-3626791	Sipororo	Portuguesa	8.8860	-69.9289	0	
+ve-3626844	Sicare	Estado Lara	10.0918	-70.5937	0	
+ve-3626972	San Vicente	Estado Miranda	10.2584	-66.6001	0	Oficina San Vicente
+ve-3626982	San Vicente	Estado Apure	8.0010	-69.4971	0	
+ve-3626994	San Tomé	Anzoátegui	8.9385	-64.1321	0	Santa Mé
+ve-3627012	Santo Domingo	Estado Aragua	10.2498	-67.2070	0	
+ve-3627039	Santiago de Trujillo	Estado Trujillo	9.2444	-70.5278	0	Santiago
+ve-3627050	Santa Teresa	Estado Cojedes	9.5552	-68.8626	0	Hacienda Santa Teresa
+ve-3627081	Santa Rosalía	Estado Bolívar	7.4871	-65.6533	0	
+ve-3627187	Santa Rita	Estado Miranda	10.2816	-66.6133	0	
+ve-3627206	Santa Rita	Estado Guárico	8.1346	-66.2559	0	
+ve-3627257	Santa María	Estado Sucre	10.2868	-63.5912	0	
+ve-3627258	Santa María	Yaracuy	10.2407	-68.7069	0	
+ve-3627263	Santa María	Zulia	9.1033	-71.3107	0	
+ve-3627354	Santa Inés	Estado Lara	10.6130	-69.2815	0	
+ve-3627357	Santa Inés	Anzoátegui	9.9087	-64.3554	0	
+ve-3627377	Santa Fe	Portuguesa	9.5650	-68.9721	0	
+ve-3627401	Santa Elena	Estado Miranda	10.3462	-66.3322	0	
+ve-3627421	Santa Cruz del Zulia	Zulia	8.9011	-71.9852	0	Santa Cruz
+ve-3627462	Santa Cruz	Portuguesa	9.2679	-68.7778	0	
+ve-3627497	Santa Clara	Anzoátegui	8.4992	-64.6119	0	
+ve-3627541	Santa Bárbara	Estado Miranda	10.1341	-66.8069	0	
+ve-3627545	Santa Bárbara	Anzoátegui	9.9732	-65.6915	0	
+ve-3627591	Santa Ana	Estado Falcón	11.7816	-69.9470	0	
+ve-3627608	Santa Ana	Estado Trujillo	9.4656	-70.3365	0	
+ve-3627641	San Sebastián	Nueva Esparta	11.0463	-63.9086	0	
+ve-3627663	San Ramón	Yaracuy	10.2090	-68.9409	0	
+ve-3627679	San Rafael de Orituco	Estado Guárico	9.8217	-66.4071	0	
+ve-3627687	San Rafael de Atamaica	Estado Apure	7.5170	-67.4036	0	San Rafael de Aframaica
+ve-3627738	San Rafael de las Guasduas	Portuguesa	9.1530	-69.6075	0	San Rafael
+ve-3627739	San Rafael	Estado Mérida	9.1231	-71.0999	0	
+ve-3627816	San Pedro	Estado Lara	9.8635	-70.0817	0	
+ve-3627818	San Pedro	Zulia	9.7860	-70.8944	0	
+ve-3627880	San Pablo	Anzoátegui	9.7767	-65.0530	0	
+ve-3627885	San Pablo	Portuguesa	9.0693	-69.0692	0	
+ve-3627912	San Nicolás	Portuguesa	8.7982	-69.7630	0	
+ve-3627937	San Miguel	Anzoátegui	9.9059	-64.9919	0	
+ve-3627948	San Miguel	Portuguesa	8.8498	-69.6670	0	
+ve-3628024	San Lorenzo	Estado Falcón	11.0429	-68.4899	0	Lorenzo|El Mene|Mene
+ve-3628034	San Lorenzo	Estado Bolívar	7.9771	-62.4352	0	
+ve-3628039	San Lázaro	Estado Trujillo	9.2791	-70.5160	0	
+ve-3628047	San Juan de Unare	Estado Sucre	10.7488	-62.7387	0	San Juan
+ve-3628058	San Juan de las Galdonas	Estado Sucre	10.7095	-62.8461	0	San Juan de la Bardona|San Juan de Bardona
+ve-3628059	San Juan de Dios	Estado Carabobo	10.0857	-67.8000	0	
+ve-3628099	San Juan	Estado Miranda	10.3111	-66.0626	0	
+ve-3628115	San Juan	Estado Mérida	8.5001	-71.3545	0	
+ve-3628125	San José de Unare	Estado Guárico	9.4668	-65.2345	0	
+ve-3628127	San José de Tiznados	Estado Guárico	9.3794	-67.5619	0	
+ve-3628130	San José de Pimpinela	Portuguesa	9.4297	-68.9087	0	
+ve-3628133	San José de Mapuey	Estado Cojedes	9.6469	-68.6394	0	
+ve-3628146	San José de Buja	Estado Monagas	9.5483	-62.7024	0	
+ve-3628210	San José	Yaracuy	10.3332	-68.6654	0	
+ve-3628270	San Joaquín	Anzoátegui	9.3100	-64.4846	0	
+ve-3628281	San Javier	Yaracuy	10.3719	-68.6663	0	
+ve-3628324	San Ignacio	Zulia	10.1875	-72.3844	0	
+ve-3628352	San Francisco de Macaira	Estado Guárico	9.9614	-66.2672	0	Macaira|San Francisco de Maicara
+ve-3628356	San Francisco de Cara	Estado Aragua	9.6617	-66.8357	0	
+ve-3628357	San Francisco de Asís	Estado Aragua	10.0751	-67.5528	0	
+ve-3628369	San Francisco	Estado Falcón	11.4467	-69.2740	0	
+ve-3628375	San Francisco	Estado Lara	10.2845	-70.3125	0	
+ve-3628389	San Francisco	Estado Bolívar	7.0899	-63.6276	0	
+ve-3628401	San Fernando del Guapo	Estado Miranda	10.1992	-65.9503	0	San Fernando
+ve-3628450	San Esteban	Estado Carabobo	10.4248	-68.0132	0	
+ve-3628455	San Diego de Cabrutica	Anzoátegui	8.4150	-64.8917	0	
+ve-3628463	San Diego	Anzoátegui	10.1153	-64.5806	0	
+ve-3628498	San Carlos	Zulia	10.9887	-71.6131	0	Fort San Carlos
+ve-3628546	San Antonio de Tamanaco	Estado Guárico	9.6753	-66.0454	0	San Antonio|San Antonio Tamanaco
+ve-3628547	San Antonio de Tabasca	Estado Monagas	9.0421	-62.3814	0	Tabasca
+ve-3628608	San Antonio	Nueva Esparta	10.9563	-63.9211	0	San Antonio del Sur
+ve-3628613	San Antonio	Estado Sucre	10.6282	-62.5032	0	
+ve-3628625	San Antonio	Anzoátegui	10.0098	-65.5570	0	
+ve-3628727	Salom	Yaracuy	10.1770	-68.4865	0	Salon
+ve-3628818	Sabaneta de Palmas	Zulia	10.7925	-71.5611	0	Sabaneta|Sabaneta de Palma
+ve-3628834	Sabaneta	Estado Falcón	11.2579	-69.9914	0	
+ve-3628841	Sabaneta	Estado Carabobo	10.1635	-68.3186	0	
+ve-3628855	Sabaneta	Estado Bolívar	7.9803	-62.5025	0	
+ve-3628867	Sabanas Altas	Estado Falcón	11.4881	-69.1088	0	
+ve-3628877	Sabana Libre	Estado Trujillo	9.3383	-70.6480	0	
+ve-3628879	Sabana Larga	Estado Falcón	11.4423	-69.5963	0	
+ve-3628881	Sabana Larga	Yaracuy	10.1937	-68.8834	0	
+ve-3628888	Sabana Larga	Estado Cojedes	9.5139	-68.7149	0	
+ve-3628902	Sabana Grande	Estado Trujillo	9.7032	-70.5300	0	
+ve-3628913	Sabana de Uchire	Anzoátegui	10.0205	-65.5209	0	Sabana de Uriche
+ve-3628922	Sabana de Machango	Zulia	10.0642	-70.9930	0	
+ve-3628932	Sabana de Aguirre	Estado Carabobo	10.1677	-68.2882	0	Sabana Aquirre
+ve-3629023	El Robledal	Nueva Esparta	11.0276	-64.3723	0	Robledal|Robledar|Robeledar
+ve-3629057	Río Tocuyo	Estado Lara	10.2695	-69.9359	0	
+ve-3629058	Río Seco	Estado Falcón	11.3526	-70.2065	0	
+ve-3629059	Rio Seco	Estado Sucre	10.5962	-62.8988	0	
+ve-3629091	Río Claro	Estado Lara	9.9213	-69.3612	0	
+ve-3629115	Río Acarigua	Portuguesa	9.5146	-69.2743	0	
+ve-3629259	Los Rastrojitos	Estado Lara	10.2372	-69.2693	0	Rastrojitos|Rastrojito
+ve-3629263	Rascamula	Estado Guárico	8.6550	-67.2887	0	
+ve-3629285	Rancho Grande	Estado Aragua	10.0637	-67.5413	0	
+ve-3629367	Quita Calzón	Estado Aragua	9.4473	-66.9772	0	
+ve-3629372	Quisiro	Zulia	10.8819	-71.2882	0	Quisero
+ve-3629415	Quigua	Yaracuy	10.2917	-68.8610	0	
+ve-3629485	Quebrada Seca	Estado Aragua	10.2808	-67.2604	0	
+ve-3629500	Quebrada Honda	Estado Falcón	11.1736	-68.5468	0	
+ve-3629514	Quebrada Honda	Portuguesa	9.5936	-68.9971	0	
+ve-3629521	Quebrada de Piedra	Zulia	9.1211	-71.0807	0	
+ve-3629526	Quebrada de La Virgen	Portuguesa	8.9563	-69.7856	0	
+ve-3629528	Quebrada de Huto	Estado Falcón	11.4765	-69.3803	0	
+ve-3629531	Quebrada de Cúa	Estado Miranda	10.1915	-66.8981	0	
+ve-3629536	Quebrada Arriba	Estado Lara	10.2393	-70.5389	0	
+ve-3629552	Putucual	Anzoátegui	10.1402	-64.6117	0	
+ve-3629605	Punta de Palmas	Zulia	10.7839	-71.5762	0	
+ve-3629637	Puerto Tuy	Estado Miranda	10.3397	-65.9330	0	Punto Tuy
+ve-3629654	Puerto Páez	Estado Apure	6.2161	-67.4499	0	Jovito
+ve-3629685	Puerto Escondido	Zulia	10.5142	-71.4889	0	
+ve-3629698	Puerto Colombia	Estado Aragua	10.5042	-67.6085	0	
+ve-3629702	Puerto Carayaca	Estado La Guaira	10.5673	-67.1322	0	
+ve-3629732	Puente Torres	Estado Lara	10.1894	-69.8931	0	Puente Torre
+ve-3629734	Puente Punceres	Estado Monagas	9.9082	-63.1531	0	
+ve-3629753	Pueblo Viejo	Anzoátegui	10.0074	-65.0373	0	
+ve-3629771	Pueblo Nuevo	Estado Falcón	11.1053	-68.8403	0	
+ve-3629772	Pueblo Nuevo	Yaracuy	10.5928	-68.5523	0	
+ve-3629776	Pueblo Nuevo	Estado Miranda	10.2460	-66.0422	0	
+ve-3629778	Pueblo Nuevo	Estado Miranda	10.2164	-66.1281	0	
+ve-3629810	El Pueblito	Estado Cojedes	9.5390	-68.1188	0	Pueblito
+ve-3629907	Potrerito	Zulia	10.3346	-71.7874	0	Potreritos
+ve-3629913	Potrerito	Estado Monagas	9.7040	-63.4967	0	
+ve-3629995	Poblado Siete	Yaracuy	10.6476	-68.7274	0	
+ve-3629998	Poblado Dos	Portuguesa	9.0403	-68.9673	0	
+ve-3630017	Playa Grande	Estado Sucre	10.6544	-63.2849	0	
+ve-3630067	Plan Bonito	Zulia	10.1455	-71.0517	0	
+ve-3630088	Píritu	Estado Aragua	9.9577	-67.3746	0	
+ve-3630090	Píritu	Estado Guárico	8.7510	-67.3934	0	Hato Pirito
+ve-3630149	Pimpinela	Portuguesa	9.4873	-68.9202	0	
+ve-3630250	Pie de Cuesta	Estado Lara	9.8862	-70.2435	0	
+ve-3630275	Pica del Chino	Yaracuy	10.4366	-68.5811	0	
+ve-3630289	Piacoa	Territorio Delta Amacuro	8.5620	-62.1330	0	
+ve-3630357	Peribeca	Táchira	7.8301	-72.2830	0	
+ve-3630465	Pedregalito	Estado Aragua	9.9661	-67.3831	0	
+ve-3630501	Payara	Portuguesa	9.4929	-69.0804	0	
+ve-3630518	Pavia	Estado Lara	10.0997	-69.4402	0	
+ve-3630570	Patanemo	Estado Carabobo	10.4296	-67.9165	0	
+ve-3630592	Paso Real de Macaira	Estado Guárico	9.8087	-66.1735	0	
+ve-3630604	Paso Real	Portuguesa	8.7079	-69.2149	0	
+ve-3630621	Paso El Caballo	Estado Guárico	8.3165	-67.1344	0	
+ve-3630628	Paso del Medio	Estado Guárico	9.7789	-66.1836	0	Paso El Medio
+ve-3630634	Paso de Cura	Estado Aragua	9.7562	-66.8297	0	
+ve-3630674	Parmana	Estado Guárico	7.8378	-65.7589	0	Parmona
+ve-3630683	Paricua	Portuguesa	9.2923	-68.9547	0	
+ve-3630748	Parapara	Estado Guárico	9.7037	-67.2876	0	
+ve-3630785	Paraguaipoa	Zulia	11.3477	-71.9660	0	
+ve-3630802	Paracotos	Estado Miranda	10.2682	-66.9513	0	
+ve-3630839	Paparo	Estado Miranda	10.3835	-65.9879	0	
+ve-3630855	Pantoño	Estado Sucre	10.4884	-63.4463	0	
+ve-3630868	Pan de Azúcar	Estado Aragua	9.5884	-66.5838	0	
+ve-3630877	Panaquire	Estado Miranda	10.2175	-66.2417	0	
+ve-3630906	Palo Verde	Yaracuy	10.1816	-68.9161	0	
+ve-3630909	Palo Seco	Estado Guárico	9.0593	-67.2325	0	
+ve-3630931	Palo Negro	Estado Miranda	10.2592	-67.0110	0	
+ve-3630945	Paloma	Estado Monagas	8.9987	-62.0713	0	
+ve-3630949	Palo Grande	Yaracuy	10.2405	-68.8928	0	
+ve-3630963	Palo Blanco	Estado Miranda	10.1723	-65.7069	0	
+ve-3630993	Palma Sola	Estado Carabobo	10.5004	-68.1801	0	
+ve-3631034	Palmarito	Estado Mérida	9.1749	-71.2164	0	
+ve-3631080	Palito Blanco	Yaracuy	10.2515	-68.7930	0	
+ve-3631097	Palenque	Estado Guárico	8.9928	-66.9003	0	
+ve-3631161	El Pagüey	Estado Barinas	8.5182	-70.4541	0	Pagüey
+ve-3631189	Pachaquito	Anzoátegui	9.9783	-65.1015	0	
+ve-3631259	Orope	Táchira	8.3649	-72.3007	0	Caño Orope
+ve-3631289	Oritapo	Estado La Guaira	10.6222	-66.4805	0	
+ve-3631315	Uribana	Estado Lara	10.1909	-69.3497	0	Oribana
+ve-3631426	El Mango de Ocoita	Estado Miranda	10.1842	-66.1302	0	Mango de Ocoita|Ocaita
+ve-3631441	Nurucual	Estado Sucre	10.2845	-64.3824	0	Murucal
+ve-3631458	Nueva Lucha	Zulia	10.8104	-71.7574	0	
+ve-3631459	Nueva Florida	Portuguesa	8.9442	-69.0168	0	Florida
+ve-3631495	Noguera	Estado Carabobo	10.0489	-67.9151	0	
+ve-3631509	Niquitao	Estado Trujillo	9.1111	-70.4033	0	
+ve-3631559	El Negro	Estado Apure	7.8191	-67.5298	0	Negro
+ve-3631588	Ñare	Estado Aragua	9.7128	-66.7605	0	Llare|Nares
+ve-3631590	Los Naranjos	Estado Carabobo	9.9565	-67.9005	0	Naranjos
+ve-3631628	Muyapá	Estado Mérida	9.1166	-71.1228	0	
+ve-3631750	Mucujepe	Estado Mérida	8.6673	-71.5871	0	
+ve-3631820	Moruy	Estado Falcón	11.8219	-69.9827	0	
+ve-3631848	Morrocoy	Estado Falcón	10.8585	-68.2750	0	
+ve-3631872	Morotuto	Táchira	8.4138	-72.0118	0	
+ve-3631879	Morón	Estado Monagas	9.6131	-63.5291	0	
+ve-3631898	La Morita	Portuguesa	8.7403	-69.5700	0	Morita|Moritas
+ve-3631980	Morador	Portuguesa	9.2640	-69.5227	0	
+ve-3632030	Monte Oscuro	Estado Guárico	8.8618	-67.7093	0	
+ve-3632060	Montañuelas	Portuguesa	9.6610	-69.2122	0	
+ve-3632095	Monay	Estado Trujillo	9.5405	-70.4613	0	
+ve-3632103	Monagas	Estado Cojedes	9.8138	-68.4084	0	
+ve-3632162	Mitón	Estado Trujillo	9.5854	-70.3595	0	
+ve-3632245	Mijaguas	Estado Barinas	8.2649	-70.5666	0	
+ve-3632246	Mijagual	Estado Barinas	8.5733	-69.7931	0	Misagual
+ve-3632285	Mesa de Urape	Estado Miranda	10.3371	-66.3322	0	
+ve-3632297	Mesa de Cavacas	Portuguesa	9.0760	-69.8156	0	Cavacas|Cavadas|Caracas|Mesa de Caracas
+ve-3632298	Mesa de Adrián	Estado Mérida	8.2880	-71.8047	0	
+ve-3632407	Mendoza	Estado Miranda	10.1249	-66.8328	0	
+ve-3632414	Memo	Estado Aragua	9.3941	-66.6086	0	
+ve-3632490	Mecocal	Zulia	10.6436	-71.4108	0	
+ve-3632589	Mataruca	Estado Falcón	11.4597	-69.5380	0	
+ve-3632854	Maruria	Estado Carabobo	10.0801	-67.9030	0	
+ve-3632899	Marín	Yaracuy	10.3853	-68.6925	0	
+ve-3633062	Maporal	Estado Barinas	8.2900	-69.5236	0	
+ve-3633083	Mapararí	Estado Falcón	10.7968	-69.4383	0	
+ve-3633098	Manzanillo	Nueva Esparta	11.1542	-63.8856	0	
+ve-3633104	Manuelito	Yaracuy	10.6923	-68.7362	0	
+ve-3633110	Manuare	Estado Carabobo	9.9639	-67.8070	0	
+ve-3633122	Mantecal	Estado Apure	7.5668	-69.1468	0	
+ve-3633161	El Manglillo	Nueva Esparta	10.9587	-64.3151	0	Manglillo
+ve-3633244	Mampote	Estado Miranda	10.4751	-66.6734	0	
+ve-3633268	Mamonal	Estado Apure	7.8383	-67.6040	0	
+ve-3633376	Magdaleno	Estado Aragua	10.0973	-67.6135	0	Magdalena
+ve-3633439	Machurucuto	Estado Miranda	10.2034	-65.6539	0	
+ve-3633443	Macho Muerto	Nueva Esparta	10.9426	-63.8877	0	
+ve-3633657	El Roble	Estado Aragua	9.4412	-66.5995	0	Roble|Los Robles|Robles
+ve-3633718	Los Pozos	Anzoátegui	8.4510	-62.7263	0	Pozos
+ve-3633725	Los Pozones	Estado Mérida	8.6554	-71.6752	0	Pozones
+ve-3633802	Los Patos	Estado Guárico	8.8340	-67.3743	0	Patos
+ve-3633859	Los Negros	Estado Guárico	9.5645	-66.3205	0	Negros
+ve-3633867	Las Marvales	Nueva Esparta	10.9408	-64.0384	0	Marvales|Los Narvales|Narvales|Los Marvales
+ve-3633872	Los Naranjos	Zulia	8.7398	-71.6567	0	Naranjos
+ve-3634019	Los Lirios	Estado Miranda	10.2782	-66.9347	0	Lirios
+ve-3634049	Los Jobitos	Zulia	10.7950	-71.5161	0	Jobitos|Jobito
+ve-3634087	Los Horcones	Yaracuy	10.1660	-68.8385	0	Horcones
+ve-3634134	Los Gómez	Nueva Esparta	10.9529	-64.0835	0	Gómez
+ve-3634220	Los Cucharos	Estado Aragua	10.2172	-67.3861	0	Cucharos
+ve-3634243	Los Coquitos	Zulia	10.7479	-71.6969	0	Coquitos
+ve-3634264	Los Colorados	Yaracuy	10.2244	-68.8731	0	Colorados
+ve-3634340	Los Cerrillos	Estado Trujillo	9.1776	-70.6802	0	Cerrillos
+ve-3634365	Los Caros	Estado Guárico	8.8327	-67.7601	0	Caros
+ve-3634512	Los Barrancos de Fajardo	Anzoátegui	8.3967	-62.6837	0	Barrancos de Fajardo|Los Barrancos|Barrancos
+ve-3634531	Los Bagres	Nueva Esparta	10.9467	-63.9798	0	Bagres|Los Vagres|Vagres
+ve-3634667	Lomas del Viento	Estado Cojedes	9.7147	-68.4890	0	
+ve-3634758	La Libertad de Orituco	Estado Guárico	9.5105	-66.4056	0	Libertad de Orituco|Libertad
+ve-3634768	Lezama	Estado Guárico	9.7169	-66.3925	0	
+ve-3634885	La Virgen	Yaracuy	10.1765	-68.9616	0	Virgen
+ve-3634939	La Victoria	Estado Apure	7.0336	-71.4369	0	Victoria
+ve-3634941	La Viciosa	Estado Trujillo	9.7268	-70.4900	0	Viciosa
+ve-3635021	La Vaca	Estado Falcón	11.0941	-68.8540	0	Vaca
+ve-3635052	La Unión	Estado Lara	10.5982	-69.4476	0	Unión
+ve-3635082	La Trinidad de Orichuna	Estado Apure	7.1142	-69.7869	0	Trinidad de Orichuna|La Trinidad|Trinidad
+ve-3635091	La Trinidad	Estado Falcón	11.4281	-69.3311	0	Trinidad
+ve-3635106	La Trinidad	Portuguesa	9.2047	-69.4634	0	Trinidad
+ve-3635144	La Toma	Estado Mérida	8.7652	-70.8985	0	Toma
+ve-3635230	Las Veras	Estado Lara	10.2237	-69.2167	0	Veras
+ve-3635247	Las Velas	Yaracuy	9.9775	-69.1375	0	Velas
+ve-3635296	Las Trincheras	Estado Carabobo	10.3057	-68.0865	0	Trincheras|Aguas Termales
+ve-3635318	Las Tinajitas	Portuguesa	8.8949	-69.8933	0	Tinajitas
+ve-3635415	Las Playitas	Estado Lara	10.2487	-69.3009	0	Playitas|Los Playitas
+ve-3635468	Las Piedras	Estado Sucre	10.1614	-63.8045	0	Piedras
+ve-3635469	Las Piedras	Zulia	10.0493	-72.4226	0	Piedras
+ve-3635515	Las Parcelas	Estado Monagas	10.1401	-63.1337	0	Parcelas|Las Parceles|Parceles
+ve-3635580	Las Ollas	Estado Aragua	9.9862	-66.8073	0	Ollas|Ollas de Caramacate
+ve-3635597	Soledad	Estado Falcón	11.0447	-70.2288	0	La Soledad
+ve-3635647	Las Morochas	Estado Miranda	10.4139	-66.2462	0	Morochas
+ve-3635744	Las Matas	Anzoátegui	8.7863	-64.6642	0	Matas
+ve-3635749	Las Martínez	Estado Miranda	10.4014	-66.1936	0	Martínez
+ve-3635813	Las Lapas	Estado Falcón	10.7765	-68.4011	0	Lapas
+ve-3635826	Las Lajitas	Estado Guárico	9.3595	-67.0508	0	Lajitas
+ve-3635839	Las Lajas	Estado Guárico	9.1915	-67.4404	0	Lajas
+ve-3635868	La Sierrita	Zulia	10.8415	-71.8669	0	Sierrita
+ve-3635888	Las Hernández	Nueva Esparta	10.9383	-64.0514	0	Hernández|Las Hernandes|Hernandes
+ve-3635895	Las Guevaras	Nueva Esparta	10.9562	-64.0043	0	Guevaras|Las Guevara|Guevara
+ve-3636075	Las Cuatro Bocas	Zulia	10.8205	-71.8589	0	Cuatro Bocas
+ve-3636091	Las Cruces	Portuguesa	9.1894	-69.9115	0	Cruces
+ve-3636147	Las Chaguaramas	Anzoátegui	9.8966	-65.6211	0	Chaguaramas
+ve-3636342	Las Adjuntas	Estado Miranda	10.2969	-66.6384	0	Adjuntas
+ve-3636382	La Sabana	Zulia	9.0466	-71.3159	0	Sabana
+ve-3636489	La Reforma	Portuguesa	9.2627	-68.8304	0	Reforma
+ve-3636546	La Quinta	Estado Aragua	10.1520	-67.5616	0	Quinta
+ve-3636570	La Punta	Zulia	11.3264	-71.9585	0	Punta
+ve-3636596	La Puerta	Estado Trujillo	9.1262	-70.7111	0	Puerta
+ve-3636716	La Piedra	Yaracuy	10.0941	-69.0687	0	Piedra|Sabana de Piedra
+ve-3636744	La Pica	Estado Miranda	10.2238	-66.7130	0	Pica
+ve-3636772	La Peñita	Estado Aragua	9.5581	-66.5804	0	Peñita
+ve-3636810	La Paz	Zulia	10.6770	-71.9989	0	
+ve-3636833	La Pastora	Estado Carabobo	10.4287	-68.1138	0	Pastora
+ve-3636838	La Pastora	Estado Lara	9.8258	-70.1869	0	Pastora
+ve-3636910	La Palmita	Estado Mérida	8.5422	-71.5980	0	Palmita
+ve-3637000	La Negrita	Estado Falcón	11.3100	-69.6342	0	Negrita|La Negrón|Negrón
+ve-3637009	La Negra	Estado Guárico	8.0698	-67.5633	0	Negra
+ve-3637037	La Morrocoya	Estado Monagas	9.5162	-62.8517	0	Morrocoya
+ve-3637045	La Morita	Yaracuy	10.2968	-68.7464	0	Morita
+ve-3637111	La Misión	Portuguesa	9.3872	-69.1449	0	Misión|Canelones
+ve-3637114	La Mira	Nueva Esparta	11.1388	-63.8692	0	Mira
+ve-3637120	La Miel	Estado Lara	9.7564	-69.1837	0	Miel
+ve-3637144	La Mesa de Esnujaque	Estado Trujillo	9.0395	-70.7075	0	Mesa de Esnujaque|La Mesa De Isnojaque|Mesa De Isnojaque|La Mesa|Mesa
+ve-3637192	La Mata	Estado Trujillo	9.3114	-70.6469	0	Mata
+ve-3637205	La Marroquina	Yaracuy	10.3201	-68.6856	0	Marroquina|La Marroquine|Marroquine
+ve-3637246	La Manzanita	Estado Lara	9.9619	-68.9763	0	Manzanita
+ve-3637280	La Madrina	Estado Guárico	8.8657	-67.6388	0	Madrina|Madrinas
+ve-3637317	La Lucía	Portuguesa	9.6926	-69.2497	0	Lucía|Pueblo Nuevo
+ve-3637440	La Lagunita	Estado Miranda	10.4151	-66.6985	0	Lagunita
+ve-3637445	La Lagunita	Estado Aragua	10.0580	-67.4553	0	Lagunita
+ve-3637484	La Joya	Estado Mérida	9.0215	-70.7324	0	Joya
+ve-3637576	La Horqueta	Territorio Delta Amacuro	9.2303	-62.0721	0	Horqueta
+ve-3637594	La Hondonada	Estado Cojedes	9.7503	-68.5265	0	Hondonada
+ve-3637627	Lagunética	Estado Miranda	10.3347	-67.0902	0	
+ve-3637665	Laguna de Raya	Nueva Esparta	10.9317	-64.1114	0	
+ve-3637715	La Guama	Estado Cojedes	9.7472	-68.1144	0	Guama
+ve-3637724	La Guafilla	Portuguesa	8.9865	-69.8323	0	Guafilla
+ve-3637739	La Grillera	Yaracuy	10.2346	-68.8864	0	Grillera
+ve-3637752	La Gotera	Yaracuy	10.2547	-68.8798	0	Gotera
+ve-3637825	La Fundación	Estado Miranda	10.3918	-66.1741	0	Fundación
+ve-3637934	La Flecha	Portuguesa	9.2572	-68.8647	0	Flecha
+ve-3637969	La Estación	Portuguesa	9.4027	-69.4900	0	Estación
+ve-3637978	La Estacada	Estado Apure	7.4068	-69.0830	0	Estacada
+ve-3638010	La Esperanza	Estado Aragua	10.2071	-67.1559	0	Esperanza
+ve-3638023	La Esperanza	Estado Guárico	9.6071	-66.2479	0	Esperanza
+ve-3638065	La Esmeralda	Estado Sucre	10.6396	-63.4903	0	Esmeralda
+ve-3638069	La Esmeralda	Estado Barinas	8.1875	-70.8446	0	Esmeralda
+ve-3638094	La Entrada	Estado Carabobo	10.3001	-68.0538	0	Entrada
+ve-3638103	La Enea	Estado Apure	7.8398	-67.5830	0	Enea|La Linea|Linea
+ve-3638110	La Encrucijada	Estado Guárico	9.2215	-67.0366	0	Encrucijada|La Encrucijade|Encrucijade
+ve-3638111	Kilómetro 70	Estado Bolívar	8.1504	-62.9399	0	La Encrucijada|Encrucijada
+ve-3638118	La Encantada	Anzoátegui	9.6979	-65.1684	0	Encantada|Cedeño
+ve-3638176	La Curva (Las Brujitas)	Portuguesa	8.9370	-69.7182	0	Curva (Las Brujitas)
+ve-3638193	La Cumaca	Estado Carabobo	10.2857	-67.9427	0	Cumaca|Cumaco|La Camaca|Camaca
+ve-3638296	La Cruz	Estado Cojedes	9.1948	-68.1537	0	Cruz
+ve-3638383	La Concepción	Estado Trujillo	9.5558	-70.2521	0	Concepción
+ve-3638447	La Ciénaga	Estado Falcón	11.4562	-69.3651	0	Ciénaga|La Ciénega|Ciénega
+ve-3638458	La Chorrera	Estado Cojedes	9.4972	-68.8370	0	Chorrera
+ve-3638493	La Chapa	Estado Falcón	11.2558	-69.6093	0	Chapa
+ve-3638509	Lacero	Yaracuy	10.6288	-68.6924	0	
+ve-3638572	La Ceiba	Estado Aragua	10.1785	-67.3777	0	Ceiba
+ve-3638683	La Candelaria	Estado Aragua	10.1177	-67.2474	0	Candelaria
+ve-3638684	La Candelaria	Estado Monagas	9.6840	-63.4081	0	Candelaria
+ve-3638703	La Caña	Estado Mérida	8.7110	-71.0854	0	Caña
+ve-3638745	La Cabrera	Estado Miranda	10.1717	-66.8057	0	Cabrera
+ve-3638820	La Blanca	Estado Cojedes	9.5903	-68.6058	0	Blanca
+ve-3638821	La Blanca	Estado Mérida	8.6315	-71.6210	0	Blanca
+ve-3638864	La Bartola	Yaracuy	10.2132	-68.8790	0	Bartola
+ve-3638935	La Arenosa	Estado Carabobo	9.9950	-68.0882	0	Arenosa
+ve-3638990	La Aguadita	Estado Cojedes	9.8144	-68.3867	0	Aguadita
+ve-3638997	La Aguada del Medio	Estado Miranda	10.2097	-66.7544	0	Aguada del Medio
+ve-3639005	La Aguada	Estado Falcón	11.4829	-69.4927	0	Aguada
+ve-3639015	La Aduana	Portuguesa	8.9213	-69.2052	0	Aduana
+ve-3639048	Kempis	Estado Miranda	10.4039	-66.5023	0	Oficina Kempis
+ve-3639064	Junín	Estado Trujillo	9.4771	-70.8680	0	
+ve-3639172	Jobito	Estado Cojedes	9.0272	-68.1614	0	
+ve-3639185	Joaquín	Estado Monagas	8.9779	-63.2668	0	
+ve-3639251	Jajó	Estado Trujillo	9.0784	-70.6578	0	
+ve-3639257	Jaime	Yaracuy	10.3038	-68.8027	0	
+ve-3639334	Isnotú	Estado Trujillo	9.3657	-70.7017	0	Insnotú
+ve-3639387	Independencia	Estado Aragua	10.4810	-67.7733	0	
+ve-3639449	Humocaro Bajo	Estado Lara	9.6780	-69.9738	0	
+ve-3639450	Humocaro Alto	Estado Lara	9.6035	-69.9875	0	
+ve-3639556	Hernández	Táchira	8.3929	-71.8346	0	
+ve-3639717	Güiripa	Estado Aragua	10.0466	-67.0159	0	Guripa
+ve-3639736	Güinima	Nueva Esparta	10.7403	-63.9211	0	
+ve-3639814	Guayacancito	Nueva Esparta	10.9407	-64.2147	0	
+ve-3639822	Guayacán	Estado Sucre	10.6484	-63.8307	0	
+ve-3639827	Guayabones	Estado Mérida	8.7547	-71.5741	0	Guayabanes
+ve-3640023	Guárico	Estado Lara	9.6253	-69.7925	0	
+ve-3640036	Guaribe	Anzoátegui	9.7585	-65.4863	0	
+ve-3640043	Guarero	Zulia	11.3563	-72.0674	0	
+ve-3640062	Guardatinajas	Estado Guárico	9.0373	-67.6325	0	
+ve-3640079	Guarataro	Yaracuy	10.3482	-68.6006	0	
+ve-3640094	Guararute	Yaracuy	10.2462	-68.8657	0	
+ve-3640108	Guarapiche	Estado Sucre	10.5135	-63.3911	0	
+ve-3640127	Guaranache	Estado Sucre	10.3234	-64.2076	0	
+ve-3640154	Guarabao	Yaracuy	10.2402	-68.8076	0	
+ve-3640237	Guanape	Anzoátegui	9.9157	-65.5097	0	
+ve-3640258	Guanadito	Estado Falcón	11.7779	-70.1810	0	Ganadito
+ve-3640304	Guamacho	Estado Falcón	11.3561	-69.0782	0	
+ve-3640383	Guaica	Estado Carabobo	10.0875	-67.8305	0	Guaico
+ve-3640384	Guaibacoa	Estado Falcón	11.4170	-69.4793	0	Guayabacoa
+ve-3640412	Guadalupe	Estado Lara	10.0317	-69.6796	0	
+ve-3640453	Guachara	Estado Apure	7.2927	-68.3638	0	
+ve-3640482	Guacamaya	Estado Aragua	10.1995	-67.3105	0	
+ve-3640483	Guacamaya	Estado Aragua	10.0491	-67.6589	0	
+ve-3640487	Guaca	Estado Sucre	10.6693	-63.3975	0	
+ve-3640590	Guaiguaza	Estado Carabobo	10.4361	-68.0566	0	Goaigoaza
+ve-3640682	Gañango	Estado Carabobo	10.4666	-67.9570	0	
+ve-3640689	Gamelotal	Estado Miranda	10.4039	-66.2020	0	Gamerota|Gamerotal
+ve-3640797	Flor de Patria	Estado Trujillo	9.4588	-70.4752	0	
+ve-3640860	Fanfurria	Portuguesa	8.7702	-69.8107	0	
+ve-3640862	Faltriquera	Yaracuy	10.1990	-68.7964	0	
+ve-3640927	Espino	Estado Guárico	8.5660	-66.0223	0	
+ve-3641071	El Yagual	Estado Apure	7.4791	-68.4195	0	Yagual
+ve-3641089	El Vínculo	Estado Falcón	12.0685	-69.9503	0	Vínculo
+ve-3641105	El Viento	Estado Apure	7.8092	-67.7275	0	Viento
+ve-3641124	El Venado	Zulia	10.0703	-70.9240	0	Venado
+ve-3641220	El Totumo	Estado Aragua	9.5626	-66.8672	0	Totumo
+ve-3641415	El Tamarindo	Estado Lara	10.0437	-69.2203	0	Tamarindo
+ve-3641423	El Tacal	Estado Sucre	10.3967	-64.2377	0	Tacal
+ve-3641516	El Samán de Apure	Estado Apure	7.9140	-68.6970	0	Samán de Apure|Apure|El Samán|Samán
+ve-3641522	El Samán	Anzoátegui	9.8037	-64.1355	0	Samán
+ve-3641559	El Salado	Nueva Esparta	11.0820	-63.8639	0	Salado
+ve-3641709	El Rincón	Estado Carabobo	10.1937	-68.2540	0	Rincón
+ve-3641710	El Rincón	Anzoátegui	10.1284	-64.5944	0	Rincón
+ve-3641760	El Remolino	Zulia	10.0854	-71.0204	0	Remolino
+ve-3641863	El Pueblito	Estado Monagas	9.2165	-63.2541	0	Pueblito
+ve-3641904	El Potrero	Estado Cojedes	9.6869	-68.6187	0	Potrero
+ve-3641953	El Portachuelo	Estado Carabobo	10.0926	-67.8638	0	Portachuelo
+ve-3641978	El Playón	Estado Aragua	9.5417	-66.8772	0	Playón
+ve-3642000	El Placer de Siquire	Estado Miranda	10.3456	-66.5761	0	Placer de Siquire|El Placer|Placer
+ve-3642022	El Pinar	Estado Mérida	8.9251	-71.3091	0	Pinar|El Pimar|Pimar
+ve-3642027	El Piñal	Estado Carabobo	10.0467	-67.7883	0	Piñal
+ve-3642041	Los Robles	Nueva Esparta	10.9963	-63.8337	0	Robles|El Pilar|Pilar
+ve-3642043	El Pilar	Anzoátegui	9.9412	-64.7848	0	Pilar
+ve-3642048	El Picure	Yaracuy	10.1091	-68.9660	0	Picure
+ve-3642116	El Peñón	Estado Miranda	10.4161	-66.2785	0	Peñón
+ve-3642119	El Peñón	Estado Miranda	10.3242	-66.9313	0	Peñón
+ve-3642141	El Pegón	Estado Lara	10.2422	-69.2281	0	Pegón
+ve-3642171	El Paují	Estado Lara	10.5596	-69.3697	0	Paují
+ve-3642208	El Pasadero	Estado Falcón	10.9431	-68.3092	0	Pasadero
+ve-3642261	El Pao de Barcelona	Anzoátegui	8.7889	-64.6281	0	Pao de Barcelona|El Pao
+ve-3642282	Palotal	Táchira	7.8565	-72.4398	0	El Palotal
+ve-3642327	El Palmar	Portuguesa	9.2397	-69.0080	0	Palmar
+ve-3642409	El Nula	Estado Apure	7.2777	-71.9189	0	Nula
+ve-3642416	El Nogal	Estado Miranda	10.3410	-66.6434	0	Nogal
+ve-3642478	El Muertico	Estado Cojedes	9.4309	-68.6821	0	Muertico
+ve-3642484	El Moyepo	Estado Falcón	11.2478	-69.4530	0	Moyepo
+ve-3642539	El Molino	Estado Lara	9.8587	-69.6120	0	Molino
+ve-3642542	El Molino	Estado Mérida	8.5075	-71.4081	0	Molino
+ve-3642544	Molinete	Zulia	11.0510	-72.0236	0	
+ve-3642570	El Milagro	Estado Carabobo	10.0855	-67.7370	0	Milagro
+ve-3642619	El Mene	Zulia	10.4673	-71.4479	0	Mene|El Mene de la Rita|Mene de la Rita
+ve-3642633	El Médano	Estado Aragua	9.6420	-66.5681	0	Médano
+ve-3642665	El Manzano	Estado Lara	10.0373	-69.3123	0	Manzano
+ve-3642671	El Manteco	Estado Bolívar	7.3483	-62.5395	0	Manteco
+ve-3642769	El Maco	Nueva Esparta	11.0484	-63.9428	0	Maco
+ve-3642887	El Junquito	Federal	10.4614	-67.0806	0	Junquito
+ve-3642902	El Jordán	Táchira	7.4211	-71.9070	0	Jordán
+ve-3642960	El Jagüito	Estado Trujillo	9.5632	-70.7284	0	Jagüito
+ve-3642965	El Jabillo	Estado Cojedes	9.7986	-68.4021	0	Jabillo
+ve-3643021	El Hato	Estado Falcón	11.9487	-69.8396	0	Hato
+ve-3643032	El Hatillo	Anzoátegui	10.1031	-65.2325	0	Hatillo
+ve-3643056	El Guayabo	Yaracuy	10.4330	-68.4755	0	Guayabo
+ve-3643063	El Guayabo	Zulia	8.6238	-72.3366	0	Guayabo
+ve-3643112	El Guapo	Estado Miranda	10.1485	-65.9723	0	Guapo
+ve-3643127	El Guamo	Estado Guárico	9.8517	-66.1639	0	Guamo
+ve-3643163	El Guamache	Nueva Esparta	10.7423	-63.8997	0	Guamache|Guamachs|Guamacho
+ve-3643169	El Guacuco	Estado Miranda	10.1647	-65.6529	0	Guacuco
+ve-3643192	Tirarigua (El Genareño)	Estado Cojedes	9.3932	-68.6773	0	El Genareño|Genareño
+ve-3643235	El Frío	Estado Carabobo	10.0743	-67.9123	0	Frío
+ve-3643275	El Estero	Estado Cojedes	9.4333	-68.7648	0	Estero
+ve-3643283	El Espinal	Nueva Esparta	10.9743	-63.9840	0	Espinal
+ve-3643296	El Escondido	Zulia	11.0920	-72.1315	0	Escondido
+ve-3643306	El Eneal	Estado Lara	10.2643	-69.1899	0	Eneal
+ve-3643332	El Empedrado	Estado Lara	9.8696	-70.2822	0	Empedrado
+ve-3643376	El Diamante	Yaracuy	10.0888	-68.9821	0	Diamante
+ve-3643389	El Desecho	Estado Lara	10.5827	-69.5048	0	Desecho
+ve-3643419	El Danto	Zulia	10.2339	-71.2369	0	Danto
+ve-3643503	El Cortijo	Estado Aragua	10.0763	-67.4162	0	Cortijo
+ve-3643525	El Corozo	Estado Guárico	9.2478	-66.0471	0	Corozo
+ve-3643536	El Corozo	Táchira	7.6855	-72.2443	0	Corozo
+ve-3643556	El Copey	Yaracuy	10.1910	-68.9526	0	Copey
+ve-3643577	El Conde	Estado Aragua	10.2866	-67.2397	0	Conde
+ve-3643623	El Clavo	Estado Miranda	10.2244	-66.1741	0	Clavo
+ve-3643693	El Chícaro	Táchira	7.6623	-72.3472	0	Chícaro
+ve-3643707	El Charal	Estado Falcón	10.8500	-69.2021	0	Charal
+ve-3643851	El Caro de la Negra	Estado Guárico	9.2686	-65.5980	0	Caro de la Negra
+ve-3643876	El Carmen	Estado Miranda	10.2944	-66.7277	0	Carmen
+ve-3643906	El Carito	Anzoátegui	9.7873	-64.7392	0	Carito
+ve-3643954	El Canutal	Estado Mérida	8.9672	-70.6394	0	Canutal
+ve-3644000	El Cambur	Estado Carabobo	10.3957	-68.1051	0	Cambur
+ve-3644016	El Calvario	Estado Guárico	8.9791	-66.9971	0	Calvario
+ve-3644024	El Caliche	Yaracuy	10.1300	-68.7887	0	Caliche
+ve-3644049	El Café	Estado Miranda	10.4089	-66.2839	0	Café
+ve-3644068	El Cacao	Estado Cojedes	9.6946	-68.6632	0	Cacao
+ve-3644116	El Potrero	Estado Mérida	8.3002	-71.7861	0	Potrero|El Botrero|Botrero
+ve-3644279	El Anís	Estado Mérida	8.4655	-71.5058	0	Anís
+ve-3644290	El Amparo	Estado Apure	7.1014	-70.7566	0	Amparo|El Amparo de Apure|Amparo de Apure
+ve-3644308	El Amparo	Estado Cojedes	9.3067	-68.7592	0	Amparo
+ve-3644329	El Alto	Estado Falcón	10.9429	-68.4748	0	Alto
+ve-3644355	El Algarrobo	Estado Miranda	10.2806	-66.8611	0	Algarrobo
+ve-3644633	Curimagua	Estado Falcón	11.1702	-69.6749	0	
+ve-3644637	Curiepe	Estado Aragua	10.2457	-67.1505	0	Hacienda Curiepe
+ve-3644659	Curataquiche	Anzoátegui	9.9528	-64.5746	0	Carataquiche|Curataguiche|Cataquiche
+ve-3644665	Curarigua	Estado Lara	9.9800	-69.9365	0	
+ve-3644697	Cupo	Estado Miranda	10.3920	-66.4764	0	
+ve-3644721	Cunaviche	Estado Apure	7.3654	-67.4135	0	
+ve-3644748	Cumboto	Estado Aragua	10.4038	-67.7918	0	
+ve-3644749	Cumbo	Estado Miranda	10.2288	-66.0877	0	
+ve-3644755	Cumaripa	Yaracuy	10.1565	-68.8333	0	
+ve-3644800	Cují Negro	Estado Guárico	9.2378	-65.8003	0	
+ve-3644819	Cuicas	Estado Trujillo	9.7017	-70.2991	0	
+ve-3644885	Cuatro Esquinas	Zulia	8.8422	-71.6579	0	
+ve-3644930	Crucito	Yaracuy	10.5594	-68.6380	0	
+ve-3645037	Cortada de Maturín	Estado Miranda	10.3066	-66.8986	0	Quebrada Maturin|Cortado de Maturin
+ve-3645089	Corozo Pando	Estado Guárico	8.5127	-67.5872	0	
+ve-3645122	Corozal	Estado Guárico	9.3199	-67.5423	0	
+ve-3645123	Corozal	Estado Guárico	9.1623	-66.0067	0	
+ve-3645127	Corozal	Portuguesa	9.0116	-69.0478	0	
+ve-3645226	Cordero	Estado Lara	10.1718	-69.2403	0	
+ve-3645236	El Cercado	Estado Lara	10.1153	-69.2475	0	Cercado|Corcado
+ve-3645249	Coporito	Territorio Delta Amacuro	8.8710	-61.9951	0	Coporito Abajo
+ve-3645301	Concha	Zulia	9.0244	-71.7488	0	
+ve-3645356	Colonia Mijagual	Estado Barinas	8.6070	-69.8431	0	
+ve-3645394	Cogote	Portuguesa	9.0046	-69.0737	0	
+ve-3645460	Cocuaima	Yaracuy	10.2024	-68.9572	0	
+ve-3645575	Chuspita	Estado Miranda	10.3359	-66.4462	0	Boca de Chuspita|Boca Chuspitas
+ve-3645577	Chuspa	Estado La Guaira	10.6157	-66.3137	0	
+ve-3645637	Chorrerones	Portuguesa	9.1900	-68.9887	0	
+ve-3645646	Choroní	Estado Aragua	10.4877	-67.6125	0	
+ve-3645686	Chirimena	Estado Miranda	10.6070	-66.1704	0	Chipumena
+ve-3645760	Chimpire	Estado Falcón	11.3514	-69.1177	0	Chimpiri
+ve-3645791	Chiguará	Estado Mérida	8.4906	-71.5386	0	
+ve-3645970	Chachopo	Estado Mérida	8.9356	-70.7702	0	Chachopa
+ve-3645987	Chacachacare	Nueva Esparta	10.9612	-64.1524	0	
+ve-3646116	Cazorla	Estado Guárico	8.0154	-66.9991	0	
+ve-3646152	Caujarito	Estado Miranda	10.2547	-66.7836	0	
+ve-3646235	Casupito	Estado Carabobo	10.1691	-68.1874	0	
+ve-3646412	Cartanal	Estado Miranda	10.2679	-66.7121	0	
+ve-3646452	El Carrizal	Estado Lara	10.2517	-69.2098	0	Carrizal
+ve-3646471	Carrasquero	Zulia	11.0273	-72.0027	0	
+ve-3646493	Caroní	Estado Barinas	8.5405	-70.1420	0	
+ve-3646508	Carmen de Cura	Estado Aragua	9.7961	-66.8337	0	Carmen
+ve-3646509	El Carmelo	Zulia	10.3854	-71.7306	0	Carmelo
+ve-3646573	Cariaquito	Estado Sucre	10.6120	-63.2991	0	
+ve-3646587	Carenero	Estado Miranda	10.5331	-66.1141	0	Carnero
+ve-3646623	Carayaca	Estado La Guaira	10.5294	-67.1204	0	
+ve-3646753	Carabobo	Yaracuy	10.5593	-68.7380	0	
+ve-3646793	Capiú	Zulia	9.1561	-71.0455	0	
+ve-3646821	Capazón	Estado Mérida	8.8249	-71.4506	0	
+ve-3646826	Capaya	Estado Miranda	10.4292	-66.2736	0	
+ve-3646843	Capadare	Estado Falcón	11.1589	-68.5731	0	
+ve-3646946	Caño Jesús	Estado Mérida	9.0835	-71.1297	0	
+ve-3646948	Canoitas	Portuguesa	9.1989	-68.9259	0	
+ve-3646952	Caño Hondo	Estado Cojedes	9.5313	-68.6652	0	
+ve-3646972	Caño de Indio	Estado Cojedes	9.8992	-68.2630	0	
+ve-3647081	Cancamure	Estado Sucre	10.2930	-64.2106	0	
+ve-3647088	El Cañaveral	Yaracuy	10.3082	-68.7380	0	Cañaveral
+ve-3647160	Camurí Grande	Estado La Guaira	10.6207	-66.7152	0	
+ve-3647169	Campo Solo	Yaracuy	10.2604	-68.8874	0	
+ve-3647173	Campo Nuevo	Yaracuy	10.2164	-68.8012	0	
+ve-3647180	Campo Mara	Zulia	10.8747	-71.8771	0	Mara
+ve-3647195	Campo Elías	Yaracuy	10.2258	-68.9272	0	
+ve-3647201	Campo Claro	Estado Sucre	10.6001	-62.5411	0	Campo Alegre
+ve-3647206	Campo Carabobo	Estado Carabobo	10.0091	-68.1586	0	Carabobo|Campo de Carabobo
+ve-3647254	Campo Alegre	Estado Cojedes	9.4713	-68.6810	0	
+ve-3647265	Campo Alegre	Estado Barinas	8.6034	-70.1342	0	
+ve-3647327	Camoruco	Estado Cojedes	9.6506	-68.8190	0	
+ve-3647412	Calle Larga	Zulia	9.9412	-72.4212	0	
+ve-3647493	Caimancito	Estado Sucre	10.6255	-63.8993	0	
+ve-3647514	Caigua	Anzoátegui	9.9508	-64.8487	0	
+ve-3647581	Cachipo	Anzoátegui	8.9693	-64.6331	0	
+ve-3647640	Cabruta	Estado Guárico	7.6483	-66.2459	0	
+ve-3647722	Burere	Estado Lara	10.1007	-70.2432	0	
+ve-3647804	Buena Vista	Estado Falcón	11.8742	-69.9422	0	
+ve-3647820	Buena Vista	Yaracuy	10.2451	-68.7814	0	
+ve-3647832	Buena Vista	Estado Lara	9.8884	-69.4842	0	
+ve-3647838	Buena Vista	Anzoátegui	9.3795	-64.5073	0	
+ve-3647841	Buena Vista	Estado Trujillo	9.3015	-70.8779	0	
+ve-3647943	Las Brisas del Tuy	Estado Miranda	10.2858	-66.8686	0	Brisas del Tuy
+ve-3647967	Bramón	Táchira	7.6555	-72.3902	0	
+ve-3648027	Borotá	Táchira	7.8938	-72.2383	0	
+ve-3648038	Borburata	Estado Carabobo	10.4438	-67.9630	0	
+ve-3648057	Boquerón de Amana	Estado Monagas	9.6122	-63.2638	0	
+ve-3648069	Boquerón	Estado Carabobo	10.0635	-67.9264	0	
+ve-3648103	Bolivia	Estado Trujillo	9.5558	-70.3164	0	
+ve-3648175	Boca del Pozo	Nueva Esparta	11.0105	-64.3766	0	Boca de Pozo
+ve-3648183	Boca de Mangle	Estado Falcón	11.1470	-68.3968	0	El Mangle|Mangle|Boca Mangle|El Manglar|Manglar
+ve-3648186	Boca del Tocuyo	Estado Falcón	11.0510	-68.3410	0	Boca de Tocuyo|Boca Tocuyo
+ve-3648189	Boca del Pao	Anzoátegui	8.1248	-64.3079	0	Bocas del Pao
+ve-3648241	Bobare	Estado Lara	10.2707	-69.4738	0	
+ve-3648280	Birongo	Estado Miranda	10.4822	-66.2371	0	
+ve-3648310	Bergantín	Anzoátegui	10.0146	-64.3739	0	
+ve-3648339	Bella Vista	Estado Sucre	10.3286	-64.3018	0	
+ve-3648360	Belén	Estado Carabobo	9.9888	-67.6869	0	
+ve-3648452	Barro Negro	Estado Cojedes	9.7085	-68.6052	0	
+ve-3648479	Barrerita	Estado Carabobo	10.0334	-68.0869	0	
+ve-3648486	Barranquitas	Zulia	9.9764	-72.0286	0	Barranquita|Barranquito
+ve-3648495	Barrancones	Portuguesa	8.9206	-69.7850	0	
+ve-3648537	Bariquis	Estado Falcón	11.4339	-69.3546	0	
+ve-3648577	Barbacoas	Estado Sucre	10.3593	-64.2736	0	
+ve-3648578	Barbacoas	Anzoátegui	10.0156	-64.6389	0	
+ve-3648579	Barbacoas	Estado Lara	9.8260	-70.0534	0	
+ve-3648590	Baraived	Estado Falcón	11.8872	-69.8527	0	
+ve-3648596	Baragua	Estado Lara	10.5832	-69.9484	0	
+ve-3648612	Los Bancos de San Pedro	Estado Guárico	8.7498	-67.5363	0	Bancos de San Pedro
+ve-3648656	Bajo Negro	Estado Sucre	10.1649	-64.3385	0	
+ve-3648801	Atarigua	Estado Lara	10.1094	-69.8096	0	
+ve-3648803	Atapirire	Anzoátegui	8.4349	-64.3687	0	
+ve-3648895	Arimpia	Zulia	10.3120	-72.3904	0	Aripia
+ve-3648955	Arenitas	Estado Guárico	9.8284	-66.0086	0	Arenita
+ve-3648977	Arenales	Estado Lara	10.1496	-69.9033	0	
+ve-3649013	Araurima	Estado Falcón	10.9391	-68.6665	0	
+ve-3649040	Arapo	Anzoátegui	10.2397	-64.4934	0	
+ve-3649066	Araira	Estado Miranda	10.4516	-66.4844	0	Colonia Bolívar
+ve-3649077	Aragüita	Estado Miranda	10.2246	-66.4622	0	
+ve-3649118	Aracua	Estado Falcón	10.9831	-69.5855	0	
+ve-3649146	Apurito	Estado Apure	7.9186	-68.4775	0	
+ve-3649168	Apartaderos	Estado Cojedes	9.6826	-68.9426	0	
+ve-3649169	Apartaderos	Estado Mérida	8.8004	-70.8556	0	Apartadero
+ve-3649173	Aparición	Portuguesa	9.3955	-69.3822	0	
+ve-3649186	Apamate	Estado Guárico	9.8509	-66.2738	0	
+ve-3649200	Anzoátegui	Estado Lara	9.6034	-69.8985	0	
+ve-3649254	Ancón de Iturre	Zulia	10.7869	-71.4485	0	Ancón de Yturre|Ancón de Iturbe
+ve-3649293	Amuay	Estado Falcón	11.7749	-70.2408	0	Amoay
+ve-3649337	Amana del Tamarindo	Estado Monagas	9.6448	-63.1234	0	
+ve-3649370	Alto de Reyes	Estado Carabobo	10.1558	-68.2843	0	
+ve-3649402	Altamira	Zulia	9.0065	-71.2995	0	
+ve-3649404	Altamira	Estado Guárico	8.5842	-65.5710	0	
+ve-3649410	Altagracia de La Montaña	Estado Miranda	10.1285	-67.0598	0	
+ve-3649416	Altagracia	Nueva Esparta	11.0952	-63.9488	0	
+ve-3649418	Altagracia	Estado Lara	10.3371	-70.2030	0	
+ve-3649423	Altagracia	Estado Bolívar	8.0647	-62.4240	0	
+ve-3649430	Alpargatón	Estado Carabobo	10.4656	-68.2587	0	
+ve-3649472	Algarrobito	Portuguesa	9.6135	-68.9715	0	
+ve-3649535	Aguirre	Estado Carabobo	10.2273	-68.2738	0	
+ve-3649536	Aguirre	Estado Cojedes	9.9088	-68.2471	0	
+ve-3649540	Agüide	Estado Falcón	11.3502	-68.6857	0	
+ve-3649581	Agua Santa	Estado Trujillo	9.5147	-70.6698	0	Aqua Santa
+ve-3649597	Aguaruca	Yaracuy	10.1240	-68.9671	0	
+ve-3649631	Agua Linda	Estado Falcón	10.7169	-68.4400	0	
+ve-3649652	Agua Fría	Estado Miranda	10.3381	-66.8960	0	
+ve-3649668	Agua de Vaca	Nueva Esparta	11.0223	-63.8190	0	
+ve-3649673	Aguada Grande	Estado Lara	10.5871	-69.4852	0	Agua Grande
+ve-3649747	Agua Blanca	Estado Mérida	9.1069	-71.1331	0	
+ve-3649760	Agua Amarilla	Estado Miranda	10.3306	-66.5697	0	Oficina Agua Amarilla
+ve-3649780	Adícora	Estado Falcón	11.9403	-69.8087	0	Arícula
+ve-3649782	Adaure	Estado Falcón	11.8722	-69.9877	0	
+ve-3741501	Los Ángeles del Tucuco	Zulia	9.8437	-72.8103	0	Ángeles del Tucuco|Misión de Los Angles de Tokuku|Tocucu
+ve-3741979	La Media Agua	Estado Miranda	10.3301	-66.9639	0	Media Agua
+ve-3741992	Tierra Blanca	Estado Miranda	10.2742	-66.8638	0	
+ve-3742027	La Verota	Estado Miranda	10.2548	-66.7589	0	Verota
+ve-3742064	Sabaneta	Estado Miranda	10.1817	-66.9641	0	
+ve-3742084	Piloncito	Estado Miranda	10.1535	-66.7930	0	
+ve-3742088	Piñate	Estado Miranda	10.1443	-66.8305	0	
+ve-3742094	Las Mercedes	Estado Miranda	10.1424	-66.8560	0	Mercedes
+ve-3742095	La Aguada de Tovar	Estado Miranda	10.1454	-66.8670	0	Aguada de Tovar
+ve-3742129	Loverita	Estado Miranda	10.1175	-66.8099	0	
+ve-3742184	Boca de Siquire (Concepción)	Estado Miranda	10.3193	-66.6296	0	
+ve-3742206	Tomuso	Estado Miranda	10.2519	-66.7047	0	
+ve-3742238	El Tigre	Estado Miranda	10.2228	-66.7365	0	Tigre
+ve-3742239	Piñango	Estado Miranda	10.2047	-66.7149	0	
+ve-3742241	La Aguadita	Estado Miranda	10.2072	-66.7343	0	Aguadita
+ve-3742304	El Trapiche	Estado Miranda	10.2096	-66.4400	0	Trapiche
+ve-3742342	Ibarra	Estado Miranda	10.2510	-66.3887	0	
+ve-3742372	Caño Negro	Estado Miranda	10.2378	-66.2925	0	
+ve-3742413	La Troja	Estado Miranda	10.3178	-66.0713	0	Troja
+ve-3742419	Los Galpones	Estado Miranda	10.3057	-66.0375	0	Galpones
+ve-3742565	La Maroma	Estado Miranda	10.1957	-66.1565	0	Maroma
+ve-3743805	Río Negro	Estado Miranda	10.3196	-66.2492	0	
+ve-3746536	Sabana Grande de Orituco	Estado Guárico	9.9170	-66.0939	0	
+ve-3746587	La Vega	Estado Lara	10.5909	-69.3407	0	Vega
+ve-3746645	Sabana del Medio	Portuguesa	9.6364	-69.2333	0	
+ve-3746646	Sabaneta	Portuguesa	9.6458	-69.2109	0	
+ve-3746649	Camburito	Portuguesa	9.5994	-69.3213	0	
+ve-3746651	La Tapa de Piedra	Portuguesa	9.6175	-69.2157	0	Tapa de Piedra
+ve-3746658	El Morro	Portuguesa	9.6213	-69.0104	0	Morro
+ve-3746659	La Esperanza	Portuguesa	9.6021	-69.0400	0	Esperanza
+ve-3746663	Apisa	Portuguesa	9.5620	-69.0136	0	
+ve-3746676	El Mamón	Portuguesa	9.4987	-69.1506	0	Mamón
+ve-3746680	La Rojeña	Portuguesa	9.5024	-69.2630	0	Rojeña
+ve-3746716	El Pereño	Portuguesa	9.4063	-69.3118	0	Pereño
+ve-3746720	La Ceiba	Portuguesa	9.3828	-69.1219	0	Ceiba
+ve-3746722	Turén Viejo	Portuguesa	9.3665	-69.0867	0	
+ve-3746724	La Aduana	Portuguesa	9.3451	-69.0815	0	Aduana
+ve-3746725	Las Marías	Portuguesa	9.3516	-69.1397	0	Marías
+ve-3746735	Los Puertos	Portuguesa	9.4623	-69.0886	0	Puertos
+ve-3746736	Los Mamones	Portuguesa	9.4589	-69.0409	0	Mamones
+ve-3746737	Chispa	Portuguesa	9.4345	-69.0235	0	
+ve-3746738	Sabanetica	Portuguesa	9.4463	-69.1472	0	
+ve-3746739	Mijagüito	Portuguesa	9.4566	-69.1878	0	
+ve-3746740	Pirital	Portuguesa	9.4759	-69.1838	0	
+ve-3746741	Choro	Portuguesa	9.4255	-69.2479	0	
+ve-3746784	Potrero Bucaré	Estado Lara	10.3088	-69.4633	0	
+ve-3746816	Toroy	Estado Lara	10.2478	-69.3272	0	
+ve-3746826	Tacarigüita	Estado Lara	10.2829	-69.2757	0	
+ve-3746835	El Toro	Estado Lara	10.2456	-69.1873	0	Toro
+ve-3746858	La Puerta	Estado Lara	10.2274	-69.4842	0	Puerta
+ve-3746906	El Potrero	Estado Lara	10.1823	-69.2595	0	Potrero
+ve-3746907	Tamaquita	Estado Lara	10.1894	-69.2822	0	
+ve-3746908	Las Tunitas	Estado Lara	10.1674	-69.2893	0	Tunitas
+ve-3746909	Las Veritas	Estado Lara	10.1536	-69.2855	0	Veritas
+ve-3746911	Valle Hondo	Estado Lara	10.2145	-69.2537	0	
+ve-3746913	Malecón	Estado Lara	10.2403	-69.2500	0	
+ve-3746915	Las Palmitas	Estado Lara	10.1843	-69.2058	0	Palmitas
+ve-3746923	El Portachuelo	Yaracuy	10.0906	-69.4189	0	Portachuelo
+ve-3746927	Los Mamones	Estado Lara	10.0095	-69.1979	0	Mamones
+ve-3746932	Cambural	Yaracuy	10.1036	-69.1672	0	
+ve-3746933	La Ensenada	Yaracuy	10.0980	-69.1874	0	Ensenada
+ve-3746934	La Blanquera	Yaracuy	10.0936	-69.0318	0	Blanquera
+ve-3748227	Tintorero	Estado Lara	9.9863	-69.5645	0	
+ve-3748236	Campo Lindo	Estado Lara	9.9553	-69.5717	0	
+ve-3748302	Guásima	Estado Guárico	9.6329	-66.8666	0	
+ve-3748378	La Costa	Estado Lara	9.9394	-69.5585	0	Costa
+ve-3748379	El Pozón	Estado Lara	9.9271	-69.5652	0	Pozón
+ve-3748397	San Antonio	Estado Lara	9.8824	-69.6166	0	
+ve-3748398	Cuara	Estado Lara	9.8829	-69.6065	0	
+ve-3748400	El Hato	Estado Lara	9.8942	-69.6469	0	Hato
+ve-3748507	Troncón Negro	Estado Lara	9.8355	-69.5724	0	
+ve-3748907	Canoabo	Estado Carabobo	10.3028	-68.2819	0	
+ve-3748960	El Salto	Estado Carabobo	10.3038	-68.0758	0	Salto
+ve-3749723	Los Cerritos	Estado Lara	10.0000	-69.5507	0	Cerritos
+ve-3749924	Cabimba	Estado Lara	9.9683	-69.0491	0	
+ve-3749993	Villa Rosa	Estado Lara	9.9804	-69.4603	0	
+ve-3750012	Guayamure	Estado Lara	9.9069	-69.3776	0	
+ve-3750040	La Morita	Estado Lara	9.9426	-69.2134	0	Morita
+ve-3750064	Barrio Nuevo	Yaracuy	9.9462	-69.1333	0	
+ve-3750084	El Merey	Estado Lara	9.9131	-68.9944	0	Merey
+ve-3750089	El Palmar	Yaracuy	9.9063	-69.1216	0	Palmar
+ve-3750852	El Aceital	Anzoátegui	8.7157	-63.0330	0	Aceital
+ve-3750862	El Cerrito	Estado Lara	9.7625	-69.2008	0	Cerrito
+ve-3750876	Sabana Alta	Estado Lara	9.7337	-69.2400	0	
+ve-3750923	El Hijito	Portuguesa	9.6967	-69.0418	0	Hijito
+ve-3750958	Los Tanques	Portuguesa	9.6917	-69.2735	0	Tanques
+ve-3753203	Las Tiamitas	Estado Carabobo	10.0939	-67.8519	0	Tiamitas
+ve-3753316	El Venado	Estado Carabobo	10.0874	-67.8107	0	Venado
+ve-3753331	García	Estado Carabobo	10.0898	-67.8706	0	
+ve-3753333	Chaguaramos	Estado Carabobo	10.0846	-67.8940	0	
+ve-3755438	La Plaza	Estado Falcón	10.7958	-69.4500	0	Plaza
+ve-3755492	Las Vegas del Tuy	Estado Falcón	10.7076	-69.1635	0	Vegas del Tuy
+ve-3757902	La Pastora	Zulia	10.0537	-72.5069	0	Pastora
+ve-3759056	El Peñón	Táchira	7.9689	-72.2178	0	Peñón
+ve-3759113	Potrero de Las Casas	Táchira	7.9236	-72.1875	0	
+ve-3759263	Tucapé	Táchira	7.8115	-72.2525	0	
+ve-3759323	El Valle	Táchira	7.7784	-72.2745	0	Valle
+ve-3759367	El Pueblito	Táchira	7.7574	-72.2768	0	Pueblito
+ve-3762784	El Rosario	Estado Bolívar	8.3120	-62.5555	0	Rosario
+ve-3762810	El Silvestre	Estado Bolívar	8.2515	-62.6178	0	Silvestre
+ve-3762825	San José de Coloradito	Anzoátegui	8.4942	-62.6502	0	
+ve-3762829	Río Claro	Estado Bolívar	8.4085	-62.5990	0	
+ve-3762868	El Valle	Estado Bolívar	8.0958	-62.4243	0	Valle
+ve-3762875	Los Rosos	Estado Bolívar	8.1702	-62.4413	0	Rosos
+ve-3765292	Bodoque	Estado Mérida	8.2709	-71.8192	0	
+ve-3765793	Caracolí	Zulia	8.7639	-71.7397	0	
+ve-3765972	Villa Marina	Estado Falcón	11.8214	-70.2742	0	
+ve-3766163	Los Tablones	Estado Falcón	11.2937	-69.3621	0	Tablones
+ve-3766518	Algodonal	Portuguesa	9.6193	-69.1546	0	
+ve-3766522	Quebrada de Armo	Portuguesa	9.6106	-69.1672	0	
+ve-3766834	Botucal	Portuguesa	8.7040	-69.3596	0	
+ve-3766903	La Luz	Yaracuy	10.4719	-68.8839	0	
+ve-3767215	Agua Viva	Estado Lara	10.0248	-69.2918	0	
+ve-3767384	Chorobobo	Estado Lara	10.0648	-69.2198	0	
+ve-3767496	Las Cuibitas	Estado Lara	10.0101	-69.3090	0	Cuibitas
+ve-3767699	El Jabón	Estado Lara	9.8070	-70.1224	0	Jabón
+ve-3767993	El Obispo	Estado Lara	10.1216	-69.4421	0	Obispo
+ve-3768040	Palmarito	Estado Lara	10.1075	-70.6939	0	
+ve-3768382	Sabana Grande	Estado Lara	9.5922	-69.8679	0	
+ve-3772312	Casianero	Estado Guárico	9.5477	-66.2178	0	
+ve-3772776	Los Flores	Estado Guárico	9.8411	-67.3962	0	Flores
+ve-3773024	Jabillal	Estado Guárico	9.8785	-66.1740	0	
+ve-3777712	Campo Miraflores	Estado Monagas	9.9611	-63.1798	0	
+ve-3778164	Periquito	Estado Monagas	9.2596	-63.8729	0	
+ve-3784294	Poblado Ocho	Estado Falcón	10.6287	-68.6475	0	
+ve-3784473	San Ignacio	Estado Falcón	11.4500	-69.3852	0	
+ve-3784857	Zambrano	Estado Falcón	11.3322	-69.5616	0	
+ve-3788454	Campo Lara	Zulia	10.1603	-71.0880	0	
+ve-3789194	Guadalajara	Zulia	10.2274	-72.4015	0	
+ve-3794128	Agua Blanca	Yaracuy	10.2559	-68.7670	0	
+ve-3794136	Agua Negra	Yaracuy	10.0585	-69.1608	0	
+ve-3794147	Alto del Río	Yaracuy	10.2168	-68.9388	0	
+ve-3794257	El Ceibal	Yaracuy	10.1557	-68.9221	0	Ceibal
+ve-3794552	Poapoa	Yaracuy	10.2334	-68.9043	0	
+ve-3794668	Teteiba (El Peñón)	Yaracuy	10.2126	-68.9024	0	
+ve-3794915	La Arabia	Táchira	7.7354	-72.3665	0	Arabia
+ve-3795311	El Milagro	Táchira	7.5570	-71.6972	0	Milagro
+ve-3795344	La Mulata	Táchira	7.9775	-72.4371	0	Mulata
+ve-3795346	Los Naranjos	Táchira	7.6419	-71.9785	0	Naranjos
+ve-3795395	Palo Gordo	Táchira	7.8118	-72.1982	0	
+ve-3795426	La Pedrera	Táchira	7.5327	-71.5735	0	Pedrera
+ve-3796499	Playa Colorada	Estado Sucre	10.2518	-64.4515	0	
+ve-3797245	Guarataro	Estado Sucre	10.7201	-62.8061	0	
+ve-3797298	Mucumpate	Estado Mérida	8.7546	-70.9028	0	
+ve-3797311	Mutus	Estado Mérida	8.9217	-70.6709	0	
+ve-3797801	El Ajicito	Portuguesa	9.2371	-69.0491	0	Ajicito
+ve-3797878	Bucaral	Portuguesa	9.2978	-69.9612	0	
+ve-3797906	Caño Seco	Portuguesa	9.3946	-69.0056	0	
+ve-3797934	Campo Lindo	Portuguesa	9.0145	-69.0194	0	
+ve-3797945	Cardenillo	Portuguesa	9.1050	-69.0993	0	
+ve-3797946	Los Cardones	Portuguesa	9.2259	-69.1544	0	Cardones
+ve-3797949	El Caro	Portuguesa	9.2639	-69.4963	0	Caro
+ve-3797968	El Carretero	Portuguesa	9.2745	-69.0328	0	Carretero
+ve-3798030	Las Cocuizas	Portuguesa	9.0953	-69.6348	0	Cocuizas
+ve-3798052	Corralito	Portuguesa	9.2035	-69.1342	0	
+ve-3798077	Desembocadero	Portuguesa	9.1503	-69.8792	0	
+ve-3798099	Felicidad	Portuguesa	9.0503	-69.0800	0	
+ve-3798161	El Guamal	Portuguesa	9.2124	-69.9195	0	Guamal
+ve-3798276	Matapalo Abajo	Portuguesa	9.1258	-69.1433	0	
+ve-3798279	Las Matas	Portuguesa	9.1777	-69.5978	0	Matas
+ve-3798348	Negrones Abajo	Portuguesa	9.1765	-69.1664	0	
+ve-3798412	Paujicito	Portuguesa	9.1958	-69.2026	0	
+ve-3798432	Las Piñas	Portuguesa	9.3824	-70.0068	0	Piñas
+ve-3798453	Poblado Uno	Portuguesa	9.0369	-69.0128	0	
+ve-3798469	El Potrero	Portuguesa	9.1711	-69.7261	0	Potrero
+ve-3798637	Santa Rosa	Portuguesa	9.2195	-68.7259	0	
+ve-3798676	Tierra Buena	Portuguesa	9.2087	-69.5055	0	
+ve-3798708	Turencito	Portuguesa	9.3226	-69.0661	0	
+ve-3798713	Uveral	Portuguesa	9.1707	-69.1172	0	
+ve-3798851	El Batey	Estado Mérida	9.1593	-71.1190	0	Batey
+ve-3799393	Puente Onoto	Estado Cojedes	9.6873	-68.9028	0	
+ve-3799539	El Topo	Estado Cojedes	9.7357	-68.4202	0	Topo
+ve-3799571	La Vigía	Estado Cojedes	9.4868	-68.6503	0	Vigía
+ve-3799597	Sabaneta	Estado Cojedes	9.8055	-68.3741	0	
+ve-3799875	La Guamita	Estado Cojedes	9.8388	-68.3394	0	Guamita
+ve-3800075	Ojo de Agua	Estado Cojedes	9.5253	-68.7010	0	
+ve-3800080	Orupe	Estado Cojedes	9.6823	-68.5003	0	
+ve-3803336	Alto de La Loma	Estado Miranda	10.3720	-66.8709	0	
+ve-3803364	Aragüita	Estado Miranda	10.3961	-66.4892	0	
+ve-3803368	Araminita	Estado Miranda	10.3758	-66.3076	0	
+ve-3803397	El Bambú	Estado Miranda	10.3603	-66.1529	0	Bambú
+ve-3803417	El Blanquillo	Estado Miranda	10.3685	-66.2790	0	Blanquillo
+ve-3803492	La Caramera	Estado Miranda	10.3763	-66.2863	0	Caramera
+ve-3803581	Las Colonias	Estado Miranda	10.3995	-66.0970	0	Colonias
+ve-3803604	La Coruña	Estado Miranda	10.3737	-66.2958	0	Coruña
+ve-3803614	La Cruz	Estado Miranda	10.3610	-66.3151	0	Cruz
+ve-3803676	La Estrella	Estado Miranda	10.4738	-66.6624	0	Estrella
+ve-3803694	La Florida	Estado Miranda	10.3646	-66.6434	0	Florida
+ve-3803711	Las González	Estado Miranda	10.4037	-66.1843	0	González
+ve-3803714	Los Grifales	Estado Miranda	10.1500	-66.8187	0	Grifales
+ve-3803726	La Guapa	Estado Miranda	10.3008	-65.9667	0	Guapa
+ve-3803728	Caracarapa	Estado Miranda	10.0959	-66.7451	0	Guaracarapa
+ve-3803737	Guaremal	Estado Miranda	10.2985	-67.0328	0	
+ve-3803777	Hoyo de La Puerta	Estado Miranda	10.3845	-66.8887	0	
+ve-3803888	La Mata	Estado Miranda	10.1761	-66.8345	0	Mata
+ve-3803929	Moca	Estado Miranda	10.3429	-66.5939	0	
+ve-3804005	El Palmar	Estado Miranda	10.3453	-66.6064	0	Palmar
+ve-3804012	Palmira Arriba	Estado Miranda	10.2716	-65.9569	0	
+ve-3804039	El Paují	Estado Miranda	10.4019	-66.2726	0	Paují
+ve-3804088	El Portachuelo	Estado Miranda	10.1054	-66.9063	0	Portachuelo
+ve-3804181	San José de Los Altos	Estado Miranda	10.3489	-66.9154	0	
+ve-3804195	San Vicente	Estado Miranda	10.3736	-66.1590	0	
+ve-3804196	San Vicente	Estado Miranda	10.3981	-66.6822	0	
+ve-3804222	Santa Rosalía	Estado Miranda	10.4476	-66.4747	0	
+ve-3804354	Vuelta Grande	Estado Miranda	10.4158	-66.5155	0	
+ve-3805351	Palmarito	Estado Apure	7.6194	-70.1613	0	
+ve-3805574	Rabanal	Estado Apure	7.8445	-67.5425	0	
+ve-3806204	El Cambur	Estado Aragua	10.2766	-67.4433	0	Cambur
+ve-3806710	Pozo Azul	Estado Aragua	10.1085	-67.3852	0	
+ve-3806767	Sabaneta	Estado Aragua	10.2451	-67.2441	0	
+ve-3806850	El Tigre	Estado Aragua	10.2990	-67.3257	0	Tigre
+ve-3806864	Trapiche del Medio	Estado Aragua	10.2490	-67.2237	0	
+ve-3806907	Las Vegas	Estado Aragua	10.1569	-67.5491	0	Vegas
+ve-6692530	Playa El Agua	Nueva Esparta	11.1461	-63.8684	0	
+ve-6693150	Guarame	Nueva Esparta	11.0765	-63.8360	0	
