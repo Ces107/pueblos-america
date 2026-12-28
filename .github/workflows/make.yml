@@ -4,7 +4,7 @@ on:
     inputs:
       what: { description: 'frames, pack, or both (only for ids)', required: true, default: pack }
       parts: { description: 'how many machines', required: true, default: '1' }
-      who: { description: 'countries (mx gt) or ids after the word ids', required: true, default: 'mx' }
+      who: { description: 'countries (mx gt), ids after the word ids, or changed (pack only)', required: true, default: 'mx' }
 permissions: { contents: write }
 concurrency: { group: make, cancel-in-progress: false }
 jobs:
@@ -32,7 +32,7 @@ jobs:
           case "$WHO" in ids\ *) python -u "tools/$WHAT.py" $WHO;; *) python -u "tools/$WHAT.py" "$K" "$N" $WHO;; esac
       - uses: actions/upload-artifact@v5
         with: { name: 'part-${{ matrix.k }}', path: "pack\nrows/part-*\nframes/part-*", compression-level: 1, retention-days: 5 }
-  join:
+  join:   # main: tools, lists, frames, rows. site: what is published, always one commit without history
     needs: part
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
@@ -41,6 +41,9 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: '3.13' }
       - run: pip install -q duckdb==2.0.1 numpy
+      - run: |
+          if git ls-remote --exit-code origin refs/heads/site >/dev/null; then git fetch -q --depth 1 origin site; rm -rf pack; git archive FETCH_HEAD pack | tar x; fi
+          ls pack | head -3
       - uses: actions/download-artifact@v6
         with: { path: ., merge-multiple: true }
       - env: { WHAT: '${{ inputs.what }}' }
@@ -48,6 +51,13 @@ jobs:
           if [ "$WHAT" != pack ]; then python tools/join.py frames --again; fi
           if [ "$WHAT" != frames ]; then python tools/join.py rows; python tools/index.py; fi
           git config user.name Ces107; git config user.email 145301084+Ces107@users.noreply.github.com
-          git add -A frames rows pack 2>/dev/null || git add -A
+          if [ "$WHAT" != frames ]; then
+            export GIT_INDEX_FILE=$RUNNER_TEMP/site-index
+            git add -f pack index.html README.md LICENSE .nojekyll .gitattributes
+            c=$(git commit-tree "$(git write-tree)" -m "The houses of the towns, release 2026-12-16.0")
+            unset GIT_INDEX_FILE
+            git push -q --force origin "$c:refs/heads/site"
+          fi
+          git add frames rows
           git diff --cached --quiet || git commit -qm "$WHAT: made on GitHub"
-          for i in 1 2 3; do git push && break; git pull --rebase; done
+          for i in 1 2 3; do git push -q && break; git pull -q --rebase --autostash; done

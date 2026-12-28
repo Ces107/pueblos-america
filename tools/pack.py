@@ -1,5 +1,5 @@
 """One small file for each town: pack/<cc>/<id>.bin. The same shape as the files of cesio.es/pueblos ('T3'), so the same programs read them.
-    python tools/pack.py <part> <parts> [country ...]        python tools/pack.py ids mx-123 gt-45 ...
+    python tools/pack.py <part> <parts> [country ... | changed]        python tools/pack.py ids mx-123 gt-45 ...
 Reads frames/<cc>.tsv (the middle and the radius of each town: fixed).
 
 The .bin, gzipped: 'T3', length of the head (4 bytes, small end first), head (JSON), then columns one after another, every number a varint of 7 bits a byte:
@@ -199,21 +199,23 @@ def frames(countries):
 
 def run(T, out):
     O = Overture(); F = frames(sorted({t['cc'] for t in T})); T = [t for t in T if t['id'] in F and not F[t['id']]['note'].startswith('left out')]; t0 = time.time(); n = 0; out.parent.mkdir(exist_ok=True)
-    ASK = dict(building=("b.id, ST_AsWKB(b.geometry), b.names.primary, b.subtype, b.class, b.sources[1].dataset", 'true'), place=('b.names.primary, b.basic_category, b.taxonomy.primary, b.confidence, ST_X(b.geometry), ST_Y(b.geometry), b.operating_status', 'true'),
-               segment=('b.names.primary, b.class, b.subclass, ST_AsWKB(b.geometry)', "subtype = 'road'"), water=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', 'true'), land_use=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', "(names.primary IS NOT NULL AND subtype IN ('park', 'education', 'medical', 'recreation', 'pedestrian') OR class IN ('cemetery', 'grave_yard'))"))
+    ASK = dict(building=("b.id, ST_AsWKB(b.geometry), b.names.primary, b.subtype, b.class, b.sources[1].dataset", 'true'), place=('b.names.primary, b.basic_category, b.taxonomy.primary, b.confidence, ST_X(b.geometry), ST_Y(b.geometry), b.operating_status, b.sources[1].dataset', 'true'),
+               segment=('b.names.primary, b.class, b.subclass, ST_AsWKB(b.geometry), b.sources[1].dataset', "subtype = 'road'"), water=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', 'true'), land_use=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', "(names.primary IS NOT NULL AND subtype IN ('park', 'education', 'medical', 'recreation', 'pedestrian') OR class IN ('cemetery', 'grave_yard'))"))
     with open(out, 'w', encoding='utf8', newline='\n') as o:
         for B in compact(T, 40):
-            got = {t['id']: collections.defaultdict(list) for t in B}; P = [box(t['id'], F[t['id']]['lat'], F[t['id']]['lon'], F[t['id']]['r'] + EDGE) for t in B]
+            got = {t['id']: collections.defaultdict(list) for t in B}; FROM = collections.defaultdict(collections.Counter); P = [box(t['id'], F[t['id']]['lat'], F[t['id']]['lon'], F[t['id']]['r'] + EDGE) for t in B]
             for kd, (cols, wh) in ASK.items():
-                for row in O.near(kd, P, cols, wh): got[row[0]][kd].append(row[1:])
+                for row in O.near(kd, P, cols, wh):
+                    if kd in ('place', 'segment'): FROM[row[0]][kd + ' ' + str(row[-1])] += 1; row = row[:-1]
+                    got[row[0]][kd].append(row[1:])
             for t in B:
                 try: s = town(t, F[t['id']], got.pop(t['id']))
                 except Exception as x: s = dict(id=t['id'], error='%s: %s' % (type(x).__name__, x)); print(t['id'], t['name'], s['error'], flush=True)
-                o.write(json.dumps(s or dict(id=t['id'], n=0), ensure_ascii=False) + '\n'); n += 1
+                s = {**(s or dict(id=t['id'], n=0)), 'from': FROM[t['id']]}; o.write(json.dumps(s, ensure_ascii=False) + '\n'); n += 1
             o.flush(); print(n, 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
 
 
 if __name__ == '__main__':
     a = sys.argv[1:]; ALL = towns(SPANISH)
     if a[0] == 'ids': run([t for t in ALL if t['id'] in set(a[1:])], ROOT / 'rows/part-ids.jsonl')
-    else: k, n = int(a[0]), int(a[1]); T = [t for t in ALL if not a[2:] or t['cc'] in a[2:]]; S = compact(T, 40); run([t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s], ROOT / f'rows/part-{k:03d}.jsonl')
+    else: k, n = int(a[0]), int(a[1]); only = set((ROOT / 'frames/changed.txt').read_text().split()) if a[2:] == ['changed'] else None; T = [t for t in ALL if t['id'] in only] if only is not None else [t for t in ALL if not a[2:] or t['cc'] in a[2:]]; S = compact(T, 40); run([t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s], ROOT / f'rows/part-{k:03d}.jsonl')

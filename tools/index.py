@@ -1,7 +1,7 @@
 """Which town each house belongs to, and the list of each country.    python tools/index.py
 A house that stands in the circles of several towns can be lit in one of them only: the one whose middle is nearest, measured in radii. In the files of the others its `homes` is 0.
 Two rows of the list that are the same town become one: `same` in the list says which file to open.
-Writes pack/<cc>.json: {release, at, t: [[id, name, region, lat, lon, houses that can be lit, houses in the file, radius, people]], same: {id: id}, left: {id: why}}, most people first."""
+Writes pack/<cc>.json: {release, at, t: [[id, name, region, lat, lon, houses that can be lit, houses in the file, radius, people, other names if it has them: 'a|b']], same: {id: [the id to open, its name, its region]}, left: {id: why}}, most people first."""
 import collections, gzip, json, math, os, sys, time, zlib
 import numpy as np
 from data import *
@@ -29,19 +29,23 @@ def middles(b, h, at):
 
 
 def main():
-    T = {t['id']: t for t in towns(SPANISH)}; F = {}; notes = {}
+    T = {t['id']: t for t in towns(SPANISH)}; F = {}; notes = {}; at_ = {}
     for c in SPANISH:
         p = ROOT / 'frames' / (c + '.tsv')
         if p.exists():
-            for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): notes[r['id']] = r['note'] or ''
+            for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): notes[r['id']] = r['note'] or ''; at_[r['id']] = float(r['lat']), float(r['lon']), int(r['radius'])
         p = ROOT / 'rows' / (c + '.jsonl')
         if p.exists():
             for r in map(json.loads, p.read_text('utf8').splitlines()): F[r['id']] = r
-    P = {}
+    P = {}; old = []
     for id, r in F.items():
         f = ROOT / 'pack' / id[:2] / (id + '.bin')
+        if notes.get(id, '').startswith('left out'): f.unlink(missing_ok=True); continue
         if r.get('n') and f.exists():
-            b, h, at = open_(f); P[id] = [f, h['lat'], h['lon'], h['r'], h['n'], T[id]['pop'], bytes(b[at + 2 * h['n']:at + 3 * h['n']])]
+            b, h, at = open_(f); a = at_.get(id)
+            if a and (abs(h['lat'] - a[0]) > 2e-5 or abs(h['lon'] - a[1]) > 2e-5 or abs(h['r'] - a[2]) > 1): old.append(id)
+            P[id] = [f, h['lat'], h['lon'], h['r'], h['n'], T[id]['pop'], bytes(b[at + 2 * h['n']:at + 3 * h['n']])]
+    print(len(old), 'files made with another middle than the one in frames/', old[:20])
     G = collections.defaultdict(list)
     for id, v in P.items(): G[int(v[1] / .06), int(v[2] / .06)].append(id)
 
@@ -64,7 +68,7 @@ def main():
     for id, (f, la, lo, r, n, pop, was) in P.items():
         if id in same: continue
         near = [v for v in beside(id) if v[0] not in same]
-        if near:
+        if near or 0 in was:
             b, h, at = open_(f); x, y = middles(b, h, at); mine = np.hypot(x, y) / r; ok = np.ones(n, bool)
             for u, a, c, q, _ in near:
                 d = np.hypot(x - a, y - c); ok &= ~((d < q - 1) & ((d / q < mine) | (d / q == mine) & (u < id)))
@@ -80,10 +84,10 @@ def main():
     for c in SPANISH:
         L = [i for i in T if i[:2] == c and (i in F or i in notes)]
         if not L: continue
-        t = [[i, T[i]['name'], T[i]['region'], round(P[i][1], 5), round(P[i][2], 5), can[i], P[i][4], P[i][3], T[i]['pop']] for i in L if i in can and can[i] > 0]; t.sort(key=lambda a: (-a[8], -a[5], a[0]))
+        t = [[i, T[i]['name'], T[i]['region'], round(P[i][1], 5), round(P[i][2], 5), can[i], P[i][4], P[i][3], T[i]['pop'], *([T[i]['other']] if T[i]['other'] else [])] for i in L if i in can and can[i] > 0]; t.sort(key=lambda a: (-a[8], -a[5], a[0]))
         left = {i: F.get(i, {}).get('error') or notes.get(i) or 'no houses' for i in L if i not in can and i not in same}; left.update({i: 'every house belongs to a nearer town' for i in can if i[:2] == c and not can[i]})
         left = {i: n for i, n in left.items() if i not in same}
-        (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit='© OpenStreetMap contributors, Microsoft, Google, Esri · Overture Maps Foundation', t=t, same={i: same[i] for i in L if i in same}, left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
+        (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit=CREDIT, t=t, same={i: [same[i], T[i]['name'], T[i]['region']] for i in L if i in same}, left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
         print(c, len(t), 'towns', sum(a[5] for a in t), 'houses', len([i for i in L if i in same]), 'the same as another', len(left), 'left out', '%.1f MB' % (sum(P[i][0].stat().st_size for i in L if i in can) / 1e6), 'own under 60:', sum(a[5] < 60 for a in t))
     print('files with houses of a neighbour changed', changed, '%.0f s' % (time.time() - t0))
 

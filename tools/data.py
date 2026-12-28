@@ -5,6 +5,7 @@ import duckdb
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KY = 110574.
 SPANISH = 'mx gt sv co ar ec pe hn ni cr pa ve bo py uy cl cu do pr'.split()
+CREDIT = '© OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps contributors · Overture Maps Foundation · ODbL'
 kx = lambda lat: 111320 * math.cos(math.radians(lat))
 
 
@@ -13,6 +14,11 @@ def towns(countries):
     for c in countries:
         for r in csv.DictReader(open(ROOT / 'lists' / (c + '.tsv'), encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE):
             T.append(dict(id=r['id'], cc=c, name=r['name'], region=r['region'], lat=float(r['lat']), lon=float(r['lon']), pop=int(r['people']), other=r['other names']))
+    p = ROOT / 'lists/same.tsv'; by = {t['id']: t for t in T}   # two rows of the list that are one town: the one that stays gets the people of the other
+    if p.exists():
+        for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+            a, b = by.get(r['id']), by.get(r['the same town as'])
+            if a and b: b['pop'] = max(a['pop'], b['pop'])
     return T
 
 
