@@ -54,7 +54,8 @@ def main():
                         x, y = (P[u][2] - lo) * k, (P[u][1] - la) * KY; d = math.hypot(x, y)
                         if d < r + P[u][3]: o.append((u, x, y, P[u][3], d))
         return o
-    same = {}; key = lambda u: (-P[u][5], -P[u][4], int(u[3:]))   # the one with most people stays
+    p = ROOT / 'lists/same.tsv'; told = {r['id']: r['the same town as'] for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE)} if p.exists() else {}   # a second point of a town, in the wrong place
+    same = {a: b for a, b in told.items() if b in P}; key = lambda u: (-P[u][5], -P[u][4], int(u[3:]))   # the one with most people stays
     for id in sorted(P, key=key):
         if id in same: continue
         for u, x, y, r, d in beside(id):
@@ -72,14 +73,16 @@ def main():
                 b[at + 2 * n:at + 3 * n] = now; c = zlib.compressobj(9, zlib.DEFLATED, 31, 9); f.write_bytes(c.compress(bytes(b)) + c.flush()); changed += 1
             can[id] = int(ok.sum())
         else: can[id] = n
-    for u in same: P[u][0].unlink()
+    for u in list(same):
+        while same[u] in same: same[u] = same[same[u]]
+        if u in P: P[u][0].unlink()
     # a town that has nearly no house of its own is told apart, but its file stays
     for c in SPANISH:
-        L = [i for i in T if i[:2] == c and i in F]
+        L = [i for i in T if i[:2] == c and (i in F or i in notes)]
         if not L: continue
         t = [[i, T[i]['name'], T[i]['region'], round(P[i][1], 5), round(P[i][2], 5), can[i], P[i][4], P[i][3], T[i]['pop']] for i in L if i in can and can[i] > 0]; t.sort(key=lambda a: (-a[8], -a[5], a[0]))
-        left = {i: F[i].get('error') or notes.get(i) or 'no houses' for i in L if i not in can and i not in same}; left.update({i: 'every house belongs to a nearer town' for i in can if i[:2] == c and not can[i]})
-        left.update({i: n for i, n in notes.items() if i[:2] == c and n.startswith('left out')})
+        left = {i: F.get(i, {}).get('error') or notes.get(i) or 'no houses' for i in L if i not in can and i not in same}; left.update({i: 'every house belongs to a nearer town' for i in can if i[:2] == c and not can[i]})
+        left = {i: n for i, n in left.items() if i not in same}
         (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit='© OpenStreetMap contributors, Microsoft, Google, Esri · Overture Maps Foundation', t=t, same={i: same[i] for i in L if i in same}, left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
         print(c, len(t), 'towns', sum(a[5] for a in t), 'houses', len([i for i in L if i in same]), 'the same as another', len(left), 'left out', '%.1f MB' % (sum(P[i][0].stat().st_size for i in L if i in can) / 1e6), 'own under 60:', sum(a[5] < 60 for a in t))
     print('files with houses of a neighbour changed', changed, '%.0f s' % (time.time() - t0))

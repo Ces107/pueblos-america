@@ -1,5 +1,5 @@
 """The parts of frames/ or rows/ put together: one file a country.    python tools/join.py frames | rows
-Rows that exist are kept as they are unless --again is said (a frame never changes after publication)."""
+Rows that exist are kept as they are unless --again is said (and never after publication: then there is a file called PUBLISHED)."""
 import json, sys
 from data import *
 
@@ -11,7 +11,7 @@ if what == 'frames':
         p.unlink()
     for c in sorted({k[:2] for k in new}):
         p = ROOT / 'frames' / (c + '.tsv'); old = {l.split('\t')[0]: l for l in p.read_text('utf8').splitlines()[1:]} if p.exists() else {}
-        L = {k: v for k, v in new.items() if k[:2] == c}; L = {**old, **L} if '--again' in sys.argv else {**L, **old}
+        L = {k: v for k, v in new.items() if k[:2] == c}; L = {**old, **L} if '--again' in sys.argv and not (ROOT / 'PUBLISHED').exists() else {**L, **old}
         p.write_text('id\tlat\tlon\tradius\tpieces\tmoved\tnote\n' + ''.join(L[k] + '\n' for k in sorted(L, key=lambda k: int(k[3:]))), encoding='utf8', newline='\n'); print(c, len(L))
 else:
     new = {}
