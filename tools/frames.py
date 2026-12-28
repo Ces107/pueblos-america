@@ -55,7 +55,7 @@ def frame(t, x, y, same, others, again=False):
         if h >= 25 and h > best[0] * (2 if low else 3) and (low or have < .5 * need and d > 700): best = h, (a, b), 'moved to its name, %d m' % d
     far = [v for v in same if math.hypot(*v) >= LOOK - 700]
     if low and not best[2] and far and not again: return min(far, key=lambda v: math.hypot(*v))   # look there
-    if low and not best[2]:   # a good group of houses nearby that is nearer to this town than to any other
+    if low and not best[2] and not (again and have >= 25):   # a good group of houses nearby that is nearer to this town than to any other
         good = 0
         for g in np.nonzero(size >= max(25, 3 * have))[0]:
             m = lab == g; dd = float(np.hypot(x[m], y[m]).min()); cx, cy = float(np.median(x[m])), float(np.median(y[m])); v = min(size[g], need) * math.exp(-dd / 700.)
@@ -100,7 +100,7 @@ def run(T, out, ALL):
     def batch(B, again):
         P = [box(t['id'], t['lat'], t['lon'], LOOK) for t in B]; H = collections.defaultdict(list); N = collections.defaultdict(list)
         for id, a, b, c, d in O.near('building', P, 'b.bbox.xmin, b.bbox.ymin, b.bbox.xmax, b.bbox.ymax'): H[id].append((a, b, c, d))
-        for id, nm, x, y in O.near('division', [box(t['id'], t['lat'], t['lon'], FAR) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry)', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y))
+        for id, nm, x, y, land in O.near('division', [box(t['id'], t['lat'], t['lon'], FAR) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry), b.country', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y)) if land == id[:2].upper() else None
         for t in B:
             k = kx(t['lat']); names = {flat(v) for v in [t['name'], *t['other'].split('|')] if v}; near = [((u['lon'] - t['lon']) * k, (u['lat'] - t['lat']) * KY, u) for i in (-2, -1, 0, 1, 2) for j in (-2, -1, 0, 1, 2) for u in G.get((int(t['lat'] / .1) + i, int(t['lon'] / .1) + j), ()) if u['id'] != t['id']]
             same = [((x - t['lon']) * k, (y - t['lat']) * KY) for nm, x, y in N[t['id']] if flat(nm) in names]; twins = [(a, b) for a, b, u in near if flat(u['name']) in names]
