@@ -42,7 +42,7 @@ def pick(x, y, lab, px, py):
 
 def frame(t, x, y, same, others, again=False):
     """x, y: houses in metres from the point of the list; same: points of the same name [(x, y)]; others: points of other towns -> x, y, r, houses, note; or only (x, y): look again around that point"""
-    px = py = 0.; pop = t['pop']; need = max(40, pop / 4) if pop else 40
+    px = py = 0.; pop = t['pop']; need = min(2500, max(40, pop / 4)) if pop else 40
     far = [v for v in same if math.hypot(*v) >= LOOK - 700]
     if len(x) < 5: return min(far, key=lambda v: math.hypot(*v)) if far and not again else (px, py, RMIN, len(x), 'left out: no houses')
     lab = groups(x, y); size = np.bincount(lab)
@@ -107,6 +107,10 @@ def run(T, out, ALL):
             cx, cy, r, n, note = f; far = math.hypot(cx, cy)
             if again: far = t['was']; note = 'moved to its name, %d m' % far + ('; ' + note if note else '') if not note.startswith('left') else note
             rows.append((t['id'], '%.6f' % (t['lat'] + cy / KY), '%.6f' % (t['lon'] + cx / k), '%d' % round(r), str(n), '%d' % far, note))
+    p = ROOT / 'lists/better.tsv'; better = {r['id']: r for r in csv.DictReader(open(p, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE)} if p.exists() else {}   # points put right after looking at the first round
+    for t in T:
+        if t['id'] in better: r = better[t['id']]; la, lo = float(r['lat']), float(r['lon']); later.append(dict(t, lat=la, lon=lo, was=math.hypot((la - t['lat']) * KY, (lo - t['lon']) * kx(t['lat']))))
+    T = [t for t in T if t['id'] not in better]
     for B in compact(T, 60): batch(B, False); print(len(rows), 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
     L, later = later, []; print(len(L), 'to look for at their name', flush=True)
     for B in compact(L, 60): batch(B, True)
