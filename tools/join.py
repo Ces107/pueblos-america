@@ -16,12 +16,16 @@ if what == 'frames':
         changed += [k for k in L if old.get(k, '').split('\t')[1:4] != L[k].split('\t')[1:4]]; j = ROOT / 'pack' / (c + '.json')
         if j.exists(): changed += list(json.loads(j.read_text('utf8'))['same'])   # they have no file: if one is a town by itself now, it needs one
         p.write_text('id\tlat\tlon\tradius\tpieces\tmoved\tnote\n' + ''.join(L[k] + '\n' for k in sorted(L, key=lambda k: int(k[3:]))), encoding='utf8', newline='\n'); print(c, len(L))
-    (ROOT / 'frames/changed.txt').write_text('\n'.join(sorted(set(changed))) + '\n'); print(len(set(changed)), 'to be made again')
+    todo = ROOT / 'frames/changed.txt'   # it grows until their files are made
+    if todo.exists(): changed += todo.read_text().split()
+    todo.write_text('\n'.join(sorted(set(changed))) + '\n'); print(len(set(changed)), 'to be made again')
 else:
     new = {}
     for p in sorted((ROOT / 'rows').glob('part-*.jsonl')):
         for l in p.read_text('utf8').splitlines(): r = json.loads(l); new[r['id']] = r
         p.unlink()
+    todo = ROOT / 'frames/changed.txt'
+    if todo.exists(): todo.write_text(''.join(k + '\n' for k in todo.read_text().split() if k not in new))
     for c in sorted({k[:2] for k in new}):
         p = ROOT / 'rows' / (c + '.jsonl'); L = {r['id']: r for r in map(json.loads, p.read_text('utf8').splitlines())} if p.exists() else {}
         L.update({k: v for k, v in new.items() if k[:2] == c}); p.write_text(''.join(json.dumps(L[k], ensure_ascii=False) + '\n' for k in sorted(L, key=lambda k: int(k[3:]))), encoding='utf8', newline='\n'); print(c, len(L), 'with errors', sum('error' in r for r in L.values()), 'without houses', sum(not r.get('n') for r in L.values()))

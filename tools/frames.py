@@ -69,6 +69,9 @@ def frame(t, x, y, same, others, again=False):
             if thick(a, b) > (.5 if pop > 20000 else 1.15) * thick(px, py): px, py = a, b; square = True; break
     m = pick(x, y, lab, px, py)
     if m is None: return px, py, RMIN, 0, 'left out: no houses at the point'
+    if pop > 5000 and m.sum() < .5 * need:   # a town cut in two by a wide road or a river: every house around counts
+        e = np.hypot(x - px, y - py) < widest(pop)
+        if e.sum() > 1.5 * m.sum(): m = e
     X, Y = x[m], y[m]; n = len(X); most = widest(pop); room = 1.35 * most if pop else 2200.; bx, by = [(np.quantile(v, .015) + np.quantile(v, .985)) / 2 for v in (X, Y)]; r = float(np.quantile(np.hypot(X - bx, Y - by), .985)) + 60; dens = n / (math.pi * (r / 100) ** 2)
     hx, hy = px, py   # the heart: from the point to where the houses are thickest
     for s in (350., 300., 300.) if square else (.4 * most, .3 * most, 450., 400., 350., 350.):   # the point of a place in Overture is its square: hardly moved

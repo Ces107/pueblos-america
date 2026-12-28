@@ -21,7 +21,7 @@ def rings(b, h, at):
     return out, can
 
 
-def draw(a, W=560):
+def draw(a, W=int(os.environ.get("W", 560))):
     id, _, at_ = a.partition('@'); b, h, at = open_(pathlib.Path(os.environ.get('PACK', ROOT / 'pack')) / id[:2] / (id + '.bin')); S, can = rings(b, h, at); cx, cy, r = map(float, at_.split(',')) if at_ else (0, 0, h['r'] * 1.02); K = 2; w = W * K; q = w / 2 / r
     im = Image.new('RGB', (w, w), '#0b0d0f'); d = ImageDraw.Draw(im); T = lambda c: [(w / 2 + (x - cx) * q, w / 2 - (y - cy) * q) for x, y in c]; f = ImageFont.truetype('arial.ttf', 13 * K); g = ImageFont.truetype('arial.ttf', 9 * K)
     for nm, c in h['water']: d.polygon(T(np.reshape(c, (-1, 2))), fill='#1d4a70')
@@ -34,6 +34,6 @@ def draw(a, W=560):
 
 
 if __name__ == '__main__':
-    I = [draw(a) for a in sys.argv[2:]]; n = min(3, len(I)); W = I[0].width; o = Image.new('RGB', (n * (W + 6), -(-len(I) // n) * (W + 6)), '#555')
+    I = [draw(a) for a in sys.argv[2:]]; n = min(int(os.environ.get("COLS", 3)), len(I)); W = I[0].width; o = Image.new('RGB', (n * (W + 6), -(-len(I) // n) * (W + 6)), '#555')
     for i, im in enumerate(I): o.paste(im, (i % n * (W + 6), i // n * (W + 6)))
     o.save(sys.argv[1], quality=86)
