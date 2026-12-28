@@ -1,0 +1,3 @@
+{"id": "bo-3908386", "n": 3173, "r": 1118, "cut": false, "bytes": 44473, "raw": 5457, "names": 5, "marks": 5, "water": 3, "src": {"Google Open Buildings": 4422, "Microsoft ML Buildings": 967, "OpenStreetMap": 68}, "med": 98, "big": 3}
+{"id": "bo-3912119", "n": 2102, "r": 812, "cut": false, "bytes": 32069, "raw": 2917, "names": 1, "marks": 2, "water": 6, "src": {"Google Open Buildings": 1599, "Microsoft ML Buildings": 1314, "OpenStreetMap": 4}, "med": 55, "big": 0}
+{"id": "bo-3918937", "n": 8558, "r": 1937, "cut": false, "bytes": 123263, "raw": 17651, "names": 59, "marks": 10, "water": 6, "src": {"Google Open Buildings": 13471, "OpenStreetMap": 194, "Microsoft ML Buildings": 3986}, "med": 88, "big": 2}
