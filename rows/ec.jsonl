@@ -1,4 +1,0 @@
-{"id": "ec-3651245", "n": 1798, "r": 900, "cut": false, "bytes": 29567, "raw": 2829, "names": 41, "marks": 13, "water": 0, "src": {"Google Open Buildings": 1766, "Microsoft ML Buildings": 1015, "OpenStreetMap": 48}, "med": 95, "big": 0}
-{"id": "ec-3651613", "n": 6362, "r": 1488, "cut": false, "bytes": 96186, "raw": 9823, "names": 93, "marks": 13, "water": 7, "src": {"Google Open Buildings": 6843, "Microsoft ML Buildings": 2907, "OpenStreetMap": 73}, "med": 103, "big": 3}
-{"id": "ec-3653665", "n": 1285, "r": 900, "cut": false, "bytes": 23486, "raw": 2091, "names": 11, "marks": 9, "water": 4, "src": {"Microsoft ML Buildings": 282, "Google Open Buildings": 1014, "OpenStreetMap": 795}, "med": 86, "big": 0}
-{"id": "ec-8472428", "n": 65, "r": 345, "cut": false, "bytes": 1205, "raw": 74, "names": 1, "marks": 0, "water": 0, "src": {"Microsoft ML Buildings": 27, "OpenStreetMap": 37, "Google Open Buildings": 10}, "med": 102, "big": 0}
