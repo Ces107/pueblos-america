@@ -24,7 +24,7 @@ def rings(b, h, at):
 def draw(a, W=560):
     id, _, at_ = a.partition('@'); b, h, at = open_(ROOT / 'pack' / id[:2] / (id + '.bin')); S, can = rings(b, h, at); cx, cy, r = map(float, at_.split(',')) if at_ else (0, 0, h['r'] * 1.02); K = 2; w = W * K; q = w / 2 / r
     im = Image.new('RGB', (w, w), '#0b0d0f'); d = ImageDraw.Draw(im); T = lambda c: [(w / 2 + (x - cx) * q, w / 2 - (y - cy) * q) for x, y in c]; f = ImageFont.truetype('arial.ttf', 13 * K); g = ImageFont.truetype('arial.ttf', 9 * K)
-    for nm, c in h['water']: d.line(T(np.reshape(c, (-1, 2))), fill='#2b6ea8', width=3 * K)
+    for nm, c in h['water']: d.polygon(T(np.reshape(c, (-1, 2))), fill='#1d4a70')
     for nm, wd, c in h['streets']: d.line(T(np.reshape(c, (-1, 2))), fill='#30363c' if nm else '#23272b', width=max(1, round(wd * q * .8)))
     for i, o in enumerate(S):
         for j, c in o: d.polygon(T(c), fill='#0b0d0f' if j else ('#ffc67d' if i % 6 == 0 else '#8a6a42') if can[i] else '#5b4a78')

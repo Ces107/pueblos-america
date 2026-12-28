@@ -62,14 +62,20 @@ def frame(t, x, y, same, others, again=False):
             if dd > 1500 or math.hypot(cx, cy) > 2200 or v < max(good, 8) or any(math.hypot(cx - a, cy - b) < math.hypot(cx, cy) for a, b in others): continue
             good = v; best = int(size[g]), (cx, cy), 'moved to the houses, %d m' % math.hypot(cx, cy)
     (px, py), note = best[1], best[2]
+    if not note and not again:   # the point of the same name is often in the square, the one of the list in the middle of the council: the one with more houses around it
+        thick = lambda a, b: int((np.hypot(x - a, y - b) < 450).sum())
+        for a, b in sorted((v for v in same if 150 < math.hypot(*v) < 2500), key=lambda v: math.hypot(*v)):
+            if thick(a, b) > 1.15 * thick(px, py): px, py = a, b
     m = pick(x, y, lab, px, py)
     if m is None: return px, py, RMIN, 0, 'left out: no houses at the point'
     X, Y = x[m], y[m]; n = len(X); most = widest(max(pop, 0)); bx, by = [(np.quantile(v, .015) + np.quantile(v, .985)) / 2 for v in (X, Y)]; r = float(np.quantile(np.hypot(X - bx, Y - by), .985)) + 60; dens = n / (math.pi * (r / 100) ** 2)
     hx, hy = px, py   # the heart: from the point to where the houses are thickest
-    for s in (450., 400., 350., 350.):
+    for s in (.4 * most, .3 * most, 450., 400., 350., 350.):
         g = np.exp(-((X - hx) ** 2 + (Y - hy) ** 2) / s ** 2)
         if g.sum() < 1e-6: break
-        hx, hy = float((X * g).sum() / g.sum()), float((Y * g).sum() / g.sum())
+        a, b = float((X * g).sum() / g.sum()), float((Y * g).sum() / g.sum())
+        if any(math.hypot(a - u, b - v) < math.hypot(a - px, b - py) for u, v in others): break   # towards another town: no
+        hx, hy = a, b
     off = math.hypot(bx - hx, by - hy)
     if r <= 1.35 * most and r <= RMAX and (dens > 2.5 or r < 450) and n < 13000 and (off < .36 * r or r < 400): cx, cy = float(bx), float(by)   # the whole town fits: it is shown whole
     else:                                                                  # a part of it around the heart, moved a little towards the rest

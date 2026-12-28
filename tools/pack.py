@@ -7,7 +7,7 @@ The .bin, gzipped: 'T3', length of the head (4 bytes, small end first), head (JS
   reference: number of the house (difference with the one before, zigzag) - sheet (0: head.sheets is the id of the town) -
   rings: number of polygons, for each polygon the number of rings, for each ring the number of points - x of all points, then y of all, zigzag, in units of 20 cm, from the point before
   x to the east, y to the north, from the middle in the head; metres = degrees * 111320 * cos(lat) and degrees * 110574
-Head: id, name, lat, lon, r (metres), n (houses), mon {house: [name, 0, 0, kind]}, marks [[kind, name, x, y]], streets [[name, width, [x, y, x, y, ...]]], water [[name, [x, y, ...]]]; metres.
+Head: id, name, lat, lon, r (metres), n (houses), mon {house: [name, 0, 0, kind]}, marks [[kind, name, x, y]], streets [[name, width, [x, y, x, y, ...]]], water [[name, [x, y, ...]]], the edge of an area; metres.
 Kinds: c church, s school, a town hall, h hospital, m market, p square or park, k cemetery, d sports ground."""
 import collections, json, math, os, re, sys, time, zlib
 import numpy as np, shapely
@@ -66,6 +66,7 @@ def tidy(s):
     s = re.sub(r'\s+', ' ', re.sub('[\"“”„‟″«»`´]|\'\'', '', s or '')).strip(' .,-|'); w = s.split()
     if s.isupper() and len(s) > 5: s = ' '.join(v.lower() if i and v.lower() in SMALL else v if len(v) < 3 or re.fullmatch(SHORT, v) else v.capitalize() for i, v in enumerate(w))
     s = ' '.join(v.lower() if i and v.lower() in SMALL else v.capitalize() if len(v) > 3 and v.isupper() and v.isalpha() and not re.fullmatch(SHORT, v) and ' ' in s else v for i, v in enumerate(s.split()))
+    if ' ' in s and s[1:] == s[1:].lower(): s = ' '.join(v if i and v in SMALL else v[:1].upper() + v[1:] for i, v in enumerate(s.split()))
     s = re.sub(r'^(Esc|Col|Inst|Parr|Hosp|Secc?|Prim)\. ?', lambda m: {'Esc': 'Escuela', 'Col': 'Colegio', 'Inst': 'Instituto', 'Parr': 'Parroquia', 'Hosp': 'Hospital', 'Sec': 'Secundaria', 'Secc': 'Sección', 'Prim': 'Primaria'}[m[1]] + ' ', s)
     return s[:1].upper() + s[1:]
 
@@ -167,16 +168,22 @@ def town(t, f, got):
         else: marks.append([kd, nm, round(x), round(y)])
     circle = shapely.buffer(shapely.points(0, 0), r, quad_segs=12)
     streets = lines([(street(nm), WIDTH[cl or 'unknown'], geo(w)) for nm, cl, sub, w in got['segment'] if (cl or 'unknown') in WIDTH and sub not in ('sidewalk', 'crosswalk', 'driveway', 'parking_aisle')], circle, 1.2, 40)
-    W = []
-    for nm, sub, cl, w in got['water']:
+    W = collections.defaultdict(list)
+    for nm, sub, cl, w in got['water']:   # rivers drawn as a line get a width, so that all water is an area
         if sub in ('river', 'stream', 'canal', 'lake', 'reservoir', 'ocean', 'pond', 'water') and cl not in ('swimming_pool', 'ditch', 'drain', 'fountain'):
             g_ = geo(w)
-            if 'Polygon' in g_.geom_type:
-                g_ = shapely.make_valid(g_)
-                if shapely.intersection(g_, circle).area < 300: continue
-                W += [(tidy(nm), 1, shapely.get_exterior_ring(q)) for q in shapely.get_parts(g_) if q.geom_type == 'Polygon']   # the banks
-            elif 'Line' in g_.geom_type: W.append((tidy(nm), 0, g_))
-    head = dict(id=t['id'], name=t['name'], lat=lat, lon=lon, r=int(r), n=len(P), mon=mon, marks=marks, streets=streets, water=[[a, c] for a, _, c in lines(W, circle, 3, 60)])
+            if 'Line' in g_.geom_type: g_ = shapely.buffer(shapely.simplify(shapely.intersection(g_, shapely.buffer(circle, 60)), 1.5), 5. if sub == 'river' else 3. if sub == 'canal' else 1.8, quad_segs=1, cap_style='flat', join_style='mitre', mitre_limit=2.)
+            elif 'Polygon' not in g_.geom_type: continue
+            W[tidy(nm)].append(shapely.make_valid(g_))
+    water = []; named = shapely.union_all(np.array([g_ for nm, v in W.items() if nm for g_ in v], object), grid_size=.05) if any(W) else None
+    for nm, v in sorted(W.items(), key=lambda a: (a[0] == '', a[0])):
+        g_ = shapely.intersection(shapely.union_all(np.array(v, object), grid_size=.05), circle)
+        if not nm and named is not None: g_ = shapely.difference(g_, named, grid_size=.05)
+        for q in shapely.get_parts(shapely.simplify(g_, 1.5)):
+            if q.geom_type != 'Polygon' or q.area < 250: continue
+            c = np.rint(shapely.get_coordinates(shapely.get_exterior_ring(q))).astype(int); water.append((q.area, nm, c.ravel().tolist()))
+    water = [[nm, c] for _, nm, c in sorted(water, key=lambda a: (-a[0], a[1]))]
+    head = dict(id=t['id'], name=t['name'], lat=lat, lon=lon, r=int(r), n=len(P), mon=mon, marks=marks, streets=streets, water=water)
     b = write(ROOT / 'pack' / t['cc'] / (t['id'] + '.bin'), head, P); src = collections.Counter(v[5] for v in B)
     return dict(id=t['id'], n=len(P), r=int(r), cut=cut, bytes=b, raw=len(B), names=len({s[0] for s in streets if s[0]}), marks=len(mon) + len(marks), water=len(head['water']), src=dict(src), med=round(float(np.median(big))), big=int((big > 2500).sum()))
 
