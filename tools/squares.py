@@ -22,16 +22,20 @@ def frames():
     return F
 
 
-def best(t, P):
-    """P: [(name, x, y, sure)] metres from the middle of now, and ('', x, y, 1) the point of its name -> x, y, how much, what is there"""
+def best(t, P, others=()):
+    """P: [(name, x, y, sure)] metres from the middle of now, and ('', x, y, 1) the point of its name -> x, y, how much, what is there
+    others: [(x, y, name)] towns around that are not five times smaller. A square that is nearer to one of them is theirs, unless something there has the name of this town."""
+    own = [(0., 0.)] + [(x, y) for nm, x, y, _ in P if nm == '']; me = flat(t['name'])
     L = []; seen = set()
     for nm, x, y, s in P:
         if math.hypot(x, y) > FAR_: continue
+        u = min(others, key=lambda o: math.hypot(x - o[0], y - o[1]), default=None)
+        if nm and u and math.hypot(x - u[0], y - u[1]) < min(math.hypot(x - a, y - b) for a, b in own) and not (me in flat(nm) and (flat(u[2]) not in flat(nm) or flat(u[2]) in me)): continue
         if nm == '': L.append(('name', x, y, 1.5, 'point of the name')); continue
         if NO.search(nm): continue
         k = next(((k, w) for k, rx, w, _ in RX if rx.search(nm)), None)
         if not k or (k[0], round(x / 40), round(y / 40)) in seen: continue
-        seen.add((k[0], round(x / 40), round(y / 40))); own = k[0] == 'hall' and flat(t['name']) in flat(nm); L.append((k[0], x, y, k[1] * s * (1.3 if own else 1), nm))
+        seen.add((k[0], round(x / 40), round(y / 40))); L.append((k[0], x, y, k[1] * s * (1.3 if k[0] == 'hall' and me in flat(nm) else 1), nm))
     if not L: return None
     X = np.array([[l[1], l[2]] for l in L]); W = np.array([l[3] for l in L]); top = None
     for i in range(len(L)):
@@ -43,7 +47,12 @@ def best(t, P):
 
 
 def run(k, n):
-    F = frames(); T = [t for t in towns(SPANISH) if t['id'] in F and int(F[t['id']]['pieces']) > BIG and not (F[t['id']]['note'] or '').startswith('left')]; S = compact(T, 40); T = [t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s]; O = Overture(); t0 = time.time(); out = []
+    F = frames(); A = [(t, float(F[t['id']]['lat']), float(F[t['id']]['lon'])) for t in towns(SPANISH) if t['id'] in F and not (F[t['id']]['note'] or '').startswith('left')]
+    two = {l.split('\t')[0] for f in ('same', 'near') for l in (ROOT / f'lists/{f}.tsv').read_text('utf8').splitlines()[1:]}; A = [a for a in A if a[0]['id'] not in two]; la, lo = np.array([a[1] for a in A]), np.array([a[2] for a in A])
+    def around(t):
+        x, y = (lo - t['lo']) * kx(t['la']), (la - t['la']) * KY
+        return [(x[i], y[i], A[i][0]['name']) for i in np.nonzero(np.hypot(x, y) < 2 * FAR_)[0] if A[i][0]['id'] != t['id'] and A[i][0]['pop'] * 5 > t['pop']]
+    T = [t for t in towns(SPANISH) if t['id'] in F and int(F[t['id']]['pieces']) > BIG and not (F[t['id']]['note'] or '').startswith('left')]; S = compact(T, 40); T = [t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s]; O = Overture(); t0 = time.time(); out = []
     for B in compact(T, 40):
         for t in B: t['la'], t['lo'] = float(F[t['id']]['lat']), float(F[t['id']]['lon'])
         box_ = [box(t['id'], t['la'], t['lo'], FAR_) for t in B]; by = {t['id']: t for t in B}; P = collections.defaultdict(list); m = lambda id, x, y: ((x - by[id]['lo']) * kx(by[id]['la']), (y - by[id]['la']) * KY)
@@ -54,7 +63,7 @@ def run(k, n):
             t = by[id]
             if land == id[:2].upper() and flat(nm) in {flat(v) for v in [t['name'], *t['other'].split('|')] if v}: P[id].append(('', *m(id, x, y), 1.))
         for t in B:
-            b = best(t, P[t['id']])
+            b = best(t, P[t['id']], around(t))
             if b: v, (x, y), what, kinds = b; out.append('%s\t%.6f\t%.6f\t%.1f\t%d\t%s\t%s\t%s' % (t['id'], t['la'] + y / KY, t['lo'] + x / kx(t['la']), v, math.hypot(x, y), '+'.join(kinds), t['name'], ' | '.join(what).replace('\t', ' ')))
         print(len(out), 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
     (ROOT / 'rows').mkdir(exist_ok=True); (ROOT / f'rows/part-sq-{k:03d}.tsv').write_text('\n'.join(out) + '\n', encoding='utf8', newline='\n')
@@ -65,14 +74,15 @@ def good(v): return float(v[3]) >= 4 and len(set(v[5].split('+')) - {'name', 'pl
 
 def apply():
     """the middle of these towns is their square"""
-    p = ROOT / 'lists/square.tsv'
-    if not p.exists(): return []
-    Q = {v[0]: v for v in (l.split('\t') for l in p.read_text('utf8').splitlines()[1:]) if good(v)}; done = []
+    p = ROOT / 'lists/square.tsv'; h = ROOT / 'lists/square-by-hand.tsv'; done = []; Q = {}
+    if p.exists(): Q = {v[0]: v for v in (l.split('\t') for l in p.read_text('utf8').splitlines()[1:]) if good(v)}
+    if h.exists(): Q.update({v[0]: v for v in (l.split('\t') for l in h.read_text('utf8').splitlines()[1:])})
+    if (ROOT / 'PUBLISHED').exists(): return []
     for c in SPANISH:
         f = ROOT / 'frames' / (c + '.tsv'); L = f.read_text('utf8').splitlines()
         for i, l in enumerate(L):
             r = l.split('\t')
-            if r[0] in Q and int(r[4]) > BIG and r[1:3] != Q[r[0]][1:3]: r[1:3] = Q[r[0]][1:3]; r[6] = 'its square'; L[i] = '\t'.join(r); done.append(r[0])
+            if r[0] in Q and int(r[4]) > BIG and r[1:3] != Q[r[0]][1:3]: r[1:3] = Q[r[0]][1:3]; r[6] = (r[6] + '; ' if r[6] and 'its square' not in r[6] else '') + 'its square'; L[i] = '\t'.join(r); done.append(r[0])
         f.write_text('\n'.join(L) + '\n', encoding='utf8', newline='\n')
     return done
 
@@ -82,5 +92,5 @@ if __name__ == '__main__':
         R = [l for p in sorted((ROOT / 'rows').glob('part-sq-*.tsv')) for l in p.read_text('utf8').splitlines() if l]
         if R: (ROOT / 'lists/square.tsv').write_text('id\tlat\tlon\thow sure\tmetres from the middle of before\tkinds\tname\twhat stands there\n' + '\n'.join(sorted(R)) + '\n', encoding='utf8', newline='\n')
         for p in (ROOT / 'rows').glob('part-sq-*.tsv'): p.unlink()
-        print(len(R), 'squares')
+        done = apply(); todo = ROOT / 'frames/changed.txt'; todo.write_text('\n'.join(sorted({*done, *(todo.read_text().split() if todo.exists() else [])})) + '\n'); print(len(R), 'squares', len(done), 'middles moved')
     else: run(int(sys.argv[1]), int(sys.argv[2]))

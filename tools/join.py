@@ -16,6 +16,7 @@ if what == 'frames':
         changed += [k for k in L if old.get(k, '').split('\t')[1:4] != L[k].split('\t')[1:4]]; j = ROOT / 'pack' / (c + '.json')
         if j.exists(): changed += list(json.loads(j.read_text('utf8'))['same'])   # they have no file: if one is a town by itself now, it needs one
         p.write_text('id\tlat\tlon\tradius\tpieces\tmoved\tnote\n' + ''.join(L[k] + '\n' for k in sorted(L, key=lambda k: int(k[3:]))), encoding='utf8', newline='\n'); print(c, len(L))
+    import squares; changed += squares.apply()
     todo = ROOT / 'frames/changed.txt'   # it grows until their files are made
     if todo.exists(): changed += todo.read_text().split()
     todo.write_text('\n'.join(sorted(set(changed))) + '\n'); print(len(set(changed)), 'to be made again')
