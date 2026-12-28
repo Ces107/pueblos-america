@@ -88,7 +88,9 @@ def frame(t, x, y, same, others, again=False):
         if len(near) > 20: r = min(r, float(np.quantile(near, .97)) + 60)
     r = max(RMIN, min(RMAX, r)); d = np.hypot(x - cx, y - cy); k = int((d <= r).sum())
     if k < 60: r = max(r, min(700., float(np.sort(d)[min(59, len(d) - 1)]) + 25)); k = int((d <= r).sum())   # farms far apart: a wider piece
-    if k < 25 or k < .03 * need: note = 'left out: %d houses' % k
+    known = again or any(math.hypot(a - cx, b - cy) < max(r, 1000) for a, b in same)
+    if k < 25 or k < .03 * need or pop > 1000 and k < min(600, pop / 30): note = 'left out: %d houses' % k
+    elif k < 120 and not known and max(int((np.hypot(x - a, y - b) < 200).sum()) for a, b in zip(x[d <= r], y[d <= r])) < 15: note = 'left out: %d houses far apart, and nobody else has this name here' % k
     elif k < .12 * need or k < 40: note = (note + '; ' if note else '') + 'few houses'
     return cx, cy, r, k, note
 
@@ -100,10 +102,10 @@ def run(T, out, ALL):
     def batch(B, again):
         P = [box(t['id'], t['lat'], t['lon'], LOOK) for t in B]; H = collections.defaultdict(list); N = collections.defaultdict(list)
         for id, a, b, c, d in O.near('building', P, 'b.bbox.xmin, b.bbox.ymin, b.bbox.xmax, b.bbox.ymax'): H[id].append((a, b, c, d))
-        for id, nm, x, y, land in O.near('division', [box(t['id'], t['lat'], t['lon'], FAR) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry), b.country', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y)) if land == id[:2].upper() else None
+        for id, nm, x, y, land, kind in O.near('division', [box(t['id'], t['lat'], t['lon'], FAR) for t in B], 'names.primary, ST_X(geometry), ST_Y(geometry), b.country, b.subtype', "subtype IN ('locality', 'localadmin', 'borough', 'neighborhood') AND names.primary IS NOT NULL"): N[id].append((nm, x, y, kind)) if land == id[:2].upper() else None
         for t in B:
             k = kx(t['lat']); names = {flat(v) for v in [t['name'], *t['other'].split('|')] if v}; near = [((u['lon'] - t['lon']) * k, (u['lat'] - t['lat']) * KY, u) for i in (-2, -1, 0, 1, 2) for j in (-2, -1, 0, 1, 2) for u in G.get((int(t['lat'] / .1) + i, int(t['lon'] / .1) + j), ()) if u['id'] != t['id']]
-            same = [((x - t['lon']) * k, (y - t['lat']) * KY) for nm, x, y in N[t['id']] if flat(nm) in names]; twins = [(a, b) for a, b, u in near if flat(u['name']) in names]
+            same = [((x - t['lon']) * k, (y - t['lat']) * KY, kind) for nm, x, y, kind in N[t['id']] if flat(nm) in names]; same = [v[:2] for v in same if v[2] in ('locality', 'localadmin') or math.hypot(*v[:2]) < 2500]   # a quarter of another town may have the name of a village far away; twins = [(a, b) for a, b, u in near if flat(u['name']) in names]
             same = [v for v in same if math.hypot(*v) < FAR and not any(math.hypot(v[0] - a, v[1] - b) < min(1500., math.hypot(*v)) for a, b in twins)]   # the point of another town of the list with this name is not ours
             h = np.array(H[t['id']], float).reshape(-1, 4); q = (h[:, 2] - h[:, 0]) * k * (h[:, 3] - h[:, 1]) * KY >= 25; h = h[q]; x, y = ((h[:, 0] + h[:, 2]) / 2 - t['lon']) * k, ((h[:, 1] + h[:, 3]) / 2 - t['lat']) * KY
             f = frame(t, x, y, same, [(a, b) for a, b, _ in near], again)
