@@ -21,7 +21,7 @@ ar-12076997	-34.511906	-58.777678	1.5	23	name	José C. Paz	point of the name
 ar-12276999	-34.614282	-58.635254	2.1	556	square	Villa Tesei	Plaza del Centro Cívico de Villa Tesei | plaza de la virgen
 ar-12501204	-34.565889	-58.743281	1.5	63	name	Santa María	point of the name
 ar-12594567	-33.098823	-68.480578	1.9	129	name	La Colonia	point of the name | Plaza Manuel Belgrano
-ar-12594578	-32.850381	-68.841394	3.0	520	church+plaza+hall	Ciudad de Las Heras	Municipalidad de Las Heras Mza | Parroquia San Miguel Arcangel | Plaza Marcos Burgos | Plaza Marcos Burgos
+ar-12594578	-32.866239	-68.837565	1.6	1631	cathedral	Ciudad de Las Heras	Catedral De Vida
 ar-12663151	-34.726065	-58.428708	2.4	102	plaza+name	Villa Centenario	point of the name | Plaza Sargento Cabral | Plaza Sargento Cabral | Plaza Sargento Cabral. Villa. Centenario
 ar-12663152	-34.830219	-58.263846	1.1	791	name	Villa Vatteone	point of the name
 ar-12663158	-34.769217	-58.294663	1.6	138	name	Villa La Florida	point of the name
@@ -45,7 +45,7 @@ ar-12663350	-34.571292	-58.562540	1.4	205	name	Villa Juan Martín de Pueyrredón
 ar-12663362	-34.858762	-58.664171	2.6	182	church+name	Virrey del Pino	point of the name | point of the name | Parroquia Cristo Rey | Plaza Monseñor Bufano
 ar-12663367	-34.937527	-58.010005	1.3	305	name	Barrio Las Malvinas	point of the name
 ar-12663368	-34.762592	-58.356948	2.6	1249	church+square	San José	Plaza San Martín | Parroquia San José Obrero - Temperley - Oficial | Plaza San Jose lo Mejor que hay
-ar-12663391	-34.920034	-57.916940	1.9	1095	cathedral	Villa Elvira	Basílica del Sagrado Corazón de La Plata
+ar-12663391	-34.929562	-57.918855	1.4	103	name	Villa Elvira	point of the name
 ar-12663397	-34.880368	-57.888553	1.5	76	name	Villa Porteña	point of the name
 ar-12663399	-34.710914	-58.374210	1.6	39	name	Lanús Este	point of the name
 ar-12663409	-34.543754	-58.799469	2.6	837	square	Cuartel V	Plaza Mayor del Pino | plaza mayor del pino
@@ -131,7 +131,7 @@ ar-3430104	-29.713890	-57.085854	7.6	73	hall+church+square+name	Paso de los Libr
 ar-3430234	-34.589412	-58.417419	4.1	1244	church+cathedral	Palermo	Basílica del Espíritu Santo | Parroquia Nuestra Senora de Guadalupe | Parroquia Guadalupe Equipo de Medios
 ar-3430340	-27.484939	-55.119691	5.2	87	plaza+church+cathedral+name	Oberá	Catedral de Oberá | point of the name | Santuario de Schoenstatt | Plaza Güemes
 ar-3430415	-32.398790	-59.787538	7.3	84	hall+square+cathedral+name	Nogoyá	Municipalidad de Nogoyá | Basílica Nuestra Señora del Carmen | Plaza Libertad | point of the name
-ar-3430443	-38.554955	-58.739049	3.9	391	hall+plaza+name	Necochea	point of the name | Municipalidad de Necochea | Plaza Dardo Rocha | Plaza Dardo Rocha
+ar-3430443	-38.554955	-58.739049	3.9	391	plaza+hall+name	Necochea	point of the name | Municipalidad de Necochea | Plaza Dardo Rocha | Plaza Dardo Rocha
 ar-3430457	-35.006105	-59.278689	4.5	870	church+hall+name	Navarro	Municipalidad de Navarro | point of the name | Iglesia San Lorenzo Mártir | Plaza San Lorenzo de Navarro
 ar-3430513	-34.555036	-58.706514	1.4	116	name	Muñiz	point of the name
 ar-3430545	-34.650872	-58.622118	6.6	174	square+hall+name	Morón	Municipalidad de Morón | Plaza del Libertador General San Martin | point of the name | La Intendencia
@@ -148,7 +148,7 @@ ar-3430813	-34.491906	-58.510206	3.3	288	square+church	Martínez	Plaza de Martin
 ar-3430835	-34.646360	-58.586204	2.7	887	square	Haedo	Plaza Libertador General San Martín | Plaza Libertador General San Martín | Plaza Dag Hammarskjöld
 ar-3430838	-34.723501	-58.792173	1.7	297	name	Mariano Acosta	point of the name | Plaza Márquez
 ar-3430861	-36.581839	-56.687472	6.3	286	hall+square+name	Mar del Tuyú	Municipalidad de la Costa | Plaza de la Municipalidad del Partido de La Costa | point of the name | Plaza de la Municipalidad del Partido de La Costa
-ar-3430863	-37.997793	-57.548352	7.1	181	square+hall+cathedral+name	Mar del Plata	Plaza San Martín | point of the name | Plaza San Martín | Municipalidad de General Pueyrredon
+ar-3430863	-37.997793	-57.548352	7.1	181	square+cathedral+hall+name	Mar del Plata	Plaza San Martín | point of the name | Plaza San Martín | Municipalidad de General Pueyrredon
 ar-3430866	-36.721292	-56.677609	1.5	190	name	Mar de Ajó	point of the name
 ar-3430882	-34.886499	-58.018847	2.1	928	plaza+square	Manuel B. Gonnet	Plaza San Martín | Plaza de las Américas | Plaza de la Amistad
 ar-3430988	-34.563680	-59.121685	5.8	846	church+plaza+square+cathedral	Luján	Basilica de Luján | Parroquia Santa Elena | Parque Municipal Luján | Catedral
@@ -181,7 +181,7 @@ ar-3433658	-33.008085	-58.511349	6.5	90	cathedral+square+name	Gualeguaychú	Cate
 ar-3433663	-33.150342	-59.310807	5.7	39	church+square+name	Gualeguay	Parque Constitución | point of the name | Plaza Constitución, Gualeguay, Entre Ríos | Parroquia San Jose Gualeguay
 ar-3433708	-34.480777	-58.724479	1.9	942	square	Grand Bourg	Plaza San Martín | Plaza Fuerza Aerea
 ar-3433715	-29.144257	-59.265068	2.4	74	plaza+name	Goya	point of the name | Plaza Mitre | Plaza Mitre
-ar-3433723	-34.769211	-58.647811	3.2	108	church+plaza+name	González Catán	point of the name | Parroquia Nuestra Señora del Carmen | Plaza Catán | Plaza Eventos
+ar-3433723	-34.769211	-58.647811	3.2	108	plaza+church+name	González Catán	point of the name | Parroquia Nuestra Señora del Carmen | Plaza Catán | Plaza Eventos
 ar-3433753	-28.062274	-56.019578	2.2	1606	square	Gobernador Virasora	Plaza San Martín | Plaza San Martín Gobernador Virasoro
 ar-3433762	-34.888481	-58.384659	2.0	113	name	Glew	point of the name | Plaza Madre
 ar-3433770	-34.693368	-58.375610	2.7	588	plaza+hall	Gerli	Municipio de Gerli | Plaza Ricardo Rojas | Plaza Ricardo Rojas
@@ -212,7 +212,7 @@ ar-3435050	-34.661157	-58.345688	2.1	688	square	Dock Sud	Jardin Municipal N 20 A
 ar-3435087	-34.454057	-58.794531	1.6	934	square	Del Viso	Plaza Independencia
 ar-3435103	-29.791428	-58.049616	3.0	227	church+plaza+name	Curuzú Cuatiá	point of the name | Parroquia Ntra Señora del Pilar | Plaza General Manuel Belgrano | Plaza Belgrano
 ar-3435217	-27.471748	-58.839884	3.2	814	plaza+hall	Ciudad de Corrientes	Municipalidad de Pando | Municipalidad de Gdor Virasoro | Plaza la Cruz | Plaza La Cruz
-ar-3435261	-31.397169	-58.017525	7.4	17	cathedral+hall+square+name	Concordia	Municipalidad de Concordia | Plaza 25 de Mayo | Catedral San Antonio de Padua | point of the name
+ar-3435261	-31.397169	-58.017525	7.4	17	cathedral+square+hall+name	Concordia	Municipalidad de Concordia | Plaza 25 de Mayo | Catedral San Antonio de Padua | point of the name
 ar-3435264	-32.485201	-58.232089	4.6	276	plaza+hall+name	Concepción del Uruguay	Municipalidad de Concepcion del Uruguay | point of the name | Plaza Gral. RAMIREZ | Plaza General Francisco Ramirez
 ar-3435352	-32.224553	-58.141895	3.5	649	plaza+hall	Colón	Municipalidad de Colón | Plaza Washigton | Plaza Gral. Artigas | Plaza Washington
 ar-3435356	-34.571872	-58.441258	3.4	1126	church+hall	Colegiales	Cabildo Club | Cabildo Village | Cabildo 425 | Parroquia de Nuestra Senora de Lujan
@@ -223,7 +223,7 @@ ar-3435376	-34.633603	-58.542653	1.4	128	name	Ciudadela	point of the name
 ar-3435379	-34.867155	-58.047554	4.3	354	square+name	City Bell	Plaza San Martín | Plaza San Martín | point of the name
 ar-3435448	-35.578641	-58.013802	6.6	102	hall+square+name	Chascomús	Municipalidad de Chascomús | Plaza Independencia | Palacio Municipal | point of the name
 ar-3435486	-30.760378	-57.985271	3.4	65	square+name	Chajarí	Plaza San Martín | point of the name
-ar-3435607	-34.659131	-58.666547	3.7	2259	church+hall+square	Castelar	Municipio de Ituzaingó | Municipalidad de Ituzaingo | Parroquia San Francisco de Paula Haití 520 Ituzaingó | Plaza San Martín
+ar-3435607	-34.655564	-58.642513	1.5	33	name	Castelar	point of the name
 ar-3435644	-34.376640	-59.822454	4.6	541	church+square+name	Carmen de Areco	Plaza Independencia | point of the name | Parroquia Nuestra Señora del Carmen | Iglesia Nuestra Señora del Carmen
 ar-3435690	-34.171460	-59.793452	4.8	388	hall+square+name	Capitán Sarmiento	Plaza San Martin | Municipalidad Capitan Sarmiento | point of the name
 ar-3435713	-35.053906	-58.761677	7.5	233	square+church+hall+name	Cañuelas	Municipalidad De Cañuelas | Plaza San Martín | Plaza San Martín | point of the name
@@ -244,17 +244,17 @@ ar-3436061	-34.561152	-58.674671	2.4	1587	square	Bella Vista	Plaza San Martín |
 ar-3436077	-34.561488	-58.456886	5.7	489	church+plaza+hall+name	Belgrano	point of the name | Cabildo & Juramento | Cabildo y Olazábal | Parroquia de la Inmaculada Concepción
 ar-3436080	-34.459122	-58.536294	2.3	454	square	Béccar	Plaza Municipal Béccar
 ar-3436124	-27.488390	-58.929758	2.4	335	hall	Barranqueras	Municipalidad de Barranqueras
-ar-3436134	-34.628125	-58.380734	2.6	2286	plaza+square	Barracas	Plaza Constitución | Plaza Constitución | Plaza Constitución (Brazil 970) | Plaza Construcción
+ar-3436134	-34.628125	-58.380734	2.6	2286	plaza+square	Barracas	Plaza Constitución | Plaza Constitución | Plaza Constitución (Brazil 970)
 ar-3436150	-33.806659	-59.502289	3.4	590	church+hall	Baradero	Municipalidad de Baradero | Iglesia Parroquial Santiago Apostol | Plaza Mitre
 ar-3436152	-34.743477	-58.395883	2.4	56	plaza+name	Banfield	point of the name | Plaza Alfredo De Angelis | Plaza Alfredo de Angeli | Plaza del Campeón
 ar-3436177	-37.846338	-58.255544	4.5	252	square+hall	Balcarce	Plaza Libertad | Plaza Libertad | Municipalidad De Balcarce | Parroquia San José
-ar-3436199	-36.777555	-59.863666	7.2	14	cathedral+church+plaza+square+name	Azul	Plaza San Martín | Catedral Nuestra Senora del Rosario | point of the name | Parroquia Nuestra Senora de Rosario
+ar-3436199	-36.777555	-59.863666	7.2	14	plaza+church+square+cathedral+name	Azul	Plaza San Martín | Catedral Nuestra Senora del Rosario | point of the name | Parroquia Nuestra Senora de Rosario
 ar-3436221	-37.152743	-58.488434	4.8	100	church+square+name	Ayacucho	Plaza San Martin, Ayacucho, Argentina | point of the name | Parroquia Ayacucho BA | Iglesia Nuestra Senora de la Purificacion
 ar-3436230	-29.118297	-59.658940	3.5	474	plaza+hall+name	Avellaneda	Municipalidad de Avellaneda | point of the name | Plaza 9 de Julio | Plaza 9 de Julio
 ar-3436311	-27.913980	-55.754630	5.2	188	square+hall+name	Apóstoles	Municipalidad de Apóstoles | Plaza San Martín | point of the name
 ar-3436414	-34.982381	-58.375541	2.4	40	plaza+name	Alejandro Korn	point of the name | Plaza Presidente Hipolito Yrigoyen | Plaza H. Irigoyen Alejandro Korn
 ar-3436426	-34.707062	-58.519039	5.1	73	church+square+name	Aldo Bonzi	Plaza Martín Fierro | Plaza Martín Fierro | point of the name | Iglesia El Verbo de Dios
-ar-3436508	-34.467634	-58.509613	4.4	1311	plaza+cathedral+hall	Acassuso	Catedral de San Isidro | Feria Catedral de San Isidro | Municipalidad de San Isidro | Plaza Mitre San Isidro
+ar-3436508	-34.476351	-58.504429	1.5	250	name	Acassuso	point of the name
 ar-3480730	-34.415390	-58.775436	1.9	729	cathedral	Maquinista Savio	Gran Catedral de la Fé
 ar-3480738	-34.837301	-58.491280	1.9	125	name	El Jagüel	point of the name | Plaza de La Cultura Don Óscar Julio Rosso
 ar-3832132	-38.902957	-70.065159	2.9	633	hall+plaza	Zapala	Municipalidad de Zapala | Plaza de los Próceres | Plaza de los Proceres
@@ -263,7 +263,7 @@ ar-3832647	-39.092863	-67.085890	2.2	795	hall	Villa Regina	Municipio de Villa Re
 ar-3832653	-31.490523	-68.536094	0.9	252	plaza	Villa Paula de Sarmiento	Plaza Villa Ariza | Plaza de los Murales
 ar-3832661	-32.899972	-68.787703	6.3	206	church+hall+square+name	Villa Nueva	Plaza Mayor | Municipalidad de Guaymallen | point of the name | Parroquia Sagrada Familia
 ar-3832662	-32.435290	-63.247597	4.5	65	plaza+hall+name	Villa Nueva	Municipalidad de Villa Nueva | point of the name | Plaza Capitán de los Andes | Plaza Capitán de los Andes
-ar-3832694	-32.415126	-63.243110	4.9	591	square+hall	Villa María	Plaza Independencia | Municipalidad de Villa Maria | Plaza Independencia
+ar-3832694	-32.415126	-63.243110	4.9	591	hall+square	Villa María	Plaza Independencia | Municipalidad de Villa Maria | Plaza Independencia
 ar-3832756	-31.944969	-65.190696	4.2	78	cathedral+name	Villa Dolores	Basilica Nuestra Senora De Los Dolores | point of the name | Plaza Mitre
 ar-3832765	-31.554226	-63.535878	3.4	122	cathedral+plaza+name	Villa del Rosario	Basilica Menor Nuestra Sra del Rosario | point of the name | Plaza General Paz
 ar-3832778	-33.227554	-60.329925	6.5	1757	church+square+hall+name	Villa Constitución	Municipalidad de Villa Constitución | Plaza San Martin | Plaza San Martín | point of the name
@@ -291,22 +291,22 @@ ar-3834971	-30.945019	-61.560780	3.4	393	square+name	Sunchales	Plaza Libertad | 
 ar-3835762	-31.423543	-64.150951	1.6	169	name	San Vicente	point of the name
 ar-3835793	-31.663003	-60.761826	3.9	67	square+name	Santo Tomé	Plaza Libertad | point of the name | Plaza Santo Tome
 ar-3835869	-27.787869	-64.259957	7.5	1307	square+cathedral+hall	Ciudad de Santiago del Estero	Catedral Basílica Nuestra Señora del Carmen | Catedral Basílica De Santiago Del Estero | Plaza Libertad | Municipalidad de La Capital
-ar-3835994	-36.620554	-64.290854	7.1	695	hall+square+cathedral	Ciudad de Santa Rosa	Iglesia Catedral Santa Rosa | Municipalidad de Catriló | Plaza San Martin | Municipalidad de Santa Rosa
+ar-3835994	-36.620554	-64.290854	7.1	695	cathedral+hall+square	Ciudad de Santa Rosa	Iglesia Catedral Santa Rosa | Municipalidad de Catriló | Plaza San Martin | Municipalidad de Santa Rosa
 ar-3836194	-31.539938	-68.497872	4.9	252	plaza+hall+church+name	Santa Lucía	Municipalidad de la Ciudad de Santa Lucía | point of the name | Parroquia Santa Lucía | Plaza De Santa Lucía
 ar-3836277	-31.646567	-60.709962	2.8	347	square	Ciudad de Santa Fe	Plaza San Martín | Plaza San Martin
-ar-3836564	-24.185474	-65.300059	7.2	229	plaza+cathedral+hall+name	San Salvador de Jujuy	Catedral Basílica de San Salvador | Cabildo de Jujuy | point of the name | Cabildo Resto Jujuy
+ar-3836564	-24.185474	-65.300059	7.2	229	plaza+hall+cathedral+name	San Salvador de Jujuy	Catedral Basílica de San Salvador | Cabildo de Jujuy | point of the name | Cabildo Resto Jujuy
 ar-3836620	-23.128805	-64.321524	6.4	36	church+plaza+cathedral+hall+name	San Ramón de la Nueva Orán	Catedral de Oran | point of the name | Municipalidad de San Ramon de La Nueva Oran | Parroquia Catedral San Ramon
 ar-3836669	-34.612725	-68.330482	8.6	204	hall+square+cathedral+name	San Rafael	MUNICIPALIDAD DE SAN RAFAEL | Catedral San Rafael Arcangel | Plaza San Martín | Plaza San Martin
 ar-3836772	-24.231557	-64.868201	3.3	19	church+plaza+name	San Pedro de Jujuy	point of the name | Iglesia San Pedro De Jujuy | Iglesia San Pedro De Jujuy | Plaza Belgrano
 ar-3836846	-33.327814	-60.216473	5.0	250	cathedral+church+name	San Nicolás de los Arroyos	Iglesia Catedral San Nicolas de Bari | point of the name | Iglesia Nuestra Señora del Rosario de Pompeya San Nicolas | Plaza Mitre
-ar-3836873	-26.830609	-65.204081	8.9	68	square+church+cathedral+name	San Miguel de Tucumán	Plaza Independencia | Catedral de San Miguel de Tucuman | point of the name | Plaza independencia
+ar-3836873	-26.830609	-65.204081	8.9	68	church+cathedral+square+name	San Miguel de Tucumán	Plaza Independencia | Catedral de San Miguel de Tucuman | point of the name | Plaza independencia
 ar-3836992	-33.080307	-68.470576	5.2	84	square+church+name	San Martín	Plaza San Martín | Plaza San Martín | point of the name | Parroquia Nuestra Senora del Carmen
 ar-3837056	-33.302248	-66.336567	5.7	56	plaza+cathedral+name	San Luis	Catedral de San Luis | Iglesia Catedral de San Luis | point of the name | Plaza Pringles
 ar-3837124	-30.789673	-60.593193	4.8	141	plaza+hall+church+name	San Justo	Municipalidad De San Justo | point of the name | Parroquia Nuestra Senora de la Merced | Plaza General San Martín
 ar-3837213	-31.537068	-68.525284	5.5	83	square+cathedral	Ciudad de San Juan	Plaza 25 de Mayo | Plaza 25 de Mayo | Plaza Mayor | Iglesia Catedral de San Juan
 ar-3837441	-31.896320	-61.859747	4.4	323	church+square+name	San Jorge	Plaza San Martín | point of the name | Parroquia San Jorge | Plaza
 ar-3837506	-28.457753	-65.725024	3.7	306	square+name	San Isidro	Plaza San Martin | point of the name | Plaza San Isidro Valle Viejo
-ar-3837675	-31.435359	-62.086472	3.1	1266	church+plaza+cathedral	San Francisco	Catedral San Francisco de Asís | Parroquia San Francisco de Asís | Plaza General Paz | Plaza General José María Paz
+ar-3837675	-31.435359	-62.086472	3.1	1266	church+cathedral+plaza	San Francisco	Catedral San Francisco de Asís | Parroquia San Francisco de Asís | Plaza General Paz | Plaza General José María Paz
 ar-3837702	-28.468956	-65.779315	7.9	25	cathedral+square+name	San Fernando del Valle de Catamarca	Plaza 25 de Mayo | Catedral Basílica | Plaza 25 de Mayo | Catedral de la Virgen del Valle
 ar-3837823	-30.311246	-61.236420	2.4	168	hall	San Cristóbal	Municipalidad de San Cristóbal
 ar-3837855	-36.230406	-61.114056	3.7	306	hall+plaza+name	San Carlos de Bolívar	Municipalidad de Bolívar | point of the name | Plaza Alsina | Plaza Mitre
@@ -323,7 +323,7 @@ ar-3838793	-32.176849	-64.112798	2.8	1270	square+name	Río Tercero	Plaza San Mar
 ar-3838797	-31.650146	-63.911631	2.0	161	plaza+name	Río Segundo	point of the name | Plaza Sarmiento
 ar-3838854	-53.788550	-67.697165	2.4	546	hall	Río Grande	Municipalidad de Río Grande
 ar-3838859	-51.623110	-69.216652	8.0	251	square+hall+cathedral	Río Gallegos	Catedral de Río Gallegos | Municipalidad de Rio Gallegos | Plaza San Martín | Plaza San Martín
-ar-3838874	-33.123396	-64.348104	5.2	938	plaza+hall+cathedral	Ciudad de Río Cuarto	Cabildo Uniformes | Municipalidad de Rio Cuarto- Capacitacion | Catedral Inmaculada Concepcion | Iglesia Catedral
+ar-3838874	-33.123396	-64.348104	5.2	938	hall+plaza+cathedral	Ciudad de Río Cuarto	Cabildo Uniformes | Municipalidad de Rio Cuarto- Capacitacion | Catedral Inmaculada Concepcion | Iglesia Catedral
 ar-3838879	-38.990597	-64.095709	5.0	480	hall+square+name	Río Colorado	Municipalidad de Río Colorado | point of the name | Plaza San Martin | Plaza Rio Colorado
 ar-3838902	-31.170909	-64.316095	1.7	279	name	Río Ceballos	point of the name
 ar-3839263	-29.278462	-65.058532	4.9	312	square+hall+name	Recreo	Plaza 25 de Mayo | MUNICIPALIDAD DE RECREO | point of the name
@@ -331,7 +331,7 @@ ar-3839307	-43.299527	-65.105560	1.8	480	plaza+name	Rawson	point of the name | P
 ar-3839479	-31.252443	-61.491651	5.9	1428	church+square+hall+name	Rafaela	Plaza 25 de Mayo | Plaza 25 de Mayo | Municipalidad de Rafaela | point of the name
 ar-3839490	-26.870854	-60.215451	5.0	169	hall+square+name	Quitilipi	Plaza San Martín | Municipalidad de Quitilipi | point of the name
 ar-3839982	-38.880211	-62.074718	2.5	179	church+name	Punta Alta	point of the name | Parroquia María Auxiliadora | Plaza Belgrano
-ar-3840092	-42.767644	-65.036224	5.2	163	church+plaza+hall+name	Puerto Madryn	Municipalidad de Puerto Madryn | point of the name | Parroquia Sagrado Corazón de Jesús | Plaza José de San Martín
+ar-3840092	-42.767644	-65.036224	5.2	163	plaza+church+hall+name	Puerto Madryn	Municipalidad de Puerto Madryn | point of the name | Parroquia Sagrado Corazón de Jesús | Plaza José de San Martín
 ar-3840259	-22.051241	-63.691781	3.0	71	church+name	Profesor Salvador Mazza	point of the name | Iglesia Nuestra Señora de Lujan | Plaza 9 de Julio | Parroquia Nuestra Señora de Luján S. M.
 ar-3840300	-26.791185	-60.441161	6.6	196	square+cathedral+name	Presidencia Roque Sáenz Peña	Catedral San Roque | Plaza San Martín | Plaza San Martin | point of the name
 ar-3840885	-38.952320	-68.227061	3.9	64	church+square+name	Plottier	Plaza San Martín | point of the name | Parroquia San Antonio de Padua
@@ -443,8 +443,8 @@ ar-3866163	-31.658198	-64.433656	4.1	428	church+plaza+hall+name	Alta Gracia	poin
 ar-3866242	-38.977567	-67.826971	2.7	287	hall	Allen	Municipalidad de Allen
 ar-3866367	-26.820157	-65.142750	2.9	784	plaza+hall	Alderetes	Municipalidad de Alderetes | Plaza 24 de Septiembre | Plaza De Alderetes | Plaza De Alderetes
 ar-3866496	-27.431231	-65.614694	5.9	61	church+square+hall+name	Aguilares	Municipalidad de Aguilares | Plaza 25 de Mayo | point of the name | Parroquia Nuestra Señora del Carmen - Aguilares
-ar-6693228	-34.614347	-58.397643	2.4	422	cathedral	Balvanera	Basílica Santa Rosa de Lima
-ar-6693230	-34.629122	-58.463585	2.8	2411	church+plaza+cathedral	Villa Santa Rita	Basilica de San José de Flores | Iglesia de la Comunidad Metropolitana Argentina | Plaza Pueyrredón | Plaza General Pueyrredón
+ar-6693228	-34.613654	-58.386407	4.1	1135	plaza+church+hall+square	Balvanera	Cabildo Home | Plaza Mayor | Iglesia Santo Domingo San Telmo | Plaza Montserrat
+ar-6693230	-34.629122	-58.463585	2.8	2411	plaza+church+cathedral	Villa Santa Rita	Basilica de San José de Flores | Iglesia de la Comunidad Metropolitana Argentina | Plaza Pueyrredón | Plaza General Pueyrredón
 ar-7116866	-33.674591	-65.461769	6.4	199	church+square+hall+name	Villa Mercedes	Municipalidad de Villa Mercedes | Plaza San Martín | point of the name | point of the name
 ar-7284819	-33.183615	-66.312712	1.8	479	name	La Punta	point of the name | Plaza de los Niños
 ar-7535637	-34.662909	-58.365158	4.6	351	church+plaza+cathedral	Avellaneda	Catedral Anglicana 276 | Catedral de Avellaneda - Lanús | Parroquia de la Asuncion de Avel | Plaza de Avellaneda
@@ -472,14 +472,14 @@ bo-3904906	-17.783659	-63.181808	5.1	33	plaza+cathedral+name	Santa Cruz de la Si
 bo-3905658	-16.374000	-60.960248	7.2	636	hall+square+cathedral+name	San Ignacio de Velasco	Plaza Principal 31 de Julio | Catedral de San Ignacio de Velasco | point of the name | Alcaldía Municipal de San Ignacio de Velasco
 bo-3906194	-17.403843	-66.040265	2.0	36	name	Sacaba	point of the name | Plaza 6 de Agosto de Sacaba
 bo-3906466	-10.997847	-66.075576	5.9	171	church+plaza+cathedral+square+name	Riberalta	Catedral Nuestra Senora del Carmen | Plaza de Armas 3 de Febrero | point of the name | Parroquia Nuestra Señora del Carmen - Riberalta
-bo-3906791	-17.397673	-66.280891	4.7	52	plaza+hall+church+name	Quillacollo	Alcaldia Municipal De Quillacollo | point of the name | Santuario de Urcupiña | Plaza 6 de Agosto
+bo-3906791	-17.397673	-66.280891	4.7	52	church+plaza+hall+name	Quillacollo	Alcaldia Municipal De Quillacollo | point of the name | Santuario de Urcupiña | Plaza 6 de Agosto
 bo-3907080	-17.545222	-65.836266	2.4	110	plaza+name	Punata	point of the name | Plaza 18 de Mayo | Plazuela de los Excombatientes
 bo-3907584	-19.589214	-65.752914	5.7	30	church+cathedral+plaza+square+name	Potosí	Catedral De Potosí | point of the name | Plaza 25 de Mayo | Parroquia La Merced - Potosí
 bo-3908339	-17.244146	-67.911026	1.7	698	square	Patacamaya	Plaza Bolívar
 bo-3909234	-17.969639	-67.114172	4.7	103	plaza+cathedral+name	Oruro	Catedral Nuestra Senora de la Asuncion | point of the name | Plaza 10 de Febrero | Plaza 10 de Febrero
 bo-3910027	-17.342317	-63.256003	6.3	66	hall+cathedral+square+name	Montero	Catedral Nuestra Senora de las Mercedes | Plaza Principal de Montero | point of the name
 bo-3911409	-18.422815	-66.585277	2.3	165	plaza+name	Llallagua	point of the name | Plaza 6 de Agosto | Plaza 6 de Agosto
-bo-3911925	-16.495918	-68.137079	6.0	622	plaza+square+cathedral	La Paz	Basilica of Saint Francis | Plaza Mayor Bolivia | Plaza Mayor | Plaza Mayor de San Francisco
+bo-3911925	-16.495918	-68.137079	6.0	622	plaza+cathedral+square	La Paz	Basilica of Saint Francis | Plaza Mayor Bolivia | Plaza Mayor | Plaza Mayor de San Francisco
 bo-3915350	-10.810959	-65.351376	2.3	922	plaza+square	Guayaramerín	Plaza Principal Hernan Roca | Plaza Hernán Roca Casanovas | Parroquia Inmaculada Concepción de Guayaramerin | Plaza Hernan Roca Cazanova
 bo-3918938	-17.754469	-62.996198	4.8	24	church+square+name	Cotoca	Plaza Principal de Cotoca | point of the name | Santuario de la Purísima Concepción de la Virgen de Cotoca | Plaza Cotoca
 bo-3919902	-17.388537	-66.240785	2.0	78	plaza+name	Colcapirhua	point of the name | Plaza 15 de Abril
@@ -537,7 +537,7 @@ cl-3877146	-36.141292	-71.822362	4.6	55	church+square+name	Parral	Plaza de Armas
 cl-3877739	-33.810211	-70.738869	5.1	80	square+name	Paine	Plaza de Armas de Paine | point of the name | Plaza Libertad
 cl-3877793	-38.767318	-72.595720	3.1	25	plaza+church+name	Padre Las Casas	point of the name | Parroquia San Francisco de Asís | Plaza Activa | Plaza Los Caciques
 cl-3877794	-33.554397	-70.793709	2.6	2118	plaza+square	Padre Hurtado	Plaza Centro de Atención Municipal Ciudad Satélite | Parque Central Oriente 200 | Plaza Mirasol | Plaza MadreSelva
-cl-3877918	-30.603150	-71.202942	7.9	30	church+plaza+hall+square+name	Ovalle	Plaza de Armas de Ovalle | Ilustre Municipalidad de Ovalle | point of the name | Plaza de Armas
+cl-3877918	-30.603150	-71.202942	7.9	30	hall+square+church+plaza+name	Ovalle	Plaza de Armas de Ovalle | Ilustre Municipalidad de Ovalle | point of the name | Plaza de Armas
 cl-3877949	-40.573962	-73.135430	8.8	51	plaza+hall+square+cathedral+name	Osorno	Catedral San Mateo | Plaza de Armas de Osorno | I. Municipalidad de Osorno | Iglesia Catedral San Mateo Apóstol
 cl-3878431	-33.454277	-70.593713	4.5	606	plaza+hall+name	Ñuñoa	Ilustre Municipalidad de Ñuñoa | point of the name | Plaza Ñuñoa
 cl-3878456	-38.745134	-72.952005	4.7	686	plaza+square+church+name	Nueva Imperial	Plaza De Armas | point of the name | Parroquia San Miguel Arcángel | Plaza Pedro de Valdivia
@@ -563,13 +563,13 @@ cl-3884806	-33.442266	-70.543450	2.3	236	plaza+name	La Reina	point of the name |
 cl-3885273	-33.286590	-70.872872	4.5	85	church+square+name	Lampa	Plaza de Armas de Lampa | point of the name | Parroquia Nuestra Senora del Carmen | Plaza Lampa
 cl-3885937	-33.520137	-70.600774	4.2	438	hall+name	La Florida	Municipalidad de La Florida | point of the name | Plaza Cívica de La Florida
 cl-3886405	-32.788927	-71.200507	2.7	475	hall	La Calera	Municipalidad de la Calera
-cl-3886460	-38.766495	-72.753299	3.2	269	church+plaza+name	Labranza	point of the name | Parroquia Jesús de la Misericordia | Plaza Heriberto Neira | Plaza de Labranza
+cl-3886460	-38.766495	-72.753299	3.2	269	plaza+church+name	Labranza	point of the name | Parroquia Jesús de la Misericordia | Plaza Heriberto Neira | Plaza de Labranza
 cl-3887127	-20.214191	-70.152223	4.6	151	plaza+hall+square+name	Iquique	Plaza de Armas Iquique | point of the name | Plaza Prat
 cl-3887344	-31.632768	-71.168557	5.2	192	church+square+name	Illapel	Plaza de Armas Illapel | point of the name | Parroquia Fátima Illapel | Parroquia San Rafael
 cl-3887781	-36.791934	-73.099202	2.5	571	hall	Hualpén	Municipalidad De Hualpen
 cl-3888214	-32.789433	-71.209008	0.8	137	plaza	Hacienda La Calera	Plaza El Roble | Plaza México
 cl-3888523	-36.975654	-72.938357	4.3	623	plaza+hall+name	Hualqui	Municipalidad de Hualqui | point of the name | Plaza de Hualqui | Plaza Hualqui
-cl-3888749	-34.064648	-70.726305	5.5	442	church+square+name	Graneros	Plaza de Armas de Graneros | Plaza de Armas Graneros | point of the name | Parroquia Graneros
+cl-3888749	-34.064648	-70.726305	5.5	442	square+church+name	Graneros	Plaza de Armas de Graneros | Plaza de Armas Graneros | point of the name | Parroquia Graneros
 cl-3889867	-33.518894	-70.679895	1.8	1009	square	Lo Espejo	Parque Central Avenida Salvador Allende | Plaza Fernandez Albano
 cl-3890596	-33.400078	-71.693937	4.7	312	plaza+hall+name	El Quisco	Municipalidad El Quisco | point of the name | Plaza El Quisco | Plaza Manutara
 cl-3892870	-34.985434	-71.239182	5.4	38	church+hall+square+name	Curicó	Municipalidad de Curicó | Plaza de Armas de Curicó | point of the name | Iglesia la Matriz
@@ -590,7 +590,7 @@ cl-3895138	-36.917128	-73.030751	2.4	1361	hall	Chiguayante	Municipalidad de Chig
 cl-3896105	-35.966972	-72.315468	6.5	675	church+hall+square+name	Cauquenes	Municipalidad de Cauquenes | Plaza de Armas de Cauquenes | point of the name | Iglesia San Pedro
 cl-3896218	-42.481845	-73.763961	4.8	96	church+plaza+cathedral+name	Castro	Catedral De Castro | point of the name | Iglesia San Francisco de Castro | Plaza de Castro
 cl-3896433	-33.546958	-71.603205	5.1	1096	plaza+hall+church+name	Cartagena	I. Municipalidad de Cartagena | point of the name | Parroquia Virgen Medianera | Plaza Cartagena
-cl-3896924	-37.800388	-73.399167	4.4	532	church+square+name	Cañete	Plaza De Armas | point of the name | Parroquia Nuestra Señora del Carmen | Plaza Cañete Centro
+cl-3896924	-37.800400	-73.399029	3.6	520	square+name	Cañete	Plaza De Armas | point of the name | Plaza Cañete Centro
 cl-3897322	-27.067650	-70.822004	5.5	734	hall+plaza+church+name	Caldera	Ilustre Municipalidad de Caldera | point of the name | Iglesia de San Vicente de Paul | Plaza Caldera
 cl-3897347	-22.462439	-68.927373	6.9	113	plaza+cathedral+square+name	Calama	Catedral San Juan Bautista | La Plaza Del Centro - Calama | point of the name | Plaza Club Bar
 cl-3897774	-33.731799	-70.741747	7.7	408	church+square+hall+name	Buin	I. Municipalidad De Buin | Plaza de Armas de Buin | Plaza Central Buin | point of the name
@@ -601,7 +601,7 @@ cl-3899629	-37.798771	-72.708745	4.7	250	square+church+plaza+name	Angol	Plaza de
 cl-3899695	-41.868287	-73.828714	8.9	259	cathedral+square+hall+name	Ancud	Ilustre Municipalidad de Ancud | Catedral San Carlos | Plaza de Armas | Plaza De Armas De Ancud
 cl-3899887	-20.268840	-70.102047	4.0	184	square+hall	Alto Hospicio	Municipalidad Alto Hospicio
 cl-3900190	-41.394246	-72.914549	1.8	372	name	Alerce	point of the name | Plaza Los Colonos
-cl-3950116	-37.800388	-73.399167	4.2	1026	church+square+name	Cañete	Plaza De Armas | point of the name | Parroquia Nuestra Señora del Carmen | Plaza Cañete Centro
+cl-3950116	-37.800400	-73.399029	3.3	1017	square+name	Cañete	Plaza De Armas | point of the name | Plaza Cañete Centro
 cl-6458708	-39.812706	-73.222679	1.3	699	name	Las Animas	point of the name
 cl-6693576	-36.841429	-73.103758	5.9	65	hall+square+name	San Pedro de la Paz	Municipalidad de San Pedro de la Paz | Plaza Municipalidad San Pedro de la Paz | point of the name
 cl-7114244	-33.402765	-70.633063	2.9	316	square	Recoleta	Parque Central | Parque Central
@@ -653,7 +653,7 @@ co-3673045	7.376281	-72.648058	10.1	292	church+cathedral+square+hall+name	Pamplo
 co-3673164	3.527346	-76.300279	7.6	393	cathedral+hall+square	Palmira	Catedral Nuestra Señora del Rosario del Palmar | Alcaldía de Palmira | Parque Bolívar | Parque Bolivar
 co-3673220	10.743654	-74.749638	5.1	627	church+square+hall	Palmar de Varela	Alcaldía de Palmar de Varela | Plaza Principal | Iglesia San Juan Bautista
 co-3674292	4.704876	-74.230051	4.6	131	church+hall+square	Mosquera	Alcaldía de Mosquera | Parque Principal | Parroquia María Auxiliadora
-co-3674453	8.755471	-75.886715	5.0	1069	hall+square	Montería	Alcaldia De Montería | Parque central | Parque Central Monteria
+co-3674453	8.755471	-75.886715	5.0	1069	square+hall	Montería	Alcaldia De Montería | Parque central | Parque Central Monteria
 co-3674470	7.975534	-75.415250	1.9	102	hall	Montelíbano	Alcaldía de Montelíbano
 co-3674654	1.146226	-76.648094	5.8	578	hall+cathedral+name	Mocoa	Catedral San Miguel | Alcaldía Municipal de Mocoa | point of the name
 co-3674962	6.244774	-75.573914	5.7	330	square+hall+name	Medellín	Alcaldía de Medellín | Alcaldía de El Bagre | Plaza de la Libertad | point of the name
@@ -670,7 +670,7 @@ co-3678674	9.560763	-73.332952	3.7	339	church+hall+name	La Jagua de Ibirico	Alca
 co-3679065	6.157741	-75.643516	5.6	202	church+square+hall+name	La Estrella	Parque Principal de la Estrella | point of the name | Santuario Y Basílica En La Estrella Antioquia | Parroquia de Nuestra Señora de Chiquinquirá
 co-3679277	5.454107	-74.663465	6.5	921	hall+cathedral+square	La Dorada	Alcaldía Municipal De La Dorada | Catedral de La Dorada | Parque Bolívar
 co-3680387	3.261677	-76.540962	4.8	363	church+square+name	Jamundí	Parque principal Jamundi | point of the name | Parroquia Nuestra Señora del Socorro | Parroquia Nuestra Señora del Rosario
-co-3680450	6.172506	-75.609144	6.0	143	square+church+hall+name	Itagüí	Parque Principal De Itagüi | Alcaldía de Itagüí | point of the name | Parroquia Nuestra Señora del Rosario de Itagüí
+co-3680450	6.172506	-75.609144	6.0	143	church+square+hall+name	Itagüí	Parque Principal De Itagüi | Alcaldía de Itagüí | point of the name | Parroquia Nuestra Señora del Rosario de Itagüí
 co-3680656	4.435065	-75.219709	4.1	1040	square+church+cathedral	Ibagué	Catedral de Ibagué | Parque Principal De Ciudadela Confenalco | Parroquia Divina Eucaristía
 co-3681957	3.540795	-73.707564	5.5	1004	square+church+hall	Granada	Alcaldia De Granada Meta | Parque Principal Granada Meta | Parque Principal Granada Meta | Parque Central
 co-3682018	7.067719	-73.169486	6.9	150	plaza+cathedral+square+name	Girón	Catedral Nuestra Señora De Las Nieves, Giron, Santander | Plaza Central de Giron | Parque Principal | point of the name
@@ -688,7 +688,7 @@ co-3682649	4.687117	-74.098265	1.7	2716	hall	Engativá	Alcaldía Local de Engati
 co-3684666	9.716315	-75.121342	6.3	149	hall+church+square+name	El Carmen de Bolívar	Plaza Principal | Alcaldia Municipal De El Carmen De Bolivar | Parque Central El Carmen De Bolivar | Santuario Nuestra Senora Del Carmen
 co-3685084	5.827913	-73.034062	6.8	92	plaza+hall+cathedral+name	Duitama	Catedral de Duitama | Alcaldia de Duitama | point of the name | Plaza de Los Libertadores
 co-3685095	4.833931	-75.671322	3.8	285	hall+name	Dosquebradas	Alcaldia De Dosquebradas | point of the name
-co-3685533	7.886322	-72.503915	6.0	1485	church+cathedral+square	Cúcuta	Catedral San Jose de Cucuta | Parque Santander | La Catedral Del Sabor | Parque Santander
+co-3685533	7.886322	-72.503915	6.0	1485	church+square+cathedral	Cúcuta	Catedral San Jose de Cucuta | Parque Santander | La Catedral Del Sabor | Parque Santander
 co-3685823	9.314795	-75.292194	4.6	829	church+square	Corozal	Parque Santander De Corozal | Plaza Principal de Corozal | Iglesia de San José | Parroquia San José de Corozal
 co-3685949	6.346160	-75.508094	7.2	122	hall+church+square+name	Copacabana	Municipio de Copacabana | Alcaldía de Copacabana | Parque Principal | point of the name
 co-3686279	11.013523	-74.252182	3.6	216	hall+church	Ciénaga	Alcaldía de Ciénaga Magdalena | Parroquia Sagrado Corazón de Jesús - Ciénaga Magdalena
@@ -707,8 +707,8 @@ co-3688451	3.883300	-77.033300	2.9	530	church+cathedral	Buenaventura	Iglesia Cat
 co-3688452	3.888144	-77.077187	3.7	796	cathedral+hall	Buenaventura	Alcaldia Distrital de Buenaventura! | Catedral San Buenaventura | Plaza Alcaldía Distrital
 co-3688465	7.117328	-73.130088	4.2	1606	square+plaza+hall	Bucaramanga	Alcaldía de Bucaramanga | Parque Principal García Rovira | Plaza de La Democracia | Plaza Luis Carlos Galan
 co-3688566	9.972876	-73.886378	4.7	168	square+hall+name	Bosconia	point of the name | Parque San Martín Bosconia Cesar | Plaza Principal Bosconia | alcaldia de Bosconia
-co-3688689	4.649956	-74.062940	2.7	2173	cathedral+plaza	Bogotá	Basílica | Basílica Menor Nuestra Señora de Lourdes | Plaza de Lourdes | Plaza Lourdes, Chapinero Bogota
-co-3688928	6.335070	-75.558221	7.8	52	church+hall+cathedral+square+name	Bello	Alcaldía De Bello | Parque Principal de Bello | point of the name | Parroquia Nuestra Señora del Rosario
+co-3688689	4.649956	-74.062940	2.7	2173	plaza+cathedral	Bogotá	Basílica | Basílica Menor Nuestra Señora de Lourdes | Plaza de Lourdes | Plaza Lourdes, Chapinero Bogota
+co-3688928	6.335070	-75.558221	7.8	52	church+cathedral+square+hall+name	Bello	Alcaldía De Bello | Parque Principal de Bello | point of the name | Parroquia Nuestra Señora del Rosario
 co-3689002	6.225876	-75.600494	1.7	128	name	Belén	point of the name
 co-3689147	10.988057	-74.790105	5.6	742	plaza+square+cathedral	Barranquilla	Catedral Metropolitana Maria Reina de Barranquilla | Plaza Catedral | Catedral De Barranquilla | Catedral Maria Reina
 co-3689169	7.062096	-73.858214	2.1	674	cathedral	Barrancabermeja	Catedral de Vida
@@ -730,12 +730,12 @@ co-7033310	4.635539	-74.082688	2.5	1073	plaza+square	Teusaquillo	Plaza Santander
 co-7033318	4.619398	-74.157274	2.4	1724	church+hall	Kennedy	Alcaldía Local de Kennedy | Iglesia Santa Margarita María de Alacoque
 co-7033320	4.590026	-74.113671	2.4	941	church+square	Antonio Nariño	Parque Santander | Parroquia Nuestra Señora de la Paz
 co-7033321	4.581307	-74.114960	1.8	1397	hall	Rafael Uribe Uribe	Alcaldía Local Rafael Uribe Uribe
-co-7504627	4.597948	-74.075703	9.4	814	cathedral+square+church+plaza+hall	Santa Fé	Catedral Primada de Colombia | Plaza de Bolívar | Alcaldía Mayor de Bogotá | Cabildo Mayor Muisca Chibcha Bacatá
+co-7504627	4.597945	-74.075676	7.1	816	cathedral+church+plaza+square+hall	Santa Fé	Catedral Primada de Colombia | Plaza de Bolívar | Cabildo Mayor Muisca Chibcha Bacatá | Iglesia San Ignacio Bogota
 co-8183333	7.097549	-73.109977	1.9	585	square	Comuna 9 - La Pedregosa	Parque San Martín
 co-9862341	4.601966	-74.081873	5.2	391	cathedral+square	Los Mártires	Basilica del Sagrado Corazon de Jesus - El Voto Nacional | Plaza Los Mártires | Plaza de los Mártires
 cr-12366826	9.907454	-84.039881	2.2	58	church+name	Tirrases	point of the name | Parroquia Santa Eduviges
 cr-12369475	9.988904	-84.108431	2.3	221	church+name	Miraflores	point of the name | point of the name | Iglesia Santa Maria de Miraflores
-cr-13450529	9.932806	-84.077981	3.8	387	cathedral+plaza+name	Catedral	La Catedral San José | point of the name | Plaza Juan Mora | Plaza de la Cultura
+cr-13450529	9.932806	-84.077981	3.7	387	cathedral+plaza+name	Catedral	La Catedral San José | point of the name | Plaza Juan Mora | Plaza de la Cultura
 cr-13450685	10.013900	-84.243774	1.5	136	name	San José	point of the name
 cr-3621006	9.920285	-84.054261	5.0	712	plaza+church+square+name	Zapote	Parque República De Nicaragua | Parque Central de Zapote | point of the name | Parroquia Inmaculada Concepción de Zapote
 cr-3621143	9.949332	-84.100174	1.5	649	name	Uruca	point of the name | Plaza de la Uruca
@@ -797,7 +797,7 @@ cr-3624955	10.016345	-84.214015	9.7	266	church+plaza+square+hall+cathedral+name	
 cr-6612154	9.960928	-84.047615	2.3	146	square+hall	San Vicente de Moravia	Municipalidad de Moravia
 cu-3534332	23.081226	-82.357576	1.3	327	name	Víbora Park	point of the name
 cu-3534363	21.258465	-78.149909	1.7	148	name	Vertientes	point of the name | Plaza Primero de Mayo
-cu-3534599	23.138190	-82.392890	2.5	1015	church+cathedral	Vedado	Catedral de  La Santísima Trinidad de la Habana | Convento San Juan de Letrán. La Habana.
+cu-3534599	23.135363	-82.388672	2.3	868	square+name	Vedado	Parque Martin Luther King | point of the name
 cu-3534915	21.805111	-79.984214	4.3	377	square+church+name	Trinidad	Plaza Mayor | point of the name | Iglesia Parroquial de la Santísima Trinidad | Plazuela de Segarte
 cu-3536724	22.968816	-82.387547	1.4	221	name	Santiago de las Vegas	point of the name
 cu-3536729	20.021429	-75.829421	6.1	108	cathedral+hall+name	Santiago de Cuba	Catedral de Nuestra Senora de la Asuncion | Ayuntamiento de Santiago de Cuba | point of the name | Parroquia Santa Teresita del Niño Jesús, Santiago de Cuba
@@ -827,7 +827,7 @@ cu-3558729	23.021294	-82.411301	1.9	225	square	Fontanar	Parque del Martí
 cu-3558771	21.526886	-78.225811	1.4	228	name	Florida	point of the name
 cu-3563504	20.299601	-76.244103	1.0	909	name	Contramaestre	point of the name
 cu-3563559	22.504047	-83.515462	1.4	102	name	Consolación del Sur	point of the name
-cu-3564124	22.145841	-80.452910	4.8	88	square+hall+name	Cienfuegos	Parque Central José Martí | point of the name | Palacio de Gobierno
+cu-3564124	22.145841	-80.452910	4.8	88	hall+square+name	Cienfuegos	Parque Central José Martí | point of the name | Palacio de Gobierno
 cu-3564178	21.841967	-78.760095	3.3	161	square+name	Ciego de Ávila	Parque Martí. | point of the name
 cu-3564436	23.113383	-82.376186	1.4	185	name	Cerro	point of the name
 cu-3565432	23.036195	-81.209924	1.7	640	square	Cárdenas	Parque de los Martires
@@ -840,7 +840,7 @@ cu-3568312	22.812897	-82.763184	3.2	535	square+name	Artemisa	Parque Libertad | p
 cu-3568342	23.038215	-82.365143	1.5	44	name	Arroyo Naranjo	point of the name
 cu-3569175	23.110881	-82.416296	2.1	728	church+name	Almendares	point of the name | Iglesia de San Agustin
 cu-3746183	23.138771	-82.378114	2.4	1307	square	Centro Habana	Parque de los Mártires Universitarios | Parque de los Mártires
-cu-3746184	23.141111	-82.351771	3.3	1454	square+cathedral	La Habana Vieja	Catedral de la Virgen María de la Concepción Inmaculada de La Habana | Plaza de la Catedral
+cu-3746184	23.136468	-82.348607	2.2	1311	church+plaza+name	La Habana Vieja	point of the name | Convento de San Francisco de Asis | Plaza de San Francisco de Asís | Plaza De Las Palomas
 cu-6956647	23.000206	-82.388120	1.4	230	name	Boyeros	point of the name
 cu-6956648	23.090608	-82.365226	0.3	490		Diez de Octubre	Plaza Roja
 cu-8393989	23.116655	-82.387314	0.6	472	church	Plaza de la Revolución	Parroquia Cristo Rey, La Habana
@@ -849,7 +849,7 @@ do-3491946	18.484258	-69.899887	1.4	121	name	Villa Consuelo	point of the name
 do-3491948	19.562406	-70.874538	4.2	97	church+hall+name	Villa Bisonó	Alcaldía Villa Bisonó Navarrete | point of the name | Parroquia Santa Ana | Plaza Francisco II
 do-3491952	18.671687	-70.174233	4.0	179	church+square+name	Villa Altagracia	Parque Municipal | point of the name | Parroquia Nuestra Senora de la Altagracia
 do-3492517	19.486155	-70.611298	3.4	313	church+hall	Tamboril	Alcaldia de Tamboril | Parroquia San Rafael Arcangel
-do-3492908	18.471492	-69.892000	5.7	317	square+church+name	Santo Domingo	Parque Independencia | point of the name | Parque Independencia | Iglesia Santa Expiación Central
+do-3492908	18.471492	-69.892000	5.7	317	church+square+name	Santo Domingo	Parque Independencia | point of the name | Parque Independencia | Iglesia Santa Expiación Central
 do-3492914	19.450450	-70.706315	2.9	942	hall+cathedral	Santiago de los Caballeros	Catedral Metropolitana Santiago Apóstol | Palacio Consistorial | Plaza lorenzo vargas
 do-3492985	18.204918	-71.094537	4.3	961	hall+square	Santa Cruz de Barahona	Alcaldía de Barahona | Parque Central de Barahona | Parque Central
 do-3493032	18.465751	-69.299136	2.5	533	church+hall	San Pedro de Macorís	Ayuntamiento de SPM | Parroquia Nuestra Señora de la Altagracia-Hazim
@@ -901,8 +901,8 @@ ec-3651297	-0.248097	-79.184298	1.8	1366	cathedral	Santo Domingo de los Colorado
 ec-3651356	-3.452289	-79.960049	2.8	175	hall	Santa Rosa	Alcaldía de Santa Rosa
 ec-3651438	-2.226850	-80.857803	7.0	98	cathedral+square+hall+name	Santa Elena	Municipalidad De Santa Elena | Parque Central Vicente Rocafuerte | Catedral Católica Emperatriz Santa Elena | point of the name
 ec-3652100	-2.213187	-80.953346	1.5	109	church	Salinas	Iglesia San Jose Anexa Colegio Rubira | Santuario Catolico San Jose
-ec-3652350	-1.672699	-78.648029	7.4	186	plaza+hall+cathedral+name	Riobamba	Catedral Católica San Pedro de Riobamba | Municipio de Riobamba | Alcaldia De Riobamba | point of the name
-ec-3652462	-0.220291	-78.511933	9.5	90	plaza+church+hall+cathedral+square+name	Quito	Catedral Metropolitana de Quito | Municipio de Quito | Plaza de la Independencia | point of the name
+ec-3652350	-1.672699	-78.648029	7.4	186	cathedral+plaza+hall+name	Riobamba	Catedral Católica San Pedro de Riobamba | Municipio de Riobamba | Alcaldia De Riobamba | point of the name
+ec-3652462	-0.220291	-78.511933	9.5	90	church+plaza+hall+cathedral+square+name	Quito	Catedral Metropolitana de Quito | Municipio de Quito | Plaza de la Independencia | point of the name
 ec-3652567	-1.024354	-79.466304	3.2	238	square+name	Quevedo	Parque Central | point of the name
 ec-3652584	-1.485608	-77.996760	6.2	169	church+square+cathedral+name	Puyo	Catedral Catolica de Puyo | Parque Central 12 de Mayo | point of the name | Parroquia El Triunfo Pastaza
 ec-3652684	-0.957335	-78.696134	2.6	97	cathedral	Pujilí	Iglesia Matriz Del Canton Pujili | point of the name
@@ -923,13 +923,13 @@ ec-3655131	-2.227920	-80.920230	1.8	1408	hall	La Libertad	Alcaldía de La Libert
 ec-3655185	0.084867	-76.883003	5.6	68	church+square+cathedral+name	Nueva Loja	Catedral Nuestra Señora de El Cisne | Parque Central l | point of the name | Parroquia 10 De Agosto
 ec-3655272	0.005135	-79.398267	3.6	906	church+square	La Concordia	Parque Central La Concordia | Parque Central La Concordia | Iglesia Santa Teresita | Parroquia Sagrados Corazones. La Concordia-Santo Domingo.
 ec-3655446	-1.348391	-80.579349	4.4	199	square+name	Jipijapa	Plaza de la Libertad | Parque Central De Jipijapa | point of the name
-ec-3655673	0.351698	-78.118315	4.3	302	hall+cathedral	Ibarra	Ilustre Municipio de San Miguel de Ibarra | La Catedral | point of the name
+ec-3655673	0.351698	-78.118315	4.3	302	cathedral+hall	Ibarra	Ilustre Municipio de San Miguel de Ibarra | La Catedral | point of the name
 ec-3655720	-3.474640	-80.235690	2.3	683	hall	Huaquillas	Municipio de Huaquillas
-ec-3657509	-2.190337	-79.880945	3.8	599	church+cathedral+plaza	Guayaquil	Basílica Menor Nuestra Señora de La Merced | Parroquia La Merced de Guayaquil | Plaza Pedro Carbo Noboa | Plaza Garibaldi
-ec-3657990	0.966607	-79.652253	5.6	179	hall+square+name	Esmeraldas	Municipio de Esmeraldas | Parque Central | point of the name
+ec-3657509	-2.190337	-79.880945	3.8	599	plaza+church+cathedral	Guayaquil	Basílica Menor Nuestra Señora de La Merced | Parroquia La Merced de Guayaquil | Plaza Pedro Carbo Noboa | Plaza Garibaldi
+ec-3657990	0.966607	-79.652253	5.6	179	square+hall+name	Esmeraldas	Municipio de Esmeraldas | Parque Central | point of the name
 ec-3658192	-2.168773	-79.834305	2.1	209	church+name	Eloy Alfaro	point of the name | Santuario del Divino Niño
 ec-3658501	-1.864521	-79.979902	5.5	348	church+plaza+hall+name	Daule	Alcaldía de Daule | point of the name | Iglesia Santa Clara de Asis
-ec-3658666	-2.897603	-79.004990	7.9	120	plaza+church+cathedral+hall+name	Cuenca	Catedral de la Inmaculada Concepción | Municipio Cuenca | point of the name | Santuario Mariano del Carmen de la Asuncion
+ec-3658666	-2.897603	-79.004990	7.9	120	church+plaza+cathedral+hall+name	Cuenca	Catedral de la Inmaculada Concepción | Municipio Cuenca | point of the name | Santuario Mariano del Carmen de la Asuncion
 ec-3659139	-0.699111	-80.094844	7.0	112	church+hall+square+name	Chone	Parque Central | Municipio de Chone | point of the name | Parroquia Eclesiástica San Cayetano
 ec-3659578	0.041404	-78.143406	5.8	94	cathedral+square+name	Cayambe	Parque Central Cayambe | point of the name | La Catedral De La Parrilla | Iglesia Matriz De Cayambe
 ec-3660418	-1.798245	-79.531421	5.2	560	cathedral+square+hall	Babahoyo	Alcaldía de Babahoyo | Parque Central Babahoyo | Municipio de Babahoyo
@@ -978,7 +978,7 @@ gt-3592286	14.842821	-91.318226	2.9	414	hall+name	Nahualá	Municipalidad de Nahu
 gt-3592362	15.475921	-88.828621	4.6	1427	church+hall+square	Morales	Gobierno Municipal de Morales Izabal | Parque Central de Morales | Parroquia San José, Morales
 gt-3592483	15.045035	-91.408255	4.9	88	hall+square+name	Momostenango	Municipalidad de Momostenango | Parque Central De Momostenango | point of the name
 gt-3592519	14.630648	-90.605997	2.3	275	church+name	Mixco	point of the name | Parroquia Santo Domingo de Guzmán
-gt-3592609	14.534408	-91.502846	6.8	355	square+hall+cathedral	Mazatenango	Municipalidad de Mazatenango | Catedral de San Bartolomé | Parque Central de Mazatenango | Municipalidad de San Gabriel Suchitepéquez Administración 2020-2024
+gt-3592609	14.534346	-91.502803	5.8	356	hall+square+cathedral	Mazatenango	Municipalidad de Mazatenango | Catedral de San Bartolomé | Parque Central de Mazatenango
 gt-3592753	14.908852	-92.056881	4.3	325	church+hall+square	Malacatán	Palacio Municipal De Malacatan | Parque Central | Parroquia Santa Lucia
 gt-3593311	14.677159	-90.543546	2.0	92	church+name	Lo de Fuentes	point of the name | Iglesia Nuestra Señora del Carmen
 gt-3594703	14.872109	-91.562036	4.1	73	hall+square	La Esperanza	Parque Central | Municipalidad de La Esperanza | Plaza Villas De Antigua
@@ -1064,14 +1064,14 @@ mx-3514783	19.200302	-96.138243	9.8	195	cathedral+hall+square+name	Veracruz	Pala
 mx-3514785	16.339121	-92.564946	4.9	548	square+hall	Venustiano Carranza	Palacio municipal de venustiano carranza | Parque Central | Parque Central de Venustiano Carranza
 mx-3514868	25.673657	-97.812854	5.9	413	church+square+hall	Valle Hermoso	Presidencia Municipal de Valle Hermoso | Plaza principal | Parroquia Santa María De Guadalupe | Parroquia Sagrado Corazón de Jesús
 mx-3514876	20.690005	-88.201338	7.6	40	church+square+plaza+hall+name	Valladolid	Ayuntamiento de Valladolid | Parque Central De Valladolid | point of the name | Santuario de la abeja melipona
-mx-3514929	20.881513	-89.747762	8.8	102	hall+plaza+cathedral+square+name	Umán	H. Ayuntamiento de Umán | Catedral de Uman Yucatan. | Plaza Principal Umán | Parque principal del Centro de Umán
-mx-3515001	16.753753	-93.115649	11.3	224	plaza+square+cathedral+hall+name	Tuxtla	Catedral Metropolitana de San Marcos | Plaza Central | Jardín central | Parque Central
+mx-3514929	20.881513	-89.747762	8.8	102	plaza+hall+cathedral+square+name	Umán	H. Ayuntamiento de Umán | Catedral de Uman Yucatan. | Plaza Principal Umán | Parque principal del Centro de Umán
+mx-3515001	16.753753	-93.115649	11.3	224	hall+plaza+square+cathedral+name	Tuxtla	Catedral Metropolitana de San Marcos | Plaza Central | Jardín central | Parque Central
 mx-3515011	20.953524	-97.406723	6.1	748	plaza+square+hall+cathedral	Túxpam de Rodríguez Cano	La catedral | Parque Juarez tuxpan ver. | Ayuntamiento Tuxpan 26 | Plaza Crystal Tuxpan
 mx-3515040	20.210514	-87.462879	7.3	190	hall+cathedral+square+name	Tulum	H. Ayuntamiento Tulum | Palacio Municipal | Parque del Centro Ceremonial Maya | Catedral Tulum
 mx-3515042	19.646874	-99.168779	6.5	606	church+hall+square	Tultitlán de Mariano Escobedo	Plaza Hidalgo | Plaza Hidalgo | Gobierno Municipal de Tultitlan de Escobedo | H Ayuntamiento Sn Pedro Pochutla Oax
 mx-3515044	19.685538	-99.128386	4.2	145	hall+name	Tultepec	Presidencia Municipal Tultepec | Ayuntamiento de Tultepec 2019-2021 | Municipio de Tultepec | point of the name
 mx-3515062	20.080826	-98.368689	3.2	761	plaza+cathedral	Tulancingo	Catedral de Tulancingo | Plaza Cultural La Floresta | Plaza TecnoHidalgo | Plaza Paseo Terraza
-mx-3515064	20.055335	-99.343241	5.5	525	plaza+square+church+cathedral	Tula de Allende	Catedral de Tula | Plaza Centro | Parroquia de San José | Jardín Municipal
+mx-3515064	20.055335	-99.343241	5.5	525	church+plaza+square+cathedral	Tula de Allende	Catedral de Tula | Plaza Centro | Parroquia de San José | Jardín Municipal
 mx-3515259	19.201335	-99.141062	2.7	18	church+name	San Miguel Topilejo	point of the name | Parroquia de San Miguel Arcángel | Plaza Cholita
 mx-3515302	19.292174	-99.656614	10.5	835	plaza+church+cathedral+hall+square	Toluca de Lerdo	Catedral de Toluca | H. Ayuntamiento de Toluca | Plaza de los Mártires | Palacio Municipal de Toluca de Lerdo
 mx-3515349	19.614728	-98.119043	4.9	267	hall+church+name	Tlaxco	Municipio de Tlaxco | Parroquia de San Agustín. | point of the name | Santuario de las luciérnagas tlaxcala
@@ -1080,7 +1080,7 @@ mx-3515373	18.629853	-99.162642	2.8	600	hall	Tlaquiltenango	H. Ayuntamiento de T
 mx-3515384	17.547352	-98.581883	7.6	519	church+square+hall+cathedral+plaza	Tlapa de Comonfort	Presidencia municipal Tlapa de Comonfort, Guerrero | H. Ayuntamiento Municipal | Zocalo de Tlapa de Comonfort | Zócalo
 mx-3515386	19.962694	-97.216596	6.2	566	hall+church+square	Tlapacoyan	Parque Municipal de Tlapacoyan | Palacio Municipal | H Ayuntamiento | Parroquia Santiago Apóstol,Hueytamalco
 mx-3515428	19.288280	-99.166998	4.7	1114	hall+church+name	Tlalpan	Alcaldía Tlalpan | point of the name | Iglesia de San Agustin de las Cuevas | Plaza del Bolero
-mx-3515431	19.537440	-99.195170	8.7	154	church+plaza+cathedral+hall+name	Tlalnepantla	Explanada Catedral De Tlalnepantla | Presidencia Municipal | H. Ayuntamiento de Tlalnepantla de Baz | point of the name
+mx-3515431	19.537440	-99.195170	8.7	154	cathedral+church+plaza+hall+name	Tlalnepantla	Explanada Catedral De Tlalnepantla | Presidencia Municipal | H. Ayuntamiento de Tlalnepantla de Baz | point of the name
 mx-3515438	19.205405	-98.802322	2.8	40	hall	Tlalmanalco de Velázquez	Ayuntamiento de Tlalmanalco | Presidencia Municipal de Tlalmanalco
 mx-3515463	19.270040	-99.004724	1.7	1890	church+name	Tláhuac	point of the name | Parroquia San Pedro | Parroquia de San Pedro Apostol | Plaza La Estación
 mx-3515484	16.955511	-96.478920	6.9	210	square+hall+church	Tlacolula de Matamoros	H. Ayuntamiento de Tlacolula de Matamoros | Parque Juárez | Parque Juárez | Palacio Municipal
@@ -1088,8 +1088,8 @@ mx-3515504	21.142868	-88.152186	7.8	93	square+church+hall+name	Tizimín	Ayuntami
 mx-3515505	19.841241	-98.981444	7.0	352	church+hall+plaza+square+name	Tizayuca	Presidencia Municipal de Tizayuca | Jardin Central | point of the name | Parroquia Divino Salvador
 mx-3515510	17.567398	-99.398448	3.8	165	church+square+name	Tixtla de Guerrero	Zócalo de Tixtla | Parroquia San Martin de Tours | point of the name | Iglesia de san martin de tours
 mx-3515665	20.397263	-89.534522	5.1	130	square+church+name	Ticul	Parque Principal de Ticuk | Parque principal de Ticul | point of the name | Iglesia San Antonio de Padua
-mx-3515679	19.181306	-99.467678	5.6	150	plaza+hall+name	Santiago Tianguistenco de Galeana	Presidencia Municipal de Tianguistenco | point of the name | Parroquia de Santiago Apóstol
-mx-3515696	19.817563	-97.360531	10.2	501	hall+square+plaza+cathedral+name	Teziutlan	Catedral | Presidencia Municipal de Teziutlan | H. Ayuntamiento de Teziutlan | Parque Hidalgo
+mx-3515679	19.181120	-99.467699	5.3	170	plaza+hall+name	Santiago Tianguistenco de Galeana	Presidencia Municipal de Tianguistenco | point of the name | Palacio Municipal de Santiago | Plaza De Los Guarrines
+mx-3515696	19.817563	-97.360531	10.2	501	plaza+hall+square+cathedral+name	Teziutlan	Catedral | Presidencia Municipal de Teziutlan | H. Ayuntamiento de Teziutlan | Parque Hidalgo
 mx-3515715	19.514471	-98.882703	9.7	300	plaza+church+square+hall+cathedral+name	Texcoco de Mora	Parque Municipal | Zócalo Texcoco | point of the name | Catedral de la Ciudad de Texcoco
 mx-3515794	19.909833	-99.148200	3.0	553	hall+church	Tequixquiac	Ayuntamiento Tequixquiac 2022-2024 | Parroquia Santiago Apostol | Plaza Cuauthemoc
 mx-3515796	20.522775	-99.891597	5.4	346	plaza+church+square+name	Tequisquiapan	Plaza Centro Tequisquiapan, Qro. | point of the name | Iglesia Santa Maria de la Asuncion | Parroquia de Santa María de Guadalupe
@@ -1107,13 +1107,13 @@ mx-3516006	18.961728	-99.593398	4.8	110	church+hall+name	Tenancingo de Degollado
 mx-3516035	18.845135	-99.223920	4.3	658	hall+name	Temixco	H. Ayuntamiento Municipal de Temixco | Municipio de Temixco | point of the name
 mx-3516060	18.367639	-99.873158	5.5	223	church+square+hall	Teloloapan	Gobierno Municipal de Teloloapan | Zócalo | H Ayuntamiento Municipal de Te | Iglesia Santa Maria de La Asuncion
 mx-3516076	20.203339	-89.287955	6.4	396	hall+square	Tecax	Parque Principal de Tekax | Parque principal de Tekax | H. Ayuntamiento de Tekax | Palacio Municipal
-mx-3516109	18.462184	-97.392395	7.0	471	square+hall+cathedral	Tehuacán	Municipio de Tehuacan Puebla | Parque Juárez | Zócalo De Tehuacán | Santa Iglesia Catedral de Tehuacán
+mx-3516109	18.462184	-97.392395	7.0	471	square+cathedral+hall	Tehuacán	Municipio de Tehuacan Puebla | Parque Juárez | Zócalo De Tehuacán | Santa Iglesia Catedral de Tehuacán
 mx-3516188	18.884140	-97.728178	6.8	322	plaza+church+hall+square	Tecamachalco	Plaza Mayor | Ayuntamiento De Tecamachalco | Zocalo De Tecamachalco | Iglesia De San Baltazar Tecamachalco
 mx-3516210	17.548371	-92.953221	7.5	1373	cathedral+church+square+hall	Teapa	H. Ayuntamiento de la ciudad de Teapa Tabasco | Catedral de Santiago Apostol | Parque Principal Teapa | Palacio Municipal
 mx-3516225	18.556695	-99.605112	11.2	117	church+plaza+square+cathedral+hall+name	Taxco de Alarcón	Catedral de Santa Prisca | Catedral de Santa Prisca, taxco, guerrero | Zocalo de Taxco | point of the name
 mx-3516266	14.910430	-92.264748	5.6	789	church+plaza+hall+square	Tapachula de Córdova y Ordóñez	Plaza Central Miguel Hidalgo | Parque Central Miguel Hidalgo | Ayuntamiento Municipal de Tapachula | Iglesia San Agustín
 mx-3516271	21.351644	-98.226128	6.4	28	plaza+square+hall+name	Tantoyuca	Plaza Juarez, Tantoyuca | point of the name | Plaza Hidalgo | Presidencia Municipal
-mx-3516355	22.215843	-97.857657	10.1	125	square+hall+plaza+cathedral+name	Tampico	Catedral | Plaza de Armas | Plaza de Armas | La catedral sabores Mexicanos
+mx-3516355	22.215843	-97.857657	10.1	125	hall+square+plaza+cathedral+name	Tampico	Catedral | Plaza de Armas | Plaza de Armas | La catedral sabores Mexicanos
 mx-3516499	16.621831	-93.104845	3.6	965	hall+square	Suchiapa	H. Ayuntamiento Municipal de Suchiapa, Chiapas | Parque Central Suchiapa
 mx-3516843	16.332609	-95.231932	6.5	2348	hall+cathedral+square	Santo Domingo Tehuantepec	Zócalo | Municipio de Santo Domingo Tehuantepec | H. Ayuntamiento Constitucional de Tehuantepec; Oaxaca. | Catedral Santo Domingo de Guzman
 mx-3516926	16.339206	-98.050205	3.8	318	hall+church	Pinotepa	H. Ayuntamiento Municipal de Pinotepa Nacional | Parroquia de Santiago Apóstol Pinotepa Nacional | Parroquia Santiago Apóstol Pinotepa Nacional
@@ -1136,7 +1136,7 @@ mx-3517956	19.206716	-98.960484	0.9	138	church	San Juan Tezompa	Parroquia San Ju
 mx-3518019	18.900150	-98.438650	1.5	362	hall	Ciudad de Atlixco	Municipio D' Ahuehuetitla
 mx-3518117	16.919144	-96.360840	2.1	200	hall	San Pablo Villa de Mitla	Municipio de San Pablo Villa Mitla
 mx-3518128	16.826643	-96.780647	2.5	643	church+square	San Pablo Huixtepec	Parque Central de San Pablo Huixtepec | Parroquia de San Pablo Apostol Huixtepec
-mx-3518135	19.653688	-99.095340	2.4	629	church+hall	San Pablo de las Salinas	Municipio de Coacalco | Parroquia de Nuestra Señora de Guadalupe, Villa de las Flores Coacalco | Plaza Zaragoza
+mx-3518135	19.653688	-99.095340	2.4	629	hall+church	San Pablo de las Salinas	Municipio de Coacalco | Parroquia de Nuestra Señora de Guadalupe, Villa de las Flores Coacalco | Plaza Zaragoza
 mx-3518138	19.358075	-99.662244	1.7	47	name	San Pablo Autopan	point of the name
 mx-3518139	19.216870	-98.908259	1.6	45	name	San Pablo Atlazalpan	point of the name
 mx-3518221	19.284544	-99.735117	7.3	307	church+square+hall+name	San Miguel Zinacantepec	Jardín Constitución | Plaza Constitución | Jardín Municipal de Zinacantepec | Ayuntamiento de Zinacantepec
@@ -1150,7 +1150,7 @@ mx-3518439	18.673165	-97.603287	1.4	102	name	San Marcos Tlacoyalco	point of the 
 mx-3518475	19.244214	-98.191807	6.4	160	church+hall+square+name	Teolocholco	Zócalo de San Luis | H. Ayuntamiento de Teolocholco 2021-2024 | Presidencia Municipal | Parroquia Teolocholco
 mx-3518543	19.151511	-98.221701	0.8	1763	hall	Almecatla	Presidencia Municipal de Panzacola
 mx-3518593	19.810564	-99.147426	2.0	174	square	San Juan Zitlaltepec	Plaza Municipal De San Juan Z.
-mx-3518650	19.240827	-98.995764	2.3	83	church+name	San Juan Ixtayopan	point of the name | Parroquia de San Juan Bautista
+mx-3518650	19.240827	-98.995764	2.2	83	church+name	San Juan Ixtayopan	point of the name | Parroquia de San Juan Bautista
 mx-3518692	20.388974	-99.996250	4.9	347	church+plaza+square	San Juan del Río	Plaza Independencia | Jardín Independencia | La Parroquia | Parroquia San Juan Bautista
 mx-3518723	18.081573	-96.118276	8.1	246	hall+square+cathedral+name	Tuxtepec	Catedral | Parque Benito Juárez | Parque Juárez | Palacio Municipal
 mx-3519076	19.279159	-99.592122	0.8	391	church	San Jerónimo Chicahualco	Parroquia de San Jeronimo Chicahualco
@@ -1175,7 +1175,7 @@ mx-3520356	19.102987	-98.125945	1.4	356	hall	La Resurrección	H. Ayuntamiento Oc
 mx-3520407	17.865893	-93.147531	4.0	1278	hall+square	Reforma	Parque Central Benito Juárez | Presidencia Municipal de Reforma | Municipio de Reforma Chis
 mx-3520994	15.863069	-97.073208	2.2	656	cathedral	Puerto Escondido	Catedral de Nuestra Senora de la Soledad
 mx-3521051	18.617283	-99.323888	3.8	380	church+hall	Puente de Ixtla	H. Ayuntamiento Municipal Puente De Ixtla | Presidencia Municipal | Parroquia de la Purísima Concepción
-mx-3521081	19.043760	-98.198075	11.3	178	plaza+church+hall+square+cathedral+name	Puebla	H. Ayuntamiento de Puebla. | Plaza de la Constitución | La Catedral | Catedral de Puebla
+mx-3521081	19.043760	-98.198075	11.3	178	plaza+church+hall+cathedral+square+name	Puebla	H. Ayuntamiento de Puebla. | Plaza de la Constitución | La Catedral | Catedral de Puebla
 mx-3521103	20.248139	-99.188978	4.5	131	hall+square	Progreso de Obregón	Plaza Centro | Gobierno Municipal de Progreso de Obregón, Hidalgo 20/24 | Presidencia Municipal de Progreso de Obregon
 mx-3521108	21.282604	-89.663305	8.0	229	square+church+hall+name	Progreso	Parque de Independencia | Municipio de Progreso (Yucatán) | Ayuntamiento De Progreso | Parque Principal Progreso
 mx-3521168	20.531210	-97.459629	4.8	624	square+hall	Poza Rica de Hidalgo	Parque Juarez | Palacio Municipal de Poza Rica | Ayuntamiento P.R.
@@ -1200,7 +1200,7 @@ mx-3522440	18.135319	-92.862305	2.7	130	church+name	Ocuiltzapotlán	point of the
 mx-3522444	16.761655	-93.375552	4.3	338	hall+square+church	Ocozocoautla de Espinosa	Parque Central | Presidencia Municipal de Ocozocoautla | Parroquia de San Juan Bautista | Plaza Zoque
 mx-3522445	19.273825	-99.461089	4.7	253	church+hall	Ocoyoacac	Palacio Municipal de Ocoyoacac | H. Ayuntamiento de Ocoyoacac | Parroquia ocoyoacac | Plaza de los Insurgentes
 mx-3522451	16.791458	-96.674768	2.9	90	church+name	Ocotlán de Morelos	point of the name | Parroquia de Santo Domingo de Guzman | Plaza Jardín | Plaza Morelos Ocotlán
-mx-3522454	19.133431	-98.285234	2.3	220	hall+church	San Francisco Ocotlán	Municipio de Coronango Puebla | Parroquia de San Francisco de Asís
+mx-3522454	19.133264	-98.285054	0.8	230	church	San Francisco Ocotlán	Parroquia de San Francisco de Asís
 mx-3522484	16.908128	-92.095077	4.1	243	hall+square+church	Ocosingo	Parque Central, Ocosingo, Chiapas. | Presidencia Municipal | Parroquia de San Jacinto de Polonia
 mx-3522507	17.060751	-96.725251	10.1	382	plaza+church+hall+square+cathedral+name	Oaxaca	Zócalo | Zocalo De Oaxaca | Palacio de Gobierno | Plaza de Armas de Oaxaca
 mx-3522551	27.496984	-99.507060	3.8	510	square+church	Nuevo Laredo	Plaza Juárez | Plaza Juárez | Iglesia Santo Niño
@@ -1220,13 +1220,13 @@ mx-3523149	22.333167	-97.871038	1.3	322	name	Miramar	point of the name
 mx-3523183	17.982713	-94.542368	3.6	1916	church+square	Minatitlán	Parque Independencia | Parque Hidalgo En Minatitlan | Parroquia San Pedro
 mx-3523202	19.191515	-99.023263	3.3	155	church+hall	Milpa Alta	Alcaldía Milpa Alta | Iglesia de la Asunción Milpa Alta | Parroquia de la Asuncion de Maria
 mx-3523240	16.329105	-96.596946	7.8	253	church+hall+cathedral+square	Miahuatlán de Porfirio Díaz	La Catedral | Gobierno Municipal de Miahuatlán de Porfirio Díaz Oaxaca | Parque Municipal Miahuatlán | Palacio Municipal de Miahuatlán Oaxaca
-mx-3523303	19.251839	-99.604846	8.2	337	hall+church+cathedral+square+name	Metepec	Palacio Municipal de Metepec | Plaza Juárez (Metepec) | Catedral de Métepec | point of the name
+mx-3523303	19.251839	-99.604846	8.2	337	cathedral+hall+square+church+name	Metepec	Palacio Municipal de Metepec | Plaza Juárez (Metepec) | Catedral de Métepec | point of the name
 mx-3523349	20.967141	-89.623650	11.5	136	hall+church+plaza+square+cathedral+name	Mérida	Palacio Municipal de Mérida | Catedral de San Ildefonso | Plaza Principal Del Centro De Merida :) | Plaza de la Independencia, Mérida
 mx-3523450	16.876838	-95.041327	3.9	312	church+hall+name	Matías Romero Avendaño	H. Ayuntamiento de Matías Romero 2022 - 2024 | Palacio Municipal Matias Romero | point of the name | Iglesia San Matias Apostol
-mx-3523466	25.879972	-97.504253	5.7	317	plaza+hall+square	Heroica Matamoros	Gobierno Municipal de Matamoros | Plaza Principal H.matamoros | Plaza Principal Miguel Hidalgo | Plaza Comercial "Sexta Avenida"
+mx-3523466	25.879972	-97.504253	5.7	317	plaza+square+hall	Heroica Matamoros	Gobierno Municipal de Matamoros | Plaza Principal H.matamoros | Plaza Principal Miguel Hidalgo | Plaza Comercial "Sexta Avenida"
 mx-3523513	20.061423	-97.054655	7.6	275	church+plaza+square+hall+name	Martínez de la Torre	Parque Central José María Mata | H. Ayuntamiento Martinez de la Torre | point of the name | Municipio de Martinez de la Torre
 mx-3523590	15.441409	-92.891463	4.5	1242	church+hall+square	Mapastepec	Ayuntamiento Mapastepec | Parque Central Mapastepec Chiapas | Parroquia San Pedro Apostol
-mx-3523760	19.326472	-99.222571	1.6	1141	church+plaza	Magdalena Contreras	Iglesia San Jeronimo | Parroquia de San Jerónimo | Iglesia San Jeronimo | Plaza Cívica San Jerónimo
+mx-3523760	19.326472	-99.222571	1.6	1141	plaza+church	Magdalena Contreras	Iglesia San Jeronimo | Parroquia de San Jerónimo | Iglesia San Jeronimo | Plaza Cívica San Jerónimo
 mx-3523791	17.756711	-92.594258	6.0	685	church+square+hall	Macuspana	H. Ayuntamiento Macuspana | Parque Central Benito Juárez | Parque Principal. Macuspana, Tabasco | Parroquia San Isidro Labrador Macuspana Tabasco
 mx-3523900	19.773526	-98.982474	1.1	216	church	Reyes Acozac	Parroquia de los Santos Reyes Magos | Plaza de los Domingos
 mx-3523908	19.358488	-98.976291	3.8	571	church+hall+name	Los Reyes Acaquilpan	H. Ayuntamiento La Paz 2025-2027 | point of the name | Parroquia de los Santos Reyes
@@ -1245,20 +1245,20 @@ mx-3526446	19.370716	-96.375927	6.1	849	square+hall+name	José Cardel	Plaza Cent
 mx-3526485	18.881846	-99.176794	6.4	112	church+hall+square+name	Jiutepec	Presidencia Municipal Jiutepec | Zócalo de Jiutepec | point of the name | Parroquia Santiago Apostol - Jiutepec,Morelos.
 mx-3526593	17.965969	-94.721115	2.7	435	hall+square	Jáltipan de Morelos	Parque Central | Municipio de Jaltipan
 mx-3526611	19.184585	-99.414434	4.0	108	church+square+plaza+name	Xalatlaco	point of the name | Jardin Municipal De Xalatlaco | Parroquia de la Asuncion de Maria | Plaza 16 de Septiembre
-mx-3526617	19.527110	-96.923209	10.3	1791	plaza+church+hall+square+cathedral	Xalapa de Enríquez	Catedral Metropolitana de Xalapa | Ayuntamiento de Xalapa | Parque Juárez | Parque Juárez
-mx-3526657	18.602393	-98.465576	9.9	138	plaza+church+square+hall+name	Izúcar	Plaza de la Constitución | Municipio de Izúcar de Matamoros | Zócalo | point of the name
+mx-3526617	19.527110	-96.923209	10.3	1791	church+plaza+hall+square+cathedral	Xalapa de Enríquez	Catedral Metropolitana de Xalapa | Ayuntamiento de Xalapa | Parque Juárez | Parque Juárez
+mx-3526657	18.602393	-98.465576	9.9	138	church+plaza+square+hall+name	Izúcar	Plaza de la Constitución | Municipio de Izúcar de Matamoros | Zócalo | point of the name
 mx-3526662	20.932949	-89.018978	8.8	163	church+hall+square+name	Izamal	Municipio de Izamal, Yucatán | Plaza del Constitución | Palacio Municipal Izamal | Parque Central Izamal Yucatan
 mx-3526674	16.556789	-95.096073	1.8	860	square	Ixtepec	Parque Hidalgo | Plaza Garibaldi
 mx-3526682	19.313152	-98.884232	4.6	91	hall+name	Ixtapaluca	Municipio de Ixtapaluca | H. Ayuntamiento De Ixtapaluca | point of the name
 mx-3526683	19.358861	-99.092632	3.3	2009	hall+name	Iztapalapa	Alcaldía Iztapalapa | point of the name
 mx-3526696	18.851069	-97.062931	4.8	169	church+hall+name	Ixtaczoquitlán	Gobierno Municipal de Ixtaczoquitlán | point of the name | Parroquia Inmaculada Concepción, Ixtaczoquitlán
 mx-3526700	19.395565	-99.097246	4.2	666	square+name	Iztacalco	Plaza Benito Juárez | point of the name | Plaza Benito Juárez
-mx-3526708	20.484349	-99.218395	7.4	417	plaza+cathedral+hall+square	Ixmiquilpan	Jardín principal de ixmiquilpan | Presidencia Municipal de Ixmiquilpan | Plaza Juárez Ixmiquilpan Hgo. | H Ayuntamiento de Ixmiquilpan Hidalgo
+mx-3526708	20.484349	-99.218395	7.4	417	cathedral+plaza+hall+square	Ixmiquilpan	Jardín principal de ixmiquilpan | Presidencia Municipal de Ixmiquilpan | Plaza Juárez Ixmiquilpan Hgo. | H Ayuntamiento de Ixmiquilpan Hidalgo
 mx-3526798	18.344863	-99.539381	6.5	383	plaza+church+hall+square	Iguala de la Independencia	Zócalo | Honorable Ayuntamiento Municipal de Atlatlahucan | Iglesia de San Francisco | Iglesia de San Francisco
 mx-3526838	21.016425	-89.876719	8.0	163	hall+square+church+name	Hunucmá	Parque principal de Hunucmá | Plaza Principal de Hunucma | Ayuntamiento de Hunucmá | point of the name
 mx-3526855	15.137783	-92.465917	4.5	225	hall+square	Huixtla	Presidencia Municipal Huixtla | Parque Central
 mx-3526864	18.306140	-99.334329	3.4	150	plaza+church+hall	Ciudad de Huitzuco	Honorable Ayuntamiento Huitzuco De Los Figueroa | Parroquia Señor Santiago | Plaza Stefanie's" | Plaza Los Portales - Huitzuco
-mx-3526908	17.835461	-93.390892	7.2	335	hall+church+square	Huimanguillo	Ayuntamiento de Huimanguillo Tabasco | Parque Central Benito Juárez | Parque Benito Juárez | Palacio Municipal
+mx-3526908	17.835461	-93.390892	7.2	335	hall+square+church	Huimanguillo	Ayuntamiento de Huimanguillo Tabasco | Parque Central Benito Juárez | Parque Benito Juárez | Palacio Municipal
 mx-3526952	21.140092	-98.420005	6.3	560	plaza+hall+cathedral+square	Huejutla de Reyes	Catedral de Cristo Rey | Plaza principal | Presidencia Municipal de Huejutla de Reyes | Plaza Nicandro Castillo Huejutla Hgo.
 mx-3526953	19.158962	-98.407362	7.7	235	church+hall+plaza+square+name	Huejotzingo	H. Ayuntamiento de Huejotzingo | Zócalo de Huejotzingo | Gobierno Municipal de Huejotzingo | point of the name
 mx-3526957	19.833901	-99.204368	5.7	68	cathedral+hall+church+name	Huehuetoca	H. Ayuntamiento de Huehuetoca | point of the name | La Catedral Churrería | Parroquia  San Pablo Apóstol  Huehuetoca
@@ -1276,15 +1276,15 @@ mx-3528756	22.743319	-98.971624	2.6	328	plaza+square	Ciudad Mante	Plaza Principa
 mx-3529612	19.599397	-99.048691	6.8	186	church+hall+cathedral+name	Ecatepec de Morelos	H.Ayuntamiento de Ecatepec de Morelos | Presidencia Municipal Ecatepec | point of the name | Catedral de San Cristobal
 mx-3529619	22.212152	-98.377715	2.8	810	plaza+hall	Ébano	Presidencia Municipal Ebano | Plaza Fundadores
 mx-3529886	18.065995	-93.173667	6.8	568	hall+church+square+name	Cunduacán	Parque Central "José Eduardo de Cárdenas" | Honorable Ayuntamiento Constitucional de Cunduacán | Parque Central Cunduacan | point of the name
-mx-3529947	18.920708	-99.237232	8.9	379	hall+church+square+cathedral	Cuernavaca	Catedral de Cuernavaca | Catedral de la Asuncion de Maria | Plaza Catedral | H Ayuntamiento Cuernavaca
+mx-3529947	18.920708	-99.237232	8.9	379	church+hall+square+cathedral	Cuernavaca	Catedral de Cuernavaca | Catedral de la Asuncion de Maria | Plaza Catedral | H Ayuntamiento Cuernavaca
 mx-3529981	19.089318	-98.272957	5.1	118	hall+church+name	Cuautlancingo	H. Ayuntamiento De Cuautlancingo, Puebla. | Presidencia Municipal | point of the name | Iglesia San Juan Bautista
-mx-3529982	18.812696	-98.954783	6.2	2151	church+square+hall	Cuautla	Zócalo de Cuautla | Palacio Municipal H.H. Cuautla, Morelos | Zócalo de Cuautla | Presidencia Municipal de Cuautla
+mx-3529982	18.812696	-98.954783	6.2	2151	square+church+hall	Cuautla	Zócalo de Cuautla | Palacio Municipal H.H. Cuautla, Morelos | Zócalo de Cuautla | Presidencia Municipal de Cuautla
 mx-3529986	19.668969	-99.179215	2.9	1065	cathedral	Cuautitlán	Catedral de San Buenaventura | La Parroquia | Plaza de Alzate
 mx-3529989	20.035538	-98.309848	5.6	121	hall+plaza+square	Cuautepec	Municipio Cuautepec de Hinojosa Hidalgo | Presidencia Municipal de Cuautepec Hidalgo | Plaza Principal | Municipio Cuautepec de Hinojosa 2025-2027
-mx-3530049	19.357089	-99.299360	4.4	1408	square+church+name	Delegación Cuajimalpa de Morelos	point of the name | Jardín Hidalgo - Fundación: Año 1907 | Parroquia de San Pedro Apóstol | Plaza Juárez Centro Histórico
-mx-3530103	20.510712	-86.949338	5.1	1504	hall+plaza+square	Cozumel	Municipio de Cozumel | Plaza Central | Parque Benito Juárez | Zocalo
+mx-3530049	19.357089	-99.299360	4.4	1408	church+square+name	Delegación Cuajimalpa de Morelos	point of the name | Jardín Hidalgo - Fundación: Año 1907 | Parroquia de San Pedro Apóstol | Plaza Juárez Centro Histórico
+mx-3530103	20.510712	-86.949338	5.1	1504	plaza+hall+square	Cozumel	Municipio de Cozumel | Plaza Central | Parque Benito Juárez | Zocalo
 mx-3530123	19.776051	-99.208318	4.1	188	plaza+church+hall+name	Coyotepec	H. Ayuntamiento de Coyotepec 2022-2024 | point of the name | Parroquia San Cristóbal Mártir | Plaza Suriana
-mx-3530139	19.349381	-99.162488	8.4	477	plaza+church+square+cathedral+hall+name	Coyoacán	Plaza Hidalgo | Alcaldía Coyoacán | Catedral de coyoacan | point of the name
+mx-3530139	19.349381	-99.162488	8.4	477	church+cathedral+plaza+hall+square+name	Coyoacán	Plaza Hidalgo | Alcaldía Coyoacán | Catedral de coyoacan | point of the name
 mx-3530167	17.995907	-94.638403	2.8	250	hall	Cosoleacaque	Municipio de Cosoleacaque
 mx-3530177	18.364573	-95.796468	7.4	240	square+cathedral+hall+name	Cosamaloapan	Municipio de Cosamaloapan de Carpio | Parque Central | point of the name | Basilica Liberiana de San Martin de Tours
 mx-3530240	18.894413	-96.934995	8.3	97	cathedral+hall+square+name	Córdoba	Palacio Municipal | Zocalo Cordoba | Acolitos De La Catedral De Cordoba Ver | H. Ayuntamiento Constitucional
@@ -1303,19 +1303,19 @@ mx-3530592	18.804051	-97.181120	6.3	85	church+hall+square+name	Ciudad Mendoza	Pa
 mx-3530594	22.246770	-97.837381	6.4	438	church+plaza+cathedral+hall	Cd Madero	Catedral Madero | Palacio Municipal De Cd Madero | Presidencia Municipal | Parroquia Sagrado Corazón De Jesús Cd. Madero
 mx-3530595	14.679688	-92.150379	4.6	158	square+church	Ciudad Hidalgo	Parque Central Miguel Hidalgo | Parque Central Ciudad Hidalgo | Parroquia San Andres Apostol | Iglesia San Andres
 mx-3530596	21.943374	-100.009821	3.9	412	square+church	Ciudad Fernández	Plaza principal de Ciudad Fernández | Plaza Principal de Ciudad Fernández | Parroquia Dulce Nombre de Jesus | Plaza de Cd. Fernández
-mx-3530597	19.432560	-99.133207	11.0	62	church+plaza+square+hall+cathedral+name	Ciudad de México	Plaza de la Constitución | El Zócalo, Centro Historico | point of the name | Zócalo de Manzanillo
-mx-3530599	18.638196	-91.835409	8.4	2483	square+hall+cathedral+church	Ciudad del Carmen	Catedral de cd. del Carmen, Camp. | Parque Principal Ignacio Zaragoza | Palacio Municipal de Gobierno | Parque Central, Ciudad Del Carmen, Campeche
+mx-3530597	19.432560	-99.133207	11.0	62	square+church+plaza+hall+cathedral+name	Ciudad de México	Plaza de la Constitución | El Zócalo, Centro Historico | point of the name | Zócalo de Manzanillo
+mx-3530599	18.638196	-91.835409	8.4	2483	cathedral+church+square+hall	Ciudad del Carmen	Catedral de cd. del Carmen, Camp. | Parque Principal Ignacio Zaragoza | Palacio Municipal de Gobierno | Parque Central, Ciudad Del Carmen, Campeche
 mx-3530617	16.698149	-93.720865	7.2	913	church+square+hall+cathedral	Cintalapa de Figueroa	Catedral De Cintalapa | Parque Principal Cintalapa, Chiapas | Palacio Municipal De Cintalapa | Parroquia de Santo Domingo de Guzman
 mx-3530757	19.062519	-98.306710	7.1	502	church+plaza+hall+square	Cholula	Ayuntamiento de San Pedro Cholula | Zócalo de San Pedro Cholula | Zócalo de San Pedro Cholula | Zócalo de San Pedro Cholula
 mx-3530870	17.552270	-99.501366	9.7	337	church+plaza+square+hall+cathedral	Chilpancingo de los Bravo	Catedral De Chilpancingo, Gro. | Zocalo | Zocalo De La Ciudad | Gobierno Municipal de Chilpancingo 2024-2027
 mx-3530886	17.593621	-99.177783	8.4	235	plaza+cathedral+square+name	Chilapa de Álvarez	Iglesia Catedral de Chilapa | Catedral de Chilapa de Alvarez, gro. | Parque Central Chilapa de Alvarez | point of the name
-mx-3530908	19.838369	-98.031116	10.0	129	church+plaza+cathedral+square+hall+name	Chignahuapan	H Ayuntamiento de Chignahuapan | La Plaza de la Constitución | Ayuntamiento Chignahuapan 2014-2018 | Zócalo De Chignahuapan
+mx-3530908	19.838369	-98.031116	10.0	129	plaza+square+hall+church+cathedral+name	Chignahuapan	H Ayuntamiento de Chignahuapan | La Plaza de la Constitución | Ayuntamiento Chignahuapan 2014-2018 | Zócalo De Chignahuapan
 mx-3530932	19.558076	-98.895163	6.3	89	church+hall+square+name	Chiconcuac	Presidencia Municipal de Chiconcuac | Plaza de la constitución de Chiconcuac | point of the name | Parroquia: San Miguel Chiconcuac
 mx-3530937	19.416520	-98.901705	7.1	129	church+hall+square+name	Chicoloapan de Juárez	Jardin municipal de Chicoloapan | Presidencia Municipal Chicoloapan | point of the name | Iglesia de San Vicente Mártir
 mx-3531013	16.707875	-93.016658	5.0	552	church+hall+square	Chiapa de Corzo	Plaza de Armas | Presidencia Municipal de Chiapa de Corzo | Iglesia Santo Domingo (Chiapa de Corzo)
 mx-3531023	18.493738	-88.298025	2.6	1003	church+hall	Chetumal	Palacio de Gobierno | Santuario del Manati | Plaza Centenario
-mx-3531177	19.356176	-90.723859	3.7	1417	church+hall+plaza	Champotón	H. Ayuntamiento de Champotón | Presidencia Municipal | Parroquia de Las Mercedes | Plaza Angel Castillo Lanz
-mx-3531200	19.261370	-98.896410	9.2	479	church+square+hall+cathedral+name	Chalco de Díaz Covarrubias	Parque Municipal de Chalco | Presidencia Municipal Chalco | Catedral de Chalco | Jardín Municipal de Chalco
+mx-3531177	19.356176	-90.723859	3.7	1417	hall+church+plaza	Champotón	H. Ayuntamiento de Champotón | Presidencia Municipal | Parroquia de Las Mercedes | Plaza Angel Castillo Lanz
+mx-3531200	19.261370	-98.896410	9.2	479	church+hall+square+cathedral+name	Chalco de Díaz Covarrubias	Parque Municipal de Chalco | Presidencia Municipal Chalco | Catedral de Chalco | Jardín Municipal de Chalco
 mx-3531321	21.203455	-97.736919	3.3	1281	church+hall	Cerro Azul	Presidencia Municipal Cerro Azul | H. Ayuntamiento de Cerro Azul | Parroquia San Pascual
 mx-3531416	18.418303	-95.109817	8.2	383	church+plaza+hall+cathedral+square	Catemaco	Catedral de San Juan Bautista | Basílica de Nuestra Señora del Carmen | Parque Municipal | Presidencia Municipal de Catemaco
 mx-3531556	18.371766	-95.744857	4.4	536	church+hall+name	Carlos A. Carrillo	H. Ayuntamiento Carlos A Carrillo | point of the name | Parroquia de Nuestra Señora del Rosario de Fátima
@@ -1331,19 +1331,19 @@ mx-3531889	19.256004	-99.707247	1.8	445	hall	Cacalomacán	Ayuntamiento
 mx-3531904	14.990006	-92.167902	5.8	393	hall+church+square	Cacahoatán	H. Ayuntamiento Cacahoatan | Presidencia Municipal de Cacahoatán | Parque Central Miguel Hidalgo | Parroquia del Senor Santiago Apostol
 mx-3532254	16.800228	-93.273015	5.2	453	hall+plaza+church+square	Berriozábal	Gobierno Municipal de Berriozábal, Chiapas | Parque central | Parroquia San Sebastian Martir | Plaza Solé - Berriozábal
 mx-3532281	17.832484	-92.530873	3.4	319	church+square+name	Benito Juárez	Parque Central de San Fernando | point of the name | Parroquia San Carlos Borromeo
-mx-3532414	19.589278	-96.942393	3.1	699	hall+church+square	Banderilla	Parque Municipal Banderilla | H. Ayuntamiento de Banderilla, Veracruz. | Santuario Parroquial de San Jose
+mx-3532414	19.589278	-96.942393	3.1	699	church+hall+square	Banderilla	Parque Municipal Banderilla | H. Ayuntamiento de Banderilla, Veracruz. | Santuario Parroquial de San Jose
 mx-3532497	19.484070	-99.184402	3.9	338	hall+name	Azcapotzalco	Alcaldía Azcapotzalco | point of the name
 mx-3532499	16.965224	-99.097325	5.2	420	church+square+hall+name	Ayutla de los Libres	H.Ayuntamiento. Ayutla de los Libres. Guerrero | Zocalo de Ayutla | Parroquia del Sr. Santiago Apóstol, Ayutla de los Libres, Gro.- Oficial | point of the name
 mx-3532545	18.502588	-98.753870	7.3	104	plaza+square+hall+church+name	Axochiapan	Presidencia Municipal de Axochiapan | Zócalo de Axochiapan | point of the name | Parroquia San Pablo Apostol
 mx-3532592	18.909493	-98.434079	7.1	418	church+hall+square	Atlixco	Ayuntamiento de Atlixco | El Zocalo De Atlixco, Puebla | Zocalo de la Ciudad Heroica Atlixco de las flores | Parroquia de Atlixco
-mx-3532617	19.799655	-99.874032	7.7	116	hall+church+plaza+cathedral+name	Atlacomulco de Fabela	Catedral | Ayuntamiento de Atlacomulco Palacio Municipal | point of the name | Parroquia de Santa Maria de Guadalupe
+mx-3532617	19.799655	-99.874032	7.7	116	plaza+church+hall+cathedral+name	Atlacomulco de Fabela	Catedral | Ayuntamiento de Atlacomulco Palacio Municipal | point of the name | Parroquia de Santa Maria de Guadalupe
 mx-3532624	19.543221	-99.235074	3.6	442	hall+name	Ciudad López Mateos	Palacio Municipal de Atizapan de Zaragoza | Municipio de Atizapan de Zaragoza | point of the name
 mx-3532656	17.459130	-97.225307	6.6	140	plaza+hall+church+square	Asunción Nochixtlán	Parque Municipal Miguel Hidalgo | Presidencia Municipal de Nochixtlán, Oax. | Municipio de San Juan Yucuita Oaxaca | Parroquia de Santa Maria Asuncion Nochixtlan
 mx-3532792	19.415881	-98.140513	9.2	150	square+cathedral+hall+name	Apizaco	Basilica de Nuestra Senora Misericordia | Presidencia Municipal Apizaco | Catedral Apizaco, Tlaxcala | Zocalo de Apizaco
-mx-3532808	18.812662	-98.954876	4.6	2114	hall+square	San Pedro Apatlaco	Zócalo de Cuautla | Presidencia Municipal de Cuautla | Zócalo de Cuautla
+mx-3532808	18.792852	-98.959896	1.4	174	name	San Pedro Apatlaco	point of the name
 mx-3532815	19.709810	-98.450783	8.7	357	church+hall+square+cathedral+name	Apan	Catedral de Apan, Hidalgo | Zócalo de Apan | Plaza Principal | point of the name
 mx-3532870	22.201064	-97.854603	1.5	70	name	Anahuac	point of the name
-mx-3532881	19.044382	-98.044500	5.7	215	church+hall+square	Amozoc	Presidencia Municipal de Amozoc | Parque Central de Amozoc de Mota. | Ayuntamiento de Amozoc de Mota | Templo Parroquial Santa Maria De La Asuncion
+mx-3532881	19.044382	-98.044500	5.7	215	hall+church+square	Amozoc	Presidencia Municipal de Amozoc | Parque Central de Amozoc de Mota. | Ayuntamiento de Amozoc de Mota | Templo Parroquial Santa Maria De La Asuncion
 mx-3532899	19.128624	-98.769238	5.2	669	church+hall+square	Amecameca	Palacio Municipal Amecameca | Parque municipal "Amecameca" | Parroquia de Nuestra Señora de la Asunción | Plaza Volcanes
 mx-3532989	18.367500	-97.298611	1.4	139	name	Altepexi	point of the name
 mx-3533005	22.392114	-97.936439	7.5	68	hall+plaza+cathedral+name	Altamira	Catedral De Cd Altamira | Municipio de Altamira Tamaulipas | point of the name | Presidencia Municipal
@@ -1362,7 +1362,7 @@ mx-3761202	19.168370	-96.218214	1.5	73	name	Valente Diaz	point of the name
 mx-3762210	19.226118	-99.670851	1.4	129	name	Santiago Tlacotepec	point of the name
 mx-3801276	18.447126	-96.360509	4.5	120	church+square+hall+name	Tierra Blanca	Parque Benito Juárez | point of the name | Parroquia del Carmen de TB | Palacio municipal Tierra blanca
 mx-3801595	17.103770	-96.763600	2.4	307	hall	San Jacinto Amilpas	H. Ayuntamiento de San Jacinto Amilpas 2025-2027
-mx-3801960	16.332631	-95.231891	7.2	898	hall+cathedral+square	Heroica Villa de San Blas Atempa	Zócalo | H. Ayuntamiento Constitucional de Tehuantepec; Oaxaca. | Municipio de Santo Domingo Tehuantepec | Catedral Santo Domingo de Guzman
+mx-3801960	16.326459	-95.229555	0.7	527	church	Heroica Villa de San Blas Atempa	Iglesia de San Blas Obispo
 mx-3802723	17.852844	-92.930105	1.6	70	name	Playas del Rosario	point of the name
 mx-3815324	19.313086	-97.923036	8.3	12	hall+plaza+square+church+name	Huamantla	H. Ayuntamiento De Huamantla | Zócalo Huamantla | Gobierno Municipal de Huamantla 2021-2024 | point of the name
 mx-3815363	19.174214	-98.233225	2.9	247	church+name	Xicohtzinco	point of the name | Parroquia de Santo Toribio | Iglesia de Santo Toribio
@@ -1387,7 +1387,7 @@ mx-3817714	19.534889	-98.882488	3.0	641	church+square	Santa María Tulantongo	Pa
 mx-3817731	19.590218	-98.908158	3.9	191	hall+name	Tezoyuca	Ayuntamiento Tezoyuca 2025-2027 | point of the name | Plaza Bicentenario Sor Juana Ines de la Cruz
 mx-3817746	19.614402	-98.936019	1.6	117	name	Tepexpan	point of the name
 mx-3817809	19.761656	-98.964378	1.5	28	name	Santa María Ajoloapan	point of the name
-mx-3818742	19.050568	-98.300039	6.9	357	church+hall+square	San Andrés Cholula	Ayuntamiento de San Andres Cholula | Zocalo San Andrés Cholula | Zocalo San Andrés Cholula | Zocalo San Andrés Cholula
+mx-3818742	19.050568	-98.300039	6.8	357	church+hall+square	San Andrés Cholula	Ayuntamiento de San Andres Cholula | Zocalo San Andrés Cholula | Zocalo San Andrés Cholula | Zocalo San Andrés Cholula
 mx-3823668	19.153747	-96.198207	1.4	192	name	Las Amapolas	point of the name
 mx-3824169	22.202446	-97.842861	1.9	278	square	Benito Juárez	Plaza Benito Juarez
 mx-3824524	20.548183	-97.474640	1.5	154	name	Plan de Ayala	point of the name
@@ -1405,7 +1405,7 @@ mx-3827382	19.191911	-99.089867	1.8	87	name	San Salvador Cuauhtenco	point of the
 mx-3827406	19.410836	-99.155419	2.0	1407	square	Benito Juarez	Parque Centro Médico | Plaza Cuahlutemoc
 mx-3827407	19.419210	-99.113231	3.2	2171	hall+name	Venustiano Carranza	Alcaldía Venustiano Carranza | point of the name | Plaza Cívica Constituyentes
 mx-3827408	19.428237	-99.200741	2.6	732	square	Miguel Hidalgo	Parque Republica De Libano | Parque República de Líbano
-mx-3827409	19.438845	-99.148612	4.1	894	church+plaza+cathedral	Cuauhtémoc	Basilica De La Virgen De Guadalupe; Mexico D.f. | Parroquia de San Fernando | Iglesia San Fernando Rey | Iglesia de San Fernando
+mx-3827409	19.438845	-99.148612	4.1	894	plaza+church+cathedral	Cuauhtémoc	Basilica De La Virgen De Guadalupe; Mexico D.f. | Parroquia de San Fernando | Iglesia San Fernando Rey | Iglesia de San Fernando
 mx-3827414	19.360117	-99.351577	3.6	108	hall	Huixquilucan	Palacio Municipal Huixquilucan | Ayuntamiento Huixquilucan | Plaza Minkany
 mx-3827586	19.702248	-99.147187	3.8	507	church+square	Melchor Ocampo	Jardín Municipal Plaza Juárez | Plaza Juarez | Parroquia San Miguel Arcángel
 mx-3827588	19.682048	-99.254022	1.3	318	name	Huilango	point of the name
@@ -1430,12 +1430,12 @@ mx-3979846	19.818600	-101.792463	8.2	64	church+plaza+hall+square+name	Zacapu	Mun
 mx-3979855	20.212995	-101.131220	6.8	563	church+square+hall+name	Yuriria	Jardín Principal de Yuriria | Municipio de Yuriria | point of the name | Jardín Central Yuriria
 mx-3979856	20.341709	-102.282554	4.7	380	church+cathedral+hall	Yurécuaro	Iglesia Catedral De Zamora + Diócesis De Zamora | Presidencia Municipal De Yurecuaro | Parroquia la Purimisa | H Ayuntamiento
 mx-3980140	22.354250	-102.883728	8.0	387	hall+church+plaza+square+name	Villanueva	Presidencia Municipal de Villanueva | Jardin Principal | Jardín Principal De Villanueva, Zac. | point of the name
-mx-3980174	20.511390	-100.996091	4.8	188	church+hall+square	Villagrán	Plaza principal | Presidencia Municipal Departamento de Tesorería | Parroquia de la Inmaculada Concepción | Plaza RiO
+mx-3980174	20.511390	-100.996091	4.8	188	hall+church+square	Villagrán	Plaza principal | Presidencia Municipal Departamento de Tesorería | Parroquia de la Inmaculada Concepción | Plaza RiO
 mx-3980180	26.926804	-101.449759	5.0	251	church+square+hall	Frontera	Presidencia Municipal de Frontera | Plaza Principal De Frontera Coah | Parroquia Sagrado Corazon de Jesus | Plaza de Frontera
 mx-3980184	19.405799	-101.639341	3.3	154	hall+name	Santa Clara del Cobre	H. Ayuntamiento De Salvador Escalante | point of the name | Plaza De Santa Clara Del Cobre
 mx-3980187	20.542262	-100.441677	3.6	275	church+square+cathedral	El Pueblito	Basílica de Nuestra Señora del Pueblito | Santuario del Pueblito Queretaro | Plaza Hidalgo El Peblito
 mx-3980190	25.811662	-100.594727	5.7	160	church+hall+square	García	Presidencia Municipal de Garcia | Plaza Principal | Parroquia San Juan Bautista | point of the name
-mx-3980194	19.265156	-103.736203	7.1	62	church+hall+square+name	Ciudad de Villa de Álvarez	Jardín Independencia | Municipio Villa de Alvarez Colima | point of the name | Presidencia Municipal
+mx-3980194	19.265193	-103.736182	5.4	64	church+hall+square+name	Ciudad de Villa de Álvarez	Jardín Independencia | point of the name | Presidencia Municipal | Iglesia San Francisco De Asis, Colima
 mx-3980605	20.391462	-101.181021	3.8	1319	church+hall+square	Valle de Santiago	Jardin Principal | Municipio de Valle de Santiago Seguridad Publica | Parroquia de San Santiago Apostol
 mx-3980621	19.194252	-100.131708	8.4	338	hall+cathedral+square+name	Valle de Bravo	Catedral Valle Bravo | Palacio Municipal De Valle De Bravo | Jardin Central Valle De Bravo | Presidencia Municipal
 mx-3980760	19.421195	-102.063403	4.3	1449	church+plaza+square	Uruapan	Jardin Centro De Uruapan | Plaza Principal | Plaza Centro | Parroquia San Francisco
@@ -1445,7 +1445,7 @@ mx-3980841	21.944732	-105.298380	1.8	447	church+hall	Tuxpan	Presidencia Municipa
 mx-3980844	19.556564	-103.376000	5.3	100	hall+square+name	Tuxpan	Presidencia Municipal de Tuxpan | Jardín Principal Tuxpan Jalisco | point of the name
 mx-3981145	22.735145	-102.366208	4.8	260	hall+name	Trancoso	Presidencia Municipal de Trancoso | Gobierno Municipal de Trancoso | point of the name | Plaza Comunitaria Trancoso
 mx-3981254	25.542698	-103.410512	1.6	187	name	Torreón	point of the name
-mx-3981369	20.624393	-103.242420	6.9	60	plaza+church+hall+name	Tonalá	Palacio Municipal de Tonala | Presidencia Municipal | point of the name | H Ayuntamiento Tonala
+mx-3981369	20.624393	-103.242420	6.9	60	church+plaza+hall+name	Tonalá	Palacio Municipal de Tonala | Presidencia Municipal | point of the name | H Ayuntamiento Tonala
 mx-3981461	20.639708	-103.311945	9.5	70	church+plaza+cathedral+square+hall+name	Tlaquepaque	Basilica La Teranensis Tlaquepaque | Jardin Hidalgo | Jardin Hidalgo Tlaquepaque Centro | point of the name
 mx-3981467	20.475644	-103.446920	6.8	187	hall+square	Tlajomulco de Zúñiga	Presidencia municipal Tlajomulco de zuñiga | Plaza Principal de Tlajomulco | Plaza Principal de Tlajomulco de Zuñiga
 mx-3981609	32.532209	-117.017222	5.4	2110	church+square+hall+cathedral	Tijuana	Catedral Metropolitana de Tijuana | Parque Benito Juarez | Parroquia Nuestra | Catedral metropolitana de tijuana
@@ -1458,7 +1458,7 @@ mx-3982034	21.436914	-102.576038	4.1	637	square+hall	Teocaltiche	Municipio de Te
 mx-3982121	18.905613	-100.152616	3.5	224	church+plaza+hall	Tejupilco de Hidalgo	Presidencia Municipal | Parroquia de San Pedro Apostol | Iglesia de San Pedro Apostol
 mx-3982168	22.394993	-105.456325	4.1	415	square+hall	Tecuala	Honorable Ayuntamiento de Tecuala | Plaza Municipal Tecuala
 mx-3982170	17.222460	-100.631734	5.1	667	hall+square+cathedral	Técpan de Galeana	H Ayuntamiento Tecpan de Galeana | Zocalo de Tecpan | Catedral de Técpan
-mx-3982213	18.910547	-103.873203	6.7	52	church+hall+square+name	Tecomán	Presidencia Municipal de Colima | Jardín Hidalgo | Jardin Principal de Tecoman | point of the name
+mx-3982213	18.910547	-103.873203	6.7	52	hall+church+square+name	Tecomán	Presidencia Municipal de Colima | Jardín Hidalgo | Jardin Principal de Tecoman | point of the name
 mx-3982266	32.572816	-116.626434	4.8	924	square+plaza+church+hall	Tecate	Ayuntamiento de Tecate | Parque Hidalgo | Parroquia Nuestra Senora de Guadalupe | Plaza Bicentenario Tecate
 mx-3982269	19.471217	-103.306877	6.8	267	hall+square+church+name	Tecalitlán	Municipio de Tecalitlan Jalisco | Plaza Principal Tecalitlán | point of the name | Presidencia Municipal de Tecalitlan
 mx-3982364	20.288201	-100.755842	6.5	239	hall+square+church+name	Tarimoro	Palacio Municipal Tarimoro | Jardin Principal | point of the name | Parroquia de San Miguel Arcangel
@@ -1466,7 +1466,7 @@ mx-3982567	19.675134	-103.254093	7.0	406	hall+church+square+name	Tamazula de Gor
 mx-3982616	20.649557	-103.701249	3.7	577	church+hall	Tala	Ayuntamiento de Tala | Presidencia Municipal de Tala Jal | Parroquia San Francisco de Asís
 mx-3982693	19.235714	-101.458143	7.6	192	plaza+hall+cathedral+square+name	Tacámbaro de Codallos	Plaza Benito Juárez | Catedral de Tacámbaro | point of the name | Presidencia Municipal
 mx-3982887	23.633522	-103.641082	3.9	330	church+square	Sombrerete	Jardin Hidalgo | Parroquia San Juan Bautista | Iglesia de San Francisco de Asis | Plaza San Feancisco
-mx-3982912	22.187369	-100.936985	9.1	93	plaza+church+hall+square+name	Soledad de Graciano Sánchez	H Ayuntamiento de Soledad de Graciano Sanchez | Plaza Principal de Soledad | Plaza Principal Soledad de Graciano Sánchez | Presidencia Municipal
+mx-3982912	22.187369	-100.936985	9.1	93	church+plaza+hall+square+name	Soledad de Graciano Sánchez	H Ayuntamiento de Soledad de Graciano Sanchez | Plaza Principal de Soledad | Plaza Principal Soledad de Graciano Sánchez | Presidencia Municipal
 mx-3983058	20.943654	-101.426622	8.1	254	church+square+hall+name	Silao de la Victoria	Plaza Principal | Jardín Municipal de Silao | point of the name | Municipio de Silao Departamento Jurídico
 mx-3983216	19.883388	-103.600811	5.5	288	church+cathedral+hall+square	Sayula	Basílica Lateranense | Jardín Principal de Sayula | Parroquia de la Inmaculada Concepción
 mx-3983631	25.039079	-105.420409	4.5	988	church+hall+square	Santiago Papasquiaro	H. Ayuntamiento de Santiago Papasquiaro | Plaza De Armas Santiago Papasquiaro | Parroquia  Santiago Apóstol
@@ -1481,7 +1481,7 @@ mx-3985035	25.758008	-102.983902	7.1	204	church+square+hall+name	San Pedro	Plaza
 mx-3985241	25.755752	-100.289797	7.5	24	church+square+hall+name	San Nicolás de los Garza	Plaza Principal "Bernardo Reyes" de San Nicolás de los Garza | Plaza Municipal San Nicolas | point of the name | Presidencia Municipal De San Nicolás
 mx-3985344	20.914328	-100.743703	10.8	245	plaza+church+square+hall+cathedral+name	San Miguel de Allende	Catedral San Miguel de Allende | Palacio Municipal | Plaza Principal San Miguel de Alllende | Zócalo
 mx-3985604	32.439331	-114.772086	1.5	29	name	San Luis Río Colorado	point of the name
-mx-3985606	22.151782	-100.976326	11.4	163	plaza+square+church+cathedral+hall+name	San Luis Potosí	Plaza de Armas | Catedral Metropolitana de San Luis Potosi | Plaza de Armas San Luis Potosi | Municipio de Soledad de Graciano Sánchez
+mx-3985606	22.151782	-100.976326	11.4	163	plaza+hall+church+square+cathedral+name	San Luis Potosí	Plaza de Armas | Catedral Metropolitana de San Luis Potosi | Plaza de Armas San Luis Potosi | Municipio de Soledad de Graciano Sánchez
 mx-3985621	21.298631	-100.514928	7.1	279	hall+church+square	San Luis de la Paz	Municipio de San Luis de la Paz | Presidencia Municipal de San Luis de la Paz. | Jardin Principal San Luis de la Paz | Plaza Principal San Luis de la Paz
 mx-3985710	22.893869	-109.920201	1.7	47	name	Cabo San Lucas	point of the name | Plaza San Marcos
 mx-3985806	20.711116	-103.453848	2.3	132	church+name	San Juan de Ocotán	point of the name | Parroquia San Juan Bautista | Plaza San Juan de Ocotán
@@ -1489,7 +1489,7 @@ mx-3985865	21.245171	-102.334402	9.2	95	church+cathedral+hall+square+name	San Ju
 mx-3986088	21.000240	-100.385720	8.0	64	square+hall+church+name	San José Iturbide	Presidencia Municipal de San José Iturbide | Jardin Principal | Jardin Principal San Jose Iturbide | point of the name
 mx-3986090	20.653609	-100.383624	1.3	309	name	San José el Alto	point of the name
 mx-3986165	20.509089	-103.237080	1.4	155	name	San José del Castillo	point of the name
-mx-3986172	23.061868	-109.694912	8.0	798	plaza+hall+church+cathedral+square	San José del Cabo	Catedral San Jose | Plaza del Centro | Palacio Municipal | Ayuntamiento de Los Cabos
+mx-3986172	23.061868	-109.694912	8.0	798	plaza+church+hall+cathedral+square	San José del Cabo	Catedral San Jose | Plaza del Centro | Palacio Municipal | Ayuntamiento de Los Cabos
 mx-3986984	21.018365	-101.858071	7.0	475	church+hall+square	San Francisco del Rincón	Presidencia Municipal de San Francisco del Rincon | Plaza Principal San Francisco del Rincón | Jardín principal | Plaza Principal San Francisco del Rincón
 mx-3987224	31.026953	-114.839607	1.2	654	name	San Felipe	point of the name
 mx-3987246	21.478828	-101.215535	6.9	294	church+square+hall+name	San Felipe	Municipio de San Felipe | Jardín Principal | Jardín Principal | point of the name
@@ -1499,15 +1499,15 @@ mx-3988025	20.546588	-103.466799	2.6	41	church+name	San Agustín	point of the na
 mx-3988050	20.216362	-100.881773	2.7	756	church+square	Salvatierra	Jardin Principal de Salvatierra | Parroquia Santuario Nuestra Señora de la Luz
 mx-3988086	25.421898	-101.000420	7.7	822	plaza+church+hall+cathedral+square	Saltillo	Catedral de Saltillo de Santiago Apóstol | Plaza de Armas | Palacio de Gobierno del Estado de Coahuila | Iglesia De San Esteban Saltillo Coahuila
 mx-3988169	22.627911	-101.715119	5.8	539	church+hall+square+name	Salinas de Hidalgo	H. Ayuntamiento De Salinas 2024 - 2027 | Plaza principal | Presidencia Municipal de Salinas | point of the name
-mx-3988214	20.568785	-101.199820	6.7	817	church+square+plaza+hall	Salamanca	Presidencia Municipal Salamanca | Jardín Constitución | Jardín Principal | Santuario Diocesano del Señor del Hospital
-mx-3988258	20.057131	-102.722212	6.1	88	church+plaza+square+name	Sahuayo de Morelos	Plaza Principal Sahuayo | Plaza Libertador Miguel Hidalgo | point of the name | Parroquia de Santiago Apóstol Sahuayo
+mx-3988214	20.568785	-101.199820	6.7	817	church+plaza+hall+square	Salamanca	Presidencia Municipal Salamanca | Jardín Constitución | Jardín Principal | Santuario Diocesano del Señor del Hospital
+mx-3988258	20.057131	-102.722212	6.1	88	church+square+plaza+name	Sahuayo de Morelos	Plaza Principal Sahuayo | Plaza Libertador Miguel Hidalgo | point of the name | Parroquia de Santiago Apóstol Sahuayo
 mx-3988327	26.498688	-100.181154	6.0	631	church+square+hall	Ciudad Sabinas Hidalgo	Presidencia Municipal Sabinas Hidalgo | Plaza Principal Sabinas Hgo. | Plaza Municipal | Parroquia de San José
 mx-3988333	27.848744	-101.120379	3.8	495	church+plaza+square	Sabinas	Plaza Principal | Parroquia de Nuestra Senora de Guadalupe | Parroquia De San Martin de Porres Sabinas Coahuila | Plaza Leones Sabinas
 mx-3988361	21.950422	-105.145247	3.5	447	hall+name	Ruiz	Presidencia Municipal Ruiz Nayarit | point of the name | Parroquia Inmaculada Concepción
 mx-3988392	32.364868	-117.054764	4.0	751	hall+name	Rosarito	Presidencia Municipal De Rosarito | H. Ayuntamiento de Rosarito | point of the name | Plaza Ale
 mx-3988416	22.990834	-105.854111	3.5	628	hall	El Rosario	Palacio Municipal De El Rosario | H. Ayuntamiento de Rosario | Presidencia Municipal, Rosario, Sinaloa. | La Plazuela Del Rosario
 mx-3988594	23.826691	-103.034452	4.9	401	hall+square+name	Río Grande	Presidencia Municipal | Plaza Principal | point of the name
-mx-3988651	22.229473	-102.322517	8.6	223	hall+square+church+cathedral+name	Rincón de Romos	Plaza Principal | Jardín Benito Juárez | Presidencia Municipal | point of the name
+mx-3988651	22.229473	-102.322517	8.6	223	square+church+cathedral+hall+name	Rincón de Romos	Plaza Principal | Jardín Benito Juárez | Presidencia Municipal | point of the name
 mx-3990040	32.443892	-117.005691	0.6	551	church	La Joya	Parroquia San Antonio de Padua
 mx-3991043	25.543045	-100.949825	5.0	305	plaza+church+square	Ramos Arizpe	Plaza de Armas, Ramos Arizpe | Plaza Centro Ramos Arizpe | Iglesia San Nicolás Tolentino | Parroquia de San Nicolas de Tolentino
 mx-3991164	20.592852	-100.391784	11.4	116	plaza+church+hall+cathedral+square+name	Santiago de Querétaro	Catedral Y Alameda De Qro. | Zócalo De Querétaro | Presidencia Municipal | Presidencia Municipal de Toliman
@@ -1538,17 +1538,17 @@ mx-3995017	24.767204	-107.696033	8.5	368	hall+cathedral+church+square	Navolato	C
 mx-3995019	27.082071	-109.447268	4.4	1134	church+hall+cathedral	Navojoa	Catedral Sagrado De Corazon De Jesus | Municipio de Navojoa | Parroquia del Sagrado Corazón de Jesús
 mx-3995050	28.421643	-100.767159	9.1	219	plaza+church+hall+square+name	Nava	Municipio de Nava Coahuila | Municipio de Nava | plaza de armas | Plaza Principal
 mx-3995146	19.654461	-101.917590	3.6	147	hall+church+name	Nahuatzen	point of the name | H Ayuntamiento | Parroquia De San Luis Rey En Nahuatzen Michoacán México | Plaza camelinas
-mx-3995343	20.130203	-101.190629	5.1	274	church+hall+square	Moroleón	Jardín Principal Moroleón | Plaza Principal Moroleon | Parroquia de San Juan Bautista
-mx-3995402	19.702775	-101.192509	12.6	147	plaza+church+square+cathedral+hall+name	Morelia	Catedral de Morelia | Catedral del Divino Salvador | Órgano Monumental De La Catedral De Morelia | Palacio de Gobierno
+mx-3995343	20.130203	-101.190629	5.1	274	hall+church+square	Moroleón	Jardín Principal Moroleón | Plaza Principal Moroleon | Parroquia de San Juan Bautista
+mx-3995402	19.702775	-101.192509	12.6	147	church+cathedral+plaza+square+hall+name	Morelia	Catedral de Morelia | Catedral del Divino Salvador | Órgano Monumental De La Catedral De Morelia | Palacio de Gobierno
 mx-3995465	25.665262	-100.310384	5.7	1755	cathedral+square+hall+plaza	Monterrey	Palacio Municipal de Monterrey | Catedral de Monterrey | Plaza Hidalgo | Escuela Bíblica Catedral de Monterrey EBAM
-mx-3995523	26.900932	-101.416265	8.9	245	church+plaza+cathedral+square+hall+name	Monclova	Presidencia Municipal De Monclova | Catedral De Monclova coah | Plaza Principal | point of the name
+mx-3995523	26.900932	-101.416265	8.9	245	square+plaza+church+cathedral+hall+name	Monclova	Presidencia Municipal De Monclova | Catedral De Monclova coah | Plaza Principal | point of the name
 mx-3995943	24.294485	-103.451269	7.6	453	hall+square+church+plaza	Miguel Auza	Municipio de Miguel Auza | Presidencia Municipal Miguel Auza | Plaza Principal | Jardín Hidalgo, Miguel Auza, Zacatecas.
 mx-3996030	20.730611	-105.283211	1.5	136	name	Mezcales	point of the name
 mx-3996069	32.639399	-115.474973	4.7	314	hall+name	Mexicali	Palacio Municipal de Mexicali | H. Ayuntamiento Mexicali | point of the name | H Ayuntamiento Mxli -gob Municipal
 mx-3996234	28.267264	-105.480683	5.7	366	plaza+hall+square	Pedro Meoqui	Plaza de la Constitución | Presidencia Municipal de Meoqui | Plaza Benito Juarez Meoqui
 mx-3996271	27.878185	-101.515797	4.4	146	church+square+name	Ciudad Melchor Múzquiz	Plaza Principal de Múzquiz | point of the name | Parroquia Santa Rosa de Lima | Plaza Muzquiz
 mx-3996299	21.149178	-101.619018	1.5	284	hall	Medina	Presidencia Municipal de León
-mx-3996322	23.200307	-106.422003	8.3	2438	square+plaza+hall+cathedral	Ciudad Mazatlán	Plazuela Republica | Catedral Basílica Mazatlán | Presidencia Municipal | Plaza República
+mx-3996322	23.200307	-106.422003	8.3	2438	plaza+hall+cathedral+square	Ciudad Mazatlán	Plazuela Republica | Catedral Basílica Mazatlán | Presidencia Municipal | Plaza República
 mx-3996387	23.643901	-100.642861	7.3	345	square+cathedral+hall	Matehuala	H. Ayuntamiento de Matehuala | Catedral Matehuala, De La Inmaculada Concepcion | Plaza De Armas De Matehuala, San Luis | La Catedral Banquetes y Cazueladas
 mx-3996426	25.528169	-103.229715	4.7	299	hall+square	Matamoros	Presidencia Municipal de Matamoros | Plaza Mayor Matamoros | Iglesia El Nuevo Pacto de México
 mx-3996595	20.994294	-101.288369	1.4	354	name	Marfil	point of the name
@@ -1560,11 +1560,11 @@ mx-3996956	29.194194	-108.142184	2.3	127	cathedral	Madera	Catedral De San Pedro
 mx-3997211	19.589333	-102.474235	7.7	233	church+hall+square+name	Los Reyes de Salgado	Plaza principal Los Reyes | Ayuntamiento los Reyes | point of the name | Palacio Municipal los Reyes
 mx-3997479	25.783547	-108.993803	1.9	1099	hall	Los Mochis	H. Ayuntamiento de Ahome | Plaza Comunitaria ISEJA - IMSS  Asegurada Los Mochis Sin.
 mx-3998287	26.010838	-111.342340	7.9	868	church+plaza+hall+square	Loreto	Ayuntamiento de Loreto BCS | Palacio Municipal De Loreto Bcs | Plaza Benito Juarez | Plaza Juarez
-mx-3998291	22.271969	-101.986307	5.3	293	hall+church+square	Loreto	Ayuntamiento Loreto Zac | Plaza Principal | Parroquia de Nuestra Senora y Reina de Loreto
+mx-3998291	22.271969	-101.986307	5.3	293	church+hall+square	Loreto	Ayuntamiento Loreto Zac | Plaza Principal | Parroquia de Nuestra Senora y Reina de Loreto
 mx-3998655	21.121972	-101.682823	9.6	11	church+plaza+square+hall+name	León de los Aldama	Presidencia Municipal | Plaza Principal | Plaza de los Martires del 2 de Enero | Jardín Central
 mx-3999162	21.175621	-105.135906	1.9	491	square	Las Varas	Plaza Principal de las Varas | La Plaza Market
 mx-3999325	20.563732	-103.331001	2.3	937	church+square	Las Pintas de Arriba	Plaza Principal La Huizachera | Parroquia Madre de Dios
-mx-4000821	20.341024	-102.022174	5.1	957	plaza+square+hall+cathedral	La Piedad de Cabadas	Plaza Principal de La Piedad | Catedral Ceremonias | H. Ayuntamiento La Piedad | Plazuela José María Cavadas
+mx-4000821	20.341024	-102.022174	5.1	957	square+plaza+hall+cathedral	La Piedad de Cabadas	Plaza Principal de La Piedad | Catedral Ceremonias | H. Ayuntamiento La Piedad | Plazuela José María Cavadas
 mx-4000900	24.162562	-110.317041	3.1	392	cathedral+plaza+name	La Paz	Catedral de La Paz | point of the name | Plaza moiron | Plaza Cerralvo
 mx-4001056	17.999427	-102.226767	1.5	72	name	La Orilla	point of the name
 mx-4002224	21.354919	-101.930819	8.7	500	church+plaza+hall+cathedral+square	Lagos de Moreno	Catedral | Jardín Principal | Palacio Municipal | Presidencia Municipal Lagos de Moreno
@@ -1579,8 +1579,8 @@ mx-4003923	19.990043	-102.718880	5.5	174	plaza+hall+name	Jiquilpan de Juárez	Pr
 mx-4003995	21.961423	-102.344087	9.8	102	church+plaza+cathedral+square+hall+name	Jesús María	Catedral de Jesús Maria | Municipio de Jesús María | Plaza Principal | point of the name
 mx-4004024	22.649252	-102.990477	7.1	279	church+hall+square+name	Jerez de García Salinas	Presidencia Municipal de Jerez | Jardín Principal Jerez Zacatecas | point of the name | Jardín Hidalgo
 mx-4004148	21.632261	-102.976334	3.8	283	hall+church	Jalpa	Presidencia Municipal De jalpa Zacatecas | Parroquia del Senor de Jalpa | point of the name | Plaza Arechiga, jalpa Zacatecas
-mx-4004153	21.165907	-102.467174	9.4	83	church+hall+square+plaza+cathedral+name	Jalostotitlán	Basilica de Nuestra Senora de la Asuncion | Plaza Armas de Jalostotitlan | Plaza Principal | Presidencia Municipal
-mx-4004159	21.444118	-104.899668	7.6	736	plaza+hall+church+square	Xalisco	Ayuntamiento Xalisco | Plaza Principal Xalisco | Presidencia Municipal de Xalisco | Plaza Principal
+mx-4004153	21.165907	-102.467174	9.4	83	cathedral+hall+church+plaza+square+name	Jalostotitlán	Basilica de Nuestra Senora de la Asuncion | Plaza Armas de Jalostotitlan | Plaza Principal | Presidencia Municipal
+mx-4004159	21.444118	-104.899668	7.6	736	plaza+church+hall+square	Xalisco	Ayuntamiento Xalisco | Plaza Principal Xalisco | Presidencia Municipal de Xalisco | Plaza Principal
 mx-4004198	19.955934	-102.305779	5.1	499	hall+church+plaza	Jacona de Plancarte	Ayuntamiento de Jacona 2018-2021 | Presidencia Municipal Jacona | Santuario de Nuestra Senora de la Esperanza | Plaza del Portal
 mx-4004267	21.035238	-104.368846	5.6	224	square+hall+church	Ixtlán del Río	Plaza Principal De Ixtlan Del Río, Nay. | Presidencia Municipal | Ayuntamiento Ixtlán Del Río Nayarit | Parroquia Santiago apóstol
 mx-4004293	20.715096	-105.206690	3.8	310	church+square+name	Ixtapa	Plaza Principal de Ixtapa | point of the name | Parroquia del Sagrado Corazón de Jesús
@@ -1588,7 +1588,7 @@ mx-4004330	20.672647	-101.347324	7.9	709	plaza+hall+church+square	Irapuato	Presi
 mx-4004555	18.626295	-100.899931	6.3	422	square+hall	Huetamo de Núñez	Hayuntamiento De Huetamo | Presidencia Municipal | Jardin Centro Huetamo Mich | Plaza Principal Huetamo
 mx-4004647	26.827299	-109.643747	7.5	439	church+hall+plaza+square	Huatabampo	Palacio Municipal de Huatabampo | Plaza Juárez | Plaza Pública Juarez | H. Ayuntamiento de Huatabampo
 mx-4004867	26.933453	-105.662825	5.2	686	church+plaza+square	Hidalgo del Parral	Plaza Principal | Plazuela Independencia | Parroquia San José de Parral | La Parroquia
-mx-4004885	19.437108	-100.357561	5.8	434	hall+church+plaza+square	Heróica Zitácuaro	Ayuntamiento de Zitácuaro Michoacán | Jardin Municipal Zitacuaro | Municipio de Zitacuaro Michoacan | Plaza Civica Benito Juárez
+mx-4004885	19.437108	-100.357561	5.8	434	church+plaza+hall+square	Heróica Zitácuaro	Ayuntamiento de Zitácuaro Michoacán | Jardin Municipal Zitacuaro | Municipio de Zitacuaro Michoacan | Plaza Civica Benito Juárez
 mx-4004886	31.325480	-110.945668	3.8	379	plaza+hall	Nogales	H. Ayuntamiento De Nogales | H Ayuntamiento Nogales Son | Plaza del Bombero | Plaza Miguel Hidalgo
 mx-4004887	30.712400	-112.149596	1.8	803	hall	Heroica Caborca	Palacio Municipal de Caborca.
 mx-4004898	29.075100	-110.958936	7.6	2471	plaza+hall+cathedral+square	Hermosillo	Catedral de Hermosillo | Plaza Catedral | Cabildo de Hermosillo | Palacio de Gobierno
@@ -1599,7 +1599,7 @@ mx-4005297	25.459189	-108.084336	3.8	830	cathedral+square	Guamúchil	Plazuela Mu
 mx-4005380	24.446342	-104.123624	2.8	433	hall	Guadalupe Victoria	Presidencia Municipal Guadalupe Victoria | Plaza Comunitaria Guadalupe Victoria
 mx-4005492	25.683185	-100.208148	2.0	1190	cathedral	Guadalupe	Basilica De Guadalupe Col. Independencia | Parroquia Nuestra Madre Santisima de la Luz
 mx-4005509	22.746822	-102.518703	4.3	178	church+square	Guadalupe	Jardin Juárez (Plaza Principal) | Jardín Principal | Convento de Guadalupe
-mx-4005539	20.676846	-103.347392	10.4	1022	plaza+church+square+cathedral+hall	Guadalajara	Basílica de Guadalajara | Colegio de Infantes Catedral de Guadalajara | Presidencia Municipal de Guadalajara | Plaza Catedral Guadalajara Tecnología & Accesorios
+mx-4005539	20.676846	-103.347392	10.4	1022	church+plaza+hall+square+cathedral	Guadalajara	Basílica de Guadalajara | Colegio de Infantes Catedral de Guadalajara | Presidencia Municipal de Guadalajara | Plaza Catedral Guadalajara Tecnología & Accesorios
 mx-4005545	26.819593	-107.068992	3.7	169	hall+cathedral	Guachochi	Catedral Nuestra Señora de Guadalupe | Presidencia Municipal
 mx-4005775	25.568458	-103.500544	4.1	806	plaza+cathedral+square	Gómez Palacio	Basilica De Guadalupe, Gomez Palacio, Dgo. | Plaza de Armas Gomez Palacio | Plaza comercial la pera | Plaza 1905
 mx-4005857	23.731614	-103.987987	5.1	700	church+hall+square	Vicente Guerrero	Plaza de Armas | Plaza Principal | Presidencia Municipal | Iglesia San Antonio de Padua
@@ -1629,9 +1629,9 @@ mx-4012693	24.589549	-107.392044	1.4	627	name	Costa Rica	point of the name
 mx-4012721	20.483230	-100.963550	5.1	404	square+hall	Cortazar	Gobierno Municipal de Cortazar 2015 - 2018 | Presidencia Municipal | Jardin Principal Cortazar
 mx-4013085	21.237572	-104.900527	7.3	147	hall+plaza+cathedral+church+name	Compostela	Presidencia Municipal de Compostela | Municipio de Compostela | Catedral | Parroquia de Santo Santiago Apostol Compostela Nayarit
 mx-4013094	20.720093	-100.761331	5.7	270	square+church+plaza+name	Comonfort	Parque Centro | Jardin Principal Comonfort | point of the name | Parroquia San Francisco de Asís
-mx-4013516	19.243367	-103.728361	9.7	94	hall+cathedral+square+name	Colima	Catedral Basílica Menor de Colima | Catedral de Saltillo | Jardin Libertad | point of the name
+mx-4013516	19.243367	-103.728361	9.7	94	hall+square+cathedral+name	Colima	Catedral Basílica Menor de Colima | Catedral de Saltillo | Jardin Libertad | point of the name
 mx-4013579	20.365453	-103.822383	4.9	259	hall+square+church	Cocula	Presidencia Municipal de Cocula | Plaza Principal de Cocula | Parroquia San Miguel Arcángel, Cocula, Jal.
-mx-4013704	27.497006	-109.933099	3.9	1293	hall+cathedral	Ciudad Obregón	Palacio Municipal | Sagrario Catedral de Ciudad Obregón | Catedral Sagrado Corazón | Plaza Álvaro Obregón
+mx-4013704	27.497006	-109.933099	3.9	1293	cathedral+hall	Ciudad Obregón	Palacio Municipal | Sagrario Catedral de Ciudad Obregón | Catedral Sagrado Corazón | Plaza Álvaro Obregón
 mx-4013706	25.536620	-103.524804	8.1	209	square+hall+cathedral+name	Lerdo	Gobierno Municipal Lerdo | Catedral Sagrado Corazon | Plaza de Armas Lerdo | point of the name
 mx-4013708	31.738772	-106.486285	6.1	380	hall+square+plaza+cathedral	Ciudad Juárez	Plaza de Armas | Plaza Catedral | Catedral Cd. Juarez | Palacio Municipal Cd Juarez
 mx-4013710	27.130153	-104.923471	4.1	828	church+hall+square	José Mariano Jiménez	Plaza Principal | Presidencia Municipal Jimenez | Iglesia Santo Cristo de Burgos
@@ -1643,11 +1643,11 @@ mx-4013724	27.695681	-105.169986	3.5	1839	church+plaza+square	Santa Rosalía de 
 mx-4013727	18.362635	-100.667526	7.8	393	cathedral+hall+square+church	Ciudad Altamirano	La Catedral | Ayuntamiento de Ciudad Altamirano | Zocalo De Ciudad Altamirano Guerrero | Zócalo Ciudad Altamirano
 mx-4013728	29.323122	-100.932069	1.6	1611	square	Acuña	Plaza Principal Ciudad Acuña Cuahuila | Plaza Benjamin Canales
 mx-4013892	25.952383	-100.168002	6.0	183	hall+square+church	Ciénega de Flores	Presidencia Municipal de Cienega de Flores | Plaza Principal Ciénega de Flores | Palacio Municipal De Ciénaga De Flores | Parroquia San Eloy AR Ciénega de Flores, NL
-mx-4014338	28.636500	-106.076827	9.7	31	church+hall+square+cathedral+name	Chihuahua	Catedral Metropolitana de Chihuahua | Gobierno Municipal de Chihuahua | Plaza de Armas | point of the name
+mx-4014338	28.636500	-106.076827	9.7	31	church+cathedral+hall+square+name	Chihuahua	Catedral Metropolitana de Chihuahua | Gobierno Municipal de Chihuahua | Plaza de Armas | point of the name
 mx-4014409	19.687976	-101.954782	2.7	296	church+square	Cherán	Plaza Principal de Cherán K'eri | Parroquia San Francisco, Cherán
 mx-4014501	23.130456	-101.114009	7.3	372	square+hall+plaza+church+name	Charcas	Presidencia Municipal de Charcas | Jardin Hidalgo | H Ayuntamiento de Charcas, SLP 2024-2027 | point of the name
 mx-4014553	20.290003	-103.192498	5.9	1042	hall+square	Chapala	Municipio de Chapala | Plaza Principal de Chapala | Plaza Principal De Chapala | H Ayuntamiento Constit
-mx-4014875	20.521447	-100.813615	8.9	351	church+plaza+square+hall+name	Celaya	Presidencia Municipal Coord Admva | Jardín Principal | Municipio de Celaya | point of the name
+mx-4014875	20.521447	-100.813615	8.9	351	church+plaza+hall+square+name	Celaya	Presidencia Municipal Coord Admva | Jardín Principal | Municipio de Celaya | point of the name
 mx-4015022	26.784907	-101.430316	4.5	1585	hall+square+church	Castaños	Presidencia Municipal de Castaños | Plaza Principal de Castaños | Parroquia de Nuestra Señora del Buen Suceso | Plaza Castaños
 mx-4015700	30.983081	-110.301707	3.4	1269	hall+square	Cananea	Parque Juarez | H. Ayuntamiento De Cananea | Parroquia de Guadalupe en Cananea, Sonora
 mx-4016086	21.846604	-102.718430	6.4	148	church+hall+square+name	Calvillo	Municipio de Calvillo | Plaza Principal | point of the name | Parroquia del Señor del Salitre
@@ -1667,7 +1667,7 @@ mx-4018761	28.347901	-100.854322	4.7	637	hall+square+plaza+church	Allende	Presid
 mx-4018762	25.279699	-100.020157	5.7	450	church+hall+square+name	Ciudad de Allende	Plaza Principal de Allende | Palacio Municipal de Allende | point of the name | Parroquia de San Pedro Apóstol
 mx-4018831	28.837889	-105.912227	3.6	520	hall	Juan Aldama	Presidencia Municipal | Gobierno Municipal de Aldama, Chih. | Parroquia de San Jerónimo | La plaza Aldama Chihuahua
 mx-4019082	20.701201	-103.975841	6.1	705	hall+square+church	Ahualulco de Mercado	Plaza Principal, Ahualulco Jal. | Presidencia Municipal de Ahualulco de Mercado | Plaza municipal | Parroquia de San Francisco de Asis
-mx-4019233	21.880521	-102.296403	10.5	207	plaza+hall+cathedral+square+name	Aguascalientes	Catedral de Aguascalientes | Plaza de Armas Aguascalientes | H. Ayuntamiento de Aguascalientes | Plaza de la República
+mx-4019233	21.880521	-102.296403	10.5	207	plaza+hall+square+cathedral+name	Aguascalientes	Catedral de Aguascalientes | Plaza de Armas Aguascalientes | H. Ayuntamiento de Aguascalientes | Plaza de la República
 mx-4019260	31.327452	-109.546234	4.6	110	church+hall+name	Agua Prieta	H. Ayuntamiento Agua Prieta | point of the name | Parroquia del Sagrado Corazon de Jesus | Plaza Plan de Agua Prieta
 mx-4019819	22.489616	-105.360258	4.0	840	hall+church	Acaponeta	Ayuntamiento Acaponeta | Presidencia Municipal Acaponeta | Parroquia de Nuestra Señora de la Asunción | Plaza de Acaponeta
 mx-4019827	20.033495	-100.720633	4.4	576	church+plaza+square	Acámbaro	Plazuela Hidalgo | Plazuela Hidalgo | Jardin Principal | Parroquia
@@ -1675,7 +1675,7 @@ mx-4019869	20.450842	-101.528554	7.9	449	church+square+hall+name	Abasolo	Municip
 mx-4023117	21.157642	-100.934365	10.4	33	square+plaza+hall+cathedral+church+name	Dolores Hidalgo	Catedral -  Dolores Hidalgo | Jardín Principal Dolores Hgo. | Plaza Principal - Jardín del Grande Hidalgo | Plaza Principal 12 Dolores Distribuidor Autorizado Telcel
 mx-4026075	18.017775	-102.209773	1.6	43	name	Las Guacamayas	point of the name
 mx-4026082	17.962107	-102.198134	3.1	391	hall	Ciudad Lázaro Cárdenas	Palacio municipal | Presidencia Municipal | H. Ayuntamiento LZC 2015 - 2018
-mx-6957079	19.371146	-99.158065	5.8	707	square+hall+name	Benito Juárez	Parque Benito Juárez | Alcaldía Benito Juárez | Municipio Libre | point of the name
+mx-6957079	19.371146	-99.158065	5.8	707	hall+square+name	Benito Juárez	Parque Benito Juárez | Alcaldía Benito Juárez | Municipio Libre | point of the name
 mx-7280708	19.394388	-99.166724	2.0	26	name	Colonia del Valle	point of the name | La Parroquia Del Valle | Plaza Del Valle
 mx-7280711	19.486258	-99.122282	3.3	935	church+cathedral	Colonia Lindavista	Basilica de Gpe | Iglesia San Juan Diego | Santuario de San Juan Diego | Parroquia De Regina Coheli
 mx-7280718	19.373398	-99.117317	3.4	1925	church+square	Colonia Nativitas	Plaza Juárez | Plaza Pública Juárez | Parroquia San Juan Bautista Oficial | Plaza Civica San Juanico Nextipac
@@ -1700,10 +1700,10 @@ mx-8858098	20.558798	-103.305968	1.7	6	name	Las Pintitas	point of the name | Pla
 mx-8858099	19.345419	-98.976755	0.8	222	church	Emiliano Zapata	Parroquia de Nuestra Senora de Guadalupe
 mx-8858100	19.217438	-98.993269	2.9	21	plaza+church+name	San Antonio Tecómitl	point of the name | Parroquia de San Antonio de Padua | Plaza de La Corregidora | Plaza Corregidora
 mx-8858101	24.657451	-107.545078	1.3	346	name	Licenciado Benito Juárez	point of the name
-mx-8858102	19.685762	-98.868531	6.4	565	cathedral+hall+plaza+square	Teotihuacán de Arista	Catedral de San Juan Teotihuacan | Parque del Centro de San Juan | Palacio Municipal San Juan Teotihuacán | Plaza Sapporo Zapaterías
-mx-8858103	19.356983	-99.298828	2.9	2137	square+plaza+church	Jesús del Monte	Jardín Hidalgo - Fundación: Año 1907 | Iglesia San Pedro Apóstol | Parroquia de San Pedro Apóstol | Plaza Medica 24 Horas
+mx-8858102	19.683354	-98.862954	3.6	284	church+square	Teotihuacán de Arista	Parque central de Purificación. | Parroquia de Purificacion | Parroquia de San Juan Bautista
+mx-8858103	19.356983	-99.298828	2.9	2137	plaza+church+square	Jesús del Monte	Jardín Hidalgo - Fundación: Año 1907 | Iglesia San Pedro Apóstol | Parroquia de San Pedro Apóstol | Plaza Medica 24 Horas
 mx-8858104	19.264046	-99.638871	1.2	1067	hall	San Jorge Pueblo Nuevo	Palacio Municipal San Miguel Chapultepec, Estado de México.
-mx-8858105	29.562477	-104.406900	0.4	714	church	Manuel Ojinaga	Iglesia de San Judas Tadeo
+mx-8858105	29.562980	-104.414780	1.9	134	square	Manuel Ojinaga	Zócalo De Ojinaga
 mx-8858106	32.489352	-116.829323	0.8	225	church	Terrazas del Valle	Iglesia La Luz del Mundo Ruta Mariano Matamoros
 mx-8858107	21.158408	-101.733660	2.6	906	cathedral	La Ermita	La Catedral Del Taco | La Catedral Del Taco
 mx-8858109	25.797781	-100.460661	-0.2	1518	plaza	Parque Industrial Ciudad Mitras	Plaza San José
@@ -1729,7 +1729,7 @@ mx-8858153	19.563265	-99.089875	1.2	1350	hall	Puerto Escondido (Tepeolulco Puert
 mx-8858154	18.816583	-99.263213	0.7	692	church	Unidad Habitacional José María Morelos y Pavón	Iglesia Nuestra Senora de Guadalupe
 mx-8858159	17.058444	-96.683357	2.2	193	church+name	Santa Cruz Amilpas	point of the name | Iglesia de Santa Cruz
 mx-8858166	19.309565	-98.846726	3.0	96	church+name	Jorge Jiménez Cantú	point of the name | Iglesia de San José | Parroquia San José Obrero
-mx-8858171	18.948810	-99.234379	0.9	2358	square	Fraccionamiento Lomas de Ahuatlán	Plaza De Armas Centro De Cuernavaca
+mx-8858171	18.946849	-99.243835	0.8	1444	church	Fraccionamiento Lomas de Ahuatlán	Santuario de Tlaltenango | Iglesia San Jerónimo | Plaza Tlaltenango Cuernavaca
 mx-8858182	19.352526	-98.953651	1.2	600	name	El Pino	point of the name
 mx-8858183	18.874167	-97.115278	1.4	138	name	Unión y Progreso	point of the name
 mx-8858196	18.885679	-99.126091	1.5	35	name	Independencia	point of the name
@@ -1744,7 +1744,7 @@ mx-9858431	20.719768	-103.354728	2.7	67	plaza+church+name	Atemajac del Valle	poi
 ni-3616035	12.196436	-86.096359	5.2	87	church+square+name	Tipitapa	Parque Central Tipitapa | Parque Municipal de Tipitapa | point of the name | point of the name
 ni-3617052	11.439962	-85.830569	3.7	227	church+hall	Rivas	Alcaldía Municipal de Rivas | Parroquia San Pedro Rivas | Plaza Comercial Gosén
 ni-3617154	14.028415	-83.382045	4.4	134	square+name	Puerto Cabezas	Parque Central de Bilwi | Parque Municipal | Parque Central Bilwi | point of the name
-ni-3617448	13.631907	-86.474322	3.9	430	church+square+name	Ocotal	Parque Central | point of the name | point of the name | Iglesia La Asunción
+ni-3617448	13.631907	-86.474322	3.9	430	square+church+name	Ocotal	Parque Central | point of the name | point of the name | Iglesia La Asunción
 ni-3617708	12.928273	-85.918429	4.5	121	square+name	Matagalpa	Parque Morazán | Parque Central Matagalpa | point of the name | point of the name
 ni-3617723	11.973844	-86.096124	4.8	373	church+square+name	Masaya	Parque Central | point of the name | point of the name | Parroquia Ntra. Sra. de la Asunción - Masaya
 ni-3617763	12.156372	-86.273014	3.5	448	square	Managua	Parque Central de Managua | Parque Central | Plaza de la Revolución
@@ -1766,45 +1766,44 @@ pa-3700563	9.092036	-79.381669	1.5	83	name	Tocumen	point of the name
 pa-3701117	8.097214	-80.982937	3.7	291	hall+cathedral	Santiago de Veraguas	Catedral Satiago Apostol | Municipio de Santiago
 pa-3701329	9.063368	-79.459813	1.1	2032	square	San Miguelito	Parque Central de Brisas del Golf | Plaza Arcada
 pa-3701682	9.346900	-79.803359	1.4	103	name	Sabanitas	point of the name
-pa-3701917	9.042415	-79.501512	2.3	1974	hall	Río Abajo	Municipio de San Miguelito | Alcaldia de San Miguelito | Alcaldia de San Miguelito
+pa-3701917	9.043206	-79.503846	1.4	2144	cathedral	Río Abajo	Catedral, Casco Viejo, Panama
 pa-3703227	9.072804	-79.426592	1.4	173	name	Pedregal	point of the name
 pa-3703346	9.015777	-79.484479	1.7	323	church+name	Parque Lefevre	Iglesia San Gerardo de Mayela | Plaza Ágora
-pa-3703443	8.952411	-79.534915	5.8	2151	church+square+hall	Panamá	Palacio Municipal Demetrio H. Brid | Plaza de la Independencia | Plaza Catedral | Parroquia San Cristobal, CHEPO
+pa-3703443	8.952411	-79.534915	5.8	2151	church+hall+square	Panamá	Palacio Municipal Demetrio H. Brid | Plaza de la Independencia | Plaza Catedral | Parroquia San Cristobal, CHEPO
 pa-3703833	8.926046	-79.721154	1.4	133	name	Nuevo Arraiján	point of the name
 pa-3706567	9.089039	-79.534319	1.8	182	name	Las Cumbres	point of the name | Parroquia San Juan Maria Vianney
-pa-3707899	8.519013	-82.624533	1.7	231	hall	La Concepción	Municipio de Bugaba
+pa-3707899	8.518237	-82.614397	1.0	1059	name	La Concepción	point of the name
 pa-3707961	8.882977	-79.779964	4.4	81	church+square+name	La Chorrera	Parque Central | point of the name | Parroquia San Francisco de Paula | Plaza 10 De Noviembre, La Chorrera
-pa-3708066	9.108383	-79.537026	1.1	981	hall	La Cabima	Municipio Panama Las Cumbres
 pa-3708306	9.043179	-79.444052	1.2	543	name	Juan Díaz	point of the name
-pa-3711056	8.874966	-79.789671	2.7	1946	hall+church+square	El Coco	Municipalidad de La Chorrera | Parque Libertador de La Chorrera | Iglesia el Nazareno | Plaza ZIBA
+pa-3711056	8.875194	-79.788817	1.4	2038	square	El Coco	Parque Libertador de La Chorrera | Iglesia el Nazareno
 pa-3711668	8.424258	-82.421785	4.4	1659	plaza+cathedral+square	David	Catedral de San José | Parque Bolívar | Iglesia Catedral San Jose De David | Plaza Simón Bolívar
 pa-3712884	9.363401	-79.834954	1.4	129	name	Cativá	point of the name
 pa-3714637	8.951567	-79.653359	2.5	1431	church+square	Arraiján	Parque Central | Iglesia San Nicolás de Bari
 pa-3714932	9.117483	-79.540888	1.5	58	name	Alcalde Díaz	point of the name
 pe-11003685	-14.058788	-75.722791	2.2	502	cathedral	Acomayo	Catedral de Fé CDF
 pe-12156998	-16.402671	-71.496673	2.5	704	church+square	Mariano Melgar	Parque Bolivar | Parroquia del Perpetuo Socorro
-pe-12157007	-12.044918	-76.974230	2.0	548	hall+church	Santa Anita - Los Ficus	Municipalidad de Santa Anita - Centro Cultural | Parroquia Cena del Señor
+pe-12157007	-12.049955	-76.970330	1.9	184	square	Santa Anita - Los Ficus	Parque San Martin
 pe-12157008	-5.182133	-80.669035	1.7	556	name	San Martin	point of the name | Parroquia Nuestra Senora del Rosario
 pe-12157013	-12.103876	-76.999291	2.3	1421	square	San Francisco De Borja	Parque San Martín | Parque Libertador San Martín
 pe-12157025	-16.426072	-71.519433	1.5	1304	church+hall	Ciudad Satelite	Municipalidad de Jose Luis Bustamante y Rivero | Iglesia La Roca
 pe-12157030	-12.086463	-75.208410	4.4	177	hall+name	Chilca	Municipalidad Distrital de Chilca 2019-2022 | Municipalidad Distrital de Chilca | point of the name
 pe-12157037	-8.398323	-74.537061	2.5	357	church+name	San Fernando	point of the name | Parroquia Nuestra Senora de Guadalupe | Plaza San Fernando
 pe-12157038	-12.076429	-77.043953	3.1	371	hall+name	Jesus Maria	Municipalidad de Jesús María | point of the name
-pe-12157056	-13.530053	-71.937261	4.1	1947	church+plaza+square+hall	Wanchaq	Plaza de Armas San Sebastián | Municipalidad Distrital De San Sebastian | Parroquia de San Sebastián, mártir - Cusco | Plaza San Sebastian Cusco
+pe-12157056	-13.522276	-71.966713	3.5	1499	plaza+hall+church+name	Wanchaq	point of the name | Municipalidad Distrital de Wanchaq | Plaza Túpac Amaru | Plaza Tupac Amaru
 pe-12157064	-9.516467	-77.531538	2.1	429	hall	Centenario	Municipalidad Distrital De Independencia | Parroquia Nuestra Senora Del Sagrado Corazon De Jesus
 pe-12157065	-16.329845	-71.585636	1.2	522	name	Cono Norte	point of the name
 pe-12157070	-12.039372	-77.090364	5.7	220	church+hall+name	Carmen De La Legua Reynoso	Municipalidad Distrital Carmen de la Legua - Reynoso | point of the name | Municipalidad de Carmen de la Legua Reynoso | Parroquia Santa Angela Merici
 pe-12157074	-6.490624	-76.354373	5.3	967	church+hall+square+name	La Banda	Municipalidad Los pulpos de San Martin | Plaza de Armas Banda de Shilcayo | point of the name | Parroquia Virgen de los Remedios
 pe-12157091	-10.664745	-76.255043	2.8	219	plaza+cathedral	Yanacancha	Iglesia Matriz | Plaza Arenales | Plaza Arenales
 pe-12157093	-10.925961	-74.873189	4.9	1337	hall+square+church	Santa Rosa	Plaza de Armas de Pichanaqui | Municipalidad de Pichanaqui | Plaza de Armas | Iglesia San Jose Obrero
-pe-12157094	-17.208166	-70.950095	3.3	2381	church+square+plaza+name	San Antonio	Plaza De Armas SAN Antonio Moquegua | point of the name | Parroquia San Antonio de Padua | Plaza San Antonio
+pe-12157094	-17.208166	-70.950095	3.2	2381	church+square+plaza+name	San Antonio	Plaza De Armas SAN Antonio Moquegua | point of the name | Parroquia San Antonio de Padua | Plaza San Antonio
 pe-12157098	-16.302219	-71.623850	1.5	823	hall	Cono Norte	Municipalidad Distrital de Yura
 pe-12157100	-13.154584	-74.215501	1.4	105	name	Las Nazarenas	point of the name
 pe-12157106	-9.048408	-77.810223	6.7	177	hall+cathedral+square	Pilcomayo	Catedral de Caraz | Catedral de Piedra San Ildefonso | Plaza de Armas de Caraz | Municipalidad Provincial de Huaylas
 pe-12157107	-14.634142	-69.446888	1.8	356	square	La Rinconada Ana Maria (La Rinconada)	Plaza Central
-pe-12157117	-16.467586	-71.528584	3.6	2633	church+hall+square	Horacio Zeballos Gamez	Municipalidad de Socabaya | Plaza Principal Socabaya | Parroquia San Fernando Rey de Socabaya | Plaza de Socabaya
+pe-12157117	-16.478972	-71.507291	1.5	67	name	Horacio Zeballos Gamez	point of the name
 pe-12157128	-16.379717	-71.520779	3.4	955	hall+name	Selva Alegre	Municipalidad Distrital de Alto Selva Alegre  - O f i c i a l | point of the name
-pe-12157129	-13.516543	-71.978900	10.5	1377	church+hall+cathedral+plaza+square	Santiago	Plaza de Armas | Catedral Goatur | Plaza de Armas del Cusco | Cuzco | Municipalidad Provincial de Quispicanchi - Gestión 2023 - 2026
+pe-12157129	-13.525688	-71.982884	5.3	315	hall+plaza+name	Santiago	Municipalidad De Santiago De Cusco | point of the name | Municipalidad Distrital De Santiago | Plaza santiago
 pe-12165736	-12.058501	-77.045814	3.4	522	cathedral+name	Breña	Basilica de Maria Auxiliadora | point of the name
 pe-13132929	-15.478163	-70.124868	5.6	182	hall+square+name	San Miguel	Municipalidad Distrital de San Miguel | Plaza de Armas de San Miguel | point of the name
 pe-13323530	-13.161624	-74.213013	1.5	1758	hall	Andrés Avelino Cáceres Dorregaray	Municipalidad Distrital Andrés Avelino Cáceres Dorregaray
@@ -1816,9 +1815,9 @@ pe-3691148	-3.570648	-80.459358	8.6	245	cathedral+hall+square+name	Tumbes	Catedr
 pe-3691175	-8.111800	-79.028672	9.8	131	plaza+church+hall+square+cathedral+name	Trujillo	Plaza de Armas | Plaza de Armas | Municipalidad Provincial de Trujillo | Plaza Mayor Trujillo
 pe-3691348	-9.298437	-76.000252	4.9	235	church+square+hall+name	Tingo María	Plaza de Armas - Tingo María | point of the name | Parroquia Santa Teresita Del Niño Jesús
 pe-3691582	-4.579763	-81.271815	5.2	118	church+square+name	Talara	Plaza de Armas Talara | Plaza de Armas | point of the name | Parroquia Matriz La Inmaculada
-pe-3691674	-4.890263	-80.687508	9.0	238	square+church+hall+cathedral+plaza+name	Sullana	Catedral de Sullana | Municipalidad Provincial De Sullana | Plaza de Armas de Sullana | point of the name
+pe-3691674	-4.890263	-80.687508	9.0	238	church+hall+square+cathedral+plaza+name	Sullana	Catedral de Sullana | Municipalidad Provincial De Sullana | Plaza de Armas de Sullana | point of the name
 pe-3691954	-5.557468	-80.822261	7.4	481	hall+church+square+name	Sechura	Municipalidad Provincial de Sechura | Plaza de Armas de Sechura | Plaza de Armas de Sechura | point of the name
-pe-3692116	-6.760253	-79.835551	2.5	1149	hall+plaza	Santa Rosa	Municipalidad de José Leonardo Ortiz | Plaza Cívica | Parroquia Santa Rosa de Lima | Plaza Cívica De José Leonardo Ortiz
+pe-3692116	-6.754286	-79.823420	1.8	420	cathedral	Santa Rosa	Iglesia Catedral Cristo Luz del Mundo
 pe-3692462	-3.775174	-73.289287	3.8	1018	plaza+square+name	San Juan	Plaza Mayor de Jose Abelardo Quinones | point of the name | Plaza José Abelardo Quiñones | Plaza San Juan Bautista
 pe-3692863	-6.062640	-77.167741	3.7	412	square+name	Rioja	Plaza de Armas de Rioja | point of the name | Plaza de Rioja
 pe-3693345	-8.383679	-74.532914	5.8	656	cathedral+hall+square	Pucallpa	Catedral de Pucallpa | Municipalidad Provincial de Coronel Portillo | Plaza Mayor De Pucallpa
@@ -1834,8 +1833,8 @@ pe-3695754	-6.703617	-79.906477	8.5	242	church+square+hall+cathedral+name	Lambay
 pe-3695886	-8.082865	-79.041138	6.2	779	hall+square+name	La Esperanza	Plaza de Armas La Esperanza | Municipalidad de La Esperanza | Plaza de Armas de La Esperanza | point of the name
 pe-3696150	-5.708928	-78.807933	9.5	304	church+square+cathedral+hall+name	Jaén	Catedral de Jaén | Municipalidad Provincial de Jaen | Plaza de Armas | Plaza de Armas
 pe-3696183	-3.749465	-73.244789	6.5	216	cathedral+square+name	Iquitos	Iglesia Matriz San Juan Bautista | Plaza de Armas de Iquitos | point of the name | Catedral de Iquitos
-pe-3696378	-9.529963	-77.528979	9.6	51	hall+square+cathedral+name	Huaraz	Municipalidad Provincial de Huaraz | Plaza de Armas | Catedral de la Diócesis de Huaraz | point of the name
-pe-3696417	-9.929572	-76.239849	7.7	297	church+square+hall+cathedral+name	Huánuco	Municipalidad Provincial de Huánuco | Plaza de Armas | Plaza de Armas de Huánuco | point of the name
+pe-3696378	-9.529963	-77.528979	9.6	51	cathedral+hall+square+name	Huaraz	Municipalidad Provincial de Huaraz | Plaza de Armas | Catedral de la Diócesis de Huaraz | point of the name
+pe-3696417	-9.929572	-76.239849	7.7	297	church+square+cathedral+hall+name	Huánuco	Municipalidad Provincial de Huánuco | Plaza de Armas | Plaza de Armas de Huánuco | point of the name
 pe-3696509	-7.815556	-78.048954	5.4	443	cathedral+square+plaza+name	Huamachuco	Plaza de Armas de Huamachuco | point of the name | Catedral de Huamachuco | La plaza-Huamachuco, Peru
 pe-3696847	-7.243528	-79.470222	9.6	315	church+hall+cathedral+square+name	Guadalupe	Iglesia Matriz de Guadalupe | Municipalidad Distrital de Guadalupe | Plaza de Armas de Guadalupe | Plaza de Armas de Guadalupe
 pe-3697033	-6.639180	-79.788242	6.4	59	hall+church+square+name	Ferreñafe	Municipalidad Provincial de Ferreñafe | Parque Central de Ferreñafe | point of the name | iglesia de Santa Lucía
@@ -1850,7 +1849,7 @@ pe-3698671	-5.201519	-80.622748	4.8	165	hall+plaza+name	Castilla	Municipalidad D
 pe-3698841	-9.048423	-77.810198	8.2	96	hall+cathedral+square+name	Caraz	Catedral de Caraz | Catedral de Piedra San Ildefonso | Plaza de Armas de Caraz | Municipalidad Provincial de Huaylas
 pe-3699088	-7.156869	-78.517546	8.6	193	cathedral+hall+square+name	Cajamarca	Catedral Santa Catalina | Plaza de Armas | Catedral de Cajamarca | Plaza de Armas de Cajamarca
 pe-3699484	-5.754369	-78.442187	6.7	182	hall+square+name	Bagua Grande	Plaza de Armas Bagua Grande | Municipalidad Provincial de Utcubamba | point of the name | Municipalidad CPM Ñunya Jalca
-pe-3814860	-3.484380	-80.260042	1.5	362	hall	La Curva	Municipalidad Distrital de Aguas Verdes "
+pe-3814860	-3.487904	-80.259593	1.3	431	name	La Curva	point of the name
 pe-3818398	-3.500765	-80.275235	6.8	321	hall+square+church+name	Zarumilla	Plaza de Armas Zarumilla | Municipalidad Provincial de Zarumilla | Plaza de Armas | point of the name
 pe-3827811	-3.768925	-73.260060	1.9	1461	hall	Belen	Municipalidad Distrital de Belen
 pe-3830988	-8.082166	-79.023624	5.9	356	square+hall+name	Florencia de Mora	Plaza Mayor | Plaza De Armas Florencia De Mora | Municipalidad Florencia de Mora | point of the name
@@ -1860,12 +1859,12 @@ pe-3926123	-12.162649	-76.944076	6.2	2372	church+square+hall+name	Villa María d
 pe-3927758	-11.419972	-75.687815	6.2	35	church+cathedral+hall+name	Tarma	Municipalidad Provincial de Tarma | Catedral de Santa Ana - Diocesis de Tarma | point of the name | Parroquia De Santa Ana
 pe-3928128	-18.013843	-70.251055	6.1	69	square+cathedral+name	Tacna	Catedral de Tacna | Plaza de Armas de Tacna | point of the name
 pe-3928231	-12.115183	-77.010394	2.9	67	square+name	Surquillo	Plazuela República de El Salvador | point of the name
-pe-3928245	-12.149248	-77.021635	6.1	1370	plaza+hall+church+square	Santiago de Surco	Municipalidad de Barranco | Parque Municipal de Barranco | Plaza de Armas de Barranco | Parroquia Santisima Cruz de Barranco
+pe-3928245	-12.145381	-77.004748	4.7	997	square+hall	Santiago de Surco	Plaza de Armas de Santiago de Surco | Plaza de Armas de Surco | Municipalidad de Surco - Palacio Municipal I | La Plaza de Surco
 pe-3928679	-14.273258	-71.226454	6.3	76	hall+square+cathedral+name	Sicuani	Plaza de Armas | Municipalidad Provincial de Canchis / 2023 - 2026 | Iglesia Matriz De Sicuani | point of the name
 pe-3928993	-13.077661	-76.387263	9.8	51	square+church+hall+cathedral+name	San Vicente de Cañete	Catedral de San Vicente Mártir - Prelatura de Cañete y Yauyos, Prelatura de la Santa Cruz y del Opus Dei ( | Plaza de Armas de San Vicente de Cañete | Municipalidad Provincial de Cañete | Plaza de armas san Vicente de Cañete
 pe-3929172	-12.003527	-76.876830	2.8	1813	church+square	Santa María	Parque Central de Carapongo | Parque Central de Carapongo | Parroquia Sagrado Corazón de Jesús de Carapongo
 pe-3929279	-12.049643	-76.964780	4.7	488	square+name	Santa Anita	Plaza de Armas - Santa Anita | point of the name | Plaza de Armas - Santa Anita | Parroquia San Alfonso Maria de Ligorio
-pe-3929295	-12.863304	-72.692945	5.0	403	church+square+name	Santa Ana	Plaza de Armas | Plaza de Armas | point of the name | Iglesia Santa Ana de Quillabamba
+pe-3929295	-12.866422	-72.693671	2.0	93	hall	Santa Ana	Municipalidad De C.P. Ivochote | Plaza Grau, Quillabamba
 pe-3929306	-13.530045	-71.937232	6.7	595	square+church+plaza+hall+name	San Sebastián	Municipalidad Distrital De San Sebastian | Plaza de Armas San Sebastián | point of the name | Parroquia de San Sebastián, mártir - Cusco
 pe-3929395	-12.079114	-77.094787	1.4	326	name	San Miguel	point of the name
 pe-3929438	-12.075746	-76.993493	2.7	125	hall	San Luis	Municipalidad de San Luis
@@ -1876,28 +1875,28 @@ pe-3929768	-13.680620	-76.157312	5.6	45	hall+square+name	San Clemente	Municipali
 pe-3930376	-12.042152	-77.026586	3.7	2307	hall+square	Rímac	Municipalidad del Rimac | Plaza de Armas de Rïmac | Iglesia San Lorenzo Rimac
 pe-3930835	-12.863304	-72.692945	5.0	393	church+square+name	Quillabamba	Plaza de Armas | Plaza de Armas | point of the name | Iglesia Santa Ana de Quillabamba
 pe-3931276	-15.840460	-70.028086	10.1	95	cathedral+hall+square+name	Puno	Municipalidad Provincial De Puno | Parroquia San Carlos - Catedral de Puno | Plaza Mayor de Puno | Plaza Mayor de Puno
-pe-3931470	-12.594128	-69.176804	5.4	1073	cathedral+square+hall	Puerto Maldonado	Municipalidad Provincial de Tambopata | Plaza De Armas De Puerto Maldonado | Plaza de Armas | Catedral Nuestra Senora del Rosario
+pe-3931470	-12.593905	-69.186769	2.6	11	plaza+name	Puerto Maldonado	point of the name | Plaza Bolognesi | Plaza Bolognesi
 pe-3931509	-11.866790	-77.077612	5.0	1063	church+hall+plaza+name	Puente Piedra	Municipalidad de Puente Piedra | point of the name | Parroquia Santuario Divina Misericordia | Parroquia San Pedro de Puente Piedra
 pe-3931542	-12.077965	-77.062444	6.3	598	church+hall+square+name	Pueblo Libre	Municipalidad Distrital de Pueblo Libre | Plaza Bolívar | point of the name | Parroquia Santa María Magdalena
 pe-3932145	-13.709891	-76.202534	5.0	53	plaza+church+square+name	Pisco	Plaza de Armas de Pisco | point of the name | Iglesia San Clemente - Padres Vicentinos | Iglesia de la Compania de Jesus
 pe-3933733	-12.229670	-76.859393	6.4	93	hall+square+name	Pachacámac	Municipalidad de Pachacamac | Plaza de Armas | point of the name | Parroquia El Santisimo Salvador
 pe-3934356	-14.827157	-74.937161	6.5	60	hall+church+square+name	Provincia de Nazca	Plaza de Armas | Municipalidad Provincial de Nasca | point of the name | Iglesia San Antonio
-pe-3934608	-17.193759	-70.934566	8.9	137	church+square+hall+cathedral+name	Moquegua	Municipalidad Provincial Mariscal Nieto Moquegua | Catedral de Moquegua | Plaza de Armas de Moquegua | point of the name
+pe-3934608	-17.193759	-70.934566	8.9	137	square+hall+church+cathedral+name	Moquegua	Municipalidad Provincial Mariscal Nieto Moquegua | Catedral de Moquegua | Plaza de Armas de Moquegua | point of the name
 pe-3934707	-17.029563	-72.015430	4.6	318	plaza+hall+name	Mollendo	Municipalidad Provincial de Islay | point of the name | Plaza Bolognesi
 pe-3934876	-12.121663	-77.029316	3.5	438	hall+name	Miraflores	Municipalidad Distrital De Miraflores | point of the name | La Plaza Talleres
 pe-3934879	-16.394493	-71.522412	4.1	361	hall+name	Miraflores	Municipalidad Distrital de Miraflores | point of the name | Plaza Mayta Cápac
 pe-3935459	-12.115293	-76.871012	6.6	202	square+cathedral+name	Manchay	Catedral Virgen del Rosario | Plaza Central de Manchay | Plaza Central de Manchay | point of the name
 pe-3935572	-12.657711	-76.632417	7.2	379	hall+square+church+name	Mala	Municipalidad Distrital De Mala | Plaza de Armas de Mala | Plaza Central De Mala | point of the name
-pe-3935608	-12.092175	-77.073275	5.9	638	church+plaza+square+name	Magdalena del Mar	Parque Municipal Túpac Amaru | Plaza central Magdalena del Mar | point of the name | Parroquia Sagrado Corazon de Jesus
+pe-3935608	-12.092175	-77.073275	5.9	638	plaza+church+square+name	Magdalena del Mar	Parque Municipal Túpac Amaru | Plaza central Magdalena del Mar | point of the name | Parroquia Sagrado Corazon de Jesus
 pe-3935720	-12.273454	-76.868781	5.8	133	cathedral+square+name	Lurín	Catedral San Pedro de Lurin | Plaza de Armas de Lurín | point of the name
 pe-3935724	-11.992129	-77.005706	1.5	1060	square	San Juan de Lurigancho	Plaza República de Grecia
-pe-3936428	-12.072890	-77.029417	2.5	1570	church+cathedral	Lince	Catedral De Huánuco | Santuario de Santa Catalina de Siena
-pe-3936456	-12.045897	-77.030321	11.2	168	church+square+cathedral+hall+name	Lima	Palacio Municipal de Lima | Plaza De Armas Lima | Catedral De Lima, Centro Histórico | Iglesia Basílica Catedral Metropolitana de Lima
+pe-3936428	-12.082485	-77.031246	2.4	705	church+plaza+name	Lince	point of the name | Parroquia Santa Beatriz de Roma | Plaza Pedro Ruiz Gallo
+pe-3936456	-12.045897	-77.030321	11.2	168	church+cathedral+hall+square+name	Lima	Palacio Municipal de Lima | Plaza De Armas Lima | Catedral De Lima, Centro Histórico | Iglesia Basílica Catedral Metropolitana de Lima
 pe-3936590	-12.064384	-77.030268	3.3	1865	church+plaza+hall+name	La Victoria	point of the name | Municipalidad Distrital de La Victoria | Templo Parroquial Nuestra Senora de Las Victorias | Plaza Manco Capac
 pe-3936919	-12.065946	-77.108326	5.1	752	hall+square+name	La Perla	Plaza de Armas de La Perla | Municipalidad de La Perla | point of the name
 pe-3937513	-15.493582	-70.135334	8.0	123	hall+square+cathedral+name	Juliaca	Plaza de Armas | Municipalidad Provincial de San Roman Juliaca | Iglesia Matriz de Santa Catalina | point of the name
 pe-3937547	-12.206169	-76.905873	2.4	941	church+square	Villa Poeta José Gálvez Barrenechea	Plaza Mayor José Galvéz | Parroquia Nuestra Senora del Carmen
-pe-3937733	-11.775365	-75.500456	8.0	53	hall+cathedral+square+name	Jauja	Municipalidad Provincial de Jauja | Plaza de Armas de Jauja | Iglesia Matriz De Jauja | point of the name
+pe-3937733	-11.775371	-75.500408	7.5	48	hall+cathedral+square+name	Jauja	Municipalidad Provincial de Jauja | Iglesia Matriz De Jauja | Plaza de Armas de Jauja | point of the name
 pe-3938396	-13.060882	-76.353024	4.9	106	church+square+name	Imperial	Plaza de Armas de Imperial | point of the name | Iglesia Nuestra Señora del Carmen | Plaza Central de Cañete
 pe-3938415	-17.645787	-71.345276	4.7	12	plaza+square+church+name	Ilo	Plaza de Armas | point of the name | Parroquia San Jerónimo | Plaza Grau Puerto De Ilo
 pe-3938451	-16.086872	-69.638436	6.0	226	square+hall+name	Ilave	Municipalidad Provincial de El Collao | Plaza de Armas | Plaza De Armas De Ilave | point of the name
@@ -1910,26 +1909,26 @@ pe-3939470	-12.787526	-74.973166	6.8	724	hall+cathedral+plaza+square+name	Huanca
 pe-3939761	-11.096712	-77.612802	4.7	964	hall+square+name	Hualmay	Municipalidad Distrital de Hualmay | Plaza de Armas Hualmay | point of the name
 pe-3940002	-11.108471	-77.610067	8.3	26	square+hall+cathedral+name	Huacho	Municipalidad Provincial de Huaura - Huacho | Iglesia Catedral San Bartolome de Huacho | Plaza de Armas | point of the name
 pe-3941417	-12.049959	-76.998713	3.2	408	square+name	El Agustino	Plaza Mayor de El Agustino | point of the name
-pe-3941584	-13.516552	-71.978922	10.1	2255	church+hall+cathedral+plaza+square	Cuzco	Plaza de Armas | Catedral Goatur | Plaza de Armas del Cusco | Cuzco | Municipalidad Provincial de Quispicanchi - Gestión 2023 - 2026
+pe-3941584	-13.516691	-71.979289	9.4	2266	church+cathedral+plaza+square+hall	Cuzco	Plaza de Armas | Catedral Goatur | Plaza de Armas del Cusco | Cuzco | Plaza Mayor Cusco Restobar
 pe-3942597	-11.957322	-77.049667	4.5	2728	hall+square+name	Comas	Palacio Municipal Comas | Plaza de Armas de Comas | point of the name
 pe-3943423	-11.936501	-76.696785	5.0	183	square+hall+name	Chosica	Parque Central - Chosica | point of the name | Municipalidad de Lurigancho - Chosica | Plaza Chosica
 pe-3943437	-12.184461	-77.007361	1.9	785	hall	Chorrillos	Municipalidad de Chorrillos
-pe-3943789	-13.417696	-76.132409	8.3	84	square+church+hall+cathedral+name	Chincha Alta	Plaza de Armas de Chincha | La Catedral chincha | point of the name | Municipalidad Provincial de Chincha
+pe-3943789	-13.417696	-76.132409	8.3	84	hall+cathedral+church+square+name	Chincha Alta	Plaza de Armas de Chincha | La Catedral chincha | point of the name | Municipalidad Provincial de Chincha
 pe-3944797	-10.686310	-76.256788	3.7	292	hall+square	Cerro de Pasco	Honorable Municipalidad Provincial de Pasco | Plaza de Armas
 pe-3946083	-12.059559	-77.146532	6.7	1418	church+square+cathedral	El Callao	Catedral de San José del Callao | Parroquia Matriz Catedral Del Callao | Plaza Matriz Callao | Plaza San Martín
-pe-3946756	-12.062512	-77.128588	3.4	1974	square+church+name	Bellavista	Plaza de Armas de Bellavista | point of the name | Iglesia San Jose de Bellavista | Plaza Isabel La Catolica
+pe-3946756	-12.062512	-77.128588	3.4	1974	church+square+name	Bellavista	Plaza de Armas de Bellavista | point of the name | Iglesia San Jose de Bellavista | Plaza Isabel La Catolica
 pe-3946806	-14.845552	-74.943824	6.5	253	hall+church+square+name	Vista Alegre	Municipalidad Distrital de Vista Alegre | Plaza Mayor de Vista Alegre | point of the name | Parroquia Nuestra Señora de Fátima - Vista Alegre
 pe-3946818	-12.149333	-77.021570	8.2	685	plaza+hall+church+square+name	Barranco	Municipalidad de Barranco | Parque Municipal de Barranco | Plaza de Armas de Barranco | point of the name
 pe-3946820	-10.754031	-77.760853	5.4	35	church+square+name	Barranca	Plaza de Armas de Barranca | Plaza De Armas De Barranca | point of the name | Parroquia San Ildefonso
 pe-3946937	-14.908736	-70.195567	4.7	421	hall+plaza+square+name	Azángaro	Municipalidad Provincial de Azangaro | Plaza de Armas | point of the name | Plaza San Bernardo
 pe-3946985	-14.881666	-70.589971	8.3	288	hall+square+cathedral+church+name	Ayaviri	Plaza de Armas | Plaza de Armas Ayaviri | Catedral de San Francisco de Asís | point of the name
-pe-3947019	-13.160232	-74.225446	12.4	74	square+church+hall+cathedral+plaza+name	Ayacucho	Municipalidad Distrital de San Juan Bautista - Ayacucho | Catedral de Huamanga | La Catedral | Plaza Mayor
-pe-3947322	-16.398882	-71.536785	10.4	110	church+plaza+hall+square+cathedral+name	Arequipa	Basílica Catedral De Arequipa | Palacio Municipal de Arequipa | Plaza de Armas | Catedral Boutique
+pe-3947019	-13.160232	-74.225446	12.4	74	hall+church+cathedral+plaza+square+name	Ayacucho	Municipalidad Distrital de San Juan Bautista - Ayacucho | Catedral de Huamanga | La Catedral | Plaza Mayor
+pe-3947322	-16.398882	-71.536785	10.4	110	church+plaza+square+hall+cathedral+name	Arequipa	Basílica Catedral De Arequipa | Palacio Municipal de Arequipa | Plaza de Armas | Catedral Boutique
 pe-3947740	-13.655732	-73.389280	4.5	118	square+hall+name	Andahuaylas	Plaza de Armas | Municipalidad Provincial de Andahuaylas Nueva Sede | point of the name | Plaza De Andahuaylas
 pe-3947775	-11.773990	-77.175558	2.9	973	square+church+name	Ancón	point of the name | Plaza de Armas de Ancón | Parroquia San Pedro
 pe-3948642	-13.637266	-72.878526	8.0	193	hall+square+cathedral+name	Abancay	Parroquia "El Sagrario" Catedral de Abancay | Catedral Virgen del Rosario | Plaza de Armas de Abancay | Municipalidad Provincial de Abancay
 pe-3949231	-16.441708	-71.558397	2.3	398	hall	Jacobo Hunter	Municipalidad Jacobo Hunter
-pe-6309632	-17.994576	-70.247811	3.0	338	square+church	La Esperanza	Plaza Mayor José Quiñónez Tacna | Santuario Virgen de Chapi | point of the name
+pe-6309632	-17.994565	-70.247854	3.1	336	church+square+name	La Esperanza	Plaza Mayor José Quiñones | Santuario Virgen de Chapi | point of the name
 pe-6309720	-17.983560	-70.235565	4.7	157	church+hall+plaza+name	Ciudad Nueva	Municipalidad Distrital de Ciudad Nueva | point of the name | Iglesia San Juan 3:16 ADP | Plaza José Olaya Balandra Ciudad Nueva
 pe-6395604	-11.428300	-74.488461	6.9	340	hall+square+church+name	San Martín de Pangoa	Plaza de San Martín de Pangoa | Municipalidad Distrital de Pangoa 2023 - 2026 | Plaza de Armas de San Martin de Pangoa | point of the name
 pe-6400536	-18.039714	-70.253981	2.1	227	plaza+name	Alfonso Ugarte	point of the name | Plaza Jorge Chávez | Plaza 1ro de Mayo
@@ -1938,7 +1937,7 @@ pe-7626291	-14.634150	-69.446883	3.3	357	square+name	La Rinconada	Plaza Central 
 pe-9863491	-11.855262	-77.123669	2.4	553	church+name	Mi Perú	point of the name | Parroquia Nuestra Señora de las Mercedes | Plaza de Mi Perú
 pe-9880143	-12.216894	-76.949150	1.4	214	name	Villa El Salvador	point of the name
 pe-9880165	-12.162820	-76.963403	3.3	1175	square+name	San Juan de Miraflores	Plaza de Armas de San Juan de Miraflores | point of the name | Plaza de San Juan de Miraflores
-pr-4562831	18.398925	-66.155778	3.3	1024	church+plaza+name	Bayamón	point of the name | Parroquia Invención de la Santa Cruz | Plaza Licenciado Eugenio María de Hostos | Plaza de Recreo
+pr-4562831	18.398925	-66.155778	3.3	1024	plaza+church+name	Bayamón	point of the name | Parroquia Invención de la Santa Cruz | Plaza Licenciado Eugenio María de Hostos | Plaza de Recreo
 pr-4563008	18.234435	-66.034799	4.2	170	plaza+cathedral+name	Caguas	Catedral Dulce Nombre de Jesus | point of the name | La Plaza de Caguas | Plaza Palmer, Caguas.
 pr-4563122	18.402452	-66.216903	1.0	1012	name	Candelaria	point of the name
 pr-4563243	18.381321	-65.956408	5.1	558	church+hall+plaza+name	Carolina	Municipio de Carolina | point of the name | Parroquia San Fernando Rey de la Carolina | Iglesia San Fernando Rey De La Carolina
@@ -1973,7 +1972,7 @@ py-3438115	-25.323645	-57.555869	2.4	645	hall	Fernando de la Mora	Municipalidad 
 py-3438735	-27.338509	-55.866400	4.8	264	cathedral+hall+name	Encarnación	Municipalidad de Encarnación | Iglesia Catedral | point of the name | Plaza Mcal. Francisco S. Lopez
 py-3438819	-25.445723	-56.439390	2.3	481	hall	Coronel Oviedo	Municipalidad de Coronel Oviedo
 py-3438834	-23.409110	-57.448743	6.6	649	square+cathedral+hall	Concepción	Catedral De Concepción | Iglesia Catedral y Casa Parroquial | Plaza de la Libertad | Plaza de la Libertad
-py-3438995	-25.212348	-57.533787	4.7	164	square+church+hall+name	Mariano Roque Alonso	Plaza La Libertad | Municipalidad de Mariano R. Alonso | point of the name | Parroquia Sagrado Corazón de Jesús
+py-3438995	-25.212348	-57.533787	4.7	164	church+square+hall+name	Mariano Roque Alonso	Plaza La Libertad | Municipalidad de Mariano R. Alonso | point of the name | Parroquia Sagrado Corazón de Jesús
 py-3439101	-25.517729	-54.607673	2.9	853	church+cathedral	Ciudad del Este	Catedral San Blas | Parroquia Catedral
 py-3439214	-25.354817	-57.442732	1.7	53	name	Capiatá	point of the name
 py-3439317	-25.466149	-56.018238	3.9	26	square+hall+name	Caaguazú	Plaza de la Libertad | point of the name
@@ -1984,8 +1983,8 @@ sv-3582883	13.344750	-88.439346	10.3	190	square+hall+cathedral+name	Usulután	Al
 sv-3583096	13.703890	-89.150294	3.1	101	church+plaza+name	Soyapango	point of the name | Parroquia San Antonio de Padua Soyapango | Plaza Mundo
 sv-3583098	13.736003	-89.715623	3.5	179	church+square+name	Sonzacate	Parque Municipal | Parroquia San Miguel Arcángel | point of the name
 sv-3583102	13.720638	-89.727737	5.2	39	square+cathedral+name	Sonsonate	Catedral Santísima Trinidad Diócesis de Sonsonate | point of the name | Parque Central De Sonsonete
-sv-3583158	13.875990	-88.627322	5.7	172	hall+church+square+name	Sensuntepeque	Alcaldía de Sensuntepeque | Parque Central de Sensuntepeque | point of the name | Parroquia Santa Bárbara, Sensuntepeque.
-sv-3583178	13.667648	-88.780476	4.4	2752	church+hall+square	San Vicente	Gobierno Municipal de San Vicente Norte | Parque Central de Apastepeque | Alcaldia Municipal de Apastepeque | Parroquia Santiago Apóstol
+sv-3583158	13.875990	-88.627322	5.7	172	church+hall+square+name	Sensuntepeque	Alcaldía de Sensuntepeque | Parque Central de Sensuntepeque | point of the name | Parroquia Santa Bárbara, Sensuntepeque.
+sv-3583178	13.645362	-88.785371	3.2	341	hall+square	San Vicente	Alcaldía Municipal de San Vicente Sur | Parque Central de San Vicente
 sv-3583334	13.994792	-89.556624	9.9	99	church+hall+square+cathedral+name	Santa Ana	Catedral De Santa Ana | Comunicaciones Catedral de Santa Ana | Alcaldía de Santa Ana | Parque Libertad
 sv-3583361	13.698335	-89.191029	7.3	92	church+plaza+square+cathedral+name	San Salvador	Catedral San Salvador | point of the name | Plaza Morazán | Iglesia El Calvario
 sv-3583446	13.482769	-88.175089	5.4	401	cathedral+hall	San Miguel	Alcaldia municipal de san miguel | Iglesia Catedral de San MIguel | Catedral Basílica Nuestra Señora de la Paz | Catedral Basílica De San Miguel
@@ -2017,12 +2016,12 @@ uy-3440034	-31.711572	-55.978229	3.1	123	hall+name	Tacuarembó	Intendencia Dptal
 uy-3440571	-34.455078	-56.389215	3.2	76	church+plaza+name	Santa Lucía	point of the name | Iglesia San Juan Bautista | Plaza Tomas Berreta | Plaza Santa Lucía
 uy-3440639	-34.339417	-56.707271	3.2	498	square	San José de Mayo	Plaza Independencia | Plaza Independencia | Plaza José Gervasio Artigas
 uy-3440696	-34.792017	-54.913080	3.2	729	church+hall	San Carlos	Municipio de San Carlos | Parroquia San Carlos de Borromeo | Plaza Artigas
-uy-3440714	-31.388691	-57.960431	2.8	146	church+plaza+name	Salto	point of the name | Parroquia San Juan Bautista | Plaza 18 de Julio | Plaza Artigas
+uy-3440714	-31.388691	-57.960431	2.8	146	plaza+church+name	Salto	point of the name | Parroquia San Juan Bautista | Plaza 18 de Julio | Plaza Artigas
 uy-3440722	-34.781802	-55.837012	1.2	685	name	Salinas	point of the name
 uy-3440777	-34.480884	-54.336489	3.3	95	square+name	Rocha	Plaza Independencia | point of the name
 uy-3440781	-30.899877	-55.541001	4.5	42	hall+name	Rivera	Intendencia de Rivera | point of the name | Plaza General Artigas
 uy-3440791	-32.588510	-53.378316	3.9	1062	plaza+hall+name	Río Branco	Municipio de Río Branco | point of the name | Plaza General Artigas | Plaza Artigas
-uy-3440942	-34.909206	-56.150498	2.4	1275	church+plaza+square	Punta Carretas	Plaza Libertad | Parroquia San Juan Bautista | Plazuela Grito De Asencio
+uy-3440942	-34.909206	-56.150498	2.4	1275	plaza+church+square	Punta Carretas	Plaza Libertad | Parroquia San Juan Bautista | Plazuela Grito De Asencio
 uy-3441243	-32.317065	-58.081040	5.4	899	hall+square	Paysandú	Cabildo Abierto Paysandú | Plaza Constitución | Plaza Constitución | Iglesia Nuestra Señora del Rosario y San Benito de Palermo
 uy-3441292	-34.854501	-56.047039	0.4	839	church	Paso de Carrasco	Parroquia San Jose Obrero
 uy-3441354	-34.721553	-55.959535	8.1	61	plaza+hall+square+church+name	Pando	Municipio de la Ciudad de Pando | Plaza Constitución | Plaza Constitución | point of the name
