@@ -1,7 +1,7 @@
 """Which town each house belongs to, and the list of each country.    python tools/index.py
 A house that stands in the circles of several towns can be lit in one of them only: the one whose middle is nearest, measured in radii. In the files of the others its `homes` is 0.
 Two rows of the list that are the same town become one: `same` in the list says which file to open.
-Writes pack/<cc>.json: {release, at, t: [[id, name, region, lat, lon, houses that can be lit, houses in the file, radius, people, other names if it has them: 'a|b']], same: {id: [the id to open, its name, its region]}, left: {id: why}}, most people first."""
+Writes pack/<cc>.json: {release, at, t: [[id, name, region, lat, lon, houses that can be lit, houses in the file, radius, people, other names if it has them: 'a|b']], same: {id: [the id to open, its name, its region]}, look: [ids with few houses whose point may be wrong: not to be offered], left: {id: why}}, most people first."""
 import collections, gzip, json, math, os, sys, time, zlib
 import numpy as np
 from data import *
@@ -80,6 +80,7 @@ def main():
     for u in list(same):
         while same[u] in same: same[u] = same[same[u]]
         if u in P: P[u][0].unlink()
+    p = ROOT / 'lists/doubt.tsv'; doubt = {l.split('\t')[0] for l in p.read_text('utf8').splitlines()[1:]} if p.exists() else set()   # few houses and no place of this name around in Overture: perhaps a wrong point
     # a town that has nearly no house of its own is told apart, but its file stays
     for c in SPANISH:
         L = [i for i in T if i[:2] == c and (i in F or i in notes)]
@@ -87,7 +88,7 @@ def main():
         t = [[i, T[i]['name'], T[i]['region'], round(P[i][1], 5), round(P[i][2], 5), can[i], P[i][4], P[i][3], T[i]['pop'], *([T[i]['other']] if T[i]['other'] else [])] for i in L if i in can and can[i] > 0]; t.sort(key=lambda a: (-a[8], -a[5], a[0]))
         left = {i: F.get(i, {}).get('error') or notes.get(i) or 'no houses' for i in L if i not in can and i not in same}; left.update({i: 'every house belongs to a nearer town' for i in can if i[:2] == c and not can[i]})
         left = {i: n for i, n in left.items() if i not in same}
-        (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit=CREDIT, t=t, same={i: [same[i], T[i]['name'], T[i]['region']] for i in L if i in same}, left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
+        (ROOT / 'pack' / (c + '.json')).write_text(json.dumps(dict(release='Overture Maps 2026-12-16.0', licence='ODbL 1.0', credit=CREDIT, t=t, same={i: [same[i], T[i]['name'], T[i]['region']] for i in L if i in same}, look=[a[0] for a in t if a[5] < 200 and a[0] in doubt], left=left), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
         print(c, len(t), 'towns', sum(a[5] for a in t), 'houses', len([i for i in L if i in same]), 'the same as another', len(left), 'left out', '%.1f MB' % (sum(P[i][0].stat().st_size for i in L if i in can) / 1e6), 'own under 60:', sum(a[5] < 60 for a in t))
     print('files with houses of a neighbour changed', changed, '%.0f s' % (time.time() - t0))
 

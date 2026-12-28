@@ -4,7 +4,7 @@ One small file for each town: the outline of every house, the streets, the river
 
 The files are in the branch `site`, which is always one commit; the tools, the lists and the middles of the towns are in `main`.
 
-- `pack/<cc>.json`: the towns of a country. `t`: id, name, region, latitude, longitude, houses, houses drawn, radius in metres, people, other names. `same`: another name or point of a town of the list: the id to open, the name, the region.
+- `pack/<cc>.json`: the towns of a country. `t`: id, name, region, latitude, longitude, houses, houses drawn, radius in metres, people, other names. `same`: another name or point of a town of the list: the id to open, the name, the region. `look`: ids with few houses whose point may be wrong. `left`: towns without a file, and why.
 - `pack/<cc>/<id>.bin`: a town. The shape of the file is told at the top of `tools/pack.py`.
 - `frames/<cc>.tsv`: the middle and the radius of each town. They are fixed: the number of a house is its position in the file and must not change.
 - `tools/`: how the files are made. They run on GitHub (Actions, `make`).
