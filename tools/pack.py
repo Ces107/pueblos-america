@@ -184,11 +184,16 @@ def town(t, f, got, whose=None):
             if q.geom_type != 'Polygon' or q.area < 250: continue
             c = np.rint(shapely.get_coordinates(shapely.get_exterior_ring(q))).astype(int); water.append((q.area, nm, c.ravel().tolist()))
     water = [[nm, c] for _, nm, c in sorted(water, key=lambda a: (-a[0], a[1]))]
+    if whose:   # the streets of a quarter: for the search of its city, and its name when nobody has one for it
+        LEN = collections.Counter()
+        for nm, w, c_ in streets:
+            if nm: LEN[nm] += sum(math.hypot(c_[i + 2] - c_[i], c_[i + 3] - c_[i + 1]) for i in range(0, len(c_) - 2, 2))
+        if t.get('auto') and LEN: t = dict(t, name=LEN.most_common(1)[0][0])
     head = dict(id=t['id'], name=t['name'], lat=lat, lon=lon, r=int(r), n=len(P), mon=mon, marks=marks, streets=streets, water=water)
     can = None
     if whose: a = [np.concatenate([L[0] for L in p]) for p in P]; can = whose(np.array([(v[:, 0].min() + v[:, 0].max()) / 10 for v in a]), np.array([(v[:, 1].min() + v[:, 1].max()) / 10 for v in a]))
     b = write(ROOT / 'pack' / t['cc'] / (t['id'] + '.bin'), head, P, can); src = collections.Counter(v[5] for v in B)
-    return dict(id=t['id'], n=len(P), can=len(P) if can is None else int(can.sum()), r=int(r), cut=cut, bytes=b, raw=len(B), names=len({s[0] for s in streets if s[0]}), marks=len(mon) + len(marks), water=len(head['water']), src=dict(src), med=round(float(np.median(big))), big=int((big > 2500).sum()))
+    return dict(id=t['id'], **(dict(name=t['name'], st=[v for v, _ in LEN.most_common()]) if whose else {}), n=len(P), can=len(P) if can is None else int(can.sum()), r=int(r), cut=cut, bytes=b, raw=len(B), names=len({s[0] for s in streets if s[0]}), marks=len(mon) + len(marks), water=len(head['water']), src=dict(src), med=round(float(np.median(big))), big=int((big > 2500).sum()))
 
 
 def frames(countries):

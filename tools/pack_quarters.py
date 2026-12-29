@@ -1,8 +1,8 @@
 """The files of the quarters of the cities, the same shape as those of the towns: pack/<cc>/<town>-<n>.bin.
     python tools/pack_quarters.py <part> <parts> [country ...]        python tools/pack_quarters.py index [country ...]
 A house that stands in the file of a town is lit there. One that stands in several quarters, in the one whose middle is nearest, measured in radii.
-index writes pack/<cc>/<town>.json for each city: {city, n: houses in its quarters, q: [[number, name, [the other quarters inside], lat, lon, houses that can be lit]]}, and takes the part files in rows/ to know them."""
-import collections, csv, json, math, sys
+index writes pack/<cc>/<town>-calles.json (its streets) and pack/<cc>/<town>.json for each city: {city, n: houses in its quarters, q: [[number, name, [the other quarters inside], lat, lon, houses that can be lit]]}, and takes the part files in rows/ to know them."""
+import collections, csv, json, math, re, sys
 import numpy as np
 from data import *
 import pack
@@ -12,7 +12,7 @@ def read(only):
     Q = []
     for c in SPANISH:
         if only and c not in only: continue
-        for r in csv.DictReader(open(ROOT / 'quarters' / (c + '.tsv'), encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): Q.append(dict(id=r['id'], cc=c, name=r['name'], others=[v for v in r['others'].split('|') if v], lat=float(r['lat']), lon=float(r['lon']), r=int(r['radius']), pop=0, city=r['city']))
+        for r in csv.DictReader(open(ROOT / 'quarters' / (c + '.tsv'), encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE): Q.append(dict(id=r['id'], cc=c, name=r['name'], others=[v for v in r['others'].split('|') if v], lat=float(r['lat']), lon=float(r['lon']), r=int(r['radius']), pop=0, city=r['city'], auto=bool(re.fullmatch(r'(Norte|Sur|Este|Oeste) de ' + re.escape(r['city']) + r'( \d+)?', r['name']))))
     return Q
 
 
@@ -40,13 +40,18 @@ if __name__ == '__main__':
         Q = read(a[1:]); R = {}
         for p in (ROOT / 'rows').glob('part-*.jsonl'):
             for r in map(json.loads, open(p, encoding='utf8')): R[r['id']] = r
-        G = collections.defaultdict(list); lost = []; tot = 0; size = 0
+        G = collections.defaultdict(list); ST = collections.defaultdict(list); lost = []; tot = 0; size = 0
         for q in Q:
             r = R.get(q['id'], {}); size += r.get('bytes', 0)
             if not r.get('n'): lost.append((q['id'], r.get('error'))); continue
             if r['can'] < 20: (ROOT / 'pack' / q['cc'] / (q['id'] + '.bin')).unlink(missing_ok=True); continue
-            t, n = q['id'].rsplit('-', 1); G[t, q['city']].append([int(n), q['name'], q['others'], round(q['lat'], 5), round(q['lon'], 5), r['can']]); tot += r['can']
+            t, n = q['id'].rsplit('-', 1); G[t, q['city']].append([int(n), r['name'], q['others'] or r['st'][1:4], round(q['lat'], 5), round(q['lon'], 5), r['can']]); ST[t].append((int(n), r['st'])); tot += r['can']
         for (t, city), L in G.items(): (ROOT / 'pack' / t[:2] / (t + '.json')).write_text(json.dumps(dict(city=city, n=sum(v[5] for v in L), q=sorted(L, key=lambda v: flat(v[1]))), ensure_ascii=False, separators=(',', ':')), encoding='utf8', newline='\n')
+        for t, L in ST.items():   # <town>-calles.json: {street: [numbers of the quarters it is in]}
+            S = collections.defaultdict(list)
+            for n, st in sorted(L):
+                for v in st: S[v].append(n)
+            (ROOT / 'pack' / t[:2] / (t + '-calles.json')).write_text(json.dumps(S, ensure_ascii=False, separators=(',', ':'), sort_keys=True), encoding='utf8', newline='\n')
         print(len(G), 'cities', sum(len(L) for L in G.values()), 'quarters', tot, 'houses', '%.0f MB' % (size / 1e6), 'cut', sum(r.get('cut', False) for r in R.values()), 'lost', len(lost), lost[:8]); sys.exit(len(lost) > .01 * len(Q))
     Q = read(a[2:]); k, n = int(a[0]), int(a[1]); S = pack.compact(Q, 40); T = [t for s in S[k * len(S) // n:(k + 1) * len(S) // n] for t in s]
     pack.run(T, ROOT / f'rows/part-{k:03d}.jsonl', {q['id']: dict(lat=q['lat'], lon=q['lon'], r=q['r'], note='') for q in Q}, rule(Q))
