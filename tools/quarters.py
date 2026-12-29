@@ -14,7 +14,7 @@ FEW = 150           # houses: a smaller rest gets no file
 reach = lambda pop: min(26000., max(2500., 1500. * math.sqrt(max(pop, 9000) / 4500. / math.pi)))
 WORTH = dict(macrohood=3., neighborhood=3., borough=2.6, locality=2.4, microhood=1.8, land=1.2)
 POOR = r'^(condominio|conjunto|conj|edificio|torres?|privada|priv|cerrada|residencial|residencias|lote|lotes|manzana|mz|etapa|bloque|quintas?|walk|fraccionamiento|supermanzana|sm|s\.?m\.?|unidad|cluster|coto|circuito|zona|sector|jardines|urb|urbanizaci[oó]n|pasaje)\b'
-BAD = r'\d{4}|https?:|[^\x00-\u024f\u2018\u2019\u2013º°ª]|\b(parking|estacionamiento|obra|terreno|lote \d|baldio|hotel|motel|resort|club|industrial|bodega|airport|aeropuerto)\b'
+BAD = r'\d{4}|https?:|[^\x00-\u024f\u2018\u2019\u2013º°ª]|\b(parking|estacionamiento|obra|terreno|lote \d|baldio|hotel|motel|resort|club|industrial|bodega|airport|aeropuerto|^casa|hogar|familia|iglesia|cristian[oa]|universidad|terminal|sub-?estaci[oó]n|camposanto|cementerio|pol[ií]gono|desv[ií]o|entrada|complejo|plazoleta|edificio|ed|mall|town park|[aá]rea|brigada|[aá]rea recid\w*|numero \d+|comuna \d+)\b'
 
 
 def lists():
@@ -109,8 +109,8 @@ def names(P, N):
             seen[flat(nm)] = 1; mine.append((nm, mids.query((a, b))[1] == i))
         nm = next((v for v, m in mine if m and flat(v) not in use[city['id']]), None) or next((v for v, _ in mine if flat(v) not in use[city['id']]), None)
         if not nm:
-            dx, dy = P[i][0] - city['x'], P[i][1] - city['y']; way = 'este norte oeste sur'.split()[int(((math.degrees(math.atan2(dy, dx)) + 45) % 360) // 90)]; nm = '%s, %s' % (city['name'], way); k = 2
-            while flat(nm) in use[city['id']]: nm = '%s, %s %d' % (city['name'], way, k); k += 1
+            dx, dy = P[i][0] - city['x'], P[i][1] - city['y']; way = 'este norte oeste sur'.split()[int(((math.degrees(math.atan2(dy, dx)) + 45) % 360) // 90)]; nm = '%s de %s' % (way.capitalize(), city['name']); k = 2
+            while flat(nm) in use[city['id']]: nm = '%s de %s %d' % (way.capitalize(), city['name'], k); k += 1
         use[city['id']].add(flat(nm)); out[i] = nm, [v for v, _ in mine if v != nm][:60]
     return out
 
