@@ -1,0 +1,608 @@
+id	name	others	lat	lon	radius	houses	city	region
+bo-3901178-1	Norte de Yacuíba		-21.996181	-63.680680	1402	8628	Yacuíba	Tarija
+bo-3901178-2	Norte de Yacuíba 2		-21.994083	-63.670523	1471	8576	Yacuíba	Tarija
+bo-3901178-3	Nuevo	Barrio la Cruz|Municipal|Fray Quebracho|El Chorro|Plaza de Barrio Nuevo	-22.036073	-63.681801	1577	6287	Yacuíba	Tarija
+bo-3901435-1	Caramarca Otavi	Sauce Rancho|Quiroz Rancho|Vinto Chico|Los Molles	-17.415149	-66.317389	1722	9400	Vinto	Cochabamba
+bo-3901435-2	Comunidad Montecato	Thiomoco	-17.395831	-66.333460	1676	9400	Vinto	Cochabamba
+bo-3901435-3	Norte de Vinto		-17.378888	-66.331583	605	1079	Vinto	Cochabamba
+bo-3901435-4	Coachaca Chico		-17.413104	-66.334995	497	567	Vinto	Cochabamba
+bo-3901435-5	Anocaraire		-17.374000	-66.326057	413	336	Vinto	Cochabamba
+bo-3901501-1	Otb 06	Otb 03|Otb 07	-22.081320	-65.603887	1121	9400	Villazón	Potosí
+bo-3901501-2	Belgrano	San Salvador|Alberdi|San Cayetano|54 Viviendas|Norte|La Quiaca|9 de Julio|28 de Febrero	-22.106020	-65.603679	958	6250	Villazón	Potosí
+bo-3901501-3	Belén	San Cayetano|La Quiaca|San Salvador|12 de Octubre|54 Viviendas	-22.106261	-65.592773	952	4943	Villazón	Potosí
+bo-3901501-4	Ojo de Agua	Plaza Ojo de Agua	-22.091009	-65.611273	993	4350	Villazón	Potosí
+bo-3901501-5	Agua de Castilla	Otb 07	-22.075395	-65.591877	1066	3193	Villazón	Potosí
+bo-3901547-1	Plaza el Chañar	Plaza Barrio Ferroviario	-21.259446	-63.449481	881	1802	Villamontes	Tarija
+bo-3901547-2	San Antonio	Nueva Esperanza|Tuscal	-21.279922	-63.468449	1038	657	Villamontes	Tarija
+bo-3901547-3	Ferroviario		-21.272327	-63.454393	403	514	Villamontes	Tarija
+bo-3901547-4	Peña Colorada		-21.263849	-63.495226	381	393	Villamontes	Tarija
+bo-3901742-1	Este de Viacha		-16.653897	-68.283048	809	1584	Viacha	La Paz
+bo-3901742-2	Este de Viacha 2		-16.644471	-68.285179	552	956	Viacha	La Paz
+bo-3901742-3	Este de Viacha 3		-16.646810	-68.276052	755	442	Viacha	La Paz
+bo-3901742-4	Norte de Viacha		-16.628830	-68.316736	638	361	Viacha	La Paz
+bo-3901742-5	Norte de Viacha 2		-16.628391	-68.286324	843	329	Viacha	La Paz
+bo-3901742-6	Sur de Viacha		-16.671660	-68.299815	561	285	Viacha	La Paz
+bo-3901742-7	Norte de Viacha 3		-16.629807	-68.278365	391	159	Viacha	La Paz
+bo-3901903-1	Plaza Central de Uyuni		-20.453321	-66.813542	1248	4439	Uyuni	Potosí
+bo-3901903-2	Oeste de Uyuni		-20.471386	-66.837928	1365	4353	Uyuni	Potosí
+bo-3901903-3	Norte de Uyuni		-20.448508	-66.830479	709	1629	Uyuni	Potosí
+bo-3902377-1	Condominio el Dorado		-14.840672	-64.922979	1468	9400	Trinidad	Beni
+bo-3902377-2	Nueva Trinidad	Plaza Nueva Trinidad	-14.818575	-64.885037	1531	9400	Trinidad	Beni
+bo-3902377-3	Plazuela Fátima	Plazuela 25 de Mayo|Plazuela Guillermo Caballero	-14.837744	-64.889188	1526	9400	Trinidad	Beni
+bo-3902377-4	Plazuela del Estudiante		-14.817464	-64.905764	1551	6263	Trinidad	Beni
+bo-3902377-5	Plazuela 25 de Mayo		-14.849545	-64.903823	1203	5551	Trinidad	Beni
+bo-3902377-6	Norte de Trinidad		-14.808354	-64.918045	557	320	Trinidad	Beni
+bo-3902377-7	Oeste de Trinidad		-14.816990	-64.931369	500	230	Trinidad	Beni
+bo-3902377-8	Este de Trinidad		-14.831412	-64.871757	393	215	Trinidad	Beni
+bo-3902949-1	Kollpapampa	Tinti Moqho|Callajchullpa|Los Ceibos|Villa Oruro|Apote|Taramocko|Bruno Mokho|Collpapampa Don Bosco|Campesina Pampa Grande|Plaza de Apote|Plaza de Villa Oruro|Condominio San Humberto III|Unidad Vecinal 39|Condominio Rosedal	-17.339537	-66.241962	2382	8866	Tiquipaya	Cochabamba
+bo-3902949-2	San Miguel	Encanto Pampa|Salancachi|Salomón Romero|Río Tolavi|Villa Oruro|Plaza Salancachi|Plaza de Villa Oruro	-17.320127	-66.225618	1144	2458	Tiquipaya	Cochabamba
+bo-3902949-3	Molinos		-17.320735	-66.208430	522	371	Tiquipaya	Cochabamba
+bo-3903320-1	Barrio el Trigal	Nueva Jerusalén|Plaza	-21.506652	-64.720966	1475	9400	Tarija	Tarija
+bo-3903320-2	Fátima	Parque Barrio Juan XXlll|Parque|Plaza de Biblioteca|Plaza Palmarcito|Plazuela el Piloto|Plaza EPI Moto Mendez|Parque Bolívar	-21.541272	-64.716713	1210	9400	Tarija	Tarija
+bo-3903320-3	Los Olivos	Compuerta|San Mateo|Tomatitas	-21.499778	-64.747740	1478	9400	Tarija	Tarija
+bo-3903320-4	Plaza		-21.524332	-64.718500	1052	9400	Tarija	Tarija
+bo-3903320-5	Plaza Colonia Arabe		-21.551305	-64.699832	1697	9400	Tarija	Tarija
+bo-3903320-6	Plaza EPI Moto Mendez	Plazuela el Piloto|Plaza de Biblioteca|Parque|Parque Barrio Juan XXlll	-21.535421	-64.702684	1327	9400	Tarija	Tarija
+bo-3903320-7	Plaza Francisco de Uriondo		-21.535918	-64.752909	1561	9400	Tarija	Tarija
+bo-3903320-8	Rotonda de la Torre Petrolera	Plaza|Plaza Defensores del Chaco	-21.513097	-64.734181	1046	9400	Tarija	Tarija
+bo-3903320-9	Plaza Defensores del Chaco	Plaza|Rotonda de la Torre Petrolera	-21.515379	-64.749377	1343	8216	Tarija	Tarija
+bo-3903320-10	Este de Tarija		-21.518068	-64.702348	1326	6621	Tarija	Tarija
+bo-3903320-11	Oeste de Tarija		-21.542299	-64.769033	1661	6198	Tarija	Tarija
+bo-3903320-12	Tablada Grande	Miraflores	-21.562798	-64.733561	1634	3039	Tarija	Tarija
+bo-3903320-13	Miraflores		-21.550107	-64.729899	1025	2308	Tarija	Tarija
+bo-3903320-14	Norte de Tarija		-21.522049	-64.729251	300	1152	Tarija	Tarija
+bo-3903320-15	Sur de Tarija		-21.566634	-64.718611	1078	1059	Tarija	Tarija
+bo-3903320-16	Tomatitas		-21.500665	-64.763887	722	911	Tarija	Tarija
+bo-3903320-17	Nuevo Amanecer		-21.535697	-64.688349	552	469	Tarija	Tarija
+bo-3903320-18	Norte de Tarija 2		-21.491639	-64.721219	500	447	Tarija	Tarija
+bo-3903320-19	Norte de Tarija 3		-21.489394	-64.735582	615	386	Tarija	Tarija
+bo-3903320-20	Oeste de Tarija 2		-21.509735	-64.765318	552	199	Tarija	Tarija
+bo-3903320-21	Oeste de Tarija 3		-21.510255	-64.772427	488	190	Tarija	Tarija
+bo-3903320-22	Obrajes		-21.504814	-64.769775	342	174	Tarija	Tarija
+bo-3903320-23	Sur de Tarija 2		-21.551381	-64.740917	319	154	Tarija	Tarija
+bo-3903987-1	Bajo Aranjuez	Loyola|San Roque|Plaza Oscar Crespo|Plazuela Eva Perón|Plazuela Cochabamba	-19.062018	-65.268358	1544	9400	Sucre	Chuquisaca
+bo-3903987-2	Mesa Verde	Plazuela Litoral|Plazuela	-19.034724	-65.240976	1154	9400	Sucre	Chuquisaca
+bo-3903987-3	Munaypata	Los Tarcos|Pujsupaya Alta|Plaza Alto Delicias|Condominio Bancario|Condominio Rosedal|Condominio los Tarcos	-19.018377	-65.263911	1191	9400	Sucre	Chuquisaca
+bo-3903987-4	Noria Alta	San Juan de Dios|Holanda|Plazuela Tupiza	-19.034997	-65.268360	1086	9400	Sucre	Chuquisaca
+bo-3903987-5	Plaza Alto Delicias	Munaypata	-19.012556	-65.251737	1531	9400	Sucre	Chuquisaca
+bo-3903987-6	Plaza Simón Rodriguez	Plazuela del Cooperativista|Plaza Tarija|Plazuela Tupiza|Plaza 10 de Noviembre	-19.036883	-65.252336	843	9400	Sucre	Chuquisaca
+bo-3903987-7	Pujsupaya Alta	Los Tarcos|Condominio Rosedal|Condominio los Tarcos|Condominio Bancario	-19.023948	-65.280166	1247	9400	Sucre	Chuquisaca
+bo-3903987-8	San Juanillo	Plazuela Santa Cruz|Plazuela Libertadores|Plazuela Bolivia Libre|Plaza Alto Delicias	-19.027004	-65.253596	931	9400	Sucre	Chuquisaca
+bo-3903987-9	Santa Ana	Zudañez|Alemán|Periodista|Poconas|El Guereo|Japón|Plaza Huallparimachi|Plazuela Uruguay|Plaza Vicente Camargo|Plaza Tréveris|Plazuela Tata Solano|Jardinera de las Américas|Plaza Pedro de Anzúrez	-19.051841	-65.243395	1262	9400	Sucre	Chuquisaca
+bo-3903987-10	Condominio los Tarcos	Pujsupaya Alta|Condominio Rosedal	-19.007379	-65.278560	1507	9011	Sucre	Chuquisaca
+bo-3903987-11	San Roque	Bajo Aranjuez|Plazuela Eva Perón	-19.055549	-65.280690	1734	7906	Sucre	Chuquisaca
+bo-3903987-12	La Jastambo		-19.022729	-65.298485	1535	6538	Sucre	Chuquisaca
+bo-3903987-13	Azari	Rumi Rumi|Los Olivos|Alto Kora Kora	-19.080705	-65.236804	1908	6425	Sucre	Chuquisaca
+bo-3903987-14	Kora Kora	Alto Kora Kora	-19.077859	-65.215144	974	741	Sucre	Chuquisaca
+bo-3903987-15	Sur de Sucre		-19.059439	-65.253362	383	655	Sucre	Chuquisaca
+bo-3903987-16	San Rafael		-19.022376	-65.238697	448	560	Sucre	Chuquisaca
+bo-3903987-17	Los Olivos		-19.065303	-65.230731	597	441	Sucre	Chuquisaca
+bo-3903987-18	Sur de Sucre 2		-19.088437	-65.268057	1351	401	Sucre	Chuquisaca
+bo-3903987-19	Lechuguillas		-19.042424	-65.224544	782	375	Sucre	Chuquisaca
+bo-3903987-20	Norte de Sucre		-19.007353	-65.237984	538	370	Sucre	Chuquisaca
+bo-3903987-21	Japón		-19.050460	-65.230718	300	365	Sucre	Chuquisaca
+bo-3903987-22	Oeste de Sucre		-19.039177	-65.293011	756	331	Sucre	Chuquisaca
+bo-3903987-23	Sur de Sucre 3		-19.085645	-65.288116	461	267	Sucre	Chuquisaca
+bo-3903987-24	Oeste de Sucre 2		-19.062379	-65.296873	509	213	Sucre	Chuquisaca
+bo-3903987-25	Fabriles		-19.061948	-65.223492	374	191	Sucre	Chuquisaca
+bo-3903987-26	Este de Sucre		-19.047725	-65.216722	300	162	Sucre	Chuquisaca
+bo-3904221-1	Caviloma		-17.439928	-66.339570	880	1947	Sipe Sipe	Cochabamba
+bo-3904221-2	Suticollo	Parque Suticollo|Plaza Central de Suticollo|Urbanización la Hacienda Suticollo	-17.468677	-66.337567	754	1376	Sipe Sipe	Cochabamba
+bo-3904221-3	Valle Hermoso		-17.432840	-66.361222	1013	560	Sipe Sipe	Cochabamba
+bo-3904221-4	Sur de Sipe Sipe		-17.476264	-66.347722	730	398	Sipe Sipe	Cochabamba
+bo-3904221-5	Este de Sipe Sipe		-17.453663	-66.332841	443	309	Sipe Sipe	Cochabamba
+bo-3904906-1	Barrio 23 de Octubre	Urbanización la Mar	-17.876620	-63.234460	1935	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-2	Casas Adosadas	Condominio Terravista II|Condominio San Telmo	-17.747179	-63.072250	1486	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-3	Cañada Pailita	Nelson Nuñez|Villa Unión|Olender|18 de Marzo	-17.814616	-63.144893	1134	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-4	Cervecería	Piraí|Centenario|Faremafu|El Carmen|Los Chinos|Sirari|Villa San Luis|Plaza Sucre|Panamericano|Impera Tower|Condominio Ciudad Real|Condominio Costa Blanca|Condominio San Andres|Condominio Güemes|Condominio Costanera|Condominio Costa Blanca II|Condominio Costa Blanca III|Condominio Centenario I	-17.771429	-63.200894	1319	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-5	Ciudad del Este	TupaRuete|Plaza|Plaza el Terrado|Condominio Kerana I|Ciudad del Este 2|Condominio Kerana 2	-17.804662	-63.082374	1593	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-6	Condominio Kerana I	Internacional|Plaza el Terrado|Condominio la Casona|Ciudad del Este|Condominio el Angelo|Condominio Parque Acuatico|Condominio Kerana 2	-17.790731	-63.096226	1484	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-7	Convifag	Petrolero Guaracachi|Héroes del Chaco|Metropolitano|Convipet|Navidad|Los Penocos|Estación Argentina|Luis Soruco Barba|Olender|San Juan|Parque Heroes del Chaco|Plaza Foianini|Condominio Metropolitano|Condominio Trinchera II|Plaza 15 de Agosto|Condominio la Trinchera I	-17.796375	-63.146477	1113	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-8	Copacabana	La Cuchilla|23 de Marzo|Flamin|San Antonio|Las Vegas|24 de Septiembre|26 de Enero|Condominio Galicia|Condominio Britannia	-17.824417	-63.206352	1116	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-9	Daniel Campos	Urkupiña|Miraflores|13 de Julio|San Antonio	-17.837755	-63.123087	1062	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-10	Dorado Centro	El Dorado|Parque Autonómico Achachairu|Plaza el Dorado|Condominio Santa Fe|Condominio Paradisso|Condominio Alejandria|Condominio Recoleta|Condominio Terravista II	-17.747911	-63.093696	1194	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-11	Dr. Melchor Pinto Parada	Nueva Esperanza|2 de Agosto|Cordecruz 5to Anillo	-17.751744	-63.140497	1620	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-12	ENDE	Los Mangales|Norte|24 de Septiembre|Plazuela Jardin|Plaza|Condominio el Bosque|Condominio Barrio Norte|Torres Soho|Condominio los Mangales|Condominio Cozumel|Condominio Terrazas|Torre Soho 3	-17.744876	-63.183268	1166	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-13	El Bajío	Bajío Sur|California|Santa Ana|Barrio 13 de Enero|13 de Enero|Las Lomas|Condominio Don Ernesto|Condominio San Francisco|Condominio Venecia|Condominio Verona|Condominio San Francisco II	-17.828007	-63.221797	1141	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-14	El Dorado	Zaragoza|Plaza el Dorado	-17.735422	-63.094913	1133	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-15	El Palmar del Oratorio	Parque Ribera Garrido|Plaza el Buen Samaritano|Plaza Cortez|Plaza 26 de Mayo|Plaza Palmar Aguilera|Plaza Central Palmar del Oratorio	-17.880470	-63.160475	1372	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-16	El Pari	Villa Fátima|El Carmen|La Morita|Plaza|Condominio Mallorca	-17.814378	-63.195999	1100	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-17	El Porvenir	Los Andes|Pampa de la Cruz|Soberanía|Bolívar|San Juan|Plaza|Villa 1 de Mayo|Plaza Primero de Mayo|Urbanización la Cruz	-17.789336	-63.130319	1066	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-18	El Quior	Plaza	-17.849037	-63.077695	1427	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-19	Este de Santa Cruz de la Sierra	Plaza	-17.852518	-63.057597	1651	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-20	Este de Santa Cruz de la Sierra 2	Plaza	-17.781829	-63.110581	1223	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-21	Este de Santa Cruz de la Sierra 3	Zaragoza	-17.723071	-63.083634	1448	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-22	Fátima I	Palma Real|Carmen Zabala|Nuevo Palmar|10 de Abril	-17.854849	-63.174137	1116	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-23	Galilea	Blooming|Toborochi|Patujú|5 de Octubre|San Carlos|La Amistad|Plaza Municipal|Plaza Distrito Municipal 9|Condominio America del Sur	-17.858064	-63.200985	1201	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-24	Guapurú 1	El Quior|Plaza Guapuru 1	-17.852206	-63.094819	1109	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-25	Guaracachi	Coop. la Bélgica|Chacarilla|Totaí|Conavi|ENDE|Villa Esperanza|Parque Cancha|Plazuela|Flia. Mercado Meneses|Plaza 15 de Agosto	-17.778247	-63.147477	1268	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-26	Guaracal	La Morita|CRE - la Morita|Braniff|San Lorenzo la Colorada|16 de Noviembre|Plaza|Barrio la Colorada UV 106 DM 9|Condominio Santos Dumont|Condominio Sevilla I|Condominio Hawaii|Condominio el Palmar	-17.814869	-63.177043	1230	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-27	Integración	Campo Verde|Arco Iris	-17.887006	-63.266537	2018	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-28	Jorori	Villa Luz|Convifag Norte|Cordecruz Norte|Totaí|Norte|Metalmec|Canada Dry|Ferbo|San Jorge|La Merced|2 de Febrero|Plaza|Residencias del Norte|Condominio la Hacienda|Condominio dos Hermanas|Condominio Ciudad Jardín|Condominio Cozumel|Condominio Terrazas	-17.736361	-63.165531	1257	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-29	La Pradera	Internacional|El Terrado|Barrio la Moliendita|Villa Cochabamba|3 de Mayo|El Paquió|Los Totaises|Plaza Central la Pascana|Plaza el Terrado|Plaza 24 de Enero	-17.800649	-63.104985	1201	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-30	Las Delicias	Suárez|Condominio Jardín del	-17.851454	-63.239916	1596	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-31	Libertad	Sucre|Bolívar|Militar|Constructor 11 de Enero|Los Totaises|Barrio la Moliendita|Villa Cochabamba|2 de Mayo|Pampa de la Cruz|Fabril 18 de Mayo|18 de Marzo|Plaza|Plaza 27 de Mayo	-17.799661	-63.121585	1096	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-32	Magisterio	Gil Reyes|Norte Interno|Conavi|Los Tusequis|Plaza|Plaza San Joaquin y Santa Ana|Plaza San Juan Macías|Parque Lairana|Plaza Pabon|Parque David Trapero|Parque Mayor Benjamín Azcui	-17.763451	-63.156355	1145	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-33	Magisterio Norte	Viru Viru|San Jorge|San Juan|Jenecherú|Cataluña|23 de Noviembre|Villa el Carmen|El Policial|Aerosur|El Paraíso|Claracuta|Metalmec|Villa Santa Cruz|Plaza Universitario|Plaza|Condiminio Jardines del Norte III|Comdominio la Colina|Consominio Jardines del Norte V|Plaza Urbanización Valle Azul|Genesis|Urbanización el Remanso|Condominio Bavaria|Condominio Jardines del Norte IV|Condominio Blumenau|Condominio Campo Verde|Condominio Citadella|Condominio el Valle|Condominio|Condominio la Arboleda|Condominio Hamburgo Norte|Condominio Milenium|Condominio la Hacienda III|Condominio Firenze|Condominio Boulevard Norte	-17.720235	-63.159369	1468	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-34	Mundial Alas de Paz	Valle Hermoso 2|30 de Agosto|Fabril 26 de Septiembre	-17.841400	-63.219123	1185	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-35	Nueva Esperanza	Dr. Melchor Pinto Parada|San Jorge|Norte|Los Tusequis|Totaí|2 de Agosto|Parque|15 de Diciembre|Plazuelita de Cordecruz|Cancha Calle 1 Cordecruz|Cordecruz 5to Anillo	-17.744796	-63.151338	1170	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-36	Nuevo Palmar	Parque Villa Esperanza|Plaza el Triunfo	-17.861320	-63.162118	1057	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-37	Paitití	Chiriguano|Carmen Zabala|Fátima I|Plaza|Condominio America del Sur	-17.856441	-63.187364	1144	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-38	Pampa de la Isla	San Lorenzo|Condominio Bella Vista	-17.767696	-63.114751	1150	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-39	Parque Urbano el Tajibo	Plaza el Fuerte|Plazuela Barrio el Tajibo 2	-17.854635	-63.151138	1149	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-40	Parque Villa Esperanza		-17.870952	-63.172816	1120	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-41	Percy Fernández	Roca y Coronado|Casanova|Plaza	-17.841812	-63.158907	1067	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-42	Petrolero Norte	La Santa Cruz|Máquina Vieja|Mc Donald|Santa Clara|El Paraíso|Obrero|Los Tusequis|Bartos|Román Vaca|23 de Marzo|Plaza del Altar|Condomino Mint|La Colina|Condominio el Campanario|Condominio Torres Aventura|Condominio Torres Gemelas	-17.767443	-63.176034	1212	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-43	Petrolero Sur	Polanco|Estación Argentina|Los Penocos|Conavi Sur|Héroes del Chaco|Cotecar|Olender|Navidad|Plaza|Plaza Foianini|Plaza Isabel Saavedra|Parque Heroes del Chaco|Condominio Suárez	-17.800525	-63.158149	1269	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-44	Piraí	Los Milagros|Los Mangales|Universitario|Ambrosio Villarroel|4 de Noviembre|Urbanización la Madre|Condominio Curupaú Roca|Vitorno II|Condominio Vittoria|Condominio Córcega|Condominio Cerdeña|Condominio Curupau|Condominio Hamburgo|Condominio Atlántica|Condominio Centenario II|Condominio Navarra|Condominio Centenario I	-17.785014	-63.215874	1453	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-45	Plaza	Jardín del Sur|Plazuela Amboro|Plaza Copacabana|Plaza 12 de Abril|Parque Urbano el Tajibo|Plazuela Barrio el Tajibo 2	-17.871277	-63.142455	1483	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-46	Plaza 6 de Agosto	Plaza Cortez|Plaza|Parque Ribera Garrido|Plaza Barrio 14 de Junio	-17.888558	-63.175474	1570	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-47	Plaza Nuevo Mundo	La Amistad|Plaza el Manantial|Condominio Palma Bella|Condominio America del Sur	-17.874568	-63.191827	1454	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-48	Plaza Rancho Nuevo	Plaza la Cabaña	-17.747653	-63.125907	1334	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-49	Plaza San Carlos	Plaza la Cabaña	-17.736381	-63.111148	1047	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-50	Plazuela Barrio el Tajibo 2	Jardín del Sur|Plazuela Amboro|Parque Urbano el Tajibo|Plaza Copacabana|Plaza 12 de Abril	-17.860026	-63.140353	1455	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-51	Primavera	16 de Julio|Pampa de la Isla	-17.751392	-63.112480	1091	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-52	Roberto Fernández	Internacional|Cristal	-17.821245	-63.101712	1138	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-53	San Javier	Carmen 4	-17.724197	-63.061783	2105	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-54	San Jorge	Melgar|Urkupiña|27 de Septiembre	-17.839908	-63.108109	1085	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-55	San José Obrero	Villarroel|Chacarilla|ENDE|Plaza Maximiliano|El Paraíso|Obrero|Condominio San Marino	-17.779900	-63.163292	1147	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-56	San Lorenzo	San Javier|Pampa de la Isla	-17.760924	-63.127139	1282	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-57	San Martín	San Silvestre|Cotas Norte|Los Pinos|Aasana|Roman Valencia antes San Andrés|Aerosur|Progreso|Nuevo Progreso Yotaú|Toronjal U.V. 195|Plazuela Tajibo|30 de Agosto|15 de Diciembre|8 de Diciembre|Condominio Citadella	-17.727510	-63.142012	1147	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-58	Santa Rosa	El Pari|El Carmen|Barrio la Ramada|Urbarí|Ramafa|Militar|Plaza Heroes del Ñancahuazú|Torres de Urbari|Condominio Versalles	-17.801518	-63.192071	1116	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-59	Sauces	Tierras Nuevas|Denny Guzmán|Villa Carmela|Juan Pablo II|Ferbo|24 de Septiembre|Sausalito|Los Mangales|Plaza|Genesis|Condominio Cannara|Plaza Urbanización Valle Azul|Condominio Alassio|Condominio Centurias|Condominio Ciudad Jardín|Condominio Terranova|Condominio Milenium|Torres Soho|Condominio|Condominio Terrazas|Condominio el Valle|Condominio dos Hermanas|Condominio los Mangales|Condominio Boulevard Norte|Torre Soho 3	-17.727672	-63.180516	1457	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-60	Simón Bolívar	Copacabana|Nuevo Mundo|12 de Diciembre|27 de Mayo|16 de Julio|24 de Septiembre|18 de Marzo|Zona Central|Municipal 30 de Octubre|Parque Municipal Andres Ibañez	-17.826404	-63.132674	985	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-61	Sur de Santa Cruz de la Sierra		-17.855928	-63.110216	1323	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-62	Villa Victoria	Mauro Bertero|Banzer|El Paquió|Villa Alegre|Internacional|Villa Cochabamba|3 de Mayo|Plaza Central la Pascana|Plaza 24 de Enero	-17.812395	-63.110600	1071	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-63	Yabog	Telchi|Berea|Malvinas|Villa Bermudes|El Bajío|Santa María|Bajío Sur|Parque Berea	-17.828133	-63.237611	1424	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-64	Zaragoza	Parque 26 de Septiembre	-17.722184	-63.103312	1222	9400	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-65	Cañoto	Villa Rosario|Hilanderia|Luz|Las Palmas|Los Mangales|Mac Petrol|Los Bosques|Universitario|Plaza Oswaldo Monasterio|Plaza|Plaza Hilanderia|Plaza Margarita Vda. de Gasser|Soho Suant Residences|Condominio Monte Rey|Condominio Villa Mariana|Condominio Portofino|Condominio Murano|Condominio Montibello|Condominio Macarena|Condominio Condado de Palma Verde|Condominio Turubó|Condominio Hamburgo|Condominio Brisas las Palmas|Condominio Curupau	-17.800802	-63.213890	1274	9357	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-66	Belén	Villa Brígida|UV-60|ENDE|24 de Septiembre|2 de Abril|UV-59|Román Vaca|Avaroa|Plaza|23 de Marzo|Condominio el Bosque|Condominio Ventura|Condominio Le Parc|Condominio Villa Magna	-17.754150	-63.191078	1291	9256	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-67	LAB	Transportista|Salud|Alto Olivo|Palmasola|10 de Abril|Plaza de la Arboleda|Plaza Barrio Casa Nova|Plaza Saguapac Sur	-17.840660	-63.179199	1178	9241	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-68	Santa Ana	Jardín Latino|Los Jardines|Vallegrande|Las Lomas|El Recreo|Los Bosques|Hilanderia|California|El Bajío|Plaza|Plaza Hilanderia|Parque Urbano Jardín Latino|13 de Enero|Condominio Verona|Condominio Venecia|Condominio San Francisco|Condominio el Bajío|Condominio Alto las Palmas|Condominio Cavyar|Condominio Costa Brava|Condominio las Palmas II|Condominio San Francisco II	-17.813787	-63.223714	1254	9196	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-69	Venezuela	San Lorenzo|Villa Esperanza|21 de Enero|Plaza	-17.777264	-63.128739	1208	9174	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-70	Bajo Olivo	Alto Olivo|Simón Bolivar|16 de Noviembre|CRE - la Morita|26 de Abril|Transportista|Plaza de la Arboleda|Plaza el Triunfo|Barrio la Colorada UV 106 DM 9	-17.828372	-63.177050	1100	9149	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-71	San Isidro	15 de Septiembre|Palmicruz|Noel Kempff|San Martín|9 de Junio|24 de Septiembre|5 de Noviembre|16 de Julio|12 de Diciembre|Parque Municipal Andres Ibañez	-17.814319	-63.127942	1013	9056	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-72	Santa Elena	Cupesí Terrado|Villa Gladys|Cristal|Mineros|Miraflores|Internacional|Daniel Campos|San Antonio|Urkupiña|Municipal 30 de Octubre|7 de Julio	-17.825844	-63.116098	999	9049	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-73	Quinta	Integración	-17.891452	-63.283442	1934	8972	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-74	30 de Enero / los Pinos	Cupesi|Paitití|Roberto Fernández|Plazuela 25 de Enero	-17.827005	-63.090752	1450	8936	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-75	Santa Rosita	Cooper|Villa San Luis|Fé y Alegría|Urbarí|Universitario|Bancario|Plaza Barrio la Merced|Condominio Versalles|Torres de Urbari	-17.788742	-63.199602	1135	8910	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-76	Condominio los Ángeles	Espíritu Santo|Condominio Recoleta|Condominio Santa Bárbara|Condominio Alejandria|Condominio Santa Fe|Condominio Paradisso|Condominio San Telmo|Condominio Terravista II	-17.763276	-63.090999	1565	8870	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-77	María Auxiliadora	Las Vegas|Patujú|Parque Santa Rosa|Plaza Saguapac Sur	-17.839723	-63.198509	1229	8863	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-78	San Juan	Roca y Coronado|San Lorenzo la Colorada|Plaza el Triunfo|26 de Abril|Barrio la Colorada UV 106 DM 9	-17.828526	-63.164916	1106	8825	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-79	El Paraíso	El Policial|Exprinter|Cataluña|Villa el Carmen|Plaza|Condomio Almeria Sumuque|Condominio Valle Norte I|Portales|Codominio Dalí|Codominio el Paseo|Comdominio la Colina|Condominio Marsella|Condominio Versalles|Abierta Kaoba|Urbanización el Remanso|Condominio Remanso II|Condominio Miro|Condominio Vivaldi|Condominio Monet|Condominio la Arboleda|Condominio la Pradera|Condominio Picasso|Condominio Exprinter|Condominio Bizet|Condominio Matisse|Condominio San Andres|Condominio Bavaria|Condominio Privado Verdi|Condominio Firenze|Condominio Colonial del Norte|Condominio Blumenau|Consominio Jardines del Norte V|Condominio Pinares del Norte|Condominio Esmeralda del Norte|Condiminio Jardines del Norte III|Condominio Barcelona|Condominio Privado Mozart|Condominio Brisas del Norte I|Condominio Sevilla Norte II|Condominio Hamburgo Norte|Condominio Jardines del Norte|Condominio Sevilla Norte I|Condominio Asaí Norte 1|Condominio las Tacuaras I|Condominio las Palmeras de Asaí|Condominio Asaí Norte 2|Condominio las Palmeras de Asaí 2	-17.702293	-63.167430	1794	8815	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-80	Cotas Norte	Hamacas|Magisterio|La Merced|Totaí|Canada Dry|Plaza Saint George|Plaza Loma Alta|Santa Clara|Plan 12 Hamacas|Plaza Pabon|Parque David Trapero|Parque Lairana|Parque Josefina Balsamo|Plaza San Juan Macías|Parque Mayor Benjamín Azcui|Parque Urbano Bibosi en Motacu|Condominio Boulevard Hamacas	-17.753828	-63.167656	1159	8562	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-81	Barrio el Trigal	Triunfo|Nestor Martinez|Blooming|Barrio 25 de Julio|Plaza Barrio el Trigal|Barrio 23 de Octubre|Urbanización la Mar|Plaza Distrito Municipal 9	-17.859228	-63.218042	1427	8557	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-82	Condominio Asaí 1	Condominio Asaí 2	-17.854235	-63.261412	1892	8354	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-83	Barrio 6 de Agosto		-17.898340	-63.216056	2500	8197	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-84	Sur de Santa Cruz de la Sierra 2		-17.884045	-63.081627	1929	8160	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-85	Sur de Santa Cruz de la Sierra 3	Plaza	-17.881233	-63.094374	1786	7666	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-86	Santa María	San Andrés|Villa Bermudes|Condominio D' Addario|Condominio Jardín del	-17.833243	-63.256741	1610	7611	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-87	Condominio Sevilla los Jardines	Condominio Sevilla Real|Condominio Sevilla Pinatar|Condominio Barcelona|Condominio Sevilla las Terrazas 2|Condominio Sevilla el Bosque|Condominio las Tacuaras I|Condominio Sevilla las Terrazas 1|Condominio Sevilla Norte II|Condominio Sevilla Norte I	-17.684989	-63.147827	1653	7607	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-88	El Trompillo	Choferes|Militar|Ramafa|Cotecar|Conavi Sur|Plaza de la Madre India|Plaza Isabel Saavedra|Plaza|Plazuela Blacutt|Plaza Heroes del Ñancahuazú|Condominio el Palmar|Condominio Suárez|Torre Meridian	-17.799283	-63.172617	1237	7581	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-89	Luis Soruco Barba	Cañada Tres Lagunas|5 de Noviembre|Plaza Primero de Mayo|Plaza 27 de Mayo	-17.801861	-63.135687	937	7438	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-90	Guadalupe	Nuevo Progreso Yotaú|Progreso|8 de Diciembre	-17.730290	-63.125066	1224	7273	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-91	San Joaquín	Guadalupe|Nuevo Progreso Yotaú|30 de Agosto	-17.718717	-63.123775	1403	7251	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-92	Cupesi	30 de Enero / los Pinos|Plazuela 25 de Enero	-17.823683	-63.079614	1589	6733	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-93	Villa Retoño	Villa Santa Cruz|Pedro Cortéz|San Martín|San Joaquín|San Juan|Roman Valencia antes San Andrés|Toronjal U.V. 195|Plazuela Tajibo|Condominio los Cedros 2|Condominio los Cedros 1|Condominio Citadella	-17.715183	-63.143111	1214	6114	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-94	La Fontana Riviera I	Parque el Vallecito|Condominio Sevilla Real|Condominio Valle del Cartago|Condominio la Fontana Riviera 2|Condominio la Fontana Riviera 1|Condominio los Cedros 1	-17.699546	-63.136070	1736	5964	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-95	Villa Bonita	Urubo|Florestas del Urubó|Santa Cruz la Vieja|Condominio Urubo Garden|Urubo West|Condominio Geraldine|Square Urubo|Condominio la Hacienda del Urubó|Jardines del Urubó|Condominio Villa Real|Condominio Laguna Maggiore|Condominio Alta Vista|Condominio los Parques del Urubo|Condominio Mirage Urubo|Condominio los Parques 2|Condominio Costa los Batos|Condominio Refugio del Urubo|Condominio los Parques 3|Condominio Bella Vista del Urubó|Condominio Florida 1	-17.749799	-63.222477	2393	5230	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-96	Coronel Ignacio Warnes	Celina las Praderas|Condominio Polo Country	-17.652829	-63.185419	1948	4841	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-97	Valle Sanchez	Condominio Polo Country	-17.653761	-63.168232	1604	3704	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-98	Plazuela Jardin	Los Mangales|Condominio los Mangales|Condominio el Bosque	-17.736906	-63.193705	1063	3296	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-99	Este de Santa Cruz de la Sierra 4		-17.863655	-63.086750	938	2847	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-100	Este de Santa Cruz de la Sierra 5	Plaza	-17.810742	-63.097391	596	2541	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-101	Este de Santa Cruz de la Sierra 6		-17.742676	-63.049777	1314	2537	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-102	Este de Santa Cruz de la Sierra 7		-17.841273	-63.093153	694	2475	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-103	Este de Santa Cruz de la Sierra 8		-17.857732	-63.042536	1337	2276	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-104	Este de Santa Cruz de la Sierra 9		-17.728322	-63.038780	1485	2264	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-105	Campos del Este	TupaRuete|Condominio los Angeles	-17.794835	-63.069036	1407	2253	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-106	El Trapiche	Colinas del Este|Pasta de Campeones	-17.771974	-63.053785	1234	2173	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-107	Sur de Santa Cruz de la Sierra 4		-17.912287	-63.238142	1550	2114	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-108	Este de Santa Cruz de la Sierra 10		-17.695620	-63.075560	1369	2035	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-109	Este de Santa Cruz de la Sierra 11		-17.737906	-63.083215	553	1689	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-110	Santa Cruz la Vieja	Arelis|Condominio Mirage Urubo|Condominio Villa Real|Condominio los Parques 2	-17.759958	-63.235887	931	1539	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-111	Arroyuelo Sur		-17.825696	-63.052232	1592	1498	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-112	Jardín del Sur		-17.873762	-63.127189	925	1431	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-113	Plaza Palmar Aguilera	Plaza	-17.890647	-63.148108	1036	1398	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-114	Abierta Kaoba	Condominio Bosque de las Colinas|Condominio Asaí Norte 2|Condominio Jardines de la Rivera|Condominio las Palmeras de Asaí	-17.701345	-63.187974	883	1378	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-115	Plaza el Fuerte		-17.843700	-63.146947	607	1376	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-116	Condominio Britannia		-17.813120	-63.208865	502	1266	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-117	Sur de Santa Cruz de la Sierra 5		-17.847459	-63.120153	434	1240	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-118	Sur de Santa Cruz de la Sierra 6		-17.908273	-63.260689	1009	1233	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-119	Este de Santa Cruz de la Sierra 12		-17.764027	-63.068791	882	1089	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-120	San Carlos		-17.870961	-63.206662	735	1041	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-121	Oeste de Santa Cruz de la Sierra		-17.869591	-63.278020	913	720	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-122	Sur de Santa Cruz de la Sierra 7		-17.866218	-63.124338	509	636	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-123	Condominio Sevilla II	Condominio Sevilla I|Condominio Hawaii	-17.814121	-63.162226	611	633	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-124	Norte de Santa Cruz de la Sierra		-17.737005	-63.135702	300	620	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-125	Sur de Santa Cruz de la Sierra 8		-17.900087	-63.163133	643	609	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-126	Este de Santa Cruz de la Sierra 13		-17.709020	-63.045552	913	579	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-127	Norte de Santa Cruz de la Sierra 2		-17.636252	-63.160284	626	530	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-128	Sur de Santa Cruz de la Sierra 9		-17.883175	-63.118489	1082	529	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-129	Sur de Santa Cruz de la Sierra 10		-17.910587	-63.125189	723	488	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-130	Los Batos		-17.769974	-63.243485	618	475	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-131	Este de Santa Cruz de la Sierra 14		-17.749101	-63.054672	613	455	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-132	Abierta Akualand Guapay		-17.633929	-63.167233	500	447	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-133	Este de Santa Cruz de la Sierra 15		-17.822548	-63.058242	573	426	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-134	Este de Santa Cruz de la Sierra 16	Casas Adosadas	-17.755837	-63.060505	582	421	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-135	San Miguel 2		-17.802551	-63.054109	1005	399	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-136	Este de Santa Cruz de la Sierra 17		-17.868026	-63.061542	574	386	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-137	Este de Santa Cruz de la Sierra 18		-17.832377	-63.063654	611	380	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-138	Norte de Santa Cruz de la Sierra 3		-17.691652	-63.094834	715	352	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-139	Norte de Santa Cruz de la Sierra 4		-17.674529	-63.185123	498	346	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-140	Sur de Santa Cruz de la Sierra 11		-17.914178	-63.137929	697	337	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-141	Este de Santa Cruz de la Sierra 19		-17.761324	-63.031297	709	330	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-142	Este de Santa Cruz de la Sierra 20		-17.793008	-63.023524	480	270	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-143	Condominio Rio Sierra	Square Urubo	-17.772126	-63.229101	423	268	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-144	Este de Santa Cruz de la Sierra 21		-17.794508	-63.038960	574	249	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-145	Villa Flor		-17.898616	-63.121025	771	235	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-146	Sur de Santa Cruz de la Sierra 12		-17.919369	-63.115736	733	232	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-147	Sur de Santa Cruz de la Sierra 13		-17.916970	-63.200132	344	226	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-148	Este de Santa Cruz de la Sierra 22		-17.758858	-63.051208	562	218	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-149	Sur de Santa Cruz de la Sierra 14		-17.920121	-63.129544	551	212	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-150	El Tucan	Pozo Colorado|Plaza Central de Pozo Colorado	-17.839279	-63.328873	886	210	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-151	Este de Santa Cruz de la Sierra 23		-17.784205	-63.023144	484	209	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-152	Sur de Santa Cruz de la Sierra 15		-17.902176	-63.148657	615	197	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-153	Sur de Santa Cruz de la Sierra 16		-17.900362	-63.134209	457	183	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-154	Villa Viana		-17.872101	-63.053825	384	179	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-155	Este de Santa Cruz de la Sierra 24		-17.764833	-63.035657	395	165	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-156	Este de Santa Cruz de la Sierra 25		-17.772968	-63.036119	566	163	Santa Cruz de la Sierra	Santa Cruz
+bo-3904906-157	Arroyuelo Norte		-17.810115	-63.049376	357	162	Santa Cruz de la Sierra	Santa Cruz
+bo-3906194-1	Catachilla Baja	Villa Obrajes|Lopez Rancho	-17.416366	-66.001350	2176	9400	Sacaba	Cochabamba
+bo-3906194-2	Chimboco	Churubamba|Larati Baja|Oroncota Pampa|El Morro	-17.385715	-66.041101	1773	9400	Sacaba	Cochabamba
+bo-3906194-3	Huayllani	Huayllani Grande|Huayllani Oeste|Magisterio Urbano Guadalupe|Chullpamocko|Condominio Santa Rita	-17.383890	-66.068720	1488	9400	Sacaba	Cochabamba
+bo-3906194-4	Valle Paraíso	Mollocota|Tuscapujio Alto	-17.424183	-66.049393	2107	9400	Sacaba	Cochabamba
+bo-3906194-5	Villa Obrajes	Alalay	-17.409096	-66.021363	1372	9400	Sacaba	Cochabamba
+bo-3906194-6	Chullpamocko	Huayllani Oeste|Oroncota Pampa|Huayllani Grande|Huayllani|Condominio Santa Rita	-17.399675	-66.060961	1571	8432	Sacaba	Cochabamba
+bo-3906194-7	Tuscapujio Alto	Alalay|Mollocota	-17.429303	-66.027339	1356	2067	Sacaba	Cochabamba
+bo-3906194-8	Molino Blanco		-17.397477	-65.999166	1261	1982	Sacaba	Cochabamba
+bo-3906194-9	San Antonio	Korihuma II	-17.448418	-66.037861	727	1303	Sacaba	Cochabamba
+bo-3906194-10	Oeste de Sacaba		-17.429083	-66.072822	896	990	Sacaba	Cochabamba
+bo-3906194-11	Este de Sacaba		-17.394028	-66.016562	796	861	Sacaba	Cochabamba
+bo-3906194-12	Buena Vista Baja		-17.441085	-66.018131	692	754	Sacaba	Cochabamba
+bo-3906466-1	El Sol	Plaza Tanque|Plazuela Defensores del Acre	-11.014237	-66.054720	1297	8590	Riberalta	Beni
+bo-3906466-2	Las Palmeras	El Palmar|Misión Evangélica Suiza|11 de Octubre|Plaza el Periodista|Plazuela Defensores del Acre	-10.999902	-66.047716	1402	7218	Riberalta	Beni
+bo-3906466-3	El Cerrito	Unido|Pueblo Nuevo|1º de Diciembre	-11.017353	-66.077053	1091	3374	Riberalta	Beni
+bo-3906466-4	Sur de Riberalta		-11.015430	-66.089335	601	273	Riberalta	Beni
+bo-3906791-1	Avaroa Central	Max Bascopé|Villa Urkupiña|Unidad Vecinal 15-B|Unidad Vecinal 15-A|Unidad Vecinal 16-A|Unidad Vecinal Santo Domingo	-17.409470	-66.291093	1415	9400	Quillacollo	Cochabamba
+bo-3906791-2	Illataco	Villa Aurora|Chulla|Plaza de Illataco	-17.378041	-66.308311	1858	9400	Quillacollo	Cochabamba
+bo-3906791-3	Libertad	Geranios|Siglo XX|Villa Urkupiña|Huayculli Sud|Catavi|Tres Chorros|Cochabamba|Plaza Piñami|Condominio los Lirios|Condominio Santa Lucia|Unidad Vecinal 32-C	-17.384394	-66.266031	1375	9400	Quillacollo	Cochabamba
+bo-3906791-4	Nelida de Guerra	Albina Patiño|Max Bascopé|Villa Aurora|Plan de Extensión Parcial 1|Plan de Extensión Parcial 04|Unidad Vecinal 4|Parque Infantil Villa Moderna|Unidad Vecinal 1	-17.388950	-66.289778	1225	9400	Quillacollo	Cochabamba
+bo-3906791-5	Nueva Esperanza	Nuevo Amanecer|Cochabamba|Huayculli Sud|Esquilan Chijllawiri|Siglo XX|Piñami Sud|Unidad Vecinal 32-C|Condominio los Molles|Unidad Vecinal 12|Condominio Santa Lucia|Unidad Vecinal 32-D|Unidad Vecinal 12-A|Unidad Vecinal 10	-17.402383	-66.263678	1673	9400	Quillacollo	Cochabamba
+bo-3906791-6	Seja Pata	Litoral|Zenteno|Irincollo|Chojñacollo|Paucarpata|Marquina|Plaza Barrio Litoral|Pojpo Collo|Villa Esmeralda Paucarpata|Illataco|Falsuri|Plaza de Illataco	-17.355737	-66.288334	2161	9400	Quillacollo	Cochabamba
+bo-3906791-7	Zenteno	Villa Esmeralda Paucarpata|Chojñacollo|Tres Chorros|Paucarpata|Illataco|Plaza de Illataco|Parque Infantil Villa Moderna	-17.370213	-66.286846	1483	9400	Quillacollo	Cochabamba
+bo-3906791-8	Villa Urkupiña	Alto Cotapachi|Sindicato Agrario Tiquirani	-17.422413	-66.291698	1201	3106	Quillacollo	Cochabamba
+bo-3906791-9	Unidad Vecinal 13-B		-17.413244	-66.276774	510	1380	Quillacollo	Cochabamba
+bo-3906791-10	La Glorieta	Plan de Extensión Parcial 04|Condominio la Roca	-17.397320	-66.298720	422	814	Quillacollo	Cochabamba
+bo-3906791-11	Sindicato Agrario Cotapachi	Sindicato Agrario Encañada|Sindicato Agrario Brasil	-17.432671	-66.270170	954	488	Quillacollo	Cochabamba
+bo-3906791-12	Norte de Quillacollo		-17.354029	-66.268000	381	211	Quillacollo	Cochabamba
+bo-3907080-1	Santa Ana	Yacanahuyo|Toko|Mayu Huyu	-17.538959	-65.853487	1132	2879	Punata	Cochabamba
+bo-3907080-2	Este de Punata		-17.549543	-65.818739	856	1558	Punata	Cochabamba
+bo-3907080-3	Camacho Rancho		-17.562925	-65.835501	813	1338	Punata	Cochabamba
+bo-3907080-4	Oeste de Punata		-17.552660	-65.851548	618	760	Punata	Cochabamba
+bo-3907080-5	Rumi Rumi		-17.527744	-65.834041	651	588	Punata	Cochabamba
+bo-3907080-6	Mayu Huyu		-17.529094	-65.843687	597	582	Punata	Cochabamba
+bo-3907080-7	Chillcar Grande		-17.532900	-65.820892	642	559	Punata	Cochabamba
+bo-3907080-8	Pujru	Belzu	-17.560820	-65.845262	581	470	Punata	Cochabamba
+bo-3907080-9	Barrientos Grande	Lara Suyo	-17.538640	-65.815816	481	267	Punata	Cochabamba
+bo-3907080-10	Sur de Punata		-17.558692	-65.825946	433	240	Punata	Cochabamba
+bo-3907584-1	Alto Bracamonte	Villa Armonía|Chuquimia|San Clemente|Villa Nueva Imperial|Villa Alonso de Ibáñez|Villa Venezuela|La Chaca|Villa Tomás Frías|Alto Rotonda|Ciudad Satélite|Villa Copacabana|Yacimientos Petrolíferos Fiscal|Wenceslao Alba|Villa Esperanza|Plaza	-19.580185	-65.766243	1006	9400	Potosí	Potosí
+bo-3907584-2	Cantumarca	Huachacalla|Cerro Pari Orcko|Prolongación Bilbao la Vieja|Villa Alonso de Ibáñez|La Chaca|Villa España|Villa Venezuela|Villa Armonía|Villa Nueva Imperial|Alto Bracamonte|Plaza de Cantumarca|Plaza	-19.591836	-65.774835	1663	9400	Potosí	Potosí
+bo-3907584-3	Chapini	Villa Buena Vista|Villa Unificada|Villa Imperial|Alto Rotonda|Villa Copacabana|Villa Santa Fe|Villa Tomás Frías|Villa Banzer|Ciudad Satélite|Plan 40	-19.565403	-65.775452	1383	9400	Potosí	Potosí
+bo-3907584-4	Ciudad Satélite	Villa Esperanza|Villa Tomás Frías|Cordepo|Villa Unificada|Alto Rotonda|Batallón Tren|Villa Magisterio|San Clemente|Villa Imperial|Yacimientos Petrolíferos Fiscal	-19.572048	-65.765838	910	9400	Potosí	Potosí
+bo-3907584-5	Cusimayu	Villa Colón|Alto Potosí|Plaza Sucre|San Gerardo|Pampa Ingenio|Ticka Loma|San Martín|Agua de Castilla|San Idelfonso	-19.586080	-65.737648	1022	9400	Potosí	Potosí
+bo-3907584-6	Garita San Roque	Villa Fátima|Catedral|Villa Mendez|Villa Costanera|Jose Diaz Gainza|Villa Concepción|Ex Estación Sucre|Cuartel Fe y Alegría|Batallón Tren	-19.572885	-65.751082	902	9400	Potosí	Potosí
+bo-3907584-7	Las Lecherías	Villa Banzer|Vivero Cordepo|Villa Magisterio|Villa Imperial|Villa Concepción|Cordepo|Plan 40	-19.559458	-65.759429	1304	9400	Potosí	Potosí
+bo-3907584-8	San Cristóbal	Nueva Luis Soux|Calvario|Santa Rosa|Plaza Manazos|San Francisco Chico|Campamento Pailaviri|Pampa Ingenio|Plaza el Minero|Concepción|San Pedro|Plaza Sucre|San Juan|Cachirrancho|Agua de Castilla|Villa Colón|Plaza España|Plaza Arenas|Plaza Eduardo Avaroa	-19.598694	-65.744438	1128	9400	Potosí	Potosí
+bo-3907584-9	Alto Potosí	Cusimayu	-19.576789	-65.732171	1306	6705	Potosí	Potosí
+bo-3907584-10	Catedral		-19.564880	-65.744427	735	2585	Potosí	Potosí
+bo-3907584-11	Ticka Loma	Cuartel Fe y Alegría	-19.580707	-65.746757	353	1622	Potosí	Potosí
+bo-3907584-12	Norte de Potosí		-19.554260	-65.744810	709	424	Potosí	Potosí
+bo-3907584-13	Sur de Potosí		-19.616690	-65.760225	705	218	Potosí	Potosí
+bo-3907584-14	San Antonio		-19.571942	-65.793226	570	183	Potosí	Potosí
+bo-3909234-1	Chiri Pujio		-17.975853	-67.136626	1271	9400	Oruro	Oruro
+bo-3909234-2	Este de Oruro		-17.993854	-67.075740	1127	9400	Oruro	Oruro
+bo-3909234-3	Este de Oruro 2		-17.982805	-67.086117	1211	9400	Oruro	Oruro
+bo-3909234-4	Este de Oruro 3		-17.983934	-67.068815	1288	9400	Oruro	Oruro
+bo-3909234-5	Este de Oruro 4		-17.963194	-67.096017	1070	9400	Oruro	Oruro
+bo-3909234-6	Jardín	Plaza Sebastián Pagador|Plaza del Deportista|Tea Olímpica|Parque de la Ranchería|Rotonda Morela	-17.955320	-67.111278	982	9400	Oruro	Oruro
+bo-3909234-7	Norte de Oruro		-17.925794	-67.121044	1694	9400	Oruro	Oruro
+bo-3909234-8	Norte de Oruro 2		-17.935275	-67.092960	1449	9400	Oruro	Oruro
+bo-3909234-9	Paraíso I	Paraíso II	-17.997755	-67.115506	1359	9400	Oruro	Oruro
+bo-3909234-10	Paraíso II		-17.993702	-67.097691	1367	9400	Oruro	Oruro
+bo-3909234-11	Plaza 9 de Abril		-17.984552	-67.119486	1049	9400	Oruro	Oruro
+bo-3909234-12	Plaza Juan Pablo II		-17.968750	-67.072885	1735	9400	Oruro	Oruro
+bo-3909234-13	Plaza Litoral	Jardín|Rotonda Morela|Tea Olímpica|Plaza Sebastián Pagador	-17.948240	-67.102018	1011	9400	Oruro	Oruro
+bo-3909234-14	Plaza Rafael Pabón		-17.978344	-67.101463	935	9400	Oruro	Oruro
+bo-3909234-15	Plaza del Deportista	Tea Olímpica	-17.938705	-67.113887	1087	9400	Oruro	Oruro
+bo-3909234-16	Papel Pampa		-17.997936	-67.131530	1384	9062	Oruro	Oruro
+bo-3909234-17	Norte de Oruro 3	Plaza del Deportista	-17.952326	-67.121901	1126	7923	Oruro	Oruro
+bo-3909234-18	Este de Oruro 5		-17.949455	-67.079377	1743	7143	Oruro	Oruro
+bo-3909234-19	Sur de Oruro	Plaza Rafael Pabón	-17.983599	-67.109235	582	2726	Oruro	Oruro
+bo-3909234-20	Oeste de Oruro		-17.963704	-67.142356	856	1501	Oruro	Oruro
+bo-3909234-21	Sur de Oruro 2		-18.012242	-67.119919	1032	952	Oruro	Oruro
+bo-3909234-22	Cauchi		-17.923038	-67.102491	704	564	Oruro	Oruro
+bo-3909234-23	Iroco		-17.963091	-67.151106	337	156	Oruro	Oruro
+bo-3910027-1	El Porvenir		-17.338527	-63.232327	1368	9400	Montero	Santa Cruz
+bo-3910027-2	Este de Montero		-17.351980	-63.239363	1358	9400	Montero	Santa Cruz
+bo-3910027-3	Norte de Montero	El Porvenir	-17.325800	-63.242720	1499	9400	Montero	Santa Cruz
+bo-3910027-4	Oeste de Montero		-17.354361	-63.269630	1452	9400	Montero	Santa Cruz
+bo-3910027-5	Oeste de Montero 2		-17.334697	-63.271162	1505	8937	Montero	Santa Cruz
+bo-3910027-6	Guabira		-17.316388	-63.267432	1793	5308	Montero	Santa Cruz
+bo-3910027-7	Sur de Montero		-17.355107	-63.253931	611	2012	Montero	Santa Cruz
+bo-3910027-8	Este de Montero 2		-17.356097	-63.225910	922	1564	Montero	Santa Cruz
+bo-3910027-9	Este de Montero 3		-17.325133	-63.227385	681	939	Montero	Santa Cruz
+bo-3910027-10	Oeste de Montero 3		-17.336240	-63.285631	541	369	Montero	Santa Cruz
+bo-3910027-11	Sur de Montero 2		-17.370698	-63.242579	467	251	Montero	Santa Cruz
+bo-3911409-1	Barrio la Unión	María Barzola - Distrito Catavi|Catavi|Zona Tipo H - Distrito Catav|Zona 3 - Distrito Sakamarka|Zona 11 - Distrito Sakamarka|Zona 7 - Barrio Municipal	-18.421917	-66.566223	1363	6632	Llallagua	Potosí
+bo-3911409-2	Comunidad Ventilla		-18.406978	-66.584862	658	899	Llallagua	Potosí
+bo-3911925-1	14 de Septiembre		-16.603017	-68.167117	1217	9400	La Paz	La Paz
+bo-3911925-2	Achumani	Ciudadela Stronguista|El Porvenir|Alto Irpavi|Koani|Sur|Los Claveles|Plaza Hermann Gmeiner|Huantaqui 2|Cota Cota|Plaza Alfonso Gumucio Reyes|Monte Aquarium|Plaza la Pradera|Condominio Génesis|Coviumsa|Villa Serena|Proyecto ME|Condominio Vista Jardín|Jacarandá|Condominio Monte Bello|Condominio Santa Maria|Urbanización el Faro|Condominio el Ajibe|Condominio Sierra Madre|Condominio Natura|Condominio Constelación|Condominio Lomas del Sol	-16.525121	-68.066109	1734	9400	La Paz	La Paz
+bo-3911925-3	Alto Lima 3ª Sección	Germán Busch Oeste|Huayna Potosi 3ª Sección|Huayna Potosi 2ª Sección|Plaza Juan Jose Torres Gonzalez	-16.478315	-68.185583	798	9400	La Paz	La Paz
+bo-3911925-4	Alto Pampahasi	Escobar Uría|Antena Entel|Cervecería|San Antonio|Valle Hermoso|Valle Metropolitano|Pampahasi	-16.491952	-68.104941	999	9400	La Paz	La Paz
+bo-3911925-5	Alto Pasankeri Sur	Bajo Pasankeri Norte|Pasankeri Sector Norte|Huarikunca Pasankeri|Boquerón Pasankeri Central|Kenani Pata la Hoyada|Ernesto Torrez|Alto Obispo Bosque|Central Cotahuma Alto|Las Lomas|Ciudad Satélite|Tejada Alpacoma|San Martín|Plan 175|Plan 561|Plan 482|Cotahuma|Zona San Martín	-16.524285	-68.144175	933	9400	La Paz	La Paz
+bo-3911925-6	Alto las Delicias	Las Delicias|Rosasani|Santa Rosa Tiji|Pokeni - Chapuma|La Merced|Alto la Merced|Santiago de Lacaya|Villa Fátima|Comibol|Cupilupaca|Condorini|Plaza Arandia	-16.471113	-68.124878	1132	9400	La Paz	La Paz
+bo-3911925-7	Ascinalss	Villa Merced G|Cumaravi|Cooperativa el Tejar|Villa Merced H|Avaroa Senk|Virgen del Carmen|Villa Merced I|Villa Merced F|Khantati|San Juan Kenko|General Pando|Los Pinos Pucarani|Plaza de Ascinalss|18 de Mayo Confivag|Mercedes	-16.568672	-68.200659	1003	9400	La Paz	La Paz
+bo-3911925-8	Atalaya	Santa Rosa de Lima|Remedios|Alto Lima 4ª Sección|Alto Pura Pura	-16.457990	-68.167765	1068	9400	La Paz	La Paz
+bo-3911925-9	Bajo Llojeta	Santiago|San Martín|Las Lomas|Plaza|Cotahuma|Zona San Martín	-16.535420	-68.132040	1469	9400	La Paz	La Paz
+bo-3911925-10	Beneméritos	Jankho Kalani|Cupilupaca|Asunción de San Pedro|Las Delicias|Concepción|Corazón de Jesús|Los Sauces|Miguelito|Milluni|Horizontes Convifag|Oro Negro|7 de Septiembre|Nuevos Horizontes 3	-16.548863	-68.196717	903	9400	La Paz	La Paz
+bo-3911925-11	Caja Ferroviaria	Las Nieves|Alto San Pedro|Alto Ciudadela|Limanipata|Plan Autopista|Ciudadela Ferroviaria|Tangani	-16.448046	-68.148580	1791	9400	La Paz	La Paz
+bo-3911925-12	Charapaqui Municipal	Romero Pampa|Illampu|Charapaqui I|Amor de Dios|San José de Charapaqui|Mururata|César Augusto|Charapaqui II|Natividad|Marcelina|San Luis Pampa|Plaza|Rotonda Avenida Jaime Mendoza|Plaza 3 de Mayo	-16.540963	-68.210324	848	9400	La Paz	La Paz
+bo-3911925-13	El Paraíso II	Mercedario|Libertad|Villa Adela Yunguyo|25 de Diciembre|Mocopol|Mercedario Calama|Municipal|Cosmos 79 UV D|El Paraíso|Yunguyo|2 de Febrero|Plaza Libertad|Condominio Whipala	-16.519331	-68.222094	1045	9400	La Paz	La Paz
+bo-3911925-14	El Porvenir I	El Progreso Jichusirca	-16.468488	-68.256110	1233	9400	La Paz	La Paz
+bo-3911925-15	El Progreso Jichusirca	El Porvenir I	-16.480663	-68.254172	1080	9400	La Paz	La Paz
+bo-3911925-16	El Vergel	Bella|Caliri|Callapa|Peña Azul|Irpavi II|Kupini|Valle de las Flores|Álamos de Irpavi|Plaza de la Mujer|Plaza Litoral|Villa Florencia|Plaza de la Piedra|Plaza de los Leones|Plaza Jaime Manuel Tapia Alipaz|Golem I	-16.506668	-68.088503	1382	9400	La Paz	La Paz
+bo-3911925-17	España	Alonso de Mendoza|La Modelo|Luis Espinal Nuevo|Las Retamas Junthuma I|Junthuma Tarapacá|Urbanización 31 de Octubre	-16.619827	-68.184110	1138	9400	La Paz	La Paz
+bo-3911925-18	Germán Busch 1-1-3	Mercurio|Villa Ingavi|Huayna Potosi 3ª Sección	-16.468879	-68.187902	854	9400	La Paz	La Paz
+bo-3911925-19	Germán Busch Oeste	Unión Alianza|Villa Ingavi|Alto Lima	-16.472944	-68.172767	912	9400	La Paz	La Paz
+bo-3911925-20	Gráfico	Villa Fátima|Miraflores Alto|Santa Rosa|Pokeni - Chapuma|Pacasa|Petrolero|Comibol|Cupilupaca|Agua de la Vida Norte|Villa Copacabana|Plaza Gualberto Villarroel|Parque Santiago de Lacaya|27 de Mayo|Plaza Arandia	-16.482431	-68.121219	999	9400	La Paz	La Paz
+bo-3911925-21	Huayna Potosí Anexo	Villa San Juan|El Ingenio Unidad Vecinal 1|Nueva Asunción Unidad Vecinal 2	-16.476642	-68.200945	855	9400	La Paz	La Paz
+bo-3911925-22	Junthuma	Atipiris|San Jorge Senkata|Florida Senkata|Virgen de Urkupiña|Los Pinos Senkata|San Luis Senkata|6 de Agosto Senkata	-16.594012	-68.176199	957	9400	La Paz	La Paz
+bo-3911925-23	Kokeni	Virgen de la Merced|Ovejuyo|Santa Fe de Khessini|Kupillani|Chasquipampa|Rosas de Wilacota|Nueva Esperanza|Wilacota|Fejuve|Los Olivos Rusticos|Jacarandá|Condominio Lomas del Sol|Condominio Constelación	-16.533659	-68.043309	1318	9400	La Paz	La Paz
+bo-3911925-24	Las Nieves	Inti Raymi|Cristal II|Copacabana|Bolivia	-16.609609	-68.199356	1143	9400	La Paz	La Paz
+bo-3911925-25	Lindo	Oro Negro|Gran Poder|El Kenko|Las Delicias II|Santa Isabel|Las Delicias|Aroma|Milluni|Los Pinos Pucarani|Villa Merced H|Cupilupaca|Avaroa Senk|Villa Merced I|Pucarani|San Juan Kenko|18 de Mayo Confivag|6 de Junio|Plaza de Ascinalss	-16.558367	-68.196026	932	9400	La Paz	La Paz
+bo-3911925-26	Los Almedros	La Glorieta|Los Geranios|Pedregal|Los Olivos|San Juan de Hualapata|El Periodista|Cota Cota|Alto Pedregal|Serranías de Calacoto|Chasquipampa|Alto Auquisamaña|Abedules|Urbanización S. Pareamo|Petrolero|Coviumsa|Condominio la Herradura|Caribe|Villa Serena|Los Olivos Rusticos|Condominio Cota Cota|Jardines de Amancaya|Condominio Constelación	-16.544218	-68.057639	1498	9400	La Paz	La Paz
+bo-3911925-27	Los Andes	Parque Niño Jesus|Rotonda Topater|Parque Alarcon	-16.505017	-68.148467	767	9400	La Paz	La Paz
+bo-3911925-28	Los Sauces	Cheka Chinchaya Alto|Chicani|Chinchaya Bajo|Ciudad del Niño|Chinchaya Alto Muramaya|Irpavi II|Villa Salomé|Callapa|Primavera|Plaza 8 de Mayo	-16.487645	-68.081940	1897	9400	La Paz	La Paz
+bo-3911925-29	Manuel Rigoberto Paredes	Nueva Asunción Unidad Vecinal 3|Huayna Potosí Anexo|Nueva Asunción Unidad Vecinal 2|El Ingenio Unidad Vecinal 1	-16.466416	-68.203358	1173	9400	La Paz	La Paz
+bo-3911925-30	Mariscal Sucre	Villa Cooperativa Norte|Tahuantinsuyo|Villa Ingenio|El Sol Plaza	-16.476598	-68.217317	888	9400	La Paz	La Paz
+bo-3911925-31	Mariscal Sucre Bajo Milluni		-16.476522	-68.237085	1051	9400	La Paz	La Paz
+bo-3911925-32	Mercedario Fonvis	Cosmos 79 UV a|Cosmos 79 UV B|Mercedario 7|Mercedario 5-1|Cosmos 79 UV C|Mercedario 5-2|Cosmos|Plaza Cosmos 79 UV B|Condominio Whipala	-16.530304	-68.236523	1183	9400	La Paz	La Paz
+bo-3911925-33	Mercurio	Germán Busch 1-1-2|Germán Busch 1-1-3	-16.460572	-68.181046	964	9400	La Paz	La Paz
+bo-3911925-34	Municipal	25 de Julio|Yunguyo|Juana Azurduy F y G|Anexo 25 de Julio|16 de Febrero Constructores	-16.506560	-68.221736	865	9400	La Paz	La Paz
+bo-3911925-35	Obrajes	Verde Olivo|Alto Seguencoma|Taypijahuira|Plaza de la Loba|Plaza Kalasasaya|Plaza Néstor Cueto Vidaurre|Plaza Akapana|Parque Cornelio Saavedra|Plaza 16 de Julio|San Alberto|Plaza Triangular Bolognia|Condominio Obrajes	-16.529226	-68.100567	1259	9400	La Paz	La Paz
+bo-3911925-36	Oeste de La Paz		-16.583878	-68.237387	1150	9400	La Paz	La Paz
+bo-3911925-37	Oeste de La Paz 2		-16.507773	-68.253167	1181	9400	La Paz	La Paz
+bo-3911925-38	Parcopata	San Carlos|Cristal|Encarnación|Cristal II|Copacabana Sector I y II|Copacabana|Bolivia	-16.597204	-68.208877	1223	9400	La Paz	La Paz
+bo-3911925-39	Pedro Murillo Sud	Nuevos Horizontes|Horizontes Convifag|Litoral|Victoria|Corazón de Jesús|Copacabana|Nuevos Horizontes 2|Wara|Villazón|El Porvenir|Nuevos Horizontes 3|21 de Diciembre|Plaza Néstor Galindo	-16.545243	-68.185443	909	9400	La Paz	La Paz
+bo-3911925-40	Plan 328	Exaltación 2ª Sección|Plan 220|Plan 226|Plan 112|Tejada Alpacoma|Plan 482|Exaltación 1ª Sección|Plan 361|Plan 148|Exaltación 3ª Sección|Jardinera Cívica|Plaza 14 de Septiembre	-16.533023	-68.156099	944	9400	La Paz	La Paz
+bo-3911925-41	Plaza	San Martín|Tejada Alpacoma|Tejada Alpacoma Bajo|Alto Pasankeri Sur|Plan 482|Plan 328|Plan 226|Plan 175|Zona San Martín	-16.535289	-68.143960	1184	9400	La Paz	La Paz
+bo-3911925-42	Plaza Confucio	Bajo Llojeta|Obrajes|Kantutani|San Cayetano|Plan 40 Primavera|Plaza Quezada|Playa Verde|Zona Santa Cecilia|Plaza Ana María Romero de Campero|Plaza 16 de Julio|Condominio Obrajes	-16.525042	-68.119813	1467	9400	La Paz	La Paz
+bo-3911925-43	Plaza Señor de Lagunas	Plaza 29 de Junio|Urbanización 29 de Junio	-16.493983	-68.259161	1150	9400	La Paz	La Paz
+bo-3911925-44	Primavera	San Luis Pampa|Juliana|Concepción|El Porvenir|Asunción de San Pedro|1º de Mayo|Villazón|Miguelito	-16.538052	-68.197848	865	9400	La Paz	La Paz
+bo-3911925-45	Puchucollo Bajo	Chijini Alto|Nueva Jerusalen	-16.556471	-68.242824	1343	9400	La Paz	La Paz
+bo-3911925-46	Puchucollo Bajo Sur		-16.569972	-68.250227	1470	9400	La Paz	La Paz
+bo-3911925-47	Puerto Camacho	Bautista Saavedra|Plaza|Complemento Rio Seco	-16.490906	-68.239350	1053	9400	La Paz	La Paz
+bo-3911925-48	Puerto Mejillones	Tahuantinsuyo|Plaza Tocopilla|El Sol Plaza|Plaza Nueva Jerusalén|Villa Ingenio	-16.485376	-68.210817	932	9400	La Paz	La Paz
+bo-3911925-49	Rosas Pampa	Arco Iris|Santa Rosa|Exaltación 3ª Sección|Plaza Néstor Galindo	-16.543395	-68.168968	1071	9400	La Paz	La Paz
+bo-3911925-50	San Isidro Bajo	Villa Armonía|Minero|German Jordan|IV Centenario|Kupini|San Cayetano|Plan 19|Plaza de Villa Armonia|Taypijahuira - Nueva Esperanza|Plan 40 Primavera|Condominio Espacio Miraflores	-16.508397	-68.107871	1041	9400	La Paz	La Paz
+bo-3911925-51	San José de Yunguyo	Villa Yunguyo|Cooperativa Veleros y Mina Chojlla|Plaza Barrio San Jose de Yunguyo|Complemento Rio Seco	-16.496376	-68.223975	923	9400	La Paz	La Paz
+bo-3911925-52	San Martín	San Roque|Villa Andrani 2|San Francisco|Plaza Sector C|El Cachito|Plaza Villa Andrani B|Parque Urbanización Casa Heredia	-16.483576	-68.275855	1182	9400	La Paz	La Paz
+bo-3911925-53	San Pedro Senkata	San Pedro II Senkata|Antofagasta Senkata|Polonia|Senkata Pucarani|Juancito Pinto|Senkata|San Luis Senkata|Litoral Senkata|Andino|Topater|San Pedro - San Pablo|Los Pinos Senkata|Anexo 16 de Noviembre|Parque Rejas Azules|Senkata 79|25 de Julio|16 de Noviembre|6 de Agosto Senkata|Plaza Urbanización Chijimarca	-16.586664	-68.187310	965	9400	La Paz	La Paz
+bo-3911925-54	San Roque	El Cachito	-16.466156	-68.271756	1333	9400	La Paz	La Paz
+bo-3911925-55	San Salvador	Chijini Alto|Las Kiswaras|Puchucollo Bajo|Cosmos 79 UV C|Mercedario 7|Mercedario 5-2	-16.543108	-68.241999	1237	9400	La Paz	La Paz
+bo-3911925-56	San Silvestre	San Sebastián Sección II|Inti Raymi|27 de Mayo Senkata	-16.602196	-68.186262	966	9400	La Paz	La Paz
+bo-3911925-57	Santa Lucía	Las Rosas|Loza|Jesús de Nazareth|San Agustín|Eugenio|Los Pocitos|Natividad|Cruz del Sur|Las Kiswaras|1º de Marzo Sur|América|1º de Marzo Norte|Cosmos 79 UV H|Cosmos 79 UV F|Plaza	-16.542793	-68.223137	971	9400	La Paz	La Paz
+bo-3911925-58	Sur de La Paz		-16.590861	-68.226455	1244	9400	La Paz	La Paz
+bo-3911925-59	Tembladerani Central	Bajo Cotahuma|Las Nieves|Alto San Pedro|Alto Obispo Bosque|Ernesto Torrez|Central Cotahuma Alto|Parque Bellos Horizontes|Plaza San Luis|Plaza Lira|Plaza el Carmen|Emilio Medina Sáenz|Plaza Josefa Mujía|Plaza Israel|Parque Líbano|Plaza Doctor Salvador Andreu|Condominio la Joya|Condominio Sopocachi|Condominio la Glorieta	-16.512106	-68.138587	920	9400	La Paz	La Paz
+bo-3911925-60	Urbanización 31 de Octubre		-16.625695	-68.196366	1365	9400	La Paz	La Paz
+bo-3911925-61	Ventilla I	Luis Espinal Nuevo|Alonso de Mendoza|Las Retamas Junthuma I|14 de Septiembre	-16.615347	-68.172661	1224	9400	La Paz	La Paz
+bo-3911925-62	Villa Cooperativa Norte	San Carlos|Manuel Rigoberto Paredes|Mariscal Sucre	-16.467722	-68.220826	1195	9400	La Paz	La Paz
+bo-3911925-63	Villa Copacabana	San Juan|Miraflores|Plaza Benito Juárez|Plaza Niño Jesus|Plaza Rafael Ballivián|Plaza Luis Tapia|Plaza Uyuni|Plaza Libertad|Plaza Gerónimo de Soria|Plaza Natalia Palacios|Plaza del Hombre Americano|Plaza Scout Badem Powell|Plaza 25 de Mayo|Plaza General Manuel Belgrano|Condominio San Andrés	-16.495864	-68.119184	976	9400	La Paz	La Paz
+bo-3911925-64	Villa Merced a	Charapaqui II|Sajama|Villa Merced B|Ingavi Pampa|Mururata|3 de Mayo|Plaza|6 de Junio|7 de Septiembre|Plaza 3 de Mayo	-16.553777	-68.210471	969	9400	La Paz	La Paz
+bo-3911925-65	Villa Mercedes C	Villa Merced D|Villa Merced e|Nuevo Amanecer Mercedes|San Martín de Porres|Villa Merced B|Plaza San Martín|Mercedes|Parque San Juanito	-16.566398	-68.216196	1019	9400	La Paz	La Paz
+bo-3911925-66	Villa el Carmen	Periférica|Kochapampa|Huaychani|Condorini|Chuquiaguillo|La Merced|Alto la Merced|Comunavi|Unión Catalina|3 de Mayo|Comibol|Petrolero|Rosasani	-16.465305	-68.110797	1511	9400	La Paz	La Paz
+bo-3911925-67	Vino Tinto	Ferrobeni|Challapampa|Alto Vino Tinto|Pura Pura|Villa 18 de Mayo|Villa de la Cruz|San Sebastián|Condominio Chacaltaya|Ex Fábrica de tejidos Said	-16.481214	-68.142582	1133	9400	La Paz	La Paz
+bo-3911925-68	Calacoto	San Miguel|La Rinconada|Auquisamaña|Amor de Dios|Gramadal|Los Pinos|Los Sauces|Bajo Seguencoma|Koani|Reyes Carvajal|Virgen de Copacabana|Lomas de Auquisamaña|Vivienda Gutierrez|Alta Vista|Plaza Akapana|Plaza Kalasasaya|San Alberto|Bloques Militares Colegio Militar|Urbanización la Rinconada	-16.543322	-68.085240	1598	9395	La Paz	La Paz
+bo-3911925-69	Gran Poder	Juana Azurduy a|Juana Azurduy B, C, D y e|Cooperativa Veleros y Mina Chojlla|Plaza	-16.504101	-68.238493	1063	9366	La Paz	La Paz
+bo-3911925-70	Candelaria	Madrid|Santa Ana|Bartolina Sisa|Ayacucho|Nueva Jerusalén Sud|Inti|Esther|San Luis II Charapaqui|Villa Adela|El Paraíso|Amig Chaco|Jardín|San Luis Zongo|San Nicolás|César Augusto|10 de Febrero|24 de Junio|Cosmos 77|Plaza del Policía|Plaza Virgen de Guadalupe	-16.528075	-68.209705	859	9279	La Paz	La Paz
+bo-3911925-71	Apaña	Ovejuyo|Nueva Esperanza|Virgen de la Merced|Kupillani|Rosas de Wilacota|Fejuve|Zona Jubilados	-16.542339	-68.030340	1808	9246	La Paz	La Paz
+bo-3911925-72	América	San Martín de Porres|Alto Chijini|Nueva Jerusalen|Chijini Alto|Plaza San Martín	-16.556574	-68.226642	1078	9222	La Paz	La Paz
+bo-3911925-73	Oeste de La Paz 3		-16.600953	-68.246474	1746	9203	La Paz	La Paz
+bo-3911925-74	San Francisco II	Cristal|San Miguel Patasirca|Ingavi B|Chijimarca|San Sebastián Sección II|San Carlos|Cristal II|Juancito Pinto|Senkata 79|Bolivia|Plaza Urbanización Chijimarca	-16.594020	-68.197888	949	9028	La Paz	La Paz
+bo-3911925-75	Irpavi Bajo	Alto Irpavi|Virgen de las Nieves|Los Claveles|Sur|Bolognia|Koani|Caliri|Peña Azul|Bella|Verde Olivo|Parque Ciudad del Niño|Irpavi|Plaza Triangular|Parque Cornelio Saavedra|Parque de Bolognia|Plaza la Pradera|Plaza Almirante Miguel Grau|Plaza de los Leones|Plaza Yolanda Bedregal de Conitzer|Plaza Litoral|Plaza de la Piedra|Plaza 3 Pasos al Frente|Plaza Triangular Bolognia|Plaza de la Mujer|Plaza Hermann Gmeiner|Golem I|Plaza Jaime Manuel Tapia Alipaz|Plaza Alfonso Gumucio Reyes|San Alberto|Villa Florencia|Bloques Militares Colegio Militar	-16.522971	-68.083675	1480	9015	La Paz	La Paz
+bo-3911925-76	Kantutani	Alto San Pedro|Plaza Abaroa|Sopocachi|Centro|Plaza España|Plaza Isabel la Católica|Plaza Bolivia|Plaza Lira|Plaza Ana María Romero de Campero|Atrio Universitario|Plaza San Luis|Plaza Doctor Salvador Andreu|Plaza Franz Tamayo|Plaza Confucio|Condominio la Glorieta|Condominio Sopocachi|Playa Verde|Condominio la Joya	-16.512140	-68.127192	1165	9014	La Paz	La Paz
+bo-3911925-77	Jardín	Chijini Alto|Parque San Juanito	-16.570625	-68.233001	1064	8935	La Paz	La Paz
+bo-3911925-78	San Francisco	San Roque	-16.470099	-68.287776	1494	8865	La Paz	La Paz
+bo-3911925-79	Villa Victoria	Mariscal Santa Cruz|Challampaya|El Tejar|Munaypata|Plaza Tupiza|Plaza Túpac Katari|Plaza Hermanos Garcia Lanza|Ex Fábrica de tejidos Said	-16.491218	-68.153591	936	8839	La Paz	La Paz
+bo-3911925-80	Huancarami	Pacajes|Uypaca|Plaza Central de Uypaca	-16.585552	-68.146815	2500	8779	La Paz	La Paz
+bo-3911925-81	Cosmos 79 UV e	San Agustín|Jaime Paz Zamora|Cosmos 79 UV F|Cosmos 79 UV G|Cosmos 79 UV D|Cosmos|Cosmos 79 UV B|1º de Marzo Norte|Plaza Cosmos 79 UV B	-16.530760	-68.223049	939	8731	La Paz	La Paz
+bo-3911925-82	Panamericana II	Mariscal Sucre|Mariscal Sucre Bajo Milluni	-16.483730	-68.226868	945	8516	La Paz	La Paz
+bo-3911925-83	Unificada Potosí	Apóstol Santiago|Khantati|Chijimarca|Cumaravi|16 de Noviembre|Anexo 16 de Noviembre|Plaza Urbanización Chijimarca	-16.582090	-68.200707	1061	8269	La Paz	La Paz
+bo-3911925-84	Pantini	Terrazas de Achumani|Ciudadela Stronguista|Huantaqui 2|Proyecto ME|Monte Aquarium|Condominio Sierra Madre|Condominio Natura|Condominio Vista Jardín|Condominio Lomas del Sol|Condominio Génesis|Condominio Monte Bello	-16.508535	-68.050971	2328	8116	La Paz	La Paz
+bo-3911925-85	Sur de La Paz 2		-16.580360	-68.216698	1096	8112	La Paz	La Paz
+bo-3911925-86	La Modelo		-16.640306	-68.175881	1825	7609	La Paz	La Paz
+bo-3911925-87	San Felipe de Seque	Mercedario Calama|Mercedario Fonvis|Condominio Whipala	-16.518293	-68.238759	1110	7554	La Paz	La Paz
+bo-3911925-88	Achachicala	Ciudadela Ferroviaria|Max Paredes|Plan Autopista|Tangani|Alto Pura Pura|Alto Vino Tinto	-16.467200	-68.151377	1220	6623	La Paz	La Paz
+bo-3911925-89	Oeste de La Paz 4		-16.460495	-68.243638	1332	6571	La Paz	La Paz
+bo-3911925-90	Agua de la Vida Norte	Agua de la Vida|Villa de la Cruz|Santa Rosa|Cupilupaca|Miraflores Alto|27 de Mayo|Distribuidor Agua de la Vida|Zona Norte	-16.485647	-68.130260	810	6388	La Paz	La Paz
+bo-3911925-91	Central Cotahuma Alto	Las Nieves|Kenani Pata la Hoyada	-16.513664	-68.149507	750	5834	La Paz	La Paz
+bo-3911925-92	Pacasa	Petrolero|24 de Junio|Valle Hermoso|Unión Catalina|Comibol|Gráfico	-16.481231	-68.108883	1043	5797	La Paz	La Paz
+bo-3911925-93	Oeste de La Paz 5		-16.459426	-68.191776	901	3856	La Paz	La Paz
+bo-3911925-94	Tangani	Plan Autopista|Santiago de Lacaya	-16.462461	-68.140654	1094	3817	La Paz	La Paz
+bo-3911925-95	Santa Rosa de Lima		-16.449267	-68.172913	978	3451	La Paz	La Paz
+bo-3911925-96	Kalajahuira	Comunavi|Chuquiaguillo	-16.447325	-68.089621	2500	3411	La Paz	La Paz
+bo-3911925-97	General Pando	San Miguel de Pucarani|San Juan Kenko|Virgen del Carmen|Cooperativa el Tejar|Los Pinos Pucarani|18 de Mayo Confivag	-16.569732	-68.191055	734	3404	La Paz	La Paz
+bo-3911925-98	San Francisco de Asís		-16.511881	-68.272441	1433	3012	La Paz	La Paz
+bo-3911925-99	Parque Urbanización Casa Heredia		-16.480204	-68.264777	615	2672	La Paz	La Paz
+bo-3911925-100	Jupapina	Plaza Central de Jupapina	-16.591969	-68.073034	1284	1810	La Paz	La Paz
+bo-3911925-101	Alto Villa Victoria		-16.479204	-68.165592	439	1654	La Paz	La Paz
+bo-3911925-102	Puchucollo Alto	Mercedario 5-2	-16.531889	-68.251718	996	1539	La Paz	La Paz
+bo-3911925-103	Alto Obrajes Sector D	Taypijahuira|San Cayetano|Taypijahuira - Nueva Esperanza	-16.518392	-68.106049	481	1498	La Paz	La Paz
+bo-3911925-104	Sur de La Paz 3		-16.568770	-68.088167	799	1422	La Paz	La Paz
+bo-3911925-105	Mallasilla	Providencia|Valle de Aranjuez	-16.564970	-68.100101	744	1394	La Paz	La Paz
+bo-3911925-106	Tejada Alpacoma Bajo		-16.546855	-68.149437	1135	1392	La Paz	La Paz
+bo-3911925-107	Wara	Aroma|Milluni	-16.554388	-68.187629	423	1367	La Paz	La Paz
+bo-3911925-108	Huajchilla	San Miguel de Arrayanes|Ananta	-16.628468	-68.052846	1344	1263	La Paz	La Paz
+bo-3911925-109	Oeste de La Paz 6		-16.487173	-68.287758	544	1195	La Paz	La Paz
+bo-3911925-110	Reyes Carvajal	Virgen de Copacabana|Alto Seguencoma|Bajo Seguencoma	-16.543358	-68.101241	656	1119	La Paz	La Paz
+bo-3911925-111	Quiñuma	Palcoma|Carpani|Choquechihuani	-16.444664	-68.038438	1417	1046	La Paz	La Paz
+bo-3911925-112	Uni	Plaza Central de Uni	-16.544534	-68.000450	1008	857	La Paz	La Paz
+bo-3911925-113	Amachuma - Distrito 10		-16.638268	-68.144370	884	850	La Paz	La Paz
+bo-3911925-114	Sur de La Paz 4		-16.627880	-68.157637	971	714	La Paz	La Paz
+bo-3911925-115	Oeste de La Paz 7		-16.454999	-68.261663	744	694	La Paz	La Paz
+bo-3911925-116	Oeste de La Paz 8	Puchucollo Bajo Sur	-16.555182	-68.258486	782	689	La Paz	La Paz
+bo-3911925-117	Oeste de La Paz 9		-16.517037	-68.287573	683	639	La Paz	La Paz
+bo-3911925-118	Oeste de La Paz 10		-16.456269	-68.209183	630	587	La Paz	La Paz
+bo-3911925-119	Uypaca	Plaza Central de Uypaca	-16.606115	-68.139746	732	577	La Paz	La Paz
+bo-3911925-120	Comunidad Lipari	Lipari Alto|Plaza Central de Lipari|Lipari Bajo	-16.606974	-68.064464	725	568	La Paz	La Paz
+bo-3911925-121	Oeste de La Paz 11		-16.519415	-68.252916	500	557	La Paz	La Paz
+bo-3911925-122	Las Brisas de Achocalla		-16.578635	-68.122482	633	539	La Paz	La Paz
+bo-3911925-123	Chonchocoro		-16.581232	-68.272563	1502	478	La Paz	La Paz
+bo-3911925-124	Sur de La Paz 5		-16.626427	-68.220239	768	446	La Paz	La Paz
+bo-3911925-125	Sur de La Paz 6		-16.617100	-68.208902	561	441	La Paz	La Paz
+bo-3911925-126	Sur de La Paz 7		-16.539095	-68.113444	603	406	La Paz	La Paz
+bo-3911925-127	Lipari Bajo	Condominio Umamanta	-16.611388	-68.069045	567	398	La Paz	La Paz
+bo-3911925-128	Nazareno		-16.560576	-68.092509	442	395	La Paz	La Paz
+bo-3911925-129	Lorocota	Hampaturi Chico	-16.455699	-68.054144	542	371	La Paz	La Paz
+bo-3911925-130	Norte de La Paz	Achachicala	-16.430710	-68.136051	696	345	La Paz	La Paz
+bo-3911925-131	Sur de La Paz 8		-16.604896	-68.223657	600	317	La Paz	La Paz
+bo-3911925-132	Oeste de La Paz 12		-16.497643	-68.289974	567	304	La Paz	La Paz
+bo-3911925-133	Este de La Paz		-16.476927	-68.065217	423	280	La Paz	La Paz
+bo-3911925-134	Isla Verde		-16.565997	-68.113767	531	272	La Paz	La Paz
+bo-3911925-135	Sur de La Paz 9		-16.651108	-68.159417	645	239	La Paz	La Paz
+bo-3911925-136	Tacapaya	Plaza Central de Tacapaya	-16.529671	-67.975416	594	234	La Paz	La Paz
+bo-3911925-137	Mullimarca		-16.589996	-68.015777	469	233	La Paz	La Paz
+bo-3911925-138	Sur de La Paz 10		-16.581598	-68.085057	605	231	La Paz	La Paz
+bo-3911925-139	Oeste de La Paz 13		-16.449157	-68.272105	640	211	La Paz	La Paz
+bo-3911925-140	Norte de La Paz 2		-16.428548	-68.146425	719	189	La Paz	La Paz
+bo-3911925-141	Pomamaya Baja	Plaza Central de Pomamaya Baja	-16.494268	-68.302167	498	189	La Paz	La Paz
+bo-3911925-142	Ananta		-16.619854	-68.065860	331	184	La Paz	La Paz
+bo-3911925-143	Ayma		-16.623015	-68.105010	351	182	La Paz	La Paz
+bo-3911925-144	Oeste de La Paz 14		-16.544002	-68.259003	387	169	La Paz	La Paz
+bo-3911925-145	Sequoia		-16.556632	-68.112108	391	167	La Paz	La Paz
+bo-3911925-146	Oeste de La Paz 15		-16.486777	-68.301298	388	166	La Paz	La Paz
+bo-3911925-147	Sur de La Paz 11		-16.613619	-68.216426	427	166	La Paz	La Paz
+bo-3911925-148	Sur de La Paz 12		-16.629864	-68.218525	341	153	La Paz	La Paz
+bo-3915350-1	Plaza de las Madres	Plaza del Estudiante	-10.833369	-65.353851	1357	9400	Guayaramerín	Beni
+bo-3915350-2	Plaza del Estudiante		-10.829537	-65.366219	919	2781	Guayaramerín	Beni
+bo-3915350-3	Oeste de Guayaramerín		-10.810433	-65.368248	896	1337	Guayaramerín	Beni
+bo-3915350-4	Este de Guayaramerín		-10.824617	-65.342070	568	997	Guayaramerín	Beni
+bo-3919902-1	Esquilan Grande	Esquilan Chijllawiri	-17.406582	-66.243158	802	1248	Colcapirhua	Cochabamba
+bo-3919902-2	Capacachi Central	Florida Norte|Plaza Capacachi Central	-17.384247	-66.224662	367	858	Colcapirhua	Cochabamba
+bo-3919968-1	1ro de Mayo Popular	Alto Paraíso Cochabamba|Sindicato Agrario Huasa Higuerani|Pucarita Chica Divino Niño	-17.467221	-66.208363	1719	9400	Cochabamba	Cochabamba
+bo-3919968-2	Agromin Tamborada	Pajcha Arrumani|Central Milenio|Alto Anzaldo|Jacarndá 27 de Octubre|San Salvador|Cajón Pata|Sindicato Agrario Khasa Huasa|3 de Agosto|Condominio la Tamborada	-17.474075	-66.139390	1238	9400	Cochabamba	Cochabamba
+bo-3919968-3	Arocagua	Quintanilla|Puntiti|Parque Max Fernández|Parque Puntiti|Sidumss SUD|Parque Urbanización el Vergel|Horizontes|Sidumss Norte Plan a|FUD Umss|Edificios Campos|Urbanización el Vergel|Condominio Manantial|Condominio Valle II|Urbanización la Huerta|Condominio Centauro|Condominio Astoria|Condominio Florencia|Condominio Punta Este|Condominio los Robles|Condominio el Valle|Urbanización el Castillo|Urbanización 27 de Mayo|Condominio Hacienda Santa María|Condominio las Magnolias II	-17.383539	-66.110515	1262	9400	Cochabamba	Cochabamba
+bo-3919968-4	Bella Vista	Alto de la Alianza|Sebastian Pagador I|S.P.R. Nor Este|Alto Porvenir|Alto Yuraj Rumi|Integración|Yuraj Rumi|Colinas de Pasbol|Copacabana|Las Peñas|Valle Hermoso Norte|Nuevo Milenio|Alto Sebastián Pagador|Trafalgar|El Salvador|12 de Octubre|Sebastián Pagador Tercer Grupo|Plaza Calama|Plaza 10 de Febrero	-17.438336	-66.113600	1158	9400	Cochabamba	Cochabamba
+bo-3919968-5	Concordia Central	Juan Pablo II|Mineros San Juan|Algarrobos|Los Ángeles|Nuevo Paraíso|San Francisco|Uspha Uspha|Loma Pampa|Las Rocas|Arbieto Cochabamba|Comunidad Campesina Arrumani|Puente Capriles Llave Mayu II|Plaza las Rocas	-17.477134	-66.102391	1322	9400	Cochabamba	Cochabamba
+bo-3919968-6	Cristo Rey del Valle	Olmedo Sivingani|Sivingani|Villa Mejillones|Villa Verde|Pampitas Mejillones|El Portal|Chaquimayu|21 de Septiembre|16 de Julio|Mejillones 3 de Noviembre	-17.471951	-66.175592	1443	9400	Cochabamba	Cochabamba
+bo-3919968-7	Eduardo Freickee	Sergio Almaraz Paz|Pampa Grande|Maica Norte|Comercial Cochabamba|Elizabeth Seton|Oasis|Seton|Villa las Delicias|Santa Rosa Central|Cucardas|Lirios|Eucaliptos|Santa Rosa Catavi|Óscar Alfaro|Sumumpaya Chico|Sumumpaya Sud|Villa Santa Isabel|Magisterio Rural Villa Busch|Magisterio Urbano Adela Zamudio|Urbanización la Paz|Plaza Magisterio Rural Villa Busch|Parque Urbanización Eucaliptos|Condominio Santa Rosa I|Condominio Santa Rosa II|Condominio Santa Rosa III	-17.403276	-66.210607	1599	9400	Cochabamba	Cochabamba
+bo-3919968-8	El Portal	Villa Alto Florida|10 de Noviembre Tajibos|Villa Verde|Villa Israel|Olmedo Sivingani|21 de Septiembre|Sivingani|Villa Mejillones|Plaza de Villa Israel	-17.484845	-66.185987	1527	9400	Cochabamba	Cochabamba
+bo-3919968-9	Esmeralda	El Abra	-17.412779	-66.080608	1766	9400	Cochabamba	Cochabamba
+bo-3919968-10	Eucaliptos Norte	Eucaliptos Sud|Valle Hermoso|Luz|Villa Venezuela|Magisterio la Rinconada|Campo Ferial|Villa la Aguada|Exaltación|Villa Urkupiña|Villa San José|Villa Brasilia|Copacabana|Valle Hermoso Norte|Rumi Cerco|Plaza Este Villa Venezuela|Plaza Sur Villa Venezuela|Plaza Calama	-17.427046	-66.122542	1163	9400	Cochabamba	Cochabamba
+bo-3919968-11	Fuerza Aérea	Tercera Villa Sud|Jaihuayco|Jorge Wilstermann|Tercera Villa Norte|Plaza Libertad|La Patria|Base Aérea|Canata|Loreto Sud|Guillermo Killman|San Luis Copacabana|Parque Proceres|6 de Agosto|Parque Fuerza Aérea Sur|Plaza Base Aérea|Viviendas Fuerza Aérea|Plaza Marcelo Quiroga Santa Cruz|Viviendas Fuerza Aérea Boliviana|Plaza Lindo|Plaza Sur Vill Coronilla|Parque Kanata	-17.418785	-66.167357	1254	9400	Cochabamba	Cochabamba
+bo-3919968-12	Huanuni	Chimba Grande|Chimba Central|Amazonas|Villa Paraíso|Judicial|Gran Chaco|Doctor José Daza Cardenas|Militar|Uyuni|Hipódromo Sud|Parque Mariscal Braun|Molle|Villa Rosario|Juan de la Rosa|Plaza Sur Barrio Amig|Capitán Manfred Reyes Villa|Jardinera Juana Azurduy|Plaza Barrio Amig|Condominio Herman|Parque Temático Prehistórico|Parque Maximiliano Paredes	-17.406616	-66.181407	1383	9400	Cochabamba	Cochabamba
+bo-3919968-13	Jacaranda	Hallein|Las Américas|Condebamba|La Campana Periodista|Carolina|La Promotora|Colquiri Sud|Linda Pozzi|Los Alamos|San Lorenzo|La Vertiente|Magisterio|Plaza Sur Jacaranda|Chiquicollo|Plaza Jacaranda|Parque Hallein|Topater|Los Sawas|Plaza Topater|Torres Gaia|Plaza Magisterio Sur|Parque Victor Jimenez Garcia|Urbanización el Profesional|Parque Mercado Cruce Taquiña|Plaza Beijing y T'ikay Ñan|Torre York|Modelo 11|Condominio el Vergel|Torre Daniel I|Condominio Terra II|Torre Almudena|Condominio Compostela|Condominio Pacific|Torre WAM|Condominio Tajibos 1|Condominio Mediterraneo 2	-17.365760	-66.188695	1107	9400	Cochabamba	Cochabamba
+bo-3919968-14	Kanarancho	Tika Kathu|Villa Esperanza|Linde Sud|Molle Molle|Santiaguilla|Siripita Qollu|Trojes|Linde Norte|Plaza de Trojes|Condominio Punta Cana|Condominio Acacia|Condominio el Pedregal|Condominio Santa María|Condominio la Querencia|Condominio Oomoto|Condominio Golden Garden Homes|Condominio las Violetas|Condominio Capriella|Condominio el Lago|Condominio Villa Serrana|Condominio The Guest|Condominio Villa Mediterraneo	-17.354583	-66.203260	1354	9400	Cochabamba	Cochabamba
+bo-3919968-15	La Glorieta	Carlos III|Venezuela|Verbo Divino|El Progreso|Excombatiente|Villa Montenegro|Municipal Sarco|Salomon Klein|Villa Galindo|Villa Ingavi|José Martí|Villa Carlos Berdecio|Magisterio 6 de Junio|18 de Mayo|Jardinera Rivereña|Parque San Felipe de Austria|Torre Astoria|Torre Shekinah|Condominio Onix|Torre París|Condominio Mediterraneo I|Condominio Maria Antonieta|Torres Rivero|Torre Jardín|Condominio Juan de la Rosa|Torre Luxor|Condominio la Castellana|Torres América|Condominio la Castellana II|Torre 25	-17.381802	-66.172156	1164	9400	Cochabamba	Cochabamba
+bo-3919968-16	Lomas del Sud	Copacabana|San Antonio|Francisco I|San José Plan B|Sindicato Agrario Buena Vista|Alto San Isidro|24 de Junio|Villa Alto Buena Vista|El Samaritano|Ecológico Miraflores|Encañada Integral|21 de Diciembre|Domingo Savio|Sindicato Agrario Pampas Tamborada|21 de Septiembre Manantial|12 de Octubre San Isidro|Plaza San Antonio|Plaza Alto San Isidro|Plaza Villa Alto Buena Vista|Plaza 12 de Octubre San Isidro	-17.460922	-66.158666	1285	9400	Cochabamba	Cochabamba
+bo-3919968-17	Martín Cardenas	Sausalito|Bartos Coña Coña|Magisterio|Villa San Alfonso|Villa Coña Coña|San Vicente|Fabril Capacachi|Kanaudt|Municipal Coña Coña|San Gabriel|Villa los Alamos|Quijarro|San Rafael|Morococala|Monseñor Walter Rosales|Holanda|Capacachi Central|Óscar Alfaro|Villa Juan XXIII|Huanuni|Ende|Plaza de Kapacachi|Parque Morococala|Plaza Capacachi Central|Las Magnolias IV|Las Magnolias III|Condominio Floresta|Torre Sensorial|Condominio la Torres|Condominio la Floresta|Condominio Valle Sarco|Condominio Vistas de Sol|Condominio Milenium|Condominio Prados del Oeste	-17.379678	-66.210204	1516	9400	Cochabamba	Cochabamba
+bo-3919968-18	Maryknoll	Santa Ana de Cala Cala|Calampampa Mayorazgo|Pulacayo|Salomon Klein|Temporal de Cala Cala|Pajcha Norte|Beato Salomón|La Salle|Petrolero Mayorazgo|Villa Santa Mónica|Ernesto Pereira|Eduardo Plaza|Tunari|Verbo Divino|Anexo Colón|Parque Wiracocha|Parque Sebastian de Irigoyen|Parque Abraham Lincoln|Jardinera Janajpacha|Parque Ima Sumaj|Parque Franklin Delano Roosevelt|Jardinera Harrington y Calampampa|Plazuela Adela Zamudio|Parque Eduardo Plaza|Plaza Barrio Salomón|Portico Tower|Condominio Mistic|Oxford Tower|Torre Avante|Condominio Ubuntu|Pinto's Tower|Torres Orion|Torre Valhalla|Condominio Escudaño|Plaza Beijing y T'ikay Ñan|Edifico Pietra|Condominio Lincoln|Torre Luxor|Torres América|Condominio el Remanso|Condominio L'Essence|Condominio Eminence|Condominio Versalles|Torre Luz|Torres Aube|Torres Solera|Torre Jardín|Condominio los Jardines II|Condominio Villa Alcala|Condominio las Palmas|Torre Attenza|Torre París|Condominio las Américas II|Condominio Juan de la Rosa	-17.367375	-66.168592	1179	9400	Cochabamba	Cochabamba
+bo-3919968-19	Militar	Tamborada a|Villa Fortaleza|Bolívar|Santo Domingo|Tamborada C|Alto Paraíso Cochabamba|Pucarita Chica Divino Niño|Sindicato Agrario Monte Canto|Sindicato Agrario Itocta|Plaza Bolívar|1ro de Septiembre la Remonta|Sindicato Agrario Maica Sud|Sindicato Agrario Santo Domingo	-17.444129	-66.203340	2273	9400	Cochabamba	Cochabamba
+bo-3919968-20	Minero Alalay	San Juan Bautista|Villa el Salvador|Villa Cactus|Jaime Zudañez|Salvador Bajo|Alto Cochabamba|Huayra K'asa|Villa Alto Salvador|Nuevo Amanecer|Cerro Verde Central|El Mirador|14 de Septiembre|Villa Potosí|Minero Siglo XX|Rotonda Avenida Siglo XX y Suecia|Villa Salvador Alto Ticti|Parque Villa Alto Pagador|Parque Villa Salvador Alto Ticti	-17.420150	-66.139028	1101	9400	Cochabamba	Cochabamba
+bo-3919968-21	Minero Huanuni	Prefectural|San Juan de Dios|Temporal Unificado|Villa Huanuni|Temporal Central|Cooperativa Asunción Llallagua|Magisterio IV Centenario|Moisés Asbún|Ferrocaja|Hiroshima|Los Ceibos|Señor de Mayo|Taquiña Chica|Temporal de Cala Cala|Villa Colón|Calle Claure|Parque Sur Prefectural|27 de Mayo Policial|Parque OTB Moisés Asbún|Parque Eduardo Plaza|Condominio Olivos II|Condominio las Palmas	-17.352772	-66.159041	1164	9400	Cochabamba	Cochabamba
+bo-3919968-22	Monte Olivos	Monte Calvario|Rosas|Loma Pampa|Lomas de Santa Bárbara|Japón el Alto|Jarka Mayu|Algarrobos|San Francisco	-17.463386	-66.097515	1458	9400	Cochabamba	Cochabamba
+bo-3919968-23	Mula Mayu	Valle Hermoso Central|El Salvador|Villa San Miguel|Rumi Cerco|Valle Hermoso Norte|El Molino|Sebastián Pagador Tercer Grupo|12 de Octubre|Plaza Facultad de Agronomía	-17.444799	-66.125863	1149	9400	Cochabamba	Cochabamba
+bo-3919968-24	Nueva Jerusalén	Villa Alto Salvador|Salvador Bajo|Villa Salvador Alto Ticti|Villa Potosí|Villa el Salvador|Alto Mirador Ticti Sud|Alto Cochabamba|Minero Siglo XX|Nuevo Amanecer|Ticti Sud|Alejo Calatayud|14 de Septiembre|14 de Abril|10 de Febrero|Parque Villa Salvador Alto Ticti|Parque Villa Alto Pagador	-17.429860	-66.140700	1036	9400	Cochabamba	Cochabamba
+bo-3919968-25	Pacata Central	Pacata Alta|Villa Graciela|Pacata|Semapa|Virgen de Luján|Alborada|Primavera|Entel|Mesadilla|Japón|El Frutillar|Aeronáutica FAB|Huerta Mayu|Las Delicias|10 de Diciembre|Paraíso|Parque Pacata Alta|Comteco|Irlandés|Miraflores|Villa Jarkas|Pacata Alta Plan 300|Parque Oeste Pacata Alta|Plaza el Bateón|Plaza Oeste Pacata Alta|Parque Primavera|Plan 335 Prefectural Fortaleza|Parque Japón|Parque Este Virgen de Luján|Parque Urbanización Alborada|Plaza 10 de Diciembre|Oasis|Torre Naty's Sky|Condominio Terra Verde III|Condominio las Magnolias II	-17.370703	-66.126658	1342	9400	Cochabamba	Cochabamba
+bo-3919968-26	Policial	El Carmen|Jarka Pampa|Linde Norte|Ciudad del Niño|Villa Ciudad del Niño|La Vertiente|Villa Taquiña|Tika Kathu|Colquiri|Adela Jordan|Molle Molle|Parque el Carmen|Plaza 27 de Mayo|Plaza Jarka Pampa|Olive Garden|Plaza Barrio Colquiri|Parque Urbanización Adela Jordan|Parque Mercado Cruce Taquiña|Condominio The Guest|Torre Almudena|Condominio Compostela|Condominio Santa María|Urbanización el Bosque Sur|Condominio Terra II|Condominio Golden Garden Homes	-17.350851	-66.188852	1054	9400	Cochabamba	Cochabamba
+bo-3919968-27	Riosinho	Villa Rosario|Juan de la Rosa|Gran Chaco|Villa Ingavi|Villa Carlos Berdecio|Militar|Judicial|Hipódromo Sud|Villa Galindo|Chimba Central|Molle|El Progreso|Chimba Grande|Excombatiente|Parque la Plata|Parque Temático Prehistórico|Parque Urbano Ollantay|Jardinera Juana Azurduy|Parque San Felipe de Austria|Plaza de los Arrieros|Plaza Pío X|Parque Maximiliano Paredes|Condominio la Castellana|Condominio la Castellana II	-17.396514	-66.175257	1176	9400	Cochabamba	Cochabamba
+bo-3919968-28	Río Seco	Odesur|San Jorge B|Guadalupe Camen Mayu|Villa Israel|Chaquimayu|Villa Mejillones|Plaza de Villa Israel|21 de Septiembre	-17.489444	-66.170047	1431	9400	Cochabamba	Cochabamba
+bo-3919968-29	San Andres	Villa Candelaria|Villa Paraíso|Abaroa|Dora Halkier|Nuestra Señora de Guadalupe|Vidrio Lux|Mineros Huanuni Condebamba|Ticti Norte|Villa Taquiña|Adela Jordan|Los Ceibos|Sindicato Agrario Taquiña|Taquiña Chica|27 de Mayo Policial|Tunari|Parque Rafael Mendoza Castellón|Plaza Norte Barrio Jardín Taquiña|Plaza Oeste Barrio Jardín Taquiña|Torre Avenencia|Urbanización el Roble	-17.341721	-66.173488	1256	9400	Cochabamba	Cochabamba
+bo-3919968-30	San Carlos	Obrero|Petrolero|Víctor Paz Estenssoro|San Miguel Alto|Villa Progreso|Independencia|La Esperanza|Parque Piraí|San Antonio|Libertador|Canata|San Miguel Norte|Cerro Verde Central|Parque Progreso|6 de Agosto|Parque Kanata|Parque Pachamama|Jardinera 6 de Agosto|Parque Valle de Jajahuana	-17.409717	-66.152171	1054	9400	Cochabamba	Cochabamba
+bo-3919968-31	San José la Tamborada	Bisa la Tamborada|Candelaria Sud FA|San José de la Banda|Encañada Integral|San Juan Bosco|Villa Armonía|Bolivar Encañada|Domingo Savio|El Samaritano|La Joya|Villa Lacma|Tamborada San Marcos|Lacma Cerro Blanco|Magisterio - Plan 40	-17.443142	-66.158709	1166	9400	Cochabamba	Cochabamba
+bo-3919968-32	Sidums Norte Plan B	Amancayas|Triángulo|Olivos Norte|Vanguardia Solidaria|Los Olivos III|Puntiti|Sidumss Norte Plan B|Parque Puntiti|Zagaleta|Condominio Acacias|Sidumss Norte Plan a|Torre Duran	-17.381788	-66.088199	1300	9400	Cochabamba	Cochabamba
+bo-3919968-33	Sindicato Agrario Itocta	Tamborada San Marcos|Itocta|El Samaritano|Sindicato Agrario Tamborada - B|San José de la Banda|Francisco I|Bolívar|San José la Tamborada|Lacma Cerro Blanco|Plaza Bolívar|Mejillones 3 de Noviembre|1ro de Septiembre la Remonta	-17.448574	-66.178296	1980	9400	Cochabamba	Cochabamba
+bo-3919968-34	Ventilla	Aguas Calientes|Villa Sajama|Alto Nueva Esperanza|Alto San Isidro|Villa Alto Buena Vista|Guadalupe Camen Mayu|Pampitas Mejillones|Chaquimayu|San Salvador|16 de Julio|12 de Octubre San Isidro|Plaza Alto San Isidro|Plaza Villa Alto Buena Vista|Plaza 12 de Octubre San Isidro	-17.479592	-66.156598	1301	9400	Cochabamba	Cochabamba
+bo-3919968-35	Villa Busch Sud	Chavez Rancho|Villa Busch Norte|Eucaliptos|Pardo Rancho|San José|Rosedal|Uyuni|Molle|Seton|Villa Litoral|Villa Juan XXIII|Capitán Manfred Reyes Villa|Mariscal Sucre|Hipódromo Sud|Villa Mercedes|Magisterio Rural Villa Busch|Plaza Villa Busch Sud Este|Plaza de Villa Busch Sud Oeste|Parque Urbanización Eucaliptos|Plaza Barrio Amig|Parque los Álamos|Plaza Magisterio Rural Villa Busch|Condominio Juan Pablo I|Condominio Alameda|Condominio Juan Pablo II|Condominio Milenium|Condominio los Molles	-17.395507	-66.194364	1157	9400	Cochabamba	Cochabamba
+bo-3919968-36	Villa Granado	Villa San José|PIL Sarcobamba|Ferroviario|Fabril de Sarcobamba|Villa Belén|Villa Mercedes|Quechisla|Villa Belén Tokio|Sarco Central|Topater|Villa Victoria|Sebastian Irigoyen|San Jorge|Mariscal Sucre|Los Alamos|Villa Antofagasta|Linda Pozzi|Carolina|Municipal Sarco|Chacancalle|Pardo Rancho|Ende|Villa Busch Norte|Plaza Topater|18 de Mayo|Edifico Ichiban|Parque los Álamos|London Tower|Parque Humberto Montaño Milán|Condominio Suiza|Condominio Araona|Las Magnolias III|Las Magnolias IV|Condominio Doroteo|Condominio los Molles|Condominio la Campiña|Condominio Palmetto|Condominio Torres del Sur|Condominio Eden|Condominio Alameda|Condominio Pacific|Condominio Vistas de Sol|Condominio 4 Estaciones|Torre Daniel I|Condominio Juan Pablo II|Torre York|Condominio Tajibos 1|Condominio Palermo 2|Condominio Mediterraneo 2	-17.380704	-66.188329	1161	9400	Cochabamba	Cochabamba
+bo-3919968-37	Villa Lacma	Villa Santa Bárbara Sud|San Juan Bosco|Lindo|Santa Bárbara Sud Este|Santa Bárbara Norte|Pampa Ticti Sud|Alejo Calatayud|Loreto Sud|Villa Armonía|Ticti Sud|Lacma Cerro Blanco|Villa Cosmos|Villa Rosario Ticti|Plaza Lindo|Plaza Base Aérea	-17.432168	-66.157187	1044	9400	Cochabamba	Cochabamba
+bo-3919968-38	Villa San Miguel	San Simón|Universitario Alto|El Molino|Codever|Ch'aska Rumi|Universitario Bajo|La Cabaña|El Jardín|Mixta Ferroviaria - Tamborada|Plaza San Simon|14 de Abril|Magisterio - Plan 40|1ro de Mayo Tamborada|Plaza Facultad de Agronomía	-17.442603	-66.140491	1207	9400	Cochabamba	Cochabamba
+bo-3919968-39	Villa Santa Isabel	Lirios|Sumumpaya Chico|Cuschierri|Santa Rosa Catavi|Cucardas|La Pradera|Nueva Jerusalén|Oasis|Canada|Sumumpaya Ferroviario Sud|Sumumpaya Central Grande|Sumumpaya Ferroviario Norte|Sumumpaya Central|Bloques Florida|Santa Rosa Central|Sumumpaya Sud|San Lorenzo|Simón Bolívar|California|Huanuni|Florida Norte|Sergio Almaraz Paz|Urbanización la Paz|Bloques la Florida|Paraíso|Condominio Santa Rosa I|Condominio Santa Rosa II|Condominio Santa Rosa III|Urbanización el Vergel|Condominio Libertador|Condominio Milán	-17.399782	-66.226391	1502	9400	Cochabamba	Cochabamba
+bo-3919968-40	Villa Satélite	Max Fernandez|Porvenir|Miraflores|Juventud Chillimarca|Chillimarca|Plaza Porvenir|26 de Febrero|Plaza Miraflores|Parque Subalcaldia Distrito 5|Condominio Chillmarca|Condominio Jacarandá|Condominio Jardines de Trojes|Urbanización el Bosque Norte	-17.334023	-66.194084	1303	9400	Cochabamba	Cochabamba
+bo-3919968-41	Álamos Caperuza	El Abra|Coripila|Chaupisuyo|Plaza el Abra|Parque Urbanización el Vergel|Sidumss SUD|Condominio los Sauces|Urbanización el Valle III|Urbanización el Vergel|Edificios Campos|Urbanización la Huerta|Urbanización 27 de Mayo|Condominio Florencia|Condominio Centauro|Condominio el Valle|Condominio Hacienda Santa María	-17.398031	-66.108712	1567	9400	Cochabamba	Cochabamba
+bo-3919968-42	Pampa San Miguel	Agromin Tamborada|Villa la Cabaña|Central Milenio|24 de Marzo|K'ara K'ara|Comunidad Campesina K'ara K'ara|Jacarndá 27 de Octubre|Condominio la Tamborada	-17.463362	-66.136414	1288	9323	Cochabamba	Cochabamba
+bo-3919968-43	Villa Nueva Santa Vera Cruz	P'halta Orko|Nueva Esperanza Quiñi Loma|La Serena Calicanto|Villa San Andres|Santa Veracruz|Los Pinos K'ara K'ara|Gualberto Villarroel|Villa Rosario la Tamborada|K'ara K'ara|Las Rocas|Comunidad Campesina K'ara K'ara|Plaza Norte P'halta Orko|Plaza Villa Nueva Santa Veracruz|Parque Villa San Andres|Parque Villa Rosario la Tamborada	-17.465296	-66.118339	1246	8990	Cochabamba	Cochabamba
+bo-3919968-44	Magisterio	El Abra|Chaupisuyo	-17.414695	-66.096105	1637	8910	Cochabamba	Cochabamba
+bo-3919968-45	Primero de Mayo	Jardín Taquiña|Anexo Colón|Tunari|Villa Colón|Santa Ana de Mayorazgo|Beato Salomón|Ernesto Pereira|Señor de Mayo|La Salle|Colquiri|Adela Jordan|Ticti Norte|Hiroshima|Vidrio Lux|Petrolero Mayorazgo|Pajcha Norte|Calampampa Mayorazgo|Plaza Este Barrio Jardín Taquiña|Plaza Barrio Salomón|Jardinera Janajpacha|Plaza Norte Barrio Jardín Taquiña|Plaza Barrio Colquiri|Plaza Oeste Barrio Jardín Taquiña|Parque Rafael Mendoza Castellón|Plaza Jarka Pampa|Jardinera Harrington y Calampampa|Parque Franklin Delano Roosevelt|Urbanización el Roble|Torre Avenencia|Condominio Villa Alcala	-17.355248	-66.174698	1038	8747	Cochabamba	Cochabamba
+bo-3919968-46	Las Delicias	Villa Jarkas|Comteco|Japón|Arocagua|Aeronáutica FAB|Entel|Plaza las Delicias|Parque Japón|Parque Max Fernández|FUD Umss|Condominio Monte Verde|Horizontes|Condominio Manantial|Condominio Melina|Condominio Zona Eco|Condominio Valle II|Condominio Astoria|Condominio los Robles	-17.370472	-66.109171	1377	8534	Cochabamba	Cochabamba
+bo-3919968-47	Recoleta	Adela Zamudio|Bajo Aranjuez|Seminario San Luis|Aranjuez|Portales|Queru Queru Central|Central Santa Maria|Muyurina Incacollo|Martín Cárdenas|El Pueblito|Tupuraya|Ecológico|Parque de la Cultura|Sebastián Barba de Padilla|Plaza Tarija|Bloques Laredo|Plazuela Ciega|Jardinera Miguel María de Aguirre|Plaza Vara de Asclepio|Lucy Apartaments|Parque el Pueblito|Soho Apartamentos|Unique Eco Apartments|Park View Tower|Jardinera los Tajibos|Residenza del Parque|Arvore Condominio|Plaza Pedro Domingo Murillo|Central Park Collection|Attiko Condominio|Paradise Tower|Plaza Peter Travesi Canedo|Plazuela Adela Zamudio|Euro Torre|Ocean Tower|Condominio la Recoleta|Garden Tower|Parque Martín Cárdenas|Torre Madrid|ViBEN Apartments|EdificioCandelaria I|Torre Brique|Palazzomonte Apartamentos|Plazuela Mercedes Torres de Rivero|Clarendon Tower|Torres América Norte|Torre Sawabona|Torre Italia|Torre Casablanca|Torre Signature|Condominio Central Park|Pinto's Tower|Torre VIP|Torre Viena|Condominio Portales|Condominio Ferrara|Torre Esteban|Condominio Guadalupe|Condominio Ambar|Torres Praga	-17.376625	-66.150585	1316	8522	Cochabamba	Cochabamba
+bo-3919968-48	Villa Santa Cruz	Villa Rosario Ticti|Parque Piraí|San Luis Copacabana|Villa Jerusalén|Independencia|Villa Progreso|Villa Cosmos|El Mirador|Huayra K'asa|Canata|Santa Bárbara Norte|Loreto Sud|Minero Siglo XX|Plaza Villa Jerusalén|Jardinera 6 de Agosto	-17.420469	-66.153408	909	8388	Cochabamba	Cochabamba
+bo-3919968-49	Entre Ríos	Bello Horizonte|Santa Fe|Unidos|Nuevo Milenio|Alalay Alto Mirador|Lomas del Pagador|Trafalgar|Alto Sebastián Pagador|Integración|Jarka Mayu|Central Itocta|Japón el Alto|Gualberto Villarroel|Villa San Andres|Alto Porvenir|Alto de la Alianza|Parque Villa San Andres	-17.451072	-66.109224	1127	8319	Cochabamba	Cochabamba
+bo-3919968-50	Villa Moscú	Ecológico|Faro de Aranjuez|Alto Queru Queru|Alto Aranjuez|Aranjuez|Calle Claure|Queru Queru Central|Alto Mirador Ecológico|Miraflores|Cantarrana|Tupuraya|Moisés Asbún|Jardinera los Tajibos|Parque Faro de Aranjuez|Parque Ecológico|Parque de la Cultura|Plaza Tarija|Parque OTB Moisés Asbún|Central Park Collection|Arvore Condominio|Residenza del Parque|Lomas de Aranjuez|Jardinera Miguel María de Aguirre|Unique Eco Apartments|Condominio Laureles|Condominio Bretaña|Park View Tower|Jardines de Aranjuez|Condominio Aria|Condominio Villa Santiago|Torre Zibá|Condominio Marbella|Torre Viena|Condominio Ambar|Condominio Colina del Norte|Torres América Norte|Condominio Vista Verde|Condominio Brisas de Aranjuez|Condominio Central Park|Condominio Ferrara|Torre Madrid|Condominio la Fontana|Condominio Terrazas de Aranjuez	-17.364624	-66.146575	1208	7126	Cochabamba	Cochabamba
+bo-3919968-51	San José Kami	San José Reducto|Capacachi Norte|23 de Marzo|Cuatro Esquinas|Collpapampa|Siripita|Cielo Mocko|Collpapampa Don Bosco|Fabril Capacachi|4 Esquinas|Plaza de Kapacachi|Condominio Collpas del Norte|Condominio Eucaliptos	-17.367469	-66.229787	1650	7083	Cochabamba	Cochabamba
+bo-3919968-52	Nueva Belén	Alto Arrumani|Villa Flores|Yuraj Jallpa Arrumani|Central Arrumani|Ecológico Arrumani|Los Pinos K'ara K'ara|Uspha Uspha|Comunidad Campesina Arrumani|Las Rocas|Plaza Alto Arrumani|12 de Septiembre|Nueva Esperanza 13 de Junio|Plaza las Rocas|Urbanización 20 de Octubre	-17.482734	-66.119055	1320	6541	Cochabamba	Cochabamba
+bo-3919968-53	Villa Rosedal Dios es Amor	Collpapampa|Taramocko|Pocpocollo|Collpapampa Don Bosco|Willcataco|Callajchullpa|Condominio Collpas del Norte	-17.364763	-66.250670	1608	5859	Cochabamba	Cochabamba
+bo-3919968-54	Sindicato Agrario Maica Central	Maica Norte|Sindicato Agrario Maica Arriba|Sindicato Agrario Maica Sud|Plaza Maica Central|Magisterio Urbano Adela Zamudio|Sindicato Agrario Maica Quenamari	-17.418827	-66.203362	1771	5170	Cochabamba	Cochabamba
+bo-3919968-55	Parque del Maestro	General Román|La Concordia|Solterito Alto|San Pedro|Carmela Cerruto|Parque Malvinas|Muyurina Incacollo|Parque el Mirador|9 de Abril|Parque Carmela Cerruto|Parque Ecológico|Condominio María Luisa|HS Tower|Parque 9 de Abril|Condominio Belzu|Torre Tribeca Soho|Torre Heroínas|Torre Naín|Condominio Ideal	-17.392653	-66.140524	1081	5111	Cochabamba	Cochabamba
+bo-3919968-56	Pucara	Vanguardia Solidaria|Triángulo|Magisterio Urbano Guadalupe	-17.370109	-66.081081	1288	4409	Cochabamba	Cochabamba
+bo-3919968-57	Los Olivos III	Chacacollo|Puntiti|Condominio Bartolina II|Condominio Bartolina I|Condominio Acacias	-17.394522	-66.086732	1089	4357	Cochabamba	Cochabamba
+bo-3919968-58	Sindicato Agrario Caico	Sindicato Agrario San José|Sindicato Agrario Santo Domingo|Santo Domingo	-17.446086	-66.229983	1987	3956	Cochabamba	Cochabamba
+bo-3919968-59	Siripita Qollu	Rumy Mayu|Siripita|Villa Esperanza|Condominio Eucaliptos|Condominio Jardines del Bosque	-17.360891	-66.214817	960	2655	Cochabamba	Cochabamba
+bo-3919968-60	San Joaquín	Villa Eduardo López - Champarancho|Parque Fuerza Aérea Sur	-17.429560	-66.175318	1165	2574	Cochabamba	Cochabamba
+bo-3919968-61	Chiquicollo	San Rafael|Modelo 11|Condominio Prados del Oeste	-17.368457	-66.200123	734	2361	Cochabamba	Cochabamba
+bo-3919968-62	Tirani	Taquiña Chica	-17.340709	-66.157133	891	2350	Cochabamba	Cochabamba
+bo-3919968-63	Villa Coronilla	Bartolomé Guzmán|Parque de los Incas|Guillermo Killman|Plaza Sur Vill Coronilla|Plaza Pío X|Plaza Bartolomé Guzmán	-17.405695	-66.165182	559	2194	Cochabamba	Cochabamba
+bo-3919968-64	Rocas Blancas	Transición Urkupiña Este|Villa la Aguada|Villa Urkupiña|Villa Brasilia	-17.422725	-66.111573	698	1648	Cochabamba	Cochabamba
+bo-3919968-65	Sindicato Agrario Esquilan		-17.418698	-66.245093	884	982	Cochabamba	Cochabamba
+bo-3919968-66	Ecológico Miraflores	Las Delicias|La Joya|1ro de Mayo Tamborada|Parque de la Integración	-17.452379	-66.148047	502	887	Cochabamba	Cochabamba
+bo-3919968-67	Oeste de Cochabamba		-17.429073	-66.233142	1023	885	Cochabamba	Cochabamba
+bo-3919968-68	Exaltación		-17.413050	-66.125669	808	823	Cochabamba	Cochabamba
+bo-3919968-69	Este de Cochabamba		-17.455718	-66.084419	847	800	Cochabamba	Cochabamba
+bo-3919968-70	Alto Valle Hermoso 5 de Octubre		-17.434620	-66.131260	300	775	Cochabamba	Cochabamba
+bo-3919968-71	Sumumpaya Kullcu	Sindicato Agrario Maica Quenamari	-17.420227	-66.227726	991	737	Cochabamba	Cochabamba
+bo-3919968-72	Comunidad Higuerani		-17.466669	-66.228759	674	616	Cochabamba	Cochabamba
+bo-3919968-73	Norte de Cochabamba		-17.329660	-66.181512	521	601	Cochabamba	Cochabamba
+bo-3919968-74	Andrada		-17.352213	-66.140729	598	544	Cochabamba	Cochabamba
+bo-3919968-75	Sandicato Agrario Maica Chica		-17.423504	-66.185536	699	533	Cochabamba	Cochabamba
+bo-3919968-76	Sur de Cochabamba		-17.495954	-66.155017	663	458	Cochabamba	Cochabamba
+bo-3919968-77	Colinas de Andalucía	Urbanización el Castillo	-17.385194	-66.124001	402	365	Cochabamba	Cochabamba
+bo-3919968-78	Oeste de Cochabamba 2		-17.426667	-66.242631	509	352	Cochabamba	Cochabamba
+bo-3919968-79	Sur de Cochabamba 2		-17.469889	-66.083770	389	189	Cochabamba	Cochabamba
+bo-3919968-80	Este de Cochabamba 2		-17.462607	-66.080567	447	185	Cochabamba	Cochabamba
+bo-3919968-81	Estancia Pakollo		-17.355006	-66.134157	317	166	Cochabamba	Cochabamba
+bo-3919998-1	Manantial	Evo Morales|Tajibos|Conavi|SENAC|Tunari|Bahia|Santa Clara|Tahuamanu|Villa Cruz|Paraiso|Madre Nazaria|Santa Maria|Petrolero|Progreso|11 de Octubre|Plaza del Carretón|Senador|Pantanal|27 de Mayo|Plaza Petrolero|Rene Yana Choque	-11.032745	-68.764671	1414	7468	Cobija	Pando
+bo-3919998-2	Ferreira da Silva	Eldorado|Brasiléia|Cageacre|Brauna|Mapajo|Marcos Galvão|Alberto Castro|Francisco Jose Moreira|Villamontes|Ramal do Pedrosa|Agua Branca|Residencial Maria de Lourdes	-11.001621	-68.749198	1649	7025	Cobija	Pando
+bo-3919998-3	Victoria	Paraiso|Las Cataratas|Villa Cruz|Casique|La Amistad|Santa Clara|SENAC|Las Brisas|27 de Mayo|Tajibos|Paraiso 2|1º de Mayo|Rene Yana Choque	-11.019893	-68.771317	1317	6681	Cobija	Pando
+bo-3919998-4	Epitaciolândia	José Hassem|Petrolero|Residencial Maria de Lourdes	-11.027847	-68.740572	1650	6339	Cobija	Pando
+bo-3922414-1	Norte de Camiri		-20.024129	-63.531344	829	1260	Camiri	Santa Cruz
+bo-3922414-2	Oeste de Camiri		-20.050063	-63.532986	678	1206	Camiri	Santa Cruz
+bo-3923154-1	Cercado		-22.737518	-64.326672	1343	6646	Bermejo	Tarija
+bo-3923154-2	Sur de Bermejo		-22.745793	-64.351342	643	163	Bermejo	Tarija
+bo-12498284-1	16 de Julio 3ª Sección	Ballivián 1ª Sección|16 de Julio 2ª Sección|Ballivián 2ª Sección|Ballivián|16 de Julio	-16.495491	-68.178385	967	9400	El Alto	La Paz
+bo-12498284-2	Alto Lima 2ª Sección	Rincón la Portada|Plaza de los Enamorados|Alto Lima 1ª Sección	-16.484169	-68.175615	789	9400	El Alto	La Paz
+bo-12498284-3	Bolívar F	La Primera|Sonatex|Alto de Alianza|San Pedro|Bolívar D|Villa Dolores F|Pacajes|2 de Abril|San José de Charapaqui|Bolívar C|Loza Charapaqui|Plaza la Primera|Plaza Prefectural|Plaza Eduardo Avaroa|Plaza San Jose de Charapaqui	-16.522730	-68.183498	991	9400	El Alto	La Paz
+bo-12498284-4	Franz Tamayo	Nueva Marca|Estrella de Belén|23 de Marzo|Tunari 4ª Sección|Pedro DomingoMurillo 3ª Sección|Plaza|Lotes y Servicios|Zona Brasil	-16.499038	-68.210355	815	9400	El Alto	La Paz
+bo-12498284-5	La Portada	Rincón la Portada|Villa Antofagasta|Alto Munaypata|Munaypata|Alto Mariscal Santa Cruz|16 de Julio 2ª Sección	-16.488216	-68.166209	919	9400	El Alto	La Paz
+bo-12498284-6	Los Andes	Ballivián 2ª Sección|Ballivián|Plaza Juan Jose Torres Gonzalez	-16.489042	-68.187135	886	9400	El Alto	La Paz
+bo-12498284-7	San Luis Tasa	Illimani|Caluyo|San Pablo|Antofagasta|Juliana|San Juan|San José de Charapaqui|Loza Charapaqui|Loza Vascal|Calama|Villa Dolores F|San Luis Zongo|Cosmos 78|Cosmos 77|Plaza de la Cruz|Plaza San Jose de Charapaqui	-16.528873	-68.195519	835	9400	El Alto	La Paz
+bo-12498284-8	Santiago I	Tejada Triangular|Bolívar B|Plaza Triangular|Plaza Adolfo Kolping|Plaza 12 de Octubre	-16.521458	-68.165860	1083	9400	El Alto	La Paz
+bo-12498284-9	Santiago II	Bolívar Municipal|Nuevos Horizontes|Plaza Eduardo Avaroa	-16.534553	-68.181940	817	9400	El Alto	La Paz
+bo-12498284-10	Tejada Rectangular	Plan 129|Plan 97|Ciudad Satélite|Villa Dolores|Tejada Triangular|Plaza Adolfo Kolping|Plan 405|Plan 561|Plan 148|Plaza Triangular	-16.519778	-68.155375	800	9400	El Alto	La Paz
+bo-12498284-11	Tunari FAB	Tunari 3ª Sección|Tunari 1ª Sección|Tunari 2ª Sección|Aasana Loreto|Pedro Murillo 1ª Sección|Tunari 4ª Sección|6 de Marzo|6 de Agosto	-16.498698	-68.197551	997	9400	El Alto	La Paz
+bo-12498284-12	Tupak Katari	Villa Esperanza|Villa San Juan|Huayna Potosi 1ª Sección	-16.485600	-68.197466	900	9400	El Alto	La Paz
+bo-12498284-13	Yunguyo	Villa Adela Yunguyo|Villa Adela|Villa Alemania|2 de Febrero|Pedro Domingo Murillo 4ª Sección|Pedro Murillo 2ª Sección|Plaza Simon Bolivar|Plaza|Plaza del Policía	-16.514500	-68.210769	1004	9400	El Alto	La Paz
+bo-12498284-14	Santa Rosa	Río Seco|Bolívar e|Rosas Pampa|Exaltación 1ª Sección|Jardinera Cívica|Exaltación 3ª Sección|Plaza 14 de Septiembre	-16.534182	-68.166760	951	9045	El Alto	La Paz
+bo-12498284-15	Luis Espinal	Villa Alemania|Calama|Unión Achiri|Jardín|Antofagasta|San Juan|Loza Vascal|Amig Chaco|San Pablo|10 de Febrero|Plaza de la Cruz	-16.519879	-68.200169	910	8822	El Alto	La Paz
+bo-12498284-16	Aasana Loreto	Tunari FAB	-16.501909	-68.187390	606	1563	El Alto	La Paz
+bo-12498284-17	Pedro Murillo 2ª Sección	6 de Marzo|6 de Agosto|Pedro DomingoMurillo 3ª Sección	-16.506090	-68.204787	334	1505	El Alto	La Paz
+bo-12498284-18	Bolívar e		-16.528782	-68.175306	386	1216	El Alto	La Paz
+bo-12521636-1	Norte de San Julián		-16.897134	-62.627996	1886	6904	San Julián	Santa Cruz
+bo-12521636-2	Este de San Julián		-16.900188	-62.600102	767	1566	San Julián	Santa Cruz
+bo-12521636-3	Oeste de San Julián		-16.918871	-62.631191	744	750	San Julián	Santa Cruz
+bo-12521636-4	Sur de San Julián		-16.927686	-62.617415	651	656	San Julián	Santa Cruz
+bo-12521636-5	Este de San Julián 2		-16.909352	-62.596910	357	259	San Julián	Santa Cruz
+bo-13451855-1	Sur de Yapacaní		-17.418155	-63.880146	782	1335	Yapacaní	Santa Cruz
+bo-13451855-2	Ichilo		-17.407440	-63.904519	1138	1172	Yapacaní	Santa Cruz
+bo-13451855-3	Este de Yapacaní		-17.407873	-63.863856	761	882	Yapacaní	Santa Cruz
+bo-13451855-4	Sur de Yapacaní 2		-17.416091	-63.870548	435	220	Yapacaní	Santa Cruz

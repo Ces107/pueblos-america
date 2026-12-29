@@ -1,0 +1,283 @@
+id	name	others	lat	lon	radius	houses	city	region
+hn-3600026-1	Bella Vista	Las Vegas|El Porvenir|Pueblo Nuevo|Colegio las Merdedes|Campo de Aviación|Laguna de Alvarado	15.826441	-87.915784	2349	6553	Puerto Cortez	Cortés
+hn-3600026-2	Sur de Puerto Cortez		15.813354	-87.937087	882	976	Puerto Cortez	Cortés
+hn-3600026-3	Este de Puerto Cortez		15.862309	-87.920253	763	284	Puerto Cortez	Cortés
+hn-3600327-1	Los Tres Reyes	La Victoria	15.309013	-87.976010	1624	6825	Villanueva	Cortés
+hn-3600327-2	Residencial Buena Vista		15.333535	-87.986353	923	1091	Villanueva	Cortés
+hn-3600327-3	Sur de Villanueva		15.298187	-88.002661	515	879	Villanueva	Cortés
+hn-3600327-4	Este de Villanueva		15.325346	-87.976378	674	553	Villanueva	Cortés
+hn-3600704-1	Este de Tocoa		15.650451	-85.987615	1728	9400	Tocoa	Colón
+hn-3600704-2	Norte de Tocoa		15.669022	-85.996140	1766	9400	Tocoa	Colón
+hn-3600704-3	La Ceibita	Cayo Campo|El Guapinol	15.628591	-86.023960	2291	1787	Tocoa	Colón
+hn-3600704-4	Este de Tocoa 2		15.670576	-85.978102	338	274	Tocoa	Colón
+hn-3600704-5	Este de Tocoa 3		15.671354	-85.970951	300	158	Tocoa	Colón
+hn-3600949-1	Agua Dulce	Colonia la Cascada|Los Ángeles|Roble Alto|Barrio el Sauce|Los Periodistas|Altos de Toncontín|Llanos del Potrero|América|Los Robles|Residencial las Hadas|Villa Santa Mónica|Residencial las Uvas|Residencial Casa Verde|Residencial Altos de las Hadas|Residencial Catesa|Residencial Roble Oeste|Villas Toncontin|Residencial Villas Dania|Condominios el Doral|Residencial Granadillo|Residencial Pacifico Hills|Residencial Villas las Hadas|Residencial Villa San Rafael|Residencial Luimisa|Residencial Villas Roble|Residencial Copacabana|Residencial Villas Mediterraneo|Residencial Villa Santa Isabel|Residencial|Residencial Villa Alexa|Residencial Villa las Acacias|Residencial Villa los Pinos|Residencial Villa del Real|Residencial Villa Toscana|Residencial Villa las Orquídeas|Residencial Villas Alondra|Residencial Villa los Geranios|Residencial Villa los Jazmines|Residencial Villa los Nopales|Residencial Villa San Jorge|Residencial Villa las Palmeras|Residencial Villas Alicante|Residencial Villa las Hortencias|Residencial Villa Corinto|Residencial Villa los Tulipanes|Residencial la Gran Villa|Residencial Villa San Andrés|Residencial Portal de Opalaca	14.045609	-87.235336	1482	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-2	Aldea Suyapa	Prados Universitarios|Brisas de Suyapa|Nueva Suyapa|Flores de Oriente|Villa Nueva Suyapa|Residencial Villa de Este	14.079499	-87.151556	954	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-3	Altos de Centroamérica	Cantarero López|Centro América Oeste|Colonia el Manzanal|Buena Vista|Altos del Paraíso|Nueva Danlí|Superación|San Juan Bosco|Centro América|Mary Flakes de Flores|Nueva Providencia|José Arturo Duarte|San Eugenio|Colonia la Fuente|Lincoln|Colonia 14 de Enero|Barrio la Soledad 2|Nueva Capital 2|Jardines de Carrizal	14.092399	-87.246787	949	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-4	Altos de la Travesía	La Travesia|Buenos Aires|Ojo de Agua|La Sosa|Altos de la Sosa|La Trinidad|La Aurora|La Unión|La Era|Ojo de Agua/Quebrachitos|Mololoa|Santa María|El Sitio|30 de Noviembre|Distrito Verde	14.101384	-87.149042	1021	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-5	Altos de los Pinos	Honduras|Villanueva Sur|Plan de los Pinos|Los Pinos|Víctor F. Ardón|Residencial el Dorado|Residencial los Portales|Residencial Hamburgo|Residencial Viena	14.054345	-87.170210	951	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-6	Arturo Quezada	Arciery|Ramón Amaya Amador|IPM|Israel Sur|Nueva Japón|Colonia el Mirador|Hermanos Reina|Ciudad Lempira|David Betancourt|Altos de Ciudad Lempira|Nueva Galilea|Montes de Bendición|Colonia la Huerta|Israel Norte|Vista Hermosa|Nueva España|Los Laureles|Altos de la Quezada|Colonia la Fuente|Arciery 2|Residencial los Lirios|Residencial Villa los Laureles	14.078252	-87.241935	918	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-7	Berlín	José Trinidad Cabañas|Santa Clara|Altos de las Cascadas|Linda Vista|Nueva Capital 4|Nueva Capital 3|Nueva Capital 5|Nueva Capital 2|Nueva Capital 1|Unidad y Fuerza	14.090387	-87.262740	1035	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-8	Brisas de Olancho	Campo Cielo|Cofradia|Colonia la Haya|Hasbún|Las Mercedes|Los Profesores|El Pedregalito No 2	14.103314	-87.224917	875	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-9	Brisas de Suyapa	Villa Nueva Suyapa|Nueva Suyapa|Flores de Oriente|Residencial Altos del Trapiche	14.070456	-87.151592	1131	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-10	Buenas Nuevas	El Carrizal|Brasilia|Brisas de la Laguna|Brisas de Olancho|Punta Arena|Alemania|Las Pavas|Vista Hermosa del Norte|San Lorenzo|Melgar|Policarpo Paz Garcia|Santa Isabel|Rosalinda|Colonia el Rosario|Nuevos Horizontes|Manantial|Colonia el Carrizal No 2|Smitith No 1|Smith No 2	14.108676	-87.236153	1006	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-11	El Bosque	Viera|Altos de la Cabaña|La Marichal|El Picachito|Reparto|Casamata|Cabañas|Buenos Aires|Barrio la Leona|El Manchen|Barrio la Ronda|Guillen|Linton|Condominios Viera|Guanacaste|Barrio la Fuente|Apartamentos Schulz	14.115586	-87.196318	1171	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-12	Fuerzas Unidas	José Ángel Ulloa|Ciudad Guzmán|Nueva Capital 5|Altos de la Laguna|Nueva Capital 4|Altos del Paraíso 2|Nueva Capital 3|Los Laureles 1|Jose Arturo Duarte	14.099623	-87.259004	958	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-13	La Argentina	Pueblo Nuevo|Las Lomas|Castanos Sur|Lara|Los Profesionales|Lomas del Mayab|Las Minitas|Payaqui|La Matamoros|Lomas del Guijarro Sur|La Campaña|Las Palomas|Tepeyac|Lara Norte|Rubén Darío|Brisas del Valle|Brisas del Río|Los Girasoles|Las Marias	14.097553	-87.183073	1321	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-14	La Cañada	Lomas de Jacaleapa|Jacaleapa|Honduras|Víctor F. Ardón|Aldea la Cienega|San José de los Llanos|La Coja|Colegio Villa San Marcos|Bernado Dazzi|Colegio Villas del Conte|Residencial Venecia II|Residencial Venecia I|Residencial Jesús Aguilar Paz|Residencial Venecia III|Residencial Venecia IV|Residencial Venecia V|Residencial Ciudad Jardín|Residencial Altos de Venecia I|Residencial Viena|Residencial los Portales|Residencial Altos de Venecia II|Residencial Altos de Venecia III|Residencial París	14.047522	-87.184691	1354	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-15	La Joya	San José de los Llanos|Plaza Joya|Residencial Plaza|Villa Santa Maria|Resindecial Vista Hermosa|Residencial Tulipanes|Circuito Cassa Miraflores	14.064550	-87.189441	833	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-16	La Pena Por Bajo	San Isidro|Calpules|Montes de Sinai|Colonia la Alemán|14 de Marzo	14.054629	-87.196075	670	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-17	La Primavera	Nuevo Amanecer|Divanna|Altos de la Divanna|Altos de la Primavera|Colonia el Progreso I|Nueva Esperanza|Colonia el Socorro|Cristobal Diaz|Óscar Castro Tejeda|Guacerique|Tiloarque Norte|Rodriguez|Juan Lindo|Colonia el Contador|CentroAmericana|Villadela|Altos del Milagro|San Juan de Dios|Camaguara|Monseñor Fiallos|Bendeck|Colonia el Prado|Colonia el Progreso II|Barrio el Calvario|República de Venezuela 2|Belén|Villa Adela|Miraflor|San Jorge|Barrio el Socorro|Lempira|Perpetuo Socorro|Country|Miraflores|Lomas del Country|Barrio el Obelisco|Vecinos Formales|InterAmericana|Condominios Lomas del Country|Hollywood|Mayangle|Residencial Atlantis|Colonia la Vegas del Country	14.086502	-87.215885	1140	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-18	La San Miguel	Zarahemla Etapa I|El Molinón|Villas del Molino|Brisas del Valle|La Unión|La Aurora|30 de Noviembre|Zarahemla Etapa II|La Trinidad|Colonia 21 de Octubre|Las Lomas de la Florida|Residencial Maya|Residencial Villa Universitaria	14.102703	-87.164769	1107	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-19	Las Vegas	Villa los Laureles|Nueva Orocuina|Altos de los Laureles|Colonia 19 de Septiembre|Los Laureles|Pueblo Nuevo|Santa Eduviges|Flor del Campo|Venecia|Hermanos Reina|Altos de San Francisco|Las Torres|Predios del Recreo|Barrio el Edén|Residencial Francisco Morazán|Residencial Laureles Real|Residencial Villa los Laureles|Residencial Portal de las Flores 3|Residencial Portal de las Flores 1|Residencial Portal de las Flores 2	14.070556	-87.232572	967	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-20	Las Vegas del Carrizal	Brisas del Norte|Lomas del Norte|Lincoln|Los Centeno|Nueva Providencia|Vista Hermosa del Norte|José Arturo Duarte|San Juan Bosco|José Ángel Ulloa|San Eugenio|Continental|Altos del Paraíso|Cantarero López|Altos del Paraíso 2|Nuevos Horizontes|San Lorenzo|Melgar|Punta Arena|Colonia 14 de Enero|Smitith No 1|Los Laureles 1|Jardines del Norte|Smith No 2|Colonia el Carrizal No 2|Jardines de Carrizal	14.103006	-87.247599	929	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-21	Loma Linda Sur	Miramontes|Loma Linda Norte|Colonia la Humuya|Juana A. Laínez|La Maradiaga|Colonia el Prado|Tepeyac|Lomas del Mayab|La Alameda|Los Profesionales|Elvel|Barrio la Bolsa|Fuentes de Miraflores|Barrio la Pagoda|Barrio la Granja|Villa Esmeralda I Etapa|Villa Esmeralda II Etapa|Villa Miraflores Norte|Altamira	14.083101	-87.196069	1389	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-22	Los Jutes	Altos de Santa Rosa|Cruz Roja|Los Trozos|Las Moritas|Altos de Germania|Colinas de Santa Rosa|Lomas del Diamante|Germania|Santa Rosa|Aldea el Rincon - Yaguacire|El Tizatillo|Bo. el Calvario - Yaguacire|Lomas del Tizatillo|Residencial San Sebastián|Residencial Santa Clara|Residencial Enmanuel	14.016095	-87.197213	1841	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-23	Monte Fresco	Villa Vieja|Los Pinos	14.049015	-87.152763	1628	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-24	Nueva Era	Piedra Blanca|Colonia la Haya|Centro América|Colonia 21 de Febrero|Villa Reyes II Etapa|Villa Reyes I Etapa|Villa CentroAmerica|Barrio la Soledad 1|Fatima|El Pedregalito No 2|Villa San Antonio o Boqueron|Hollywood|Mayangle|Residencial Granada|InterAmericana|Residencial MonteCarmelo|Residencial Santa Cecilia|Colonia la Vegas del Country	14.090460	-87.231761	987	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-25	Nuevas Delicias	Henrry Merriam|Los Olmos|Villa Nelita|Flor del Campo|Modesto Rodas Alvarado|Barrio el Edén|Luis Andrés Zúñiga|Lomas de Tiloarque|Pueblo Nuevo|República de Venezuela|Colonia el Retiro|Santa Eduviges|La Bolívar|Altos de Tiloarque|Villa los Laureles|Colonia la Rosa|Colonia el Contador|La Pradera|Altos de San Francisco|Predios del Recreo|Tiloarque Norte|Óscar Castro Tejeda|Milenium|Residencial Monte Fresco	14.072874	-87.223539	948	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-26	San Jose de la Vega	La Veguita|Colonia la Alemán|Montes de Sinai|San Jose de la Peña|La Joya|La Popular|San Isidro|Nora de Melgar|La Pena Por Bajo|Kuwait|Rivera de la vega|Altos de San Jose|Montelimar|Brisas del Cortijo|Altos de la Vega|Res. Ramon Alvarez|Residencial Tulipanes	14.062576	-87.200266	866	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-27	San José de Loarque	Altos del Loarque|Río Grande Norte|Río Grande Sur|Nuevo Loarque|Loarque Sur|Satélite|Lomas de Toncontín|Colinas de Loarque|Mirador de Loarque|Colonia la Godoy|Puente de Loarque|Altos de Toncontín|Los Periodistas|Loarque|Aldea Sauce|Jardines de Loarque|Residencial Palma Real|Villas Toncontin|Residencial Toncontín|Residencial Villa Alexa|Residencial los Ensueños|Residencial Altos de las Hadas|Residencial Villas Dania|Residencial Villa Corinto|Residencial Villa San Jorge|Residencial la Gran Villa|Residencial Villa San Andrés|Residencial Villa los Tulipanes|Residencial Villa las Orquídeas|Residencial Villa los Naranjos|Residencial Villa los Geranios|Residencial Villa los Cipreces|Residencial Villas Mediterraneo|Residencial Lomas del Portillo|Residencial Villa Santa Isabel|Residencial Villa las Hortencias	14.041474	-87.213209	1824	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-28	Villa Delmi	Guillen|Barrio el Rincón|Brisas del Río|Los Girasoles|Reparto|La Campaña|Lara Norte|Colonia 21 de Octubre|Residencial las Joyas|Colonia la Leona del Rincon	14.115296	-87.181396	1217	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-29	Villa Suyapa Olímpica	La San Miguel|Prados Universitarios|La Aurora|Residencial Maya|Distrito Verde|Residencial Villa Universitaria|Zarahemla Etapa II|Ecovivienda 1|Ecovivienda 3|Ecovivienda 2|Residencial Prado Verde|Residencial Villa de Este	14.093090	-87.162122	1154	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-30	Villanueva Norte	Villanueva Sur	14.061900	-87.163609	885	9400	Tegucigalpa	Francisco Morazán
+hn-3600949-31	América	Colonia la Modelo|Santa Bárbara|Llanos del Potrero|Inestroza|Los Periodistas|Colonia la Godoy|Las Torres|Colonia 15 de Septiembre|Venecia|Los Ángeles|Predios del Recreo|Colonia la Rosa|Los Robles|Colonia la Cascada|Roble Alto|Luis Andrés Zúñiga|Condominios el Doral|Residencial|Residencial Villas María|Villa Santa Mónica|ZunLacal|Residencial Villa Marbella|Residencial Portal de Opalaca|Residencial los Ensueños|Residencial Luimisa|Residencial las Hadas|Residencial Palma Real|Residencial Villas Alondra|Residencial Catesa|Residencial Toncontín|Residencial Villa San Andrés|Residencial Alessa|Residencial la Gran Villa|Residencial Casa Verde|Residencial Villas Dania|Residencial Villas Roble|Residencial Villa Santa Isabel|Residencial Villas Mediterraneo|Residencial Villa San Rafael|Residencial Pacifico Hills	14.055884	-87.225910	1414	9304	Tegucigalpa	Francisco Morazán
+hn-3600949-32	Cerro Grande Zona 3	Cerro Grande Zona 2|Cerro Grande Zona 4|Colonia el Mirador|Hasbún|Campo Cielo|Barrio el Chile|Las Pavas|Alemania|Casandra	14.120876	-87.223357	1609	9151	Tegucigalpa	Francisco Morazán
+hn-3600949-33	Kennedy	San Ángel|Víctor F. Ardón|Bella Oriente|Resindecial Vista Hermosa|Residencial Villas de San Ignacio	14.066021	-87.176696	1095	9062	Tegucigalpa	Francisco Morazán
+hn-3600949-34	La Cuesta	Ciudad Guzmán|Las Acacias|Lomas del Norte|El Lolo|Manantial|Santa Isabel|Rosalinda|El Durazno|Nuevos Horizontes|Melgar|Colonia el Carrizal 1-B|Smith No 2|Jardines del Norte|Residencial Ciudad del Ángel	14.120233	-87.253465	1917	8920	Tegucigalpa	Francisco Morazán
+hn-3600949-35	Las Brisas	Faldas del Pedregal|El Pedregal|Betania|María Cristina|La Pradera|Nora de Melgar|Los Zorzales|La Bolívar|Barrio el Coco|Altos de Tiloarque|Toncontín|Montelimar|Milenium|Miraflor|Altos de San Jose|Brisas del Cortijo|Kuwait|Rivera de la vega|Barrio la Granja|Miraflores|Residencial los Zorzales|Residencial Atlantis	14.069418	-87.210337	1171	7601	Tegucigalpa	Francisco Morazán
+hn-3600949-36	Brisas del Mogote	Australia|Montes de Gerizin|Vicente López|Linda Vista|Monte de los Olivos|Aldea la Soledad|Caserío el Mogote|Altos de la Quezada|Planes del Mogote|Nueva Jerusalén 1|Fuente de Vida|Nueva España|Colonia la Huerta|José Trinidad Cabañas|Mary Flakes de Flores|Altos de Ciudad Lempira|Nueva Jerusalén 2|Nueva Capital 1|Unidad y Fuerza	14.080682	-87.255517	953	7581	Tegucigalpa	Francisco Morazán
+hn-3600949-37	El Hato	Villa Nueva Suyapa|Distrito Artemisa|Residencial Altos del Trapiche|Bella Oriente|Cancha recreativa dentro del SEI	14.075034	-87.165112	1042	7330	Tegucigalpa	Francisco Morazán
+hn-3600949-38	Residencial Altiplano	Cerro Grande Zona 4|Zona 8 Cerro Grande	14.138473	-87.227834	1801	6129	Tegucigalpa	Francisco Morazán
+hn-3600949-39	Las Casitas	Los Hidalgos|Colonia la Felicidad|Caserío el Guayabal|Residencial Santa Cruz|Residencial las Canarias|Residencial los Eucaliptos|Residencial Pino Verde|Residencial Roble Oeste|Residencial la Arboleda|Residencial las Casitas|Residencial Copacabana|Residencial Granadillo|Lolte 2|Lolte 8|Llote 29|F Lote 12|Residencial Villas Alicante|Residencial Portal las Canarias|Residencial Nora de Melgar|Residencial Villa Toscana|Lote 23|Lote 24|Lote 25|Lote 26|Lote 27|Lote 28|Lote 10|Lote 11|Lote 30|Lote 12|Lote 13|Lote 31|Lote 32|Lote 14|Lote 33|Lote 15|Lote 16|Lote 17|Residencial Portal del Bosque 2	14.050088	-87.254999	1611	5951	Tegucigalpa	Francisco Morazán
+hn-3600949-40	La Florencia	Tres Caminos|Florencia Norte|San Ignacio|Rubén Antúnez|La Hacienda|Payaqui|Lomas del Guijarro Sur|San Ángel|Chalet Francés|Residencial Casavola|Residencial Quinta Bella|Residencial Villas de San Ignacio	14.081965	-87.178776	1178	5900	Tegucigalpa	Francisco Morazán
+hn-3600949-41	Redidencial San José	Tusterique	14.152799	-87.209678	1789	5770	Tegucigalpa	Francisco Morazán
+hn-3600949-42	Continental	Superación|Centro América|Colonia el Rosario|Villa San Antonio o Boqueron|Colonia la Esperanza|Colonia 14 de Enero|Policarpo Paz Garcia|Colonia el Carrizal No 2	14.098582	-87.237476	676	4844	Tegucigalpa	Francisco Morazán
+hn-3600949-43	San Buenaventura	San Francisco|Altos de San Francisco|Colonia el Retiro|Barrio la Soledad 1|Santa Eduviges|Fatima|Colonia 21 de Febrero	14.080900	-87.229777	565	4350	Tegucigalpa	Francisco Morazán
+hn-3600949-44	El Sitio	Estados Unidos|Santa María|3ª Parte de el Sitio|La Trinidad|La Sosa|El Molinón|La Unión	14.110792	-87.153505	827	3481	Tegucigalpa	Francisco Morazán
+hn-3600949-45	Norte de Tegucigalpa		14.137175	-87.201450	1105	2318	Tegucigalpa	Francisco Morazán
+hn-3600949-46	Las Tapias	Nueva Aldea|Residencial Ciudad Mateo	14.066419	-87.283182	1272	2135	Tegucigalpa	Francisco Morazán
+hn-3600949-47	Agua Blanca	Mololoa|Altos de la Sosa	14.100413	-87.138452	748	1838	Tegucigalpa	Francisco Morazán
+hn-3600949-48	Residencial Ciudad Mateo		14.077401	-87.288522	950	1655	Tegucigalpa	Francisco Morazán
+hn-3600949-49	Caserío la Poza	Residencial Hacienda Real|Residencial Vista Real	14.040968	-87.270155	839	1579	Tegucigalpa	Francisco Morazán
+hn-3600949-50	Ciudad Nueva	F Lote 12|Lote|Llote 29|Lolte 8|Lolte 2|Lote 22|Lote 21|Lote 20|Lote 19|Lote 18|Lote 17|Lote 16|Lote 15|Lote 33|Lote 14|Lote 32|Lote 31|Lote 13|Lote 12|Lote 30|Lote 11|Lote 10|Lote 28|Lote 27|Lote 26|Lote 25|Lote 24|Lote 23|Residencial Portal del Bosque 1|Residencial Portal del Bosque 2|Residencial Portal de las Flores 2|Residencial Portal de las Flores 3|Residencial Portal de las Flores 1	14.061077	-87.240776	592	1411	Tegucigalpa	Francisco Morazán
+hn-3600949-51	Altos de la Laguna		14.103009	-87.268423	676	1242	Tegucigalpa	Francisco Morazán
+hn-3600949-52	Norte de Tegucigalpa 2		14.151724	-87.233548	833	1213	Tegucigalpa	Francisco Morazán
+hn-3600949-53	Residencial Pinares		14.130118	-87.182444	959	1126	Tegucigalpa	Francisco Morazán
+hn-3600949-54	Este de Tegucigalpa		14.136296	-87.160014	1162	1077	Tegucigalpa	Francisco Morazán
+hn-3600949-55	La Sagastume		14.123886	-87.205831	427	937	Tegucigalpa	Francisco Morazán
+hn-3600949-56	Suyapa		14.092426	-87.144639	539	895	Tegucigalpa	Francisco Morazán
+hn-3600949-57	Miraflores		14.072732	-87.186940	337	859	Tegucigalpa	Francisco Morazán
+hn-3600949-58	Limone		14.176277	-87.140020	829	796	Tegucigalpa	Francisco Morazán
+hn-3600949-59	Oeste de Tegucigalpa		14.072173	-87.294929	743	672	Tegucigalpa	Francisco Morazán
+hn-3600949-60	Sur de Tegucigalpa		14.029393	-87.133460	343	641	Tegucigalpa	Francisco Morazán
+hn-3600949-61	Las Joyas	Residencial Villas la Concepcion	14.016608	-87.226704	604	534	Tegucigalpa	Francisco Morazán
+hn-3600949-62	Este de Tegucigalpa 2		14.128045	-87.125258	598	516	Tegucigalpa	Francisco Morazán
+hn-3600949-63	El Hatillo	El Picacho	14.134767	-87.173379	642	506	Tegucigalpa	Francisco Morazán
+hn-3600949-64	Colonia el Amarillo		14.094559	-87.274255	584	493	Tegucigalpa	Francisco Morazán
+hn-3600949-65	Sur de Tegucigalpa 2		14.041415	-87.138896	548	485	Tegucigalpa	Francisco Morazán
+hn-3600949-66	Oeste de Tegucigalpa 2		14.144148	-87.273486	896	484	Tegucigalpa	Francisco Morazán
+hn-3600949-67	Loma Alta		14.144538	-87.115130	706	480	Tegucigalpa	Francisco Morazán
+hn-3600949-68	Residencial María Mercedes		14.007258	-87.229735	499	475	Tegucigalpa	Francisco Morazán
+hn-3600949-69	El Portillo	Aldea Sauce|Residencial la Concepción|Residencial Lomas del Portillo	14.028015	-87.223793	482	430	Tegucigalpa	Francisco Morazán
+hn-3600949-70	Las Pilitas	Lo de Ponce|La Providencia|La Paisana	14.156488	-87.145476	1124	422	Tegucigalpa	Francisco Morazán
+hn-3600949-71	El Piliguin		14.161606	-87.125554	704	411	Tegucigalpa	Francisco Morazán
+hn-3600949-72	Este de Tegucigalpa 3		14.155378	-87.126603	530	396	Tegucigalpa	Francisco Morazán
+hn-3600949-73	Santa Cruz Arriba	Residencial Terrasol	14.136837	-87.281298	635	388	Tegucigalpa	Francisco Morazán
+hn-3600949-74	Oeste de Tegucigalpa 3		14.149494	-87.286091	486	374	Tegucigalpa	Francisco Morazán
+hn-3600949-75	La Pandilla		14.121038	-87.104147	471	348	Tegucigalpa	Francisco Morazán
+hn-3600949-76	Colonia el Recreo		14.021798	-87.177096	565	338	Tegucigalpa	Francisco Morazán
+hn-3600949-77	Oeste de Tegucigalpa 4		14.172901	-87.278211	594	313	Tegucigalpa	Francisco Morazán
+hn-3600949-78	Este de Tegucigalpa 4		14.134398	-87.109127	476	309	Tegucigalpa	Francisco Morazán
+hn-3600949-79	Este de Tegucigalpa 5		14.114532	-87.105084	480	300	Tegucigalpa	Francisco Morazán
+hn-3600949-80	Lomas del Diamante		14.034795	-87.195355	468	297	Tegucigalpa	Francisco Morazán
+hn-3600949-81	Este de Tegucigalpa 6		14.123334	-87.137694	611	266	Tegucigalpa	Francisco Morazán
+hn-3600949-82	Norte de Tegucigalpa 3		14.146463	-87.167520	503	264	Tegucigalpa	Francisco Morazán
+hn-3600949-83	Bo. la Lima - Yaguacire	La Lima	14.004640	-87.219056	344	232	Tegucigalpa	Francisco Morazán
+hn-3600949-84	Norte de Tegucigalpa 4		14.159106	-87.178850	378	228	Tegucigalpa	Francisco Morazán
+hn-3600949-85	Norte de Tegucigalpa 5		14.171816	-87.256958	460	226	Tegucigalpa	Francisco Morazán
+hn-3600949-86	Norte de Tegucigalpa 6		14.181943	-87.271685	949	222	Tegucigalpa	Francisco Morazán
+hn-3600949-87	Oeste de Tegucigalpa 5		14.137554	-87.268389	471	204	Tegucigalpa	Francisco Morazán
+hn-3600949-88	Oeste de Tegucigalpa 6		14.060133	-87.269682	392	170	Tegucigalpa	Francisco Morazán
+hn-3600949-89	Este de Tegucigalpa 7		14.042754	-87.119689	300	168	Tegucigalpa	Francisco Morazán
+hn-3600949-90	Nueva Juncales		14.158724	-87.114659	437	165	Tegucigalpa	Francisco Morazán
+hn-3600949-91	Los Corralitos		14.173761	-87.154110	333	162	Tegucigalpa	Francisco Morazán
+hn-3600949-92	Oeste de Tegucigalpa 7		14.151537	-87.274712	386	159	Tegucigalpa	Francisco Morazán
+hn-3600949-93	Norte de Tegucigalpa 7		14.199402	-87.178382	459	156	Tegucigalpa	Francisco Morazán
+hn-3600949-94	Este de Tegucigalpa 8		14.095008	-87.134330	379	154	Tegucigalpa	Francisco Morazán
+hn-3600949-95	El Eden		14.093501	-87.104155	478	152	Tegucigalpa	Francisco Morazán
+hn-3601311-1	Este de Siguatepeque		14.606268	-87.817981	1800	9400	Siguatepeque	Comayagua
+hn-3601311-2	Oeste de Siguatepeque		14.590575	-87.852045	1847	9400	Siguatepeque	Comayagua
+hn-3601311-3	Birichiche		14.605904	-87.856837	2017	8331	Siguatepeque	Comayagua
+hn-3601311-4	Norte de Siguatepeque		14.614032	-87.836119	1139	2622	Siguatepeque	Comayagua
+hn-3601311-5	Este de Siguatepeque 2		14.593230	-87.805113	1246	1285	Siguatepeque	Comayagua
+hn-3601311-6	Sur de Siguatepeque		14.576382	-87.830678	877	1206	Siguatepeque	Comayagua
+hn-3601311-7	Sur de Siguatepeque 2		14.567025	-87.842264	955	744	Siguatepeque	Comayagua
+hn-3601311-8	Sur de Siguatepeque 3		14.569743	-87.832352	759	679	Siguatepeque	Comayagua
+hn-3601311-9	Sur de Siguatepeque 4		14.561238	-87.828298	658	460	Siguatepeque	Comayagua
+hn-3601311-10	Norte de Siguatepeque 2		14.628092	-87.848641	726	281	Siguatepeque	Comayagua
+hn-3601311-11	Norte de Siguatepeque 3		14.624480	-87.826142	678	274	Siguatepeque	Comayagua
+hn-3601311-12	Norte de Siguatepeque 4		14.626376	-87.839097	407	212	Siguatepeque	Comayagua
+hn-3601494-1	Figueroa	Osorio|Miraflores|San Martín|Villa de Occidente|Santa Fe|Divina Providencia|Capitulo de Abogados|Mejía García|Residencial los Pinos|Residencial Villa de Ángel	14.781237	-88.785116	1014	3110	Santa Rosa de Copán	Copán
+hn-3601494-2	Los Llanos	Colonia el Pedregal|Los Ángeles	14.778116	-88.764464	706	1374	Santa Rosa de Copán	Copán
+hn-3601494-3	El Derrumbo		14.751154	-88.774728	606	725	Santa Rosa de Copán	Copán
+hn-3601494-4	Sur de Santa Rosa de Copán		14.756073	-88.768160	500	321	Santa Rosa de Copán	Copán
+hn-3601782-1	Altamira	Los Arcos|Trejo IV|Continental|Las Mesetas|Renacimiento|Vieja Primavera|Altiplano|Villa Eugenia|Vieja Primavera II|Trejo|Trejo II|Rodas Alvarado|Nueva Primavera|Suazo Córdova|Figueroa|Río Piedras|La Puerta 1|Res. los Arcos|Villas Maria Isabel|Torres Altezza|Redisenza Condominios	15.488154	-88.040046	1588	9400	San Pedro Sula	Cortés
+hn-3601782-2	Buenos Amigos		15.482158	-88.017858	985	9400	San Pedro Sula	Cortés
+hn-3601782-3	El Cacao	San José V|Palos Verdes|Buenos Amigos|Suazo Córdova|La Puerta 2|La Puerta 1	15.471448	-88.028011	1592	9400	San Pedro Sula	Cortés
+hn-3601782-4	Fesitranh II	Buenos Aires|La Ceibita|Recursos Naturales|Cerrito Lindo|Palmeras|Villas Real|Fesitranh II Etapa|Mi Rey|Puerto Escondido	15.460898	-87.943787	1076	9400	San Pedro Sula	Cortés
+hn-3601782-5	La Victoria	López Arellano	15.567656	-87.955500	1198	9400	San Pedro Sula	Cortés
+hn-3601782-6	Las Brisas	Honduras|La Paz de Cristo|Zona Militar	15.526504	-88.014951	1370	9400	San Pedro Sula	Cortés
+hn-3601782-7	Las Mercedes	Santa Mónica|San Manuel|Andalucía|Fesitranh|Juan Ramón Molina|Prieto|Villa Regina|Los Molinos|Los Castaños|Río Blanco|Los Prados|Zelaya|Rancho Tara|Covimal|Veracruz|Los Pinos|Residencial Santa Mónica|Residencial las Mercedes|Cond. la Cordillera|Residencial Marsella|El Pinar|Residencial Rancho Tara|Residencial Villas del Bosques|Residencial Villas del Bosque	15.560421	-87.997369	1979	9400	San Pedro Sula	Cortés
+hn-3601782-8	Lomas de San Juan	Lomas del Carmen|Lomas de Raquel|Lomas de San Juan II|Altos del Porvenir|El Porvenir|Luis García Bustamante|El Sitio|Indiana|Santa Clara|Santa Marta|Los Jícaros|Orquídea|Brisas del Cacao|Buena Inversión|Santa Isabel I|Los Naranjos|Alameda	15.498566	-87.976741	1215	9400	San Pedro Sula	Cortés
+hn-3601782-9	Los Álamos	El Barrial|Villa San Antonio|Tara|Merendón Hill|El Portal|Plaza la Foresta|Los Cedritos|Residencial Canaán|Tribeca|Capri|Puerta del Sol|Res. los Alpes|La Foresta|Villas Mackay|Residencial Casa Maya II|La Stibys|Residencial el Barrial|Residencial los Alpes|Colvisula|Res. Paseo Real|Residencial Casa Maya|Residencial los Cedros|Residencial Valle Encantado|Residencial Villas Matilda	15.551100	-88.026700	1423	9400	San Pedro Sula	Cortés
+hn-3601782-10	Marías	Guanacaste|Colombia|Orquídea Blanca|Valle Azul|Zerón|El Pedregal|Potosí|Santa Ana|La Mora|Monte Claro|Juan Lindo|Altos de Potosí|Rancho el Coco|Zona Militar|Jardines del Valle|Residencial Villa Mónaco|Residencial Torremolinos|Residencial San José del Pedregal|Residencial el Pedregal 4ª Etapa	15.524323	-88.034911	1629	9400	San Pedro Sula	Cortés
+hn-3601782-11	Palma Real	San Vicente de Paúl I|San Vicente de Paúl II|Arenales|El Gavión|El Edén|Paraíso VII|Leonardo Callejas|Filadelfia|Rodríguez González|Cablotales|Del Valle|Paraíso|La Villa|Paraíso III	15.478497	-87.972906	1363	9400	San Pedro Sula	Cortés
+hn-3601782-12	Perfecto Vázquez		15.474664	-87.983956	1100	9400	San Pedro Sula	Cortés
+hn-3601782-13	Residencia Costas del Sol	Residencial Buena Vista|Residencial Costas del Sol|Residencial Costa Verde|Residencial Costa del Este|Costas del Este 4ta Etapa	15.488310	-87.990400	1051	9400	San Pedro Sula	Cortés
+hn-3601782-14	Rivera Hernández	Sinaí|Brisas del Sauce Sur|Palmeras|Felipe Zelaya|Centralita|Los Ángeles|Brisas del Sauce Norte|Cerrito Lindo|La Esperanza|Central|Recursos Naturales|José Arriaga I|Fesitranh II	15.471961	-87.947423	1108	9400	San Pedro Sula	Cortés
+hn-3601782-15	San Pedro		15.496497	-88.008294	1076	9400	San Pedro Sula	Cortés
+hn-3601782-16	San Roberto de Sula	San Pedro|Residencial Costa Verde	15.486920	-88.006792	1054	9400	San Pedro Sula	Cortés
+hn-3601782-17	Toledo	Villas Paraíso II|Los Naranjos|Alameda|Mayorca|Villas de Valencia|El Limonar|Villas Paraíso I|Santa Isabel II|Salamanca I|Villas del Carmen|Brisas del Cacao|Santa Marta|Salamanca II|Santa Fe|Salamanca III|Santa Isabel I|Villa Angelino|El Carmen Inva|Orquídea|Reparto el Carmen|Santa Clara|El Porvenir|Brisas del Bosque|Altos de Valencia|Los Jícaros	15.510155	-87.983922	1207	9400	San Pedro Sula	Cortés
+hn-3601782-18	Villa Rica	Los Zorzales|Terencio Sierra|Santa Ana|Los Ángeles|San Juan|España|San Isidro|Los Laureles|Eben Ezer|Sabillón Cruz|La Ceiba|Chamelecon I|Ángel Fajardo|15 de Septiembre|Palmira|10 de Septiembre|Chamelecón|14 de Julio	15.430544	-88.012433	1052	9400	San Pedro Sula	Cortés
+hn-3601782-19	Valle Escondido	Brisas del Polvorín|Paraíso|Las Torres|Los Ángeles|Palmeras	15.458246	-87.959173	1576	9360	San Pedro Sula	Cortés
+hn-3601782-20	Esquipulas I	Honduras|Anexo Florida|La Paz de Cristo|Odilón Ayestas|Florida|Universal|Miguel Ángel Pavón|San José del Carmen	15.513053	-88.006816	1237	9297	San Pedro Sula	Cortés
+hn-3601782-21	Reyes Martínez	Campo Alegre|Montañita|Llanos de Sula I|Cuchilla|Alfonso Lacayo|Llanos de Sula III|Seis de Mayo|Nueva Esperanza|Venecia|Santa Venecia|Santa Marta|Luke|Llanos de Sula II|Villa Rosalía|Villas Kitur III|Llanos de Sula IV|Cristo Viene|Central|La Frontera|6 de Mayo|La Esperanza|Centralita|Ruiz|Villas Kitur|Villas Kitur I|Brisas del Sauce Norte|Sitraina|Los Laureles	15.478642	-87.931386	1438	8949	San Pedro Sula	Cortés
+hn-3601782-22	El Urraco	Ángeles del Carmen|Brisas del Carmen I|El Carmen|Villas Madero|Brisas del Carmen II|Girona|Terralta|Paseo la Fuente|Brisas del Bosque|Altos de Valencia|Bellos Horizontes|Salamanca III|Villa Angelino|Salamanca II|Villas de Valencia	15.525369	-87.966331	1978	8832	San Pedro Sula	Cortés
+hn-3601782-23	El Roble	Tara|Zelaya|Río Blanco|Los Molinos|Covimal|Villas del Campo|Prieto|Los Castaños|Los Álamos|Villa Regina|Andalucía|Colvisula|Res. Paseo Real|Residencial Villas del Campo|Residencial Villas Matilda	15.546372	-88.010877	1385	8623	San Pedro Sula	Cortés
+hn-3601782-24	Sabillón Cruz	Palmira|La Bolsa|España|Los Ángeles|San Juan	15.416217	-88.012770	1391	7727	San Pedro Sula	Cortés
+hn-3601782-25	Malecón	Moderna|Monte Claro|Bella Vista|Río Piedras|La Mora|Juan Lindo|Dubón|Zerón|Orquídea Blanca|Figueroa|Trejo|Potosí|Guanacaste|Plaza de las Banderas|Plaza Francisco Morazan|Redisenza Condominios	15.508682	-88.043868	1513	7500	San Pedro Sula	Cortés
+hn-3601782-26	Guillén	Villa Olímpica|Brisas del Olímpico|Luisiana|Impacto del Rey|Perfecto Vázquez	15.469009	-87.998281	1262	7327	San Pedro Sula	Cortés
+hn-3601782-27	San Antonio	San Antonio II|Providencia I|Monte Bello|Suyapa Anach|Suyapa|Panting|Providencia II	15.447274	-88.016976	1240	5410	San Pedro Sula	Cortés
+hn-3601782-28	Flor de Cuba	La Trinidad I|Paraíso III|Triunfo de la Fe|La Villa|La Trinidad II|Paraíso V|Paraíso IV|Paraíso VI|Paraíso II|Rodríguez González|Paraíso|Leonardo Callejas|San Vicente de Paúl II|El Edén|Pedrosa|Filadelfia|La Esperanza|Altamisales|Felipe Zelaya|Quintas el Dorado	15.481423	-87.959077	1045	4919	San Pedro Sula	Cortés
+hn-3601782-29	Rancho Tara	La Hacienda, Campisa|Villa Regina|Villas del Campo|Covimal|Campisa II|Los Castaños|Campisa I|Zelaya|Los Molinos|Residencial Rancho Tara|Residencial Campisa|Condominios las Orquídeas|Residencial Villas del Campo	15.542197	-87.996781	1223	3462	San Pedro Sula	Cortés
+hn-3601782-30	Sabana de Jucutuma III	Bosques de Jucutuma II|Bosques de Jucutuma III|Bosques de Jucutuma IV|Sitradima|Bosques de Jucutuma I|Sabana de Jucutuma IV|Lomas Peniel|Jucutuma	15.511100	-87.937510	1216	3345	San Pedro Sula	Cortés
+hn-3601782-31	Cosmul	El Oconillo	15.539064	-87.930076	935	2924	San Pedro Sula	Cortés
+hn-3601782-32	Residencial Buena Vista		15.498386	-87.996013	833	2684	San Pedro Sula	Cortés
+hn-3601782-33	El Zapotal	Villas Pedregal|Las Delicias	15.591704	-88.027851	1314	2667	San Pedro Sula	Cortés
+hn-3601782-34	La Fraternidad	Ciudad Maya|Ciudad Jaragua|Armenta|Resd. Verona|Resid. Villas Mabel|Resid. Etahsa|Resid. Jardines del Merendón	15.573354	-88.034023	1089	2148	San Pedro Sula	Cortés
+hn-3601782-35	Sur de San Pedro Sula		15.491844	-88.020894	622	2117	San Pedro Sula	Cortés
+hn-3601782-36	Zapotal de Río Blanco	El Barrial|El Pinar|Residencial el Barrial|Residencial Villas Matilda	15.563379	-88.015917	993	2090	San Pedro Sula	Cortés
+hn-3601782-37	Chamelecón		15.427035	-88.022869	609	1759	San Pedro Sula	Cortés
+hn-3601782-38	Miguel Ángel Pavón II	Miguel Ángel Pavón I|Villa Asturias II|Brisas del Campo|Villa Asturias I	15.463817	-87.979423	720	1705	San Pedro Sula	Cortés
+hn-3601782-39	Buena Casa	Mi Rey|Fesitranh II Etapa|Sitraina|Puerto Escondido|Ruiz|Villas Kitur|Villas Kitur I|Villas Real	15.463440	-87.932699	627	1567	San Pedro Sula	Cortés
+hn-3601782-40	Veracruz	Los Pinos|Los Pinos II|Los Prados	15.578148	-87.990078	999	1417	San Pedro Sula	Cortés
+hn-3601782-41	Lempira		15.427698	-88.028862	510	1192	San Pedro Sula	Cortés
+hn-3601782-42	Villa Norma	Pedrosa|Sabana de Currucuste	15.492613	-87.959866	763	1099	San Pedro Sula	Cortés
+hn-3601782-43	Jardines del Valle		15.537195	-88.024643	476	1037	San Pedro Sula	Cortés
+hn-3601782-44	Monte Alegre	Campisa I|Residencial Villas del Bosques|Residencial Villas del Bosque|Residencial Villas del Bosques II	15.548304	-87.983368	915	991	San Pedro Sula	Cortés
+hn-3601782-45	Rodolfo Lozano		15.558823	-87.943901	637	911	San Pedro Sula	Cortés
+hn-3601782-46	La Fortaleza	Marisol	15.418808	-88.068440	912	900	San Pedro Sula	Cortés
+hn-3601782-47	Sur de San Pedro Sula 2		15.475033	-88.010560	437	899	San Pedro Sula	Cortés
+hn-3601782-48	Roberto L. Silva	José Arriaga II|José Arriaga I|Jardines del Recuerdo	15.485457	-87.945291	718	857	San Pedro Sula	Cortés
+hn-3601782-49	Norte de San Pedro Sula		15.568556	-87.978981	952	774	San Pedro Sula	Cortés
+hn-3601782-50	Ángel Fajardo		15.425918	-88.002773	300	619	San Pedro Sula	Cortés
+hn-3601782-51	Lomas de Jucutuma	Real del Campo 2	15.514386	-87.921848	416	545	San Pedro Sula	Cortés
+hn-3601782-52	14 de Febrero		15.529839	-87.942301	620	441	San Pedro Sula	Cortés
+hn-3601782-53	San Martín	Valle Verde	15.542002	-87.951823	495	439	San Pedro Sula	Cortés
+hn-3601782-54	El Retiro		15.586760	-88.005582	640	438	San Pedro Sula	Cortés
+hn-3601782-55	Sur de San Pedro Sula 3		15.440450	-87.972911	506	430	San Pedro Sula	Cortés
+hn-3601782-56	Paseo la Laguna		15.562615	-87.968153	526	398	San Pedro Sula	Cortés
+hn-3601782-57	La Cumbre		15.455389	-88.044816	482	334	San Pedro Sula	Cortés
+hn-3601782-58	Sur de San Pedro Sula 4		15.441186	-87.976205	308	268	San Pedro Sula	Cortés
+hn-3601782-59	El Palmar		15.424519	-88.042104	541	229	San Pedro Sula	Cortés
+hn-3601782-60	Este de San Pedro Sula		15.559513	-87.936326	358	207	San Pedro Sula	Cortés
+hn-3601782-61	Sur de San Pedro Sula 5		15.415955	-88.046753	402	181	San Pedro Sula	Cortés
+hn-3601782-62	Monteverde	Paseo la Laguna	15.558874	-87.970936	300	178	San Pedro Sula	Cortés
+hn-3601782-63	Gallito		15.520317	-88.119298	600	175	San Pedro Sula	Cortés
+hn-3601782-64	Sur de San Pedro Sula 6		15.421720	-87.966800	385	170	San Pedro Sula	Cortés
+hn-3604251-1	La Zanja		15.486650	-86.588319	1527	5914	Olanchito	Yoro
+hn-3604251-2	Sur de Olanchito		15.470188	-86.577820	517	886	Olanchito	Yoro
+hn-3604251-3	Sur de Olanchito 2		15.465913	-86.567464	633	799	Olanchito	Yoro
+hn-3604251-4	Sur de Olanchito 3		15.467774	-86.557663	587	562	Olanchito	Yoro
+hn-3604251-5	Agalteca		15.505036	-86.567997	541	514	Olanchito	Yoro
+hn-3604251-6	Sabanetas		15.515339	-86.585871	476	458	Olanchito	Yoro
+hn-3607511-1	La Paz	Usula|Zona Americana	15.432211	-87.909065	1511	6003	La Lima	Cortés
+hn-3607511-2	Filadelfia		15.420221	-87.936427	365	525	La Lima	Cortés
+hn-3607511-3	Fraternidad	Guaruma #1	15.425376	-87.945405	455	254	La Lima	Cortés
+hn-3608503-1	Los Comunicadores	Miguel Barahona|Prados|Colonia el Edén|Pizzati|Colonia el Recreo|Brisas del Edén|Sinaí|Sitramedis|Santa María|Colonia la Mazzarella|Los Zorzales|Del Campo 3	14.660270	-86.233619	713	2137	Juticalpa	Olancho
+hn-3608503-2	Los Ángeles	Linares|Bautista|Nazareth|Daniel Sánchez|Patronato el Esfuerzo|Guayape|Bella Vista 2|Lotificación las Lomas|María Regina|Barrio la Cofradía|Paguada|Solidaridad|Bella Vista 1|Colonia la Alambra|Barrio la Guaruma|Colonia Mi Nueva Esperanza 1|Colonia Mi Nueva Esperanza 2|Margaritas 4	14.652640	-86.212499	992	1615	Juticalpa	Olancho
+hn-3608503-3	Sosa Lobo	Colonia la Granja|Residencial Margarita|Residencial la Granja	14.664582	-86.199910	765	1080	Juticalpa	Olancho
+hn-3608503-4	Los Dardanelos	San José|Colonia 01 de Mayo	14.654884	-86.226461	374	604	Juticalpa	Olancho
+hn-3608503-5	Colonia el Roble	Residencial Guanacaste	14.677047	-86.198036	621	553	Juticalpa	Olancho
+hn-3608503-6	Residencial	Residencial Monte Palomar	14.684623	-86.204376	410	236	Juticalpa	Olancho
+hn-3608503-7	Norte de Juticalpa		14.685325	-86.231186	565	168	Juticalpa	Olancho
+hn-3610613-1	Este de El Progreso		15.409795	-87.788482	1149	9400	El Progreso	Yoro
+hn-3610613-2	Sur de El Progreso		15.383078	-87.812071	1588	9400	El Progreso	Yoro
+hn-3610613-3	Sur de El Progreso 2		15.378441	-87.796445	1435	9400	El Progreso	Yoro
+hn-3610613-4	Armando Lopez	Colonia la Libertad|Renovacion|Berlin|Marvin Reyes|La Alemania|Quebrada Seca|Lotificadora Aurora|Colonia 3 de Abril|Residencial la Granja|Residencial Villas Belinda	15.421791	-87.794660	1586	9172	El Progreso	Yoro
+hn-3610613-5	Este de El Progreso 2		15.394334	-87.793633	1221	8731	El Progreso	Yoro
+hn-3610613-6	Oeste de El Progreso		15.406611	-87.835073	421	322	El Progreso	Yoro
+hn-3610613-7	Oeste de El Progreso 2		15.404563	-87.827638	300	321	El Progreso	Yoro
+hn-3610613-8	Norte de El Progreso		15.421093	-87.826248	593	186	El Progreso	Yoro
+hn-3610613-9	Norte de El Progreso 2		15.432675	-87.824162	356	177	El Progreso	Yoro
+hn-3612907-1	Cofradía	Apaguiz	14.050269	-86.565027	835	5040	Danlí	El Paraíso
+hn-3612907-2	Nueva Esperanza		14.050398	-86.555099	868	4429	Danlí	El Paraíso
+hn-3612907-3	Bella Vista	Colonia la Esperanza|Apaguiz Norte	14.035529	-86.584464	921	2483	Danlí	El Paraíso
+hn-3612907-4	Las Gracias a Dios	Barrio la Ceibita|Valle Verde|Residencial Vereda Real	14.010674	-86.580952	1323	2457	Danlí	El Paraíso
+hn-3612907-5	Barrio la Concepción	Santo Domingo|Vista Hernosa	14.046850	-86.578054	833	1789	Danlí	El Paraíso
+hn-3612907-6	Oeste de Danlí		14.020989	-86.600246	1020	879	Danlí	El Paraíso
+hn-3612907-7	El Arenal		14.020388	-86.619483	673	877	Danlí	El Paraíso
+hn-3612907-8	Norte de Danlí		14.062851	-86.567198	596	704	Danlí	El Paraíso
+hn-3612907-9	Barrio el Quiquisque	San Angel	14.013243	-86.567894	425	382	Danlí	El Paraíso
+hn-3612907-10	Este de Danlí		14.050407	-86.516955	441	227	Danlí	El Paraíso
+hn-3612907-11	Ocoba		13.987545	-86.562502	347	201	Danlí	El Paraíso
+hn-3612907-12	San Marcos Abajo		13.977953	-86.568473	377	200	Danlí	El Paraíso
+hn-3612907-13	Apaguiz Norte		14.030698	-86.588761	300	179	Danlí	El Paraíso
+hn-3612907-14	Sur de Danlí		13.995633	-86.559550	455	165	Danlí	El Paraíso
+hn-3612907-15	Este de Danlí 2		14.025731	-86.549351	300	161	Danlí	El Paraíso
+hn-3613321-1	Nueva Valladolid	Santa María|San Pablo|Escoto|Fiallos|San Miguel|San Rafael|Primero de Mayo|Lotificación los Ángeles|Independencia|Cabañas|Sitrahmedys|CGT|Lourdes|Los Álamos|Francisco Morazán|Mejicapa|Mazzarela|San Miguel 2|San Sebastián|Las Canoas|Colonia 02 de Mayo|Brisas de Humuya 1|Urbanización la Concordia|Residencial Villas Alcázar|Residencial Prados de Comayagua|Residencial Villas Macarmen|Residencial Francisco Morazán	14.442897	-87.639831	1330	9400	Comayagua	Comayagua
+hn-3613321-2	Piedras Bonitas Norte	Espíritu Santo|Santa Lucía|Lincoln Coleman|Brisas del Norte|Lourdes|Brisas de Altamira|Francisco Morazán|San Blas|Tres Caminos|Colonia 21 de Abril|San Sebastián|Coloniaq Jazmines del Valle|San Ramón|Nueva Esperanza|San Rafael|Primero de Mayo|Del Valle|Miravalle|Villa del Río|Lomas del Carmen|Lotificación Salgado López|Residencial los Arcos|Residencial Alameda|Residencial las Giraldas|Residencial Villa la Quinta|Residencial los Geranios|Residencial Brisas del Oriente|Residencial Villas Alcázar|Residencial Francisco Morazán	14.449643	-87.625864	1191	9400	Comayagua	Comayagua
+hn-3613321-3	Fuerzas Armadas	Carlos Miranda|Barrio la Zarcita|Los Laureles|Concepción|Milagro de Dios|Julio César Pinto|Vistas del Valle|San Juan|Sitra Incehsa|San José|Mata de Caña|Rotaria|Valentín Suárez|Barrio la Guama|Los Almendros|Lazos de Amistad|Vista Hermosa|San Martín|Lomas de Comayagua|Residencial los Pinos|Residencial Santa Marta|Residencial Maná|Residencial Villa Iris	14.476422	-87.645791	1359	5623	Comayagua	Comayagua
+hn-3613321-4	Iván Betancourt	Villeda Bermúdez|Humuya Oeste|Colonia la Tejera|Colonia 9 de Noviembre|Colonia 25 de Octubre	14.461335	-87.661771	1037	2253	Comayagua	Comayagua
+hn-3613321-5	Suyapa	Lomas del Río	14.464633	-87.629874	471	1189	Comayagua	Comayagua
+hn-3613321-6	Agrícola el Jarín I	Agrícola el Jarín II|Colonia el Jarín	14.446812	-87.658549	784	594	Comayagua	Comayagua
+hn-3613394-1	Brisas de Occidente		15.410180	-88.172977	1608	9400	Cofradía	Cortés
+hn-3613394-2	Oeste de Cofradía		15.425514	-88.172992	697	1814	Cofradía	Cortés
+hn-3613394-3	Colegio Gracias a Dios		15.403504	-88.144354	586	1255	Cofradía	Cortés
+hn-3613394-4	Vida Nueva		15.394908	-88.165545	565	755	Cofradía	Cortés
+hn-3613394-5	Norte de Cofradía		15.432033	-88.159598	616	356	Cofradía	Cortés
+hn-3613394-6	Este de Cofradía		15.410140	-88.136546	394	226	Cofradía	Cortés
+hn-3613394-7	Este de Cofradía 2		15.426126	-88.142593	579	198	Cofradía	Cortés
+hn-3613528-1	Nueva Esperanza	Barrio el Estruendo|Colonia la Cumbre|Venecia|Carranza|Medalla Milagrosa|Las Brisas|Las Acacias|Luis Alonso Rodríguez|Aterrizaje|Las Colinas|Barrio el Brasil|Barrio la Alegría|Los Llanos|Colonia 9 de Enero	13.301844	-87.173297	1190	7735	Ciudad Choluteca	Choluteca
+hn-3613528-2	Nueva Jerusalén	Barrio el Edén|Santa Lucía|Cristo de Esquipulas|Barrio el Porvenir|San Jorge|Víctor Argeñal|San Pedro Sur|Taiwán|Piedras Azules|Barrio el Estadio|Telmo Ruíz|Corazón de Jesús|Campo Luna|San Juan Bosco|Plaza Cívica del Maestro	13.284510	-87.199172	1271	7537	Ciudad Choluteca	Choluteca
+hn-3613528-3	Las Vegas	Gracias a Dios|Campo Luna|Mons Marcelo Gerin|Corazón de Jesús|Piedras Azules|Barrio la Alegría|Cielo Sofía|San Francisco del Palomar|Barrio el Porvenir|Colonia 21 de Octubre|Barrio el Estadio|Barrio el Edén|Santa Rosa de Sampile|Plaza Cívica del Maestro	13.287067	-87.184628	1286	7443	Ciudad Choluteca	Choluteca
+hn-3613528-4	Suyapa	Barrio el Brasil|Valle|Colonia la Providencia|Venecia|Brisas del Río|Iberia|Los Llanos|Imprema|Las Arenas|Buena Vista|Carranza|Barrio el Estruendo|Julio Midence|Miramonte|Morazán|Colonia 9 de Enero|Residencial José Cecilio del Valle	13.314527	-87.172091	1188	6665	Ciudad Choluteca	Choluteca
+hn-3613528-5	Iztoca	Pacífico	13.320712	-87.203489	536	585	Ciudad Choluteca	Choluteca
+hn-3613528-6	Residencial Villas de Gualiqueme	Residencial Hacienda	13.326181	-87.187838	423	418	Ciudad Choluteca	Choluteca
+hn-3613528-7	Residencial Villa Bertilia	Residencial	13.335430	-87.186605	314	301	Ciudad Choluteca	Choluteca
+hn-3613528-8	El Quiquistal		13.329591	-87.210046	422	229	Ciudad Choluteca	Choluteca
+hn-3613528-9	Virgen de Suyapa		13.301653	-87.215923	383	192	Ciudad Choluteca	Choluteca
+hn-3613533-1	Las Cascadas	López Arellano|Las Trincheras	15.575335	-87.942051	1157	9400	Choloma	Cortés
+hn-3613533-2	Las Trincheras	López Arellano|La Victoria	15.578776	-87.951722	1036	9400	Choloma	Cortés
+hn-3613533-3	Sur de Choloma		15.587794	-87.942854	1257	9400	Choloma	Cortés
+hn-3613533-4	Cedén	Residencial los Prados de Choloma	15.635115	-87.947498	1309	3737	Choloma	Cortés
+hn-3613533-5	Brisas de la Candelaria	Residencial San Carlos	15.612311	-87.932982	854	2687	Choloma	Cortés
+hn-3613533-6	Este de Choloma		15.603361	-87.940832	679	2230	Choloma	Cortés
+hn-3613533-7	Oeste de Choloma		15.609711	-87.978369	1247	1997	Choloma	Cortés
+hn-3613533-8	Sur de Choloma 2		15.596550	-87.952011	695	1647	Choloma	Cortés
+hn-3613533-9	La Twana		15.648358	-87.949400	799	1071	Choloma	Cortés
+hn-3613533-10	Sur de Choloma 3		15.584288	-87.930194	569	1057	Choloma	Cortés
+hn-3613533-11	Este de Choloma 2		15.598865	-87.930180	764	533	Choloma	Cortés
+hn-3613533-12	Norte de Choloma		15.624672	-87.956957	300	480	Choloma	Cortés
+hn-3613533-13	La Mora		15.604053	-87.962711	300	453	Choloma	Cortés
+hn-3613533-14	Oeste de Choloma 2		15.623100	-87.964130	451	406	Choloma	Cortés
+hn-3613533-15	Este de Choloma 3		15.592875	-87.926804	427	308	Choloma	Cortés
+hn-3613533-16	Este de Choloma 4		15.627713	-87.927171	343	285	Choloma	Cortés
+hn-3613533-17	Este de Choloma 5		15.604229	-87.911928	465	280	Choloma	Cortés
+hn-3613533-18	Sur de Choloma 4		15.589881	-87.957894	508	218	Choloma	Cortés
+hn-3613533-19	Este de Choloma 6		15.607580	-87.922220	300	166	Choloma	Cortés
+hn-3613974-1	Este de Catacamas		14.844650	-85.875785	1814	9400	Catacamas	Olancho
+hn-3613974-2	Sur de Catacamas		14.833739	-85.896783	1592	8696	Catacamas	Olancho
+hn-3613974-3	Sur de Catacamas 2		14.819938	-85.887813	709	458	Catacamas	Olancho
+hn-3613974-4	Sur de Catacamas 3		14.821795	-85.909000	698	350	Catacamas	Olancho
+hn-3613974-5	Sur de Catacamas 4		14.816780	-85.900133	398	232	Catacamas	Olancho
+hn-8556321-1	Irías del Este	Sierra Pina|Las Palmas|Villa Mary|Riviera|San Isidro|Kawas|Pizzati 1|Pizzati 2|Alameda|Manantial|Colonia la Pradera|Bella Vista|Pizzati 3|Alvarado|Villas Guadalupe|Los Laureles|Los Robles|Las Acacias|Magnolia|Villas del Este|Residencial Génova|Modelo|Puerto Escondido|Residencial Santander|Residencial Turín|Residencial Florida|Residencial Villas del Mar|Residencial Villa Rosa|Residencial Villa Hermosa|Residencial Jardines del Este|Residencial el Prado|Residencial Monte Hebrón|Residencial Villas del Caribe|Residencial Catalina Hills	15.774696	-86.772152	1490	9400	La Ceiba	Atlántida
+hn-8556321-2	Las Brisas	Villa Linda|Los Fuertes|Villa H|Atlante|Las Colinas|Colonia D'Antoni|Colonia el Edén|Melgar|Portuaria|Merren|Sitrafa|Sitramacsa|Buenos Aires|Loma de Buenos Aires|Piñansa|Esquipulas|Hondutel|Villa Real|Satélite|Sitramedhys|Mejía|Danto|Colonia la Esperanza|Los Locutores|Miraflores|Miramar|Barrio el Dorado|Colonia la Alhambra|Sutrasfco|Las Delicias del Norte|Gonzalo Rivera 1|Residencial el Toronjal III|Residencial el Toronjal I|Residencial el Toronjal IV	15.767062	-86.807620	1454	9400	La Ceiba	Atlántida
+hn-8556321-3	Margie Dip	Murcia|Municipal|Lempira|Herrero|San Judas Tadeo|Las Mercedes|San José|Suyapa|Canelas|Villa Margarita|Del Hoyo|Colonia la Libertad|Inglés II|Casa Blanca|Colonia el Sauce|Loma de Buenos Aires|Miraflores|Buenos Aires|Los Laureles|Las Colinas|Merren|Lotificación Amigos Solidarios|Gonzalo Rivera 1|Residencial el Toronjal I|Residencial el Toronjal II|Residencial el Toronjal III|Residencial el Toronjal IV	15.759793	-86.790638	1551	9400	La Ceiba	Atlántida
+hn-8556321-4	Resid. San Gabriel	Villa Nueva|Ponce|Brisas del Norte|Las Delicias del Norte|Las Delicias del Sur|Antonio Leva|Yesenia Castillo|Colonia la Esperanza|Montecristo|Satélite|Los Fotógrafos|Las Delicias del Norte 2|Piñera|Danto|Palmira|La Ausencia|Colonia el Edén|Villa Linda|Sitrafa|Melgar|Villa H|Colonia D'Antoni|Sitramedhys|Portuaria|Dantillo|Trejo|Resid. Villas del Carmen|Resid. Villas del Sol|Resid. Casa Blanca|Residencial Quinta San Fernando	15.758273	-86.822184	1909	9400	La Ceiba	Atlántida
+hn-8556321-5	Monte Real	Villa Neem II|Villa Gabriela|Renacer|Colonia la Pradera 2|Villas Guadalupe|Villa Neem|Resid. Bella Vista|Colonia la Pradera|Resid. la Villa|Los Robles|Resid. San Jorge|Resid. la Gloria|Lotificación Sitramedys - Satuye|Resid. Monte Carlo|Resid. Santa Lucía|Resid. Real del Campo|Resid. Monte Verde|Resid. Andalucía 2|Resid. Andalucía 3|Resid|Resid. los Olivos 2|Quinta los Laureles|Resid. los Olivos 1|Resid. Andalucía 1|Residencial Valencia|Resid. el Triángulo|Resid. Quinta Real el Paraíso|Resid. Monte Real del Bosque|Residencial Villa Mayte|Residencial Monte Hebrón|Resid. Jardines de Suyate|Residencial el Prado|Residencial Villa Rosa|Residencial Turín|Residencial Catalina Hills|Residencial Villas del Caribe	15.772745	-86.750415	1744	4989	La Ceiba	Atlántida
+hn-8556321-6	Boca Vieja	Colegio Misericordia|Colegio Prados de la Misericordia|Residencial San Ángel|Residencial Bella de Oriente	15.792404	-86.766332	831	979	La Ceiba	Atlántida
+hn-8556321-7	Barrio la Julia		15.790303	-86.776796	444	794	La Ceiba	Atlántida
+hn-8556321-8	Nueva Esperanza	Lomas de San Antonio	15.755732	-86.774899	391	409	La Ceiba	Atlántida
+hn-8556321-9	Sur de La Ceiba		15.746729	-86.805425	416	158	La Ceiba	Atlántida

@@ -1,0 +1,443 @@
+id	name	others	lat	lon	radius	houses	city	region
+do-3491948-1	La Escuela	La Altagracia|Jesús de León|Juan Pablo Duarte a|El Abanico|Minerva|La Trinitaria|27 de Febrero	19.563605	-70.892144	1295	6138	Villa Bisonó	Santiago
+do-3491948-2	La Estación		19.565920	-70.858880	300	305	Villa Bisonó	Santiago
+do-3491948-3	Mejía Abajo		19.550556	-70.885299	321	285	Villa Bisonó	Santiago
+do-3491948-4	La Rotonda		19.554967	-70.860062	362	268	Villa Bisonó	Santiago
+do-3491948-5	Este de Villa Bisonó		19.570731	-70.853811	426	237	Villa Bisonó	Santiago
+do-3491952-1	La Plata	Vista Hermosa|Villa Nueva|Flor de Liz|Invi|Catarey|Pajarito|La Colonia|Tierra Santa|Kilómetro 45	18.689592	-70.176819	1085	3930	Villa Altagracia	San Cristóbal
+do-3491952-2	San Francisco		18.654007	-70.167057	551	899	Villa Altagracia	San Cristóbal
+do-3491952-3	Este de Villa Altagracia		18.666965	-70.156671	432	393	Villa Altagracia	San Cristóbal
+do-3492908-1	Brisas de los Palmares	Villa Germán|Nuevo|Los Palmares|Villa Palma|Sabana Perdida|Residencial Pinares del Norte	18.550467	-69.868194	1146	9400	Santo Domingo	Santo Domingo
+do-3492908-2	Buenos Aires del Mirador	Miramar|Independencia|Los Cacicazgos|Solimar|Alfimar|Costa Caribe|Mar Azul|Villa Clara|Renacimiento|INVI|Real|Mirador Sur|Los Maestros|Residencial Doña Lidia|Residencial Velazcasas|Residencial Anacaona I|Residencial Anacaona II|Condominio Anacaona II	18.436926	-69.964274	1495	9400	Santo Domingo	Santo Domingo
+do-3492908-3	Canaán I	La Paz|Villa Esperanza|San Felipe|Vista Verde|El Licey	18.580962	-69.927690	1528	9400	Santo Domingo	Santo Domingo
+do-3492908-4	Canta la Rana	Simón Bolívar|Las Cañitas|Gualey|El Barco	18.513546	-69.891183	948	9400	Santo Domingo	Santo Domingo
+do-3492908-5	Carmelita	Los Praditos|Fernández|Ensanche Julieta|Julieta Morales|La Castellana|Los Prados|Los Jardines|Claret|Gala|Villas Dania	18.476141	-69.951184	1312	9400	Santo Domingo	Santo Domingo
+do-3492908-6	Cerros de Buenavista I	Canta la Rana|Buenavista III|Villa Laura|Jardines de Buenavista I|Residencial Micón|La Nueva Barquita	18.527574	-69.893767	1320	9400	Santo Domingo	Santo Domingo
+do-3492908-7	Cerros de Sabana Perdida	La Javilla|Altos de Sabana Perdida|La Barquita|El Cristal|Jardines del Ozama|Residencial Gabriela II	18.528870	-69.871641	1143	9400	Santo Domingo	Santo Domingo
+do-3492908-8	Claret	Reparto Universitario|Los Caminos|Los Pinos|Los Jardines|Fernández|Piantini|La Agustina|Carmelita|Viejo Arroyo Hondo|Julieta Morales|Las Palmas de Arroyo Hondo|El Portal|Residencial Aurora|Residencial Coplan II|Condominio Plaza Lincoln|Residencial la Colmena|Residencial los Pinos|Garden Residences|Los Arroyos 1|Residencial Amelia VIII|Residencial Geraldino|Residencial Puerta de las Palmas|Residencial María Alejandra	18.484369	-69.941279	1518	9400	Santo Domingo	Santo Domingo
+do-3492908-9	Cuesta Hermosa I	Los Arroyos|El Pino|Altos de Arroyo Hondo II|Cuesta Hermosa III|Viejo Arroyo Hondo|Cerros de Arroyo Hondo|Altos de Arroyo Hondo I|Nuevo Arroyo Hondo|Colinas de Arroyo Hondo|Lomas de Arroyo Hondo|Cuesta Hermosa II|Cerros de Doña Luisa|San Sebastián III|Los Pinos|La Agustinita|Las Palmas de Arroyo Hondo|Villas del Lago|Terrazas Altas|Residencial Benihana|San Sebastián XII|Garden Residences|Villas de Cuesta Hermosa|Residencial Palmas de Arroyo Hondo|Residencial Coplan II|Residencial Monte Verde|Residencial Virginia|Villas Cattin F-14|Cuesta Hermosa 300|Colinas de Arroyo Hondo II|Residencial Monte Tecla|Quintas de Cuesta Hermosa|Residencial Katherine II|Residencial Don Manuel Arturo|Residencial las Pamelas I	18.503475	-69.944667	1337	9400	Santo Domingo	Santo Domingo
+do-3492908-10	El Bonito	Villa Verde|Villa del Norte|Villa Nueva|Sarah Gabriela|Ciudad Satélite|Monte Adentro|Carlos Álvarez|Vistabella III|Villa Marbon|Residencial las Javillas|Residencial el Paso|Residencial Miami II	18.553204	-69.896085	1283	9400	Santo Domingo	Santo Domingo
+do-3492908-11	El Dorado I	Eugenio María de Hostos|El Primaveral|Colinas del Arroyo|Colonia de los Doctores|Nuevo|Marañón II|Paraíso|Residencial Juanives|Residencial Dorado III|Residencial Roalva	18.544693	-69.918205	1356	9400	Santo Domingo	Santo Domingo
+do-3492908-12	Ensanche Naco	Ensanche Kennedy|Ensanche la Fe|Naco|La Cementera|La Agustina|La Arboleda|Lahna Gautier|El Vergel|Villa Progreso la Fe|Uptown District|El Portal|Residencial Aurora|Los Arroyos 1|Residencial Amelia VIII|Residencial Enriquillo|Residencial la Colmena|Residencial Pedro Livio Cedeño|Residencial Villas del Centro I|Residencial José Ortega y Gasset|Residencial Puerta de las Palmas	18.484333	-69.924702	1512	9400	Santo Domingo	Santo Domingo
+do-3492908-13	Invi de los Mina	Margarita|La Milagrosa|Ámbar|Ensanche Ozama|Reparto Alma Rosa|Las Enfermeras|Los Mina Sur|Alma Rosa|Residencial Amelia|Manzana H	18.497503	-69.863689	1080	9400	Santo Domingo	Santo Domingo
+do-3492908-14	La Ciénaga	Domingo Savio|El Arrozal|Los Guandules|Guachupita|Las Enfermeras|Agua Dulce|Ámbar|Manzana H	18.497688	-69.877348	879	9400	Santo Domingo	Santo Domingo
+do-3492908-15	Las Antillas	El Milloncito|El Majagual|Brisas del Este|Nuevo|Villa Germán	18.550704	-69.856046	1085	9400	Santo Domingo	Santo Domingo
+do-3492908-16	Los Arkeanos	Remanso|Villa Martina|Vistabella III|Mata de los Indios|Luz y Vida|Paraíso|Carlos Álvarez|Residencial Cayayo|Residencial Crisquel	18.560833	-69.910011	1066	9400	Santo Domingo	Santo Domingo
+do-3492908-17	Los Casabes	El Mamey|Jacagua|Mata San Juan|Punta Licey|El Licey|Bienaventuranzas|Colinas del Viento|Residencial Juan Rafael|Villas del Lago II|Paseo del Arroyo|Villas del Lago|Villa Inés|Ciudad de los Jardines|Condominio Mistral|Torres Avento|Residencial Breva|Ciudad Bonita|Residencial Bora|Residencial Tierra Alta|Ciudad de los Jardines Casas|Residencial Balcones del Norte|Residencial Ita Esther I|Residencial a & O|Residencial Sophia Isabella II|Residencial Sophia Isabella III|Residencial Ita Esther II|Residencial Sol Oriens III|Residencial Colinas del Arroyo II|Residencial Crux del Prado|Residencial Lía Valentina|Residencial Aqua del Prado VII|Residencial Aqua del Prado X|Residencial Don Giovanni III|Residencial Aqua del Prado VI|Residencial a + N 02	18.566352	-69.948019	2377	9400	Santo Domingo	Santo Domingo
+do-3492908-18	Los Tres Brazos	Mirador del Ozama|Mil Flores|Cerros del Ozama|El Barco|Génesis|María Trinidad Sánchez|Rivera del Ozama|Gualey|Moisés|Ramón Matías Mella|Las Frutas|Aldeas Infantiles SOS|Jardines del Ozama|Manzana K|Manzana J|Manzana D|Manzana I|Manzana P|Manzana H|Manzana O|Manzana a	18.514749	-69.881256	974	9400	Santo Domingo	Santo Domingo
+do-3492908-19	María Auxiliadora	Agua Dulce|Ensanche Espaillat|Guachupita|27 de Febrero	18.500751	-69.886778	836	9400	Santo Domingo	Santo Domingo
+do-3492908-20	Nuevo Amanecer	Aguas Locas|Buena Ventura I|Los Paredones|Luz María|Nueva Jerusalén|Ciudad Satélite II|Residencial Emilia|Residencial Camino Verde|Residencial Paseo del Sol	18.479535	-69.764054	1575	9400	Santo Domingo	Santo Domingo
+do-3492908-21	Sabana Centro	Los Palmares|Altos de Sabana Perdida|Sabana Perdida|Residencial Elio Franco	18.538673	-69.865928	1030	9400	Santo Domingo	Santo Domingo
+do-3492908-22	San Felipe	Vista Verde|Vietnam|Villa Esperanza|Villa Martina|La Paz|Residencial Don Diomedes|Residencial Crisquel	18.575990	-69.913968	1190	9400	Santo Domingo	Santo Domingo
+do-3492908-23	Santa Rosa	El Fundo|Máximo Gómez|Las Torres|Colonia de los Doctores|Villa Mella|Residencial Sol de Luz|Residencial Paseo del Parque|Sector el Polvorín	18.523966	-69.915507	1326	9400	Santo Domingo	Santo Domingo
+do-3492908-24	Simonico	Pueblo Nuevo|La Francia|Villa Duarte|El Pensador|Parque del Este|Calero|Mirador del Este|Molinuevo|Maquiteria|Manzana F|Manzana J|Manzana a|Manzana G|Manzana e|Manzana I|Manzana H|Condominio Riviera Colonial	18.481998	-69.872152	1140	9400	Santo Domingo	Santo Domingo
+do-3492908-25	Villa Agrícola	Las Flores|Santa Rosa|La Zurza|Yaquito	18.499694	-69.911325	1023	9400	Santo Domingo	Santo Domingo
+do-3492908-26	Villa Laura	Villa Nueva|Villa del Norte|Villa Verde|Sarah Gabriela|Residencial el Paso|Residencial Micón|Residencial Miami II|Residencial las Palmeras	18.540755	-69.892261	1293	9400	Santo Domingo	Santo Domingo
+do-3492908-27	Mirador del Este	Los Mameyes|Parque del Este II|Maquiteria|Las Américas|Villa Cumbre|Doña Lucía|Los Coquitos|El Pensador|Brisas del Mar|Manzana a|Manzana B|Residencial Acuario|Residencial Comunidades Catalanas|Manzana L|Manzana K|Jardines de Alma Rosa|Residencial Sans Souci|Manzana C|Torres Catalanas|Manzana e|Manzana H|Manzana F|Manzana G	18.476334	-69.861345	1290	9329	Santo Domingo	Santo Domingo
+do-3492908-28	Marbella	Marbella I|Paraíso II|La Ureña|Riviera del Caribe|Paraíso III|Residencial Paraíso del Mar	18.465976	-69.727995	1463	8974	Santo Domingo	Santo Domingo
+do-3492908-29	Puerto Rico	Los Mina Viejo|Las Frutas|Ensanche Felicidad|Katanga|Los Mina Sur|Los Mina Norte|Cerros del Ozama|Aldeas Infantiles SOS|Manzana G|Manzana F|Manzana e|Manzana D|Manzana O|Manzana C|Manzana P|Manzana B|Manzana a|Manzana H|Manzana J|Manzana I|Manzana K	18.510866	-69.870035	945	8858	Santo Domingo	Santo Domingo
+do-3492908-30	Palmeras de Hara	Praderas de Hara|Villa María|Ciudad Satélite|Luz y Vida|Haras Nacionales|Sagrario Díaz|Vistabella III|Marañón I|Residencial Diego II|Residencial las Javillas|Residencial Marjorie|Residencial Don Felipe II|Residencial Jardines de Hara	18.568175	-69.894483	1433	8756	Santo Domingo	Santo Domingo
+do-3492908-31	La Ureña	Paraíso II|Paraíso III|La Policía|Residencial las Américas|Residencial Brisas del Prado	18.475962	-69.736521	1276	8608	Santo Domingo	Santo Domingo
+do-3492908-32	Este de Santo Domingo	Marbella	18.478637	-69.723357	1047	5701	Santo Domingo	Santo Domingo
+do-3492908-33	Borojol	Nuevo Amanecer|Viejo Alistados FAD|Villa Felicia|San Isidro|San Isidro Arriba	18.527199	-69.760592	1402	3536	Santo Domingo	Santo Domingo
+do-3492908-34	Cruce de Guerra	Nuevo Amanecer|Borojol|Prados de la Caña	18.527341	-69.741359	1513	3204	Santo Domingo	Santo Domingo
+do-3492908-35	Las Malvinas II	Máximo Gómez	18.515059	-69.904202	763	2933	Santo Domingo	Santo Domingo
+do-3492908-36	Residencial Elio Franco	Residencial Pinares del Norte	18.541363	-69.878125	700	2599	Santo Domingo	Santo Domingo
+do-3492908-37	Invi las Mercedes	Las Mercedes|Barrio el Conde|Proyecto los Maestros|Residencial Metrópolis del Norte|Residencial Bambú II|Residencial Bambú I|Residencial Jardines de Sabana|Residencial Doña María|Residencial las Naranjas|Residencial Paseo de los Reyes|Residencial Paraíso del Norte	18.576294	-69.860342	1294	2296	Santo Domingo	Santo Domingo
+do-3492908-38	Ensanche Independencia	Gazcue|La Primavera|Condominios la Verja|Don José III|Condominio San Turce	18.465654	-69.907224	776	2062	Santo Domingo	Santo Domingo
+do-3492908-39	Ciudad Juan Bosch	Ciudad Profesor Juan Bosch|Residencial Palma Dátil|Residencial Palma Guano|Residencial Palma Jalea|Residencial Antares del Este III|Residencial Palma Bambú|Residencial la Gaviota I|Residencial Antares del Este II|Residencial Hábitat II|Residencial Pequeño Burgués|Residencial Palma Abanico|Residencial el Sembrador IV|Residencial Palma Viajera|Residencial Río Grande|Residencial el Sembrador V|Residencial Palma Coco|Residencial Antares del Este I|Residencial Palma Cana|Residencial dos Amigos|Residencial la Mañosa|Residencial Río Verde|Residencial Maravilla|Residencial Terrazol I|Quinta la Marquesa Residences II|Residencial Florazahar|Residencial Crisfer XV|Residencial Palma Silvestre|Residencial Camino Real|Residencial Camino Verde|La Marquesa Residences II|Residencial la Gaviota II|Residencial las Flores|Residencial Hábitat I|Residencial Hábitat III|Residencial el Sembrador I|Residencial el Sembrador II|Residencial el Sembrador VIII|Residencial el Sembrador III|Residencial las Marquesas|Residencial el Sembrador VII	18.496797	-69.747095	1428	1945	Santo Domingo	Santo Domingo
+do-3492908-40	Villa Juana	Residencial Enriquillo	18.489053	-69.910152	490	1943	Santo Domingo	Santo Domingo
+do-3492908-41	El Maricao		18.616046	-69.932179	1312	1453	Santo Domingo	Santo Domingo
+do-3492908-42	Nuevo		18.542151	-69.905082	379	1443	Santo Domingo	Santo Domingo
+do-3492908-43	Juan Tomás	Las Caobas	18.601449	-69.886871	1111	1411	Santo Domingo	Santo Domingo
+do-3492908-44	Este de Santo Domingo 2		18.492096	-69.719124	869	1405	Santo Domingo	Santo Domingo
+do-3492908-45	Norte de Santo Domingo		18.495213	-69.893592	373	1269	Santo Domingo	Santo Domingo
+do-3492908-46	La Primavera	Residencial Jardines de Primavera	18.614428	-69.860427	848	1225	Santo Domingo	Santo Domingo
+do-3492908-47	Residencial Jardines de Hara		18.583808	-69.895403	866	1177	Santo Domingo	Santo Domingo
+do-3492908-48	Buenavista	Cuesta Brava|La Meseta|Residencial Melissa III|Residencial Aura Gardens	18.520863	-69.962775	830	1047	Santo Domingo	Santo Domingo
+do-3492908-49	Miraflores		18.476137	-69.910453	602	1032	Santo Domingo	Santo Domingo
+do-3492908-50	Isabel Villas	Cerros de Doña Luisa|Villas de Cuesta Hermosa|San Sebastián XII|Residencial Katherine II|Residencial Monte Tecla|Residencial Don Manuel Arturo	18.514349	-69.936385	610	974	Santo Domingo	Santo Domingo
+do-3492908-51	Este de Santo Domingo 3		18.465718	-69.769781	547	901	Santo Domingo	Santo Domingo
+do-3492908-52	Matagorda		18.598019	-69.944690	982	826	Santo Domingo	Santo Domingo
+do-3492908-53	Sagrario Díaz	Villa Verde|Lomas de Villa Mella|Residencial la Hortaliza|Residencial Constrin	18.581061	-69.886836	720	814	Santo Domingo	Santo Domingo
+do-3492908-54	Ciudad Bonita	Residencial Ita Esther II	18.551703	-69.929819	521	749	Santo Domingo	Santo Domingo
+do-3492908-55	El Centro		18.532728	-69.926295	321	700	Santo Domingo	Santo Domingo
+do-3492908-56	Jacagua	Residencial Yendry	18.546906	-69.961516	707	681	Santo Domingo	Santo Domingo
+do-3492908-57	Villa Esperanza		18.560681	-69.860806	419	677	Santo Domingo	Santo Domingo
+do-3492908-58	La Ceiba	Sector Rebentón	18.630106	-69.848881	1126	576	Santo Domingo	Santo Domingo
+do-3492908-59	Batey Duquesa		18.557842	-69.974995	492	537	Santo Domingo	Santo Domingo
+do-3492908-60	Oeste de Santo Domingo		18.427813	-69.977128	370	509	Santo Domingo	Santo Domingo
+do-3492908-61	Mata Mamón		18.597886	-69.808296	501	468	Santo Domingo	Santo Domingo
+do-3492908-62	Los Goyas		18.575493	-69.998411	1087	442	Santo Domingo	Santo Domingo
+do-3492908-63	Norte de Santo Domingo 2		18.593204	-69.906074	665	442	Santo Domingo	Santo Domingo
+do-3492908-64	Mal Nombre		18.599262	-69.912940	668	418	Santo Domingo	Santo Domingo
+do-3492908-65	Este de Santo Domingo 4		18.495088	-69.761940	328	384	Santo Domingo	Santo Domingo
+do-3492908-66	Este de Santo Domingo 5		18.467032	-69.751705	643	362	Santo Domingo	Santo Domingo
+do-3492908-67	Norte de Santo Domingo 3		18.590391	-69.875720	534	359	Santo Domingo	Santo Domingo
+do-3492908-68	Norte de Santo Domingo 4		18.637286	-69.865307	460	353	Santo Domingo	Santo Domingo
+do-3492908-69	Norte de Santo Domingo 5		18.633156	-69.903697	877	345	Santo Domingo	Santo Domingo
+do-3492908-70	Norte de Santo Domingo 6		18.527231	-69.938658	352	339	Santo Domingo	Santo Domingo
+do-3492908-71	Norte de Santo Domingo 7		18.603819	-69.956576	666	319	Santo Domingo	Santo Domingo
+do-3492908-72	El Ocho		18.609342	-69.824945	604	282	Santo Domingo	Santo Domingo
+do-3492908-73	Norte de Santo Domingo 8		18.578164	-69.965638	398	265	Santo Domingo	Santo Domingo
+do-3492908-74	El Cabreto		18.567090	-69.771554	361	262	Santo Domingo	Santo Domingo
+do-3492908-75	Cajuilito		18.579555	-69.971603	422	249	Santo Domingo	Santo Domingo
+do-3492908-76	Norte de Santo Domingo 9		18.604073	-69.873609	654	248	Santo Domingo	Santo Domingo
+do-3492908-77	Norte de Santo Domingo 10		18.617781	-69.839221	664	229	Santo Domingo	Santo Domingo
+do-3492908-78	Norte de Santo Domingo 11		18.566544	-69.982329	300	227	Santo Domingo	Santo Domingo
+do-3492908-79	La Jina		18.572855	-69.979139	641	226	Santo Domingo	Santo Domingo
+do-3492908-80	Este de Santo Domingo 6		18.565808	-69.764091	541	216	Santo Domingo	Santo Domingo
+do-3492908-81	Norte de Santo Domingo 12		18.605120	-69.896539	414	210	Santo Domingo	Santo Domingo
+do-3492908-82	Residencial Don Fabio		18.561607	-69.880984	300	179	Santo Domingo	Santo Domingo
+do-3492908-83	Norte de Santo Domingo 13		18.610325	-69.989335	507	164	Santo Domingo	Santo Domingo
+do-3492914-1	Barrio la Gloria	Duarte I|Duarte II|Los Rieles|Ciudad Satélite|Reparto Villa Fe	19.492928	-70.753131	1152	9400	Santiago de los Caballeros	Santiago
+do-3492914-2	Brisas del Norte	Llanos de Gurabo II|Brisas del Este|Villa de los Cerros|Acacia|Residencial el Paraíso|AV 19|Residencial Oasis|Residencial Wilmer III|Residencial RV-XVIII|Residencial Gutiérrez Country	19.468798	-70.665094	1303	9400	Santiago de los Caballeros	Santiago
+do-3492914-3	Buenos Aires	Los Prados|Manolo Aurelio Tavárez Justo|Cerros de Jacagua|Francisco del Rosario Sánchez|Jardines del Rey|El Invi|Residencial Diego de Ocampo|Residencial Paradise III	19.491899	-70.707704	1199	9400	Santiago de los Caballeros	Santiago
+do-3492914-4	Carolina del Norte	Flor de Gurabo|Ulises Pérez|Don José María|Don Fernando|Llanos de Gurabo II|Residencial Don Manuel|Residencial Nonón Díaz|Residencial Gutiérrez Country	19.488519	-70.661155	1688	9400	Santiago de los Caballeros	Santiago
+do-3492914-5	Cerros de Bella Vista	Los Girasoles|Residencia Valle Verde II|Paraíso del Sur|Arroyo Hondo Abajo|Paraíso del Pastor|Villa Progreso|Jardines del Yaque|Proyecto Habitacional las Charcas	19.420857	-70.711438	1426	9400	Santiago de los Caballeros	Santiago
+do-3492914-6	Ciudad Satélite	Alegría|Santiago Oeste	19.478383	-70.750607	1132	9400	Santiago de los Caballeros	Santiago
+do-3492914-7	Don Carlos	Villa Emilia|Villa Yova II|Los Ventura|Reparto Salcedo|Cerros de Jacagua|Los Prados|San Francisco de Jacagua|Brisas del Rosal|Reparto la Muñeca|Cerros Don Antonio|San Francisco Arriba|Ensanche Duarte|Brisas de Ocampo|Villa Vitalia|Residencial Diana|Residencial las Canas|Vivienda los Salados|Residencial Ana Julia Morel	19.510012	-70.719588	1944	9400	Santiago de los Caballeros	Santiago
+do-3492914-8	Ensanche José Reyes	Los Rieles|Ensanche Ramón Infante|Duarte II|Duarte I|Ingenio Arriba|Reparto Villa Fe|Residencial las Canas|Residencial Mercado|Residencial Ana Julia Morel	19.502094	-70.741902	1443	9400	Santiago de los Caballeros	Santiago
+do-3492914-9	Ensanche Libertad	Altos de Virella|Reparto los Robles|Las Américas|Ensanche Espaillat|El Invi|Las Colonias|Cerros Don Antonio|Altos de Rafey|Jardines del Oeste|Residencial Riviera del Yaque	19.484241	-70.724732	1271	9400	Santiago de los Caballeros	Santiago
+do-3492914-10	Ensanche los Héroes	Arroyo Hondo Abajo|Villa Magisterial|Vietnam|Fernando Valerio|Fernández|Reparto Belvalle|Vista Linda|Ensanche Conani|Los Prados|Residencial Fénix|Residencial Hispano Americano	19.423409	-70.693273	1121	9400	Santiago de los Caballeros	Santiago
+do-3492914-11	Florencia	Villa Sor Ángel|Fernando Valerio|Brisas del Palmar|Villa Magisterial|Cerros del Sur|Prado del Yaque|El Chavón|Los Prados|Bambú Apartahotel|Residencial Gladys|Residencial Florencia|Residencial la Arboleda|Residencial Fénix|Urbanización Dr. Luis F. Thomen|Residencial Hispano Americano	19.407504	-70.682655	1893	9400	Santiago de los Caballeros	Santiago
+do-3492914-12	Henríquez	Los Jardines|Mejoramiento Social|Los Bueno|El Ejido|Las Cayenas|Hoyo de Julia|Los Santos|Padre las Casas|Reparto Consuelo|Buena Vista|Residencial Claribel|Alameda del Centro|Residencias Cornielle	19.468284	-70.694102	1276	9400	Santiago de los Caballeros	Santiago
+do-3492914-13	Hoyo de Bartola	Cerro Alto Sur|Los Santos|Ensanche Bermúdez|Ensanche Simón Bolívar|Las Colinas|Residencial Diego de Ocampo	19.475526	-70.708748	1137	9400	Santiago de los Caballeros	Santiago
+do-3492914-14	Ingenio Arriba	Alegría|Barrio la Gloria|Reparto Villa Fe|Santiago Oeste	19.486096	-70.739576	972	9400	Santiago de los Caballeros	Santiago
+do-3492914-15	La Moraleja	El Embrujo II|Oasis del Valle|Residencial Kelly|Icono|Quintas de Pontezuela|Quintas de Rincón Largo|Residencial Oasis|Jardines del Este|Residencial Everest|Residencial el Paraíso|Residencial RV-XVIII|Residencial Arecas Oeste|Residencial Ella Familiar	19.452302	-70.669714	1452	9400	Santiago de los Caballeros	Santiago
+do-3492914-16	Los Mateo	El Junco|Los Delgadillo|Paraíso de Santiago|Guayabal|La Guázara|Residencial Pérez	19.383283	-70.624126	2372	9400	Santiago de los Caballeros	Santiago
+do-3492914-17	Los Álamos	El Embrujo III|Hato Mayor|El Embrujo II|Resencial Rosmary IIt|Apartamento JB|Residencial Cabrea|Residencial los Álamos|Residencial Rudy XII|Quintas de Rincón Largo|Residencial Brisas Universitarias|Urbanización Dr. Luis F. Thomen|Residencial Villa Centro|Residencial Cristal Marie	19.432495	-70.670842	1491	9400	Santiago de los Caballeros	Santiago
+do-3492914-18	Nuevo la Herradura	La Herradura|Olimpo I|Olimpo III|Barranquita|Olimpo II|Las Aromas del Parque|Residencial la Barranquita	19.438693	-70.736376	1695	9400	Santiago de los Caballeros	Santiago
+do-3492914-19	Palmas del Valle	Amanecer|Brisas del Este|Doña Isabel G|Don Pedro|Residencial Estado de Israel|Residencial Llanos de Guazumal	19.466857	-70.635366	2001	9400	Santiago de los Caballeros	Santiago
+do-3492914-20	Reparto Peralta	Bella Vista|Cerros de Bella Vista|Olimpo II|Olimpo III|Olimpo I|Las Aromas del Parque|Sector la Primavera	19.435461	-70.712872	1280	9400	Santiago de los Caballeros	Santiago
+do-3492914-21	Reparto Villalona	Buena Vista|Padre las Casas|Villa Verde|Paraíso|Reparto Consuelo|Vista Verde|Cerro Alto|Henríquez|Las Cayenas|Gurabo Abajo|Vista de Villa Verde|Vista Loma|Residencial el Príncipe|Residencial Su Majestad|Jardines de Padre las Casas|Urbanización el Edén|Residencias Cornielle|Alameda del Centro|Residencial Brisas del Norte|Residencial Allegro 1	19.480835	-70.686968	1422	9400	Santiago de los Caballeros	Santiago
+do-3492914-22	Reparto la Muñeca	Los Molinos|Ciudad de Reyes|Cerros de Jacagua|Los Ventura|Los Prados|Francisco del Rosario Sánchez|Ensanche Duarte|Ovalle|Brisas del Rosal|Brisas del Llano|Villa Vitalia|Jardines Municipales|Jardines del Rey	19.505446	-70.695041	1943	9400	Santiago de los Caballeros	Santiago
+do-3492914-23	Residencial Limonal	Los Laureles|Los Samanes|Villa Macaria|Samanes Residence|Canabacoa Arriba	19.451699	-70.639785	1826	9400	Santiago de los Caballeros	Santiago
+do-3492914-24	Ulises Pérez	Don José María|Guazumal|Pablo Tejara|Reparto San Francisco de Asís|Residencial Llanos de Guazumal	19.494951	-70.641717	2091	9400	Santiago de los Caballeros	Santiago
+do-3492914-25	Villa Olímpica	Fernández|Fernando Valerio|La Lotería|Ensanche los Héroes|Ensanche Conani|Residencial Brisas Universitarias|Residencial la Arboleda|Quintas de Rincón Largo|Residencial Fénix|Residencial Hispano Americano	19.433557	-70.683553	1325	9400	Santiago de los Caballeros	Santiago
+do-3492914-26	Baracoa	La Joya|Ensanche Román|El Centro|La Otra Banda|Pueblo Nuevo|Ensanche Simón Bolívar|Parte Alta|Ensanche Julia|Ensanche Bermúdez|Residencial Don Nicolás	19.457408	-70.714335	1609	9359	Santiago de los Caballeros	Santiago
+do-3492914-27	Las Palomas Arriba	Los Santana|Los Marcano|Callejón de Poloche|Don Pedro|Canca la Reyna|Licey al Medio	19.447794	-70.604334	2326	8873	Santiago de los Caballeros	Santiago
+do-3492914-28	Canca la Reyna	Licey al Medio	19.430551	-70.585893	2500	8390	Santiago de los Caballeros	Santiago
+do-3492914-29	Cerros de Gurabo	Acacia|Res. Marsella|Urbanización el Edén|Residencial Claribel|Residencial Arecas Oeste	19.463911	-70.680854	1229	6835	Santiago de los Caballeros	Santiago
+do-3492914-30	La Ortega	Los Mateo|El Junco|Los Delgadillo|El Higüerito	19.369297	-70.608705	2441	6485	Santiago de los Caballeros	Santiago
+do-3492914-31	Los Aritas		19.410527	-70.619340	1848	5266	Santiago de los Caballeros	Santiago
+do-3492914-32	Los Cocos	Palmarito|Quinigua|San Francisco Arriba|Villa Vitalia	19.527514	-70.705013	1312	4416	Santiago de los Caballeros	Santiago
+do-3492914-33	Altos de Rafey	Cienfuegos|Las Américas|Residencial Riviera del Yaque	19.473193	-70.727014	955	2919	Santiago de los Caballeros	Santiago
+do-3492914-34	La Torre		19.355591	-70.633546	1919	2744	Santiago de los Caballeros	Santiago
+do-3492914-35	La Lomita	Paraíso|Nueva Esperanza|Palmar Abajo	19.548217	-70.768121	1454	2730	Santiago de los Caballeros	Santiago
+do-3492914-36	San Miguel	Ingenio Abajo	19.516899	-70.769965	1743	2610	Santiago de los Caballeros	Santiago
+do-3492914-37	Villa Bao	Sector los Mandarines	19.441696	-70.811081	1327	2293	Santiago de los Caballeros	Santiago
+do-3492914-38	Los Almácigos	Quijaquieta	19.490388	-70.807867	1331	1907	Santiago de los Caballeros	Santiago
+do-3492914-39	Brisas del Valle	Paraíso del Sur|Paraíso del Pastor|Proyecto Habitacional las Charcas	19.411593	-70.719323	1081	1902	Santiago de los Caballeros	Santiago
+do-3492914-40	Este de Santiago de los Caballeros		19.412030	-70.586207	1321	1597	Santiago de los Caballeros	Santiago
+do-3492914-41	Sur de Santiago de los Caballeros		19.352229	-70.660255	1374	1302	Santiago de los Caballeros	Santiago
+do-3492914-42	Banegas		19.526561	-70.792910	810	1252	Santiago de los Caballeros	Santiago
+do-3492914-43	La Jagua	Ciruelos|Palo Amarillo	19.377762	-70.683319	1280	1215	Santiago de los Caballeros	Santiago
+do-3492914-44	Oeste de Santiago de los Caballeros		19.465637	-70.728823	819	1129	Santiago de los Caballeros	Santiago
+do-3492914-45	Oeste de Santiago de los Caballeros 2		19.473044	-70.760397	751	1112	Santiago de los Caballeros	Santiago
+do-3492914-46	Barranquita	Siete Casas	19.420623	-70.737695	879	1107	Santiago de los Caballeros	Santiago
+do-3492914-47	Sur de Santiago de los Caballeros 2		19.392711	-70.703425	1593	1107	Santiago de los Caballeros	Santiago
+do-3492914-48	Sur de Santiago de los Caballeros 3		19.360803	-70.680894	1155	993	Santiago de los Caballeros	Santiago
+do-3492914-49	Lindo	Barrio el Pantalón	19.452030	-70.753374	898	980	Santiago de los Caballeros	Santiago
+do-3492914-50	Batey Uno	Questarena	19.481330	-70.785503	575	964	Santiago de los Caballeros	Santiago
+do-3492914-51	Llanos de las Charcas		19.399328	-70.726285	767	917	Santiago de los Caballeros	Santiago
+do-3492914-52	Pedro García		19.535703	-70.726152	944	826	Santiago de los Caballeros	Santiago
+do-3492914-53	Limonal Abajo		19.442788	-70.657095	560	807	Santiago de los Caballeros	Santiago
+do-3492914-54	Sector las Flores		19.436122	-70.795465	674	760	Santiago de los Caballeros	Santiago
+do-3492914-55	Norte de Santiago de los Caballeros		19.536179	-70.634396	1197	728	Santiago de los Caballeros	Santiago
+do-3492914-56	Sur de Santiago de los Caballeros 4		19.347690	-70.648261	990	703	Santiago de los Caballeros	Santiago
+do-3492914-57	Sur de Santiago de los Caballeros 5		19.383552	-70.739847	1156	692	Santiago de los Caballeros	Santiago
+do-3492914-58	Norte de Santiago de los Caballeros 2		19.521992	-70.746834	701	658	Santiago de los Caballeros	Santiago
+do-3492914-59	Norte de Santiago de los Caballeros 3		19.509026	-70.658325	832	638	Santiago de los Caballeros	Santiago
+do-3492914-60	Sur de Santiago de los Caballeros 6		19.391332	-70.721921	882	623	Santiago de los Caballeros	Santiago
+do-3492914-61	Residencial Villa Centro	Apartamento JB|Residencial Mediterráneo	19.419804	-70.666500	540	588	Santiago de los Caballeros	Santiago
+do-3492914-62	Sur de Santiago de los Caballeros 7		19.370494	-70.653039	784	587	Santiago de los Caballeros	Santiago
+do-3492914-63	San Pablo		19.531327	-70.781696	493	584	Santiago de los Caballeros	Santiago
+do-3492914-64	Sur de Santiago de los Caballeros 8		19.338967	-70.678678	768	574	Santiago de los Caballeros	Santiago
+do-3492914-65	Oeste de Santiago de los Caballeros 3		19.438252	-70.759090	670	570	Santiago de los Caballeros	Santiago
+do-3492914-66	Este de Santiago de los Caballeros 2		19.504951	-70.606640	824	551	Santiago de los Caballeros	Santiago
+do-3492914-67	Los Ranchos de Babosico		19.359075	-70.753617	723	523	Santiago de los Caballeros	Santiago
+do-3492914-68	Residencial Llanos de Ocampo		19.500784	-70.673260	757	518	Santiago de los Caballeros	Santiago
+do-3492914-69	Sur de Santiago de los Caballeros 9		19.332754	-70.668262	1126	518	Santiago de los Caballeros	Santiago
+do-3492914-70	Boca de Bao		19.329203	-70.721330	735	494	Santiago de los Caballeros	Santiago
+do-3492914-71	Sur de Santiago de los Caballeros 10		19.346849	-70.665780	688	486	Santiago de los Caballeros	Santiago
+do-3492914-72	Sur de Santiago de los Caballeros 11		19.347901	-70.685270	835	484	Santiago de los Caballeros	Santiago
+do-3492914-73	Sur de Santiago de los Caballeros 12		19.390136	-70.750007	680	479	Santiago de los Caballeros	Santiago
+do-3492914-74	La Cumbre		19.545387	-70.619524	791	475	Santiago de los Caballeros	Santiago
+do-3492914-75	Este de Santiago de los Caballeros 3		19.460466	-70.581310	751	428	Santiago de los Caballeros	Santiago
+do-3492914-76	Este de Santiago de los Caballeros 4		19.396724	-70.580958	790	393	Santiago de los Caballeros	Santiago
+do-3492914-77	Norte de Santiago de los Caballeros 4		19.538759	-70.672672	1164	358	Santiago de los Caballeros	Santiago
+do-3492914-78	Sabana Grande	Venecia	19.476364	-70.795496	418	358	Santiago de los Caballeros	Santiago
+do-3492914-79	Norte de Santiago de los Caballeros 5		19.558693	-70.715652	649	325	Santiago de los Caballeros	Santiago
+do-3492914-80	Este de Santiago de los Caballeros 5		19.388042	-70.586916	498	309	Santiago de los Caballeros	Santiago
+do-3492914-81	El Aguacate		19.546143	-70.690816	821	302	Santiago de los Caballeros	Santiago
+do-3492914-82	Sur de Santiago de los Caballeros 13		19.339767	-70.721638	644	300	Santiago de los Caballeros	Santiago
+do-3492914-83	Este de Santiago de los Caballeros 6		19.398814	-70.602910	551	294	Santiago de los Caballeros	Santiago
+do-3492914-84	Norte de Santiago de los Caballeros 6		19.552473	-70.696811	571	292	Santiago de los Caballeros	Santiago
+do-3492914-85	Norte de Santiago de los Caballeros 7		19.522645	-70.736403	417	285	Santiago de los Caballeros	Santiago
+do-3492914-86	Norte de Santiago de los Caballeros 8		19.513081	-70.669932	761	285	Santiago de los Caballeros	Santiago
+do-3492914-87	Oeste de Santiago de los Caballeros 4		19.368223	-70.788146	909	283	Santiago de los Caballeros	Santiago
+do-3492914-88	Siete Casas		19.414938	-70.733980	381	278	Santiago de los Caballeros	Santiago
+do-3492914-89	Norte de Santiago de los Caballeros 9		19.518201	-70.679018	429	273	Santiago de los Caballeros	Santiago
+do-3492914-90	Barrio el Pantalón		19.447076	-70.756441	422	254	Santiago de los Caballeros	Santiago
+do-3492914-91	Norte de Santiago de los Caballeros 10		19.531080	-70.733624	421	254	Santiago de los Caballeros	Santiago
+do-3492914-92	Sur de Santiago de los Caballeros 14		19.335394	-70.684201	492	249	Santiago de los Caballeros	Santiago
+do-3492914-93	Don Jaime		19.472651	-70.738279	310	248	Santiago de los Caballeros	Santiago
+do-3492914-94	Oeste de Santiago de los Caballeros 5		19.390104	-70.777938	953	248	Santiago de los Caballeros	Santiago
+do-3492914-95	Oeste de Santiago de los Caballeros 6		19.413020	-70.791422	770	236	Santiago de los Caballeros	Santiago
+do-3492914-96	Sur de Santiago de los Caballeros 15		19.400292	-70.749231	622	236	Santiago de los Caballeros	Santiago
+do-3492914-97	Sur de Santiago de los Caballeros 16		19.362038	-70.707050	1162	233	Santiago de los Caballeros	Santiago
+do-3492914-98	Este de Santiago de los Caballeros 7		19.397983	-70.588568	448	226	Santiago de los Caballeros	Santiago
+do-3492914-99	Sur de Santiago de los Caballeros 17		19.351419	-70.669316	556	226	Santiago de los Caballeros	Santiago
+do-3492914-100	Oeste de Santiago de los Caballeros 7		19.496331	-70.791509	410	219	Santiago de los Caballeros	Santiago
+do-3492914-101	Sur de Santiago de los Caballeros 18		19.335621	-70.735525	718	219	Santiago de los Caballeros	Santiago
+do-3492914-102	Sur de Santiago de los Caballeros 19		19.341551	-70.638464	497	217	Santiago de los Caballeros	Santiago
+do-3492914-103	Zalaya		19.377091	-70.761492	470	211	Santiago de los Caballeros	Santiago
+do-3492914-104	Norte de Santiago de los Caballeros 11		19.525672	-70.731837	324	201	Santiago de los Caballeros	Santiago
+do-3492914-105	Cuesta Honda	Danificados de Cuesta Honda|Juan Genao|Los Danificados Cuesta Honda	19.469911	-70.602320	330	196	Santiago de los Caballeros	Santiago
+do-3492914-106	Oeste de Santiago de los Caballeros 8		19.520732	-70.783436	426	193	Santiago de los Caballeros	Santiago
+do-3492914-107	Nuevo Amanecer		19.430859	-70.761814	336	186	Santiago de los Caballeros	Santiago
+do-3492914-108	Este de Santiago de los Caballeros 8		19.451419	-70.567943	557	184	Santiago de los Caballeros	Santiago
+do-3492914-109	Sur de Santiago de los Caballeros 20		19.355534	-70.737467	494	184	Santiago de los Caballeros	Santiago
+do-3492914-110	Este de Santiago de los Caballeros 9		19.401756	-70.607556	373	170	Santiago de los Caballeros	Santiago
+do-3492914-111	La Cruz		19.398285	-70.743331	300	163	Santiago de los Caballeros	Santiago
+do-3492914-112	Oeste de Santiago de los Caballeros 9		19.382027	-70.787552	434	161	Santiago de los Caballeros	Santiago
+do-3492914-113	Norte de Santiago de los Caballeros 12		19.518141	-70.738656	393	158	Santiago de los Caballeros	Santiago
+do-3492914-114	Sur de Santiago de los Caballeros 21		19.379296	-70.752552	383	158	Santiago de los Caballeros	Santiago
+do-3492914-115	Norte de Santiago de los Caballeros 13		19.520255	-70.639801	449	150	Santiago de los Caballeros	Santiago
+do-3492985-1	Jarro Sucio	Villa del Mar|Los Agrónomos|Invi-Cea|Los Solares|El Batey Central|Villa Central|Juan Pablo Duarte|Lotificación Blanquizales|30 de Mayo	18.224700	-71.103016	1733	9400	Santa Cruz de Barahona	Barahona
+do-3492985-2	Palmarito	Cacique|La Raqueta|Savica|Camboya|Alto Velo|Las Flores|Petaquero|Los Solares|Lotificación Blanquizales|Los Altos de Blanquizales|30 de Mayo	18.209844	-71.114053	1582	9400	Santa Cruz de Barahona	Barahona
+do-3492985-3	Cerro de Saladillos	Don Bosco|Casandra|Riocito|Baitoa|Enriquillo|Pueblo Nuevo|San Diego	18.188969	-71.093003	1419	5507	Santa Cruz de Barahona	Barahona
+do-3493032-1	Palo de Azúcar	Brisas del Este	18.472464	-69.276595	1185	9400	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-2	Punta Garza	Vicini|Villa Visán|La Punta Pescadora	18.462151	-69.316177	1419	9400	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-3	Villa Maranatha	Villa Progreso|Naime Etapa 1	18.476643	-69.291759	1132	9400	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-4	Villa Municipal		18.444141	-69.298285	1272	9400	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-5	Paseo de la Arboleda		18.460268	-69.284556	1342	9361	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-6	Paraíso de San Pedro	Villa Visán|El Brisal|Villa España|Villa el Coral|Punta Garza|Villa Progreso|Naime Etapa 1|Naime Etapa 2|Villa Magdalena	18.478480	-69.311422	1453	8896	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-7	Vicini	La Punta Pescadora	18.452160	-69.320124	1014	2727	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-8	Norte de San Pedro de Macorís		18.483858	-69.281765	669	1475	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-9	Naime Etapa 3		18.489138	-69.293723	797	940	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-10	Sur de San Pedro de Macorís		18.440213	-69.284683	530	906	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-11	Batey Alemán		18.481325	-69.257956	371	413	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-12	El Peñón		18.464088	-69.249721	555	277	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-13	Oeste de San Pedro de Macorís		18.467523	-69.343927	313	237	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-14	Oeste de San Pedro de Macorís 2		18.467459	-69.332471	371	198	San Pedro de Macorís	San Pedro de Macorís
+do-3493032-15	Sur de San Pedro de Macorís 2		18.435851	-69.319456	398	150	San Pedro de Macorís	San Pedro de Macorís
+do-3493068-1	Batey el Naranjo		18.560913	-69.780155	842	1073	San Luis	Santo Domingo
+do-3493081-1	Sur de San Juan de la Maguana		18.793782	-71.225392	1282	6292	San Juan de la Maguana	San Juan
+do-3493081-2	El Córbano Norte		18.822391	-71.234949	1444	6156	San Juan de la Maguana	San Juan
+do-3493146-1	Ensanche William Mieses	Nuevo San Francisco|Gregorio Luperón|Ensanche Getsemaní|Caonabo II|Caonabo I|Los Ciruelos|Primaveral|Juan Alberto Espinola|Bella Vista|Riveras del Jaya	19.314440	-70.278926	1487	9400	San Francisco de Macorís	Duarte
+do-3493146-2	Los Chiripos	Ventura Grullón|San Pedro|Las Colinas|Los Jibaritos|El Hormiguero|Ensanche Abreu|Villa Duarte|Hermanas Mirabal|El Madrigal|Abreu|Ercilia Pepín|Jobo Bonito|Jennifer	19.303721	-70.244256	1350	9400	San Francisco de Macorís	Duarte
+do-3493146-3	Riveras del Jaya	Los Jardines|Cristo Rey|Juan Alberto Espinola|Bella Vista|Cuesta Blanca|Ugamba|Los Weber|Los Ciruelos|Nuevo San Francisco|Cerros del Jaya|Caonabo I|24 de Abril	19.315851	-70.262835	1301	9400	San Francisco de Macorís	Duarte
+do-3493146-4	Toribio Piantini	Toribio Camilo|Villa Olímpica|San Francisco|Los Maestros|Alto de la Javiela|Félix Taveras|San Martín|Ciudad Agraria|Ensanche Capotillo|Ensanche Duarte|El Capacito|Ercilia Pepín|Santa Ana|Jobo Bonito|Mata Larga|Jennifer|Piña|Urb. la Castellana|Residencial Palma Real|Residencial Pamela	19.281885	-70.251224	1502	9400	San Francisco de Macorís	Duarte
+do-3493146-5	Caperuza II	Ana Salime|Caperuza|Mirador del Jaya|Ciudad Médica|Brisas de las Praderas|Terranova|Terranova Estates|Paseo del Río|Campos Fernández|Los Hidalgos|Doral Park|Golden Village|El Tejar|Piña|Félix Taveras|Urb. la Fortuna|Residencial Neftalí I|Urb. el Silencio|Residencial Laurel I|Jardines de las Cejas|Residencial Laurel II|Residencial la Güira|Residencial el Ensueño|Residencial Pamela|Residencial el Doral|Residencial Arlene|Residencial Palma Real|Vivienda|Residencial Neftalí	19.281758	-70.276057	1881	6772	San Francisco de Macorís	Duarte
+do-3493146-6	Mata Larga	Ciudad Agraria|Santa Lucía|El Toro	19.284470	-70.235662	1051	1624	San Francisco de Macorís	Duarte
+do-3493146-7	Villa Real	Cerros del Jaya|Cuesta Blanca	19.323419	-70.249072	1069	1278	San Francisco de Macorís	Duarte
+do-3493146-8	Sur de San Francisco de Macorís		19.267313	-70.260380	1066	1093	San Francisco de Macorís	Duarte
+do-3493146-9	Las Guazumas		19.314805	-70.230712	1012	680	San Francisco de Macorís	Duarte
+do-3493146-10	Bijao	Primaveral	19.329900	-70.279037	737	665	San Francisco de Macorís	Duarte
+do-3493146-11	Guiza		19.272983	-70.232795	686	400	San Francisco de Macorís	Duarte
+do-3493175-1	Los Profesores	Bayardo|Buenaventura|Arenoso|Ensanche Luperón|Costa Atlántica|Arzeno Hurtado|Torre Alta	19.781012	-70.683089	1368	9400	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-2	Ginebra Arzeno	Villa Progreso|Los Limones|Los Domínguez|Ortega Brugal|Invi|Altos de Chavón	19.782222	-70.700924	1208	8206	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-3	Silos del Norte	San Marcos|Cuesta Amarilla|Los Rieles|Hábitat|Las Mercedes|Altos de Chavón|Haití	19.790038	-70.721758	1592	6451	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-4	Atlántica	Padre Granjero|Buenaventura|El Manguito|Costa Atlántica|Torre Alta	19.778949	-70.667310	1440	5969	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-5	Costámbar	Los Rieles|Las Mercedes|Los Coquitos|Playa Oeste|Haití	19.806638	-70.715180	1505	5363	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-6	Cofresí		19.816516	-70.727919	783	881	San Felipe de Puerto Plata	Puerto Plata
+do-3493175-7	Sur de San Felipe de Puerto Plata		19.764535	-70.675511	411	320	San Felipe de Puerto Plata	Puerto Plata
+do-3493240-1	Juan Pablo Duarte	La Cabrera|Los Soto|Chilo Pouriet|Haití Chiquito|Savica|La Malena|Residencial Sol Brillante	18.598537	-68.707629	1002	9400	Higüey	La Altagracia
+do-3493240-2	Las Caobas	Monte Verde|La Malena|La Cabrera|Villa María|Chilo Pouriet|Juan Pablo Duarte|Ciudad Monte Verde|Residencial Sol Brillante	18.588637	-68.709638	1436	9400	Higüey	La Altagracia
+do-3493240-3	Norte de Higüey	Villa Cerro	18.639363	-68.712774	1639	9400	Higüey	La Altagracia
+do-3493240-4	Sajour	Luisa Perla II|Monte Santa María|Luisa Perla I|San Pedro|San Martín de Porres|Las Colinas Town House|Proyecto Ciudad Monte Alto|Residencial Arboleda	18.611282	-68.731053	1629	9400	Higüey	La Altagracia
+do-3493240-5	Villa Cerro		18.627950	-68.709571	1076	9400	Higüey	La Altagracia
+do-3493240-6	Monte Santa María	Villa Cristal|San Pedro|Sajour|Las Colinas Town House|Cabañas Cristal	18.624079	-68.734666	1573	9180	Higüey	La Altagracia
+do-3493240-7	Norte de Higüey 2		18.637748	-68.695967	1378	3019	Higüey	La Altagracia
+do-3493240-8	Norte de Higüey 3		18.623156	-68.719106	428	1940	Higüey	La Altagracia
+do-3493240-9	Chilo Pouriet	Residencial Ana Amelia|Proyecto Ciudad Monte Alto|Residencial Arboleda	18.597753	-68.721988	777	1696	Higüey	La Altagracia
+do-3493240-10	Residencial Don José		18.620535	-68.696755	727	491	Higüey	La Altagracia
+do-3495304-1	Villa Morada	Villa Pantoja|Palmarejo-Villa Linda|La Isabela|La Redención|Residencial Senderos|Residencial Palmarejo	18.540838	-69.998562	1383	9400	Pantoja	Santo Domingo
+do-3495304-2	Aida Rosa		18.536684	-69.984926	405	732	Pantoja	Santo Domingo
+do-3496021-1	Villa Hermosa	Los Cacaitos|Toro Cenizo	19.378243	-69.865326	580	988	Nagua	María Trinidad Sánchez
+do-3496021-2	El Frenito		19.385258	-69.866890	341	203	Nagua	María Trinidad Sánchez
+do-3496331-1	Jenny María II	Jenny María I|El Batuto|Lama|Foro|Puerto Rico Nuevo|Los Cáceres|Los López|San José|Maco Tibio|Blanco|Los Profesionales|Residencial Don Rómulo|Residencial Montreal	19.385087	-70.541098	1414	5959	Moca	Espaillat
+do-3496331-2	Pulú	Villa Elsa|Calac|Roque Dabas|Las Flores|Pueblo Arriba|Don Bosco|El Caimito|Residencial Graciela	19.393825	-70.510328	1312	4839	Moca	Espaillat
+do-3496331-3	Eurípides	Villa Carolina III|Villa Carolina II|Villa Esmeralda|Villa Carolina I|Villa Estela|La Milagrosa|Ámbar|Don Bosco|Los Maestros|Los Cáceres|Residencial Beverly Hills II|Residencial Barcelona|Residencial Villas del Caimito|Residencial Graciela|Residencial Beverly Hills I	19.380072	-70.520444	1298	4231	Moca	Espaillat
+do-3496331-4	Norte de Moca		19.411880	-70.514397	1141	3332	Moca	Espaillat
+do-3496331-5	Villa Delia	Delia V	19.412381	-70.532387	1016	1472	Moca	Espaillat
+do-3496331-6	Norte de Moca 2		19.423014	-70.527475	523	410	Moca	Espaillat
+do-3496331-7	Villa Satélite	La Gran Parada	19.394592	-70.553923	607	317	Moca	Espaillat
+do-3496331-8	Norte de Moca 3		19.414330	-70.545676	493	234	Moca	Espaillat
+do-3496331-9	Sur de Moca		19.371979	-70.533120	446	199	Moca	Espaillat
+do-3496831-1	Villa Bogaert	Las Flores|María Auxiliadora|Pericles|La Mina|Villa Diego|Los Cajuiles|San Antonio|Motocross|Juan de Jesús Reyes|Bello Amanecer|Tierra Seca|Los Corvanos|Buenos Aires|La Compuerta|Los Cayucos|La Guardia|Residencial las Eneas|Las 800|Las 300|Residencial Karina|Urbanización el Cerro|Residencial los Querubines	19.541130	-71.082924	1247	9400	Mao	Valverde
+do-3496831-2	Los Multi	El Hatico|San Juan Bosco	19.570259	-71.074459	553	945	Mao	Valverde
+do-3496831-3	Carol Giselle		19.560040	-71.095768	898	639	Mao	Valverde
+do-3496831-4	Hato Nuevo		19.556761	-71.053574	427	293	Mao	Valverde
+do-3496831-5	Oeste de Mao	Carol Giselle	19.560932	-71.091336	393	277	Mao	Valverde
+do-3499489-1	Arenoso	Puerto Rico|San Rafael|Pueblo Nuevo|Palmarejo-Villa Linda|Residencial Palmarejo|Residencial las Glorias|Residencial Senderos|Residencial los Cerros	18.536448	-70.013053	1442	9400	Los Alcarrizos	Santo Domingo
+do-3499489-2	Barrio el Lebroncito	Invi|Los Cocos|Pueblo Nuevo|Residencial los Cerros|Sector Nuevo Horizonte|Residencial las Glorias	18.535611	-70.030671	1167	9400	Los Alcarrizos	Santo Domingo
+do-3499489-3	Los Peloteros del Cucho	Barrio la Yuca|Las Palmeras|Independencia el 14|Residencial Alta Vista|Residencial Amatista|Residencial Madrigal-Madrid|Residencial los Hidalgos	18.516304	-70.016118	1115	9400	Los Alcarrizos	Santo Domingo
+do-3499489-4	Pueblo Nuevo	Puerto Rico|Arenoso|San Rafael|Residencial las Glorias|Residencial los Cerros|Sector Nuevo Horizonte	18.531056	-70.021765	1054	9400	Los Alcarrizos	Santo Domingo
+do-3499489-5	Sector San Francisco		18.511687	-70.033800	1044	9400	Los Alcarrizos	Santo Domingo
+do-3499489-6	Sector Villa Progreso	Los Americanos	18.523053	-70.050658	1018	9400	Los Alcarrizos	Santo Domingo
+do-3499489-7	Oeste de Los Alcarrizos	Sector Villa Progreso	18.526719	-70.058254	1076	6464	Los Alcarrizos	Santo Domingo
+do-3499489-8	Las Colinas	Leonel Fernández|Lechería|Caballona|Villa Laura|Los Americanos|Residencial Nueva Esperanza|Residencial Praderas del Norte	18.505851	-70.052924	1445	6072	Los Alcarrizos	Santo Domingo
+do-3499489-9	Ciudad de Dios I	San José	18.538217	-70.065999	1301	5244	Los Alcarrizos	Santo Domingo
+do-3499489-10	Ciudad Satélite	Los Coquitos|Parque del Sol|Residencial Marién	18.551127	-70.059506	1076	3313	Los Alcarrizos	Santo Domingo
+do-3499489-11	Oeste de Los Alcarrizos 2		18.517419	-70.042397	320	1275	Los Alcarrizos	Santo Domingo
+do-3499489-12	Villa Paraíso	Batey Palamara	18.551916	-70.012421	854	1061	Los Alcarrizos	Santo Domingo
+do-3499489-13	Los García		18.558639	-70.038379	736	581	Los Alcarrizos	Santo Domingo
+do-3499489-14	Norte de Los Alcarrizos		18.562612	-70.053835	919	578	Los Alcarrizos	Santo Domingo
+do-3499489-15	Norte de Los Alcarrizos 2		18.555977	-70.028917	521	409	Los Alcarrizos	Santo Domingo
+do-3499489-16	Sur de Los Alcarrizos		18.502190	-70.038155	309	409	Los Alcarrizos	Santo Domingo
+do-3499489-17	Norte de Los Alcarrizos 3		18.565284	-70.063961	421	307	Los Alcarrizos	Santo Domingo
+do-3499489-18	Batey Palamara		18.560564	-70.016069	439	281	Los Alcarrizos	Santo Domingo
+do-3499489-19	Yacot		18.576165	-70.029653	317	245	Los Alcarrizos	Santo Domingo
+do-3500957-1	Ensanche Quisqueya	Los Caciques|Villa España|Villa Alacrán|El Invi|Villa Nazaret|Los Multis Familiares|Savica|Romana del Oeste|Residencial Mati Bisonó	18.426093	-68.984227	1216	9400	La Romana	La Romana
+do-3500957-2	San Carlos	Villa San Carlos|Altos de Río Dulce|Villa Nazaret|Residencial Mati Bisonó	18.438349	-68.976671	1209	9400	La Romana	La Romana
+do-3500957-3	Villa Zorrilla	Res. Alexander II|Res. Alexander I|Piedra Linda|Res. Rohaj I|Don Juan II|Pica Piedras|Los Maestros|Libertador|Villa Renovación|Residencial los Maestros|Torres	18.439052	-69.007258	1287	9400	La Romana	La Romana
+do-3500957-4	Don Juan I	Ensanche la Paz|Las Orquídeas I|Las Orquídeas II|Georges|El Invi|Los Multis Familiares|Romana del Oeste|Pica Piedras|Villa España|Villa Zorrilla|Ensanche Quisqueya|San Carlos|Res. Rohaj I|Torres|Residencial las Palmas|Quintas Don Felix	18.431311	-68.996009	1436	9217	La Romana	La Romana
+do-3500957-5	Villa Renovación	Los Mulos|Los Maestros|Libertador|Los Cocos|Piedra Linda|Villa Hermosa	18.448683	-69.007571	1053	7794	La Romana	La Romana
+do-3500957-6	Vivero I	Vivero II|Las Terrazas|Caralva|Golf Villas V|Barranca Sur|Golf Villas VI|Los Lagos I|Tennis Villas|Los Tamarindos|Los Mangos|Golf Villas VII|El Molino|Los Lagos II|Las Cañas|Las Cerezas|Rancho Arriba|Golf Villas III|Golf Villas IV|Barranca Oeste|Golf Villas II|Jardín Minitas|Barranca Este|Las Piñas|Las Cañas II|El Cacique|Las Toronjas|El Ingenio|Golf Villas I|Los Naranjos|Barranca|House 1|House 2|House 3|House 4|House 5|House 6|House 7|House 12|House 8|House 9|House 13|House 14|House 10|House 15|House 11	18.416945	-68.920664	1573	2817	La Romana	La Romana
+do-3500957-7	Caleta		18.404168	-69.000264	1377	2602	La Romana	La Romana
+do-3500957-8	Vista Catalina	Reparto Benjamín|Chicago|Residencial Melissa|Residencial Romana	18.409711	-68.979986	1002	2275	La Romana	La Romana
+do-3500957-9	Los Cajuiles	Punta Águila II|Costamar|El Polo|Punta Águila I|La Vereda|Buena Vista Este	18.415990	-68.944660	1222	1289	La Romana	La Romana
+do-3500957-10	Altos de Río Dulce		18.437590	-68.964375	516	1257	La Romana	La Romana
+do-3500957-11	Villa San Carlos		18.445919	-68.985950	605	1035	La Romana	La Romana
+do-3500957-12	Norte de La Romana		18.458867	-68.981371	381	402	La Romana	La Romana
+do-3503380-1	Oeste de La Caleta		18.462075	-69.695426	1352	9268	La Caleta	Santo Domingo
+do-3503380-2	Campo Lindo		18.479560	-69.680314	1708	9068	La Caleta	Santo Domingo
+do-3503380-3	Norte de La Caleta		18.476765	-69.695440	1434	8398	La Caleta	Santo Domingo
+do-3503380-4	Progreso	Santa Lucía|Villa Olímpica	18.454211	-69.666984	1310	7144	La Caleta	Santo Domingo
+do-3503380-5	Los Cedeños	Villa Olímpica	18.454941	-69.652159	1463	4856	La Caleta	Santo Domingo
+do-3503380-6	Oeste de La Caleta 2		18.466015	-69.708888	584	331	La Caleta	Santo Domingo
+do-3503380-7	Oeste de La Caleta 3		18.459193	-69.708947	474	312	La Caleta	Santo Domingo
+do-3503380-8	Sur de La Caleta		18.447159	-69.680106	371	209	La Caleta	Santo Domingo
+do-3503380-9	Sur de La Caleta 2		18.435425	-69.678843	376	183	La Caleta	Santo Domingo
+do-3504158-1	Rescate 94		19.101564	-70.636169	1132	1647	Jarabacoa	La Vega
+do-3504158-2	Jackeline		19.134699	-70.626538	598	766	Jarabacoa	La Vega
+do-3504158-3	Rincón	Los Corralitos|Cristo Rey	19.141100	-70.641439	611	703	Jarabacoa	La Vega
+do-3504158-4	El Florón		19.118102	-70.620503	497	345	Jarabacoa	La Vega
+do-3504158-5	Villa Balaguer		19.110011	-70.625972	350	338	Jarabacoa	La Vega
+do-3504158-6	Este de Jarabacoa		19.124859	-70.621371	383	266	Jarabacoa	La Vega
+do-3504158-7	Sur de Jarabacoa		19.103741	-70.653649	345	156	Jarabacoa	La Vega
+do-3504765-1	Vilorio	La China|Villa Ortega	18.782637	-69.251428	1009	4561	Hato Mayor del Rey	Hato Mayor
+do-3505043-1	Colinas del Arroyo II	La Mina|Ponce|Resdiencial Sol Oriens II|Residencial Doña Gloria|Residencial Elsa Duo|Residencial Nae II|Residencial HM III|Residencial a & O II|Residencial Cappuccino|Residencial Bello Arias II|Residencial Elsa Edén|Residencial Bello Arias I|Residencial Regata de las Colinas|Residencial Sol Oriens I|Residencial Paseo del Bosque I|Residencial Carmil V|Residencial Sulenny VIII|Residencial Carmil VII|Residencial San Jerónimo VII|Residencial Alma Vista I|Residencial Elsa Allende|Residencial HM IV|Residencial Millennium XXI|Residencial Veranda del Parque|Residencial San Jerónimo IV|Residencial HM I|Residencial Colinas de la Riviera|Residencial San Jerónimo III|Residencial Paseo de las Colinas|Residencial Cumbre de las Colinas|Residencial Don Giovanni II|Residencial Aqua de las Colinas X|Residencial Millennium XXII-XXV|Residencial Alta Vista II|Residencial San Jerónimo VI|Residencial Aqua del Prado VIII|Residencial Casitas Lindas|Residencial Lina Isbael II|Residencial Aqua de las Colinas II|Residencial Aqua del Prado III|Residencial Aqua del Prado VI|Residencial Aqua del Prado V|Residencial Bosque del Prado I|Residencial Aqua de las Colinas IV|Residencial Colinas del Arroyo II|Residencial a & O|Residencial Colinas del Arroyo I|Residencial Aqua del Prado VII|Residencial Aqua del Prado X|Residencial Yendry|Residencial Don Giovanni III|Residencial Lía Valentina|Residencial Sol Oriens III|Residencial Crux del Prado|Residencial Sophia Isabella III|Residencial Sophia Isabella II|Residencial a + N 02	18.538018	-69.948524	1428	9400	Guaricano	Santo Domingo
+do-3505855-1	Los Patitos	Nuevo|El Edén|La Fe|La Altagracia|Paraíso|Enriquillo|Barrio de Clase|Vista Hermosa|Buenos Aires|Dr. José Francisco Peña Gómez|1º de Mayo	19.594866	-70.983555	1606	9400	Esperanza	Valverde
+do-3505855-2	Buenos Aires		19.583559	-70.971783	634	1151	Esperanza	Valverde
+do-3508952-1	Cité Planteau	Cité Gaillard|Village Jean-Marie|Cité la Lumière|Cité Tibo|Ouanaminthe|Cité Don	19.553726	-71.727347	1180	9400	Dajabón	Dajabón
+do-3508952-2	Cité la Lumière	Ouanaminthe	19.540525	-71.724541	1265	9400	Dajabón	Dajabón
+do-3508952-3	La Bomba		19.534321	-71.707193	677	1901	Dajabón	Dajabón
+do-3508952-4	La Paz	La Esperanza|La Caridad	19.563450	-71.704651	814	1671	Dajabón	Dajabón
+do-3508952-5	Los Somascos	30 de Marzo	19.542332	-71.693558	564	727	Dajabón	Dajabón
+do-3508952-6	Sur de Dajabón		19.530332	-71.716322	683	694	Dajabón	Dajabón
+do-3509207-1	Libertad	Santa Cruz|Los Multis|Los Españoles|La Altagracia|Los Mineros|Villa Progreso|María Cristina|La Yagua|La Esperanza|Acapulco|Sabana en Medio|Los Cajuiles|Los Cocos|San Martín de Porres	19.044430	-70.144578	1452	9400	Cotuí	Sánchez Ramírez
+do-3509207-2	Quitasueño	La Escuela	19.058460	-70.174195	676	763	Cotuí	Sánchez Ramírez
+do-3509207-3	Este de Cotuí		19.059351	-70.136527	411	591	Cotuí	Sánchez Ramírez
+do-3509363-1	Kennedy		18.914429	-70.723923	660	372	Constanza	La Vega
+do-3509363-2	Sur de Constanza		18.886788	-70.736596	300	312	Constanza	La Vega
+do-3509382-1	Brache-Batista	Barrio la Cigua|María Auxiliadora|Villa Rosa|Santo Domingo Savio|Arboleda|Los Robles II|El Tanque|Juan Pablo Duarte|Las Carmelitas|El Vedado|La Primavera|Gamundi|Don Bosco|Residencial Armida|Zona 3	19.211867	-70.536094	1300	9400	La Vega	La Vega
+do-3509382-2	Nibaje	Altos de Hatico|Las Carmelitas|La Primavera|El Tanque|La Lotería|María Auxiliadora|El Hatico|Residencial Ana Magalis|Proyecto Habitacional el Hatico|Residencial Hamaca|Zona 3	19.222599	-70.548650	1311	9400	La Vega	La Vega
+do-3509382-3	Don Pedro	Las Carolinas|Pontón|Palmarito|Villa Lora|Gamundi|El Vedado|Los Robles II|Arboleda|La Sabana|Los Pomos|Ciudad Universitaria Nueva|Residencial la Quinta|Urb. la Gloria|Zona 2|Kaizen 04|Residencial el Coral|Residencial el Dorado|Residencial Cooperativa Vega Real|Residencial Alborada|Residencial la Esmeralda|Residencial Hernández 1	19.214377	-70.512609	1630	9237	La Vega	La Vega
+do-3509382-4	Soto	Cruce los Soto|Villa Francisca II|Quinto Patio|Arenoso|La Laguna|Residencial las Mercedes|Zona 4|Residencial Fabio Fiallo Cáceres|Residencial Ana Magalis|Residencial Hamaca	19.246645	-70.537374	2102	9203	La Vega	La Vega
+do-3509382-5	San Miguel	Ciudad Olímpica|Palmarito|El Higüero|Ciudad Universitaria|Villa Lora|Ciudad Universitaria Nueva|Las Maras|Residencial Don Zoilo|Los Pomos|Zona 1	19.229703	-70.508805	1461	7328	La Vega	La Vega
+do-3509382-6	Residencial Carlos II		19.246147	-70.557035	804	912	La Vega	La Vega
+do-3509382-7	Norte de La Vega		19.254428	-70.517388	548	295	La Vega	La Vega
+do-3509382-8	Oeste de La Vega		19.235181	-70.565498	468	174	La Vega	La Vega
+do-3509382-9	Norte de La Vega 2		19.248348	-70.513381	315	159	La Vega	La Vega
+do-3511233-1	El Ocho	La Fe|Cristo Rey|Los Jardines|Los Maestros|Francisco José|Clara María|Jacaranda|Villa Linda II|Bella Vista|La Salvia|Falconbridge|Prosperidad|Los Transformadores|Caracol Banana|Reparto Yuna|Los Olmos|Caracol|Villas de los Coralillos|Doña Amalia|Ronpaul House	18.923686	-70.416084	1566	9400	Bonao	Monseñor Nouel
+do-3511233-2	Hugo Chávez	Villa Alegre|Los Transformadores|Caracol Banana|Santa Rosa|Villa Linda II|Gregorio Luperón|San José|María Auxiliadora|Caracol|Reparto Yuna|Los Trinitarios|El Ocho|Cristo Rey|Cañón Grande	18.924344	-70.401812	1376	9400	Bonao	Monseñor Nouel
+do-3511233-3	Ensanche Libertad	Cañón Grande|Palmarito|La Villa|Las Palmas|San José|Santa Rosa|Villa Alegre	18.935362	-70.392523	1392	7341	Bonao	Monseñor Nouel
+do-3511233-4	Amapola	Los Platanitos|Las Delicias|Mónica Crainca|27 de Febrero|Las Flores|Las Mercedes|Leonidas Concepción	18.954140	-70.402160	1264	3331	Bonao	Monseñor Nouel
+do-3511233-5	El Cruce de los Arroces		18.967240	-70.416342	923	634	Bonao	Monseñor Nouel
+do-3511233-6	Oeste de Bonao		18.930468	-70.438601	465	165	Bonao	Monseñor Nouel
+do-3511540-1	Canastica	Brisas de Edén|San Isidro|Progreso	18.405627	-70.135853	1848	9400	San Cristóbal	San Cristóbal
+do-3511540-2	Lavapié	Sainagua|Loyola	18.398246	-70.113757	1554	9400	San Cristóbal	San Cristóbal
+do-3511540-3	Leonela	Favidrio|Ensanche Juan Pablo Duarte|Ensanche Constitución|Lavapié|Madre Vieja Sur|Sector Nueva Genesis|Residencial Shalom V|Residencial Quintas del Sur|Residencial Shalom I|Residencial las Palmeras III & IV|Residencial las Palmeras I|Residencial Sante I & II	18.405713	-70.092757	1782	9400	San Cristóbal	San Cristóbal
+do-3511540-4	Shalón	La Guandulera|Villa Fundación|Los Molina|La Suiza|Puerto Rico|Peña|Los Agrónomos|5 de Abril|Moscú|Los Cerros de San Cristóbal	18.430069	-70.121301	1297	6650	San Cristóbal	San Cristóbal
+do-3511540-5	Moscú	Soto|Progreso|Los Agrónomos|Sabana Toro|Veloz|Peña|Nolasco|Villa Fundación|Los Cerros de San Cristóbal	18.427158	-70.134850	1154	3978	San Cristóbal	San Cristóbal
+do-3511540-6	La Cruz	La Suiza	18.444922	-70.115573	1320	1960	San Cristóbal	San Cristóbal
+do-3511540-7	Norte de San Cristóbal		18.430471	-70.108497	723	1374	San Cristóbal	San Cristóbal
+do-3511540-8	Cambita Uribe		18.401063	-70.153224	687	894	San Cristóbal	San Cristóbal
+do-3511540-9	Sur de San Cristóbal		18.381102	-70.104538	898	834	San Cristóbal	San Cristóbal
+do-3511540-10	Sur de San Cristóbal 2		18.380276	-70.115271	634	717	San Cristóbal	San Cristóbal
+do-3511540-11	Norte de San Cristóbal 2		18.447248	-70.101034	801	705	San Cristóbal	San Cristóbal
+do-3511540-12	Este de San Cristóbal		18.414546	-70.074969	571	492	San Cristóbal	San Cristóbal
+do-3511540-13	Cambita Sterling		18.425862	-70.153715	839	478	San Cristóbal	San Cristóbal
+do-3511540-14	Norte de San Cristóbal 3		18.452241	-70.126677	614	446	San Cristóbal	San Cristóbal
+do-3511540-15	Sur de San Cristóbal 3		18.384411	-70.129144	576	363	San Cristóbal	San Cristóbal
+do-3511540-16	Oeste de San Cristóbal		18.445081	-70.141115	499	338	San Cristóbal	San Cristóbal
+do-3511540-17	Oeste de San Cristóbal 2		18.420044	-70.149631	409	313	San Cristóbal	San Cristóbal
+do-3511540-18	Este de San Cristóbal 2		18.395344	-70.076264	558	248	San Cristóbal	San Cristóbal
+do-3511540-19	Lomas de lo Fructuoso		18.384311	-70.094364	637	215	San Cristóbal	San Cristóbal
+do-3511540-20	Santa María		18.459264	-70.104869	360	208	San Cristóbal	San Cristóbal
+do-3511540-21	Este de San Cristóbal 3		18.407655	-70.068037	404	207	San Cristóbal	San Cristóbal
+do-3511550-1	Los Restauradores	Manganagua|El Millón I|Ciudad Moderna|Mirador Norte|Las Praderas|Renacimiento|Los Maestros|Residencial Cartagenall|Residencial el Silencio|Residencial el Naranjo|Residencial Ohisavil|Residencial Laura Marie|Residencial el Campeche|Residencial las Palmeras II|Residencial Carmel 4|Residencial Villas del Parque|Residencial Colina de las Praderas|Resid. Jardines de la Isabela	18.457683	-69.964283	1398	9400	Bella Vista	Santo Domingo
+do-3511550-2	El Portal	Rocamar|Honduras|El Cacique|Los Arrecifes|Dominicanos Ausentes|Antillas|30 de Mayo|General Antonio Duvergé|Costa Brava|Ensanche la Paz|Mar Azul|Mirador Sur|Jardines del Caribe|Jardines del Sur|Residencial Anacaona III|Residencial Anacaona II|Jardines del Embajador|Residencial Anacaona I|Residencial|Condominio Anacaona II	18.441108	-69.940793	1699	8929	Bella Vista	Santo Domingo
+do-3512067-1	El Fundo	Los Barrancones|La Saona|El Maní|Los Cajuilitos|Pueblo Nuevo	18.290759	-70.341650	1051	9400	Baní	Peravia
+do-3512067-2	Villas del Canal	Matagorda	18.278429	-70.314368	1645	7376	Baní	Peravia
+do-3512067-3	Pueblo Nuevo		18.292881	-70.330048	740	2539	Baní	Peravia
+do-3512128-1	Oeste de Bajos de Haina		18.401568	-70.059524	467	196	Bajos de Haina	San Cristóbal
+do-3512128-2	Oeste de Bajos de Haina 2		18.408787	-70.048218	386	178	Bajos de Haina	San Cristóbal
+do-3512208-1	Los Chapines	La Bombita|Simón Striddels|Los Parceleros|Villa Estrayón	18.463174	-70.745901	1556	9400	Azua	Azua
+do-3512208-2	Los Parceleros	La Bombita|Simón Striddels|Los Cartones	18.453920	-70.749809	1513	9400	Azua	Azua
+do-3512208-3	El Prado		18.463372	-70.722093	687	2030	Azua	Azua
+do-3512208-4	Quisqueya		18.448506	-70.714593	1062	1879	Azua	Azua
+do-3512208-5	Doña Emma Balaguer de Vallejo		18.428581	-70.726763	647	853	Azua	Azua
+do-3512208-6	Sur de Azua		18.440864	-70.725672	522	344	Azua	Azua
+do-7874116-1	Bayona	Hacienda Jiménez|El Cielo|Los Héroes|Riveras del Haina|La Canela|Josefa Emilia|Luz Divina|Los Olivos|Engombe|Cumbre del Paraíso|Residencial Alberto Mota|Residencial Colibrí|Residencial Guajima III|Residencial Inia III|Residencial Paraiso del Caribe|Manzana 27|Manzana 21|Manzana 28|Manzana 19|Manzana 29|Manzana 22|Manzana 20|Manzana 18|Manzana 23	18.466154	-70.002334	1354	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-2	Bella Colina Oeste	Bella Colina|Arroyo Bonito|Ciudad Satélite de Manoguayabo|Residencial Antonia	18.486421	-70.015504	1253	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-3	El Mango	Los Quinicos|San Martín|Valle Encantado|El Café|Los Platanitos|Paraíso de Dios|Engombe|Cañada de Cabón|Mirador del Oeste|Quitasueño|Villas del Café IV y V|Café de Herrera	18.443297	-70.011459	1594	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-4	El Palmar	La Altagracia|Altos de Loyola|Loyola|Altos de Engombe|Colinas del Oeste|Paraíso|Las Malvinas|Ensanche Altagracia de Herrera|La Rosa|Residencial Popular|Residencial Ureña|Residencial Santo Domingo	18.452084	-69.986675	1150	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-5	Enriquillo	Holguín|San Juan|Los Olivos|Las Palmas|Villa Marina|Duarte|Olímpo|Juan Pablo Duarte|Antillano|Las Colinas|Residencial Merik I|Residencial Jean Manuel I	18.481067	-69.977395	1088	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-6	Herrera	Buenos Aires de Herrera|La Hora de Dios|Libertador|San Francisco|Duarte	18.468199	-69.977589	860	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-7	Honduras del Norte	Las Casas de Canaán|Colinas de Canaán|Paraíso|Honduras|Loma de Chivo|Villas del Café IV y V|AESA|Atlántida|Villas del Café I y II|La Altagracia|Café de Herrera|Real|Ensanche Altagracia de Herrera|Residencial Santo Domingo|Residencial Pradera Verde|Residencial Cindy|Residencial Mar Caribe|Residencial José Contreras	18.437499	-69.987041	1339	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-8	La Pared	Bienvenido|Teresandón|Cristal|Anacagüita|El Caliche|Sabaneta|La Feliciana	18.459230	-70.043224	2077	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-9	La Planta	El Aguacate|Cañada de Cabón|Paraíso de Dios|Piedra Blanca|La Cerca|Invi-cea|Los Platanitos	18.429353	-70.021713	1247	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-10	Libertad	Sabaneta|Barquecillo|Piedra Blanca|La Cerca|Anacagüita	18.433507	-70.037798	1496	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-11	Los Girasoles I	Los Girasoles II|Ciudad Real II|Ciudad Real|Los Girasoles III|Palma Real|Carmen María|Casita Linda|Residencial Ciudad Real|Residencial Carmen María|Residencial Guillermo Antonio VI	18.516283	-69.983034	1140	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-12	Los Ríos	Villa Elena|Constelación|La Esperanza|Colinas del Seminario I|Pradera Hermosa|Las Colinas|Los Próceres|Altos de Arroyo Hondo|Colinas del Seminario III|Villa Marina|Gala|Residencial Karen Pilar|Residencial Merik I|Residencial Jean Manuel I	18.491023	-69.966502	1219	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-13	Reparto la Rosa	La Rosa|Los Olivos|La Canela|Galaxia|Los Héroes|Luz Divina|San Francisco|Libertador|La Hora de Dios|Residencial Colibrí|Manzana 21|Manzana 20|Manzana 10|Manzana 1|Manzana 3|Manzana 19|Manzana 6|Manzana 9|Manzana 8|Manzana 4|Manzana 7|Manzana 2|Manzana 5|Manzana 11|Manzana 18|Manzana 17|Manzana 12|Manzana 13|Manzana 32|Manzana 14|Manzana 33|Manzana 27|Manzana 34|Manzana 15|Manzana 35	18.467958	-69.988195	946	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-14	San Sebastián III	Laderas de Arroyo Hondo|Altos de Arroyo Hondo III|La Meseta|La Esperanza|Altos de Arroyo Hondo II|Arroyo Manzano|Cuesta Hermosa II|Verraza de las Palomas|La Giralda I|Residencial Sulenny V|Residencial Poniente|Residencial Millenium|Residencial Eliacim|Residencial los Laureles|Residencial Irene|Residencial Paseo del Arroyo Hondo|Residencial Soles|Residencial San Miguel Gardens|Residencial las Pamelas I|Residencial San Sebastián VII|Residencial Lucillo Marcelle	18.505486	-69.961511	1444	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-15	Santiago Apóstol	La Esperanza|Los Pinos|Los Trinitarios|Arroyo Piedra|Cristal|Ciudad Hato Nuevo|Horizonte|Villa Carolina|Buenas Noches|Bienvenido|Hato Nuevo de Manoguayabo|Residencial Yolanny|Residencial Roalva II|Residencial Hato Nuevo IV|Residencial Empleados Cdeee	18.481870	-70.039884	1477	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-16	Villa Ogando	La Esmeralda|La Concordia|Altos de Villa Verde|Residencial los Hidalgos|Residencial Vianela|Sector San Francisco|Residencial Nuevo Horizonte	18.500398	-70.021626	1368	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-17	Villa Progreso	Los Girasoles III|Fundación|Los Girasoles II|Palma Real|Colina Bella|Aida Rosa|Puerta de Hierro|Residencial Aura Gardens|Residencial Melissa III	18.526726	-69.976677	1291	9400	Santo Domingo Oeste	Santo Domingo
+do-7874116-18	Cristal	Cacique|Los Peralejos|Vista Verde|Los Ángeles|Las Palmeras|La Concordia|Alameda Este|Independencia el 14|Residencial Rosa América|Altos de Alameda|Residencial Amatista|Residencial LP9	18.505980	-70.000763	1361	8896	Santo Domingo Oeste	Santo Domingo
+do-7874116-19	Villas del Café I y II	Mirador del Oeste|Café de Herrera|Loma de Chivo|Costa Verde|Villas del Café IV y V|Las Casas de Canaán|El Café|Costa Azul|Nuevo|Los Platanitos|Quitasueño	18.431327	-69.999339	1377	8764	Santo Domingo Oeste	Santo Domingo
+do-7874116-20	El Cajuilito	San Miguel|Magdalena|Libertad|Los Cantines|Residencial el Naranjo|Sector Colombia|Residencial Laura Gabriela	18.431294	-70.058640	2259	7216	Santo Domingo Oeste	Santo Domingo
+do-7874116-21	Amapola	El Condado|La Ceiba|Villa Lila|Villa Claudia|Don Honorio|Los Bambúes|Los Pinos|Los Ángeles|Villas Amanda|El Ducado|San Benito|Altos de Arroyo Hondo|Los Alamos|Pradera Hermosa|Villa Peravia|Los Peralejos|Antillano|Casita Linda|Tierra Llana|Residencial Michel|Residencial los Guayabos|Residencial Madelaine VII|Residencial Madelaine VIII|Residencial Villa Graciela	18.498424	-69.983808	1237	6339	Santo Domingo Oeste	Santo Domingo
+do-7874116-22	San Gerónimo	Los Prados|Las Praderas|Villa Marina|Duarte|Residencial el Campeche|Residencial Laura Marie|Residencial Ohisavil|Residencial Colina de las Praderas|Residencial el Naranjo	18.473521	-69.965294	892	3653	Santo Domingo Oeste	Santo Domingo
+do-7874116-23	Matapaloma	Los Mameyes	18.465978	-70.075814	1393	1820	Santo Domingo Oeste	Santo Domingo
+do-7874116-24	Sur de Santo Domingo Oeste		18.457353	-70.020885	701	725	Santo Domingo Oeste	Santo Domingo
+do-7874116-25	Oeste de Santo Domingo Oeste		18.455527	-70.086938	816	682	Santo Domingo Oeste	Santo Domingo
+do-7874116-26	Daza II		18.491604	-70.085898	933	612	Santo Domingo Oeste	Santo Domingo
+do-7874116-27	Residencial Hispaniola II		18.474789	-70.022732	621	441	Santo Domingo Oeste	Santo Domingo
+do-7874116-28	Buenas Noches		18.487971	-70.054868	546	382	Santo Domingo Oeste	Santo Domingo
+do-7874116-29	La Hondonada		18.539994	-69.976319	374	371	Santo Domingo Oeste	Santo Domingo
+do-7874116-30	Oeste de Santo Domingo Oeste 2		18.497595	-70.037388	433	355	Santo Domingo Oeste	Santo Domingo
+do-7874116-31	Los Montones I		18.507322	-70.092755	1105	326	Santo Domingo Oeste	Santo Domingo
+do-7874116-32	Oeste de Santo Domingo Oeste 3		18.491652	-70.092618	548	286	Santo Domingo Oeste	Santo Domingo
+do-7874116-33	Oeste de Santo Domingo Oeste 4		18.451333	-70.074644	616	283	Santo Domingo Oeste	Santo Domingo
+do-7874116-34	Oeste de Santo Domingo Oeste 5		18.455716	-70.064233	454	223	Santo Domingo Oeste	Santo Domingo
+do-8601412-1	Alma Rosa	Reparto Patria Mella|Reparto Alma Rosa|Ivette|Alma Rosa II|Margarita|Invi de los Mina|Mendoza|El Rosal|Residencial Amelia|Residencial Brisas de Bonaire|Residencial Yanci 1|Residencial Rosa Cristina|Residencial Virgen María|Residencial las Palmeras 2|Residencial Priscilla 2|Residencial Laura Mariell|Residencial Laura Mariell II	18.494701	-69.853111	1132	9400	Santo Domingo Este	Santo Domingo
+do-8601412-2	Argentina	Marbella II|Los Molinos|Las Flores|Reparto Caribe|Francisco del Rosario Sánchez|Luz María|Buena Ventura I|San Bartolo|Residencial Invi-Dorex|Residencial Terrazul	18.473515	-69.785255	1473	9400	Santo Domingo Este	Santo Domingo
+do-8601412-3	Brisas del Este	Franconia|Reparto los Tres Ojos|Los Tres Ojos|Villa Eloísa|Corales del Sur|Valle del Este|Brisas de la Charles|Paraíso Oriental|La Esperanza|Residencial Magdelen I|Residencial los Ángeles|Brisas del Sur|Residencial Mirador del Este|Residencial Paraíso Oriental|Residencial Rey Juan Carlos I|Residencial Dumas X|Residencial Nuevo Horizonte|Residencial Ebano|Residencial Delta Amarilis II|Residencial Mike	18.482670	-69.824615	1220	9400	Santo Domingo Este	Santo Domingo
+do-8601412-4	Buenaventura	San José de Mendoza|Brisas de Mendoza|Brisas de la Charles|Amanda I|Reparto Villa Carmen|Los Coquitos|Amanda II|Villa Carmen|Anacaona|Mercedes|Residencial Oriente|Residencial Monty I|Residencial Nancy Nadesha|Residencial Crisfer XIV|Residencial Ebano|Residencial Dumas VIII|Residencial Parioli|Residencial Casa Blanca II	18.498287	-69.820090	1046	9400	Santo Domingo Este	Santo Domingo
+do-8601412-5	El Cachón de la Rubia	Lucerna|Prados del Cachón|Vista Hermosa|Real Cancino|Cancino Afuera|Universo III|Cabirma del Este II|Paraíso Oriental|Cabirma del Este I|Residencial el Bosque|Residencial Tito IV|Residencial Belinda|Residencial Lomisa|Residencial Oriente|Residencial Charlotte|La Vecindad|Residencial Amapola|Urbanización el Palmar|Residencial Paraiso	18.522456	-69.847037	1257	9400	Santo Domingo Este	Santo Domingo
+do-8601412-6	Eugenio María de Hostos	Ana Virginia|Los Trinitarios II|Juan Pablo Duarte|Cancino II|Ciudad de los Trabajadores|Bello Campo|Issfapol|Los Trinitarios|Arcoíris|Las Estrellas|Villa Carmen|Los Molinos|Invivienda|Narciza|Carola|Hainamosa II|Mi Sueño II|Hainamosa I|Isabel|Residencial Villa Esperanza|Urbanización el Alba	18.511448	-69.829405	1163	9400	Santo Domingo Este	Santo Domingo
+do-8601412-7	Los Coquitos	Fernández Oriental|Brisas de Mendoza|Brisas del Edén|La Grúa|Buenaventura|San José de Mendoza|Villa Esfuerzo|Reparto Villa Carmen|Residencial Monty I|Residencial Jeanca II|Paseo del Este|Residencial Josué I|Residencial Dumas VIII|Residencial Parioli|Residencial la Moneda|Residencial Nancy Nadesha|Residencial Palmera Oriental VII|Residencial Palmera Oriental VI|Residencial Palmera Oriental VIII|Residencial Vereda Tropical|Residencial Palmera Oriental V|Residencial Nuevo Amanecer|Residencial Palmera Oriental IV|Residencial Palmera Oriental III|Residencial Palmera Oriental II|Residencial Casa Blanca II|Residencial Palmera Oriental I	18.500692	-69.809997	1152	9400	Santo Domingo Este	Santo Domingo
+do-8601412-8	Los Frailes	Los Frailes II|San Bartolo|Lotificación del Este|Reparto Caribe|Nuevo|Residencial las Américas	18.471812	-69.802695	1021	9400	Santo Domingo Este	Santo Domingo
+do-8601412-9	Los Frailes I	Arismar|Villa Eloísa|Marbella III|Tropical del Este|Reparto los Tres Ojos|Brisas del Este|Corales del Sur|Nuevo	18.473050	-69.818109	1094	9400	Santo Domingo Este	Santo Domingo
+do-8601412-10	Los Restauradores	Las Enfermeras|John F. Kennedy|La Caña|El Almirante|Buenaventura II|El Almirante II|Los Solares|Prado de San Luis|Batey Monserrat|El Mango|La Corporanea|Residencial los Corales	18.523904	-69.805547	1205	9400	Santo Domingo Este	Santo Domingo
+do-8601412-11	Lotificación del Este	Brisa Oriental|Las Flores|Brisa Oriental II|Ciudad Real Oriental|Residencial Regina|Residencial los Triunfadores|Residencial Vista Ecológica|Residencial Filadelfia IX|Residencial Brisas del Caribe|Residencial Amarilis IV|Residencial Nuevo Amanecer|Residencial Filadelfia VIII	18.484352	-69.800179	1254	9400	Santo Domingo Este	Santo Domingo
+do-8601412-12	Salomé Ureña	Nuevo Paraíso|Haití|San Isidro|Viejo Alistados FAD|El Bonito|Pradera del Este|Cristo Salvador|Villa Felicia	18.531851	-69.779892	1613	9400	Santo Domingo Este	Santo Domingo
+do-8601412-13	San Antonio	Vietnam|Ensanche Felicidad|Altos de Cancino|Los Mina Norte|San Pablo II|Katanga|Vista Hermosa|Residencial Amapola|Manzana a|Manzana B|Manzana C|Manzana D|Manzana e|Manzana F|Manzana G	18.514212	-69.859587	1067	9400	Santo Domingo Este	Santo Domingo
+do-8601412-14	Mandinga	Cancino|Carolina|El Brisal|Narciza|Universo III|Carola|Arpe I|Hamarap|Cancino II|La Campana|Juan Pablo Duarte|Mendoza|Los Trinitarios|Arcoíris|Lucerna|Residencial Mella|Urbanización el Palmar|Urbanización el Alba|Residencial Oriente|Residencial Rosario Mieses|Residencial Inés II	18.509708	-69.842965	1102	9221	Santo Domingo Este	Santo Domingo
+do-8601412-15	Ana T. Balaguer	Invimosa|Flor del Tamarindo|Hainamosa I|Los Pinos|Los Rosales|Villa Tropicalia|Hainamosa II|El Tamarindo|Nuevo Amanecer|Vista Hermosa|Los Molinos|Los Trinitarios II|Residencial Issffaa|Residencial Mi Casa|Manzana a|Manzana B|Manzana C|Manzana D|Manzana e|Manzana F	18.525190	-69.823431	1202	9068	Santo Domingo Este	Santo Domingo
+do-8601412-16	Paraíso	Paraíso Oriental|Cancino Adentro|Matadero|John F. Kennedy|Real Cancino|Altos de Frontera|El Tamarindo Adentro|Cancino Afuera|Prados del Cachón|El Tamarindo|Los Rosales|La Vecindad|Don Carlos|Doña Lidia|Residencial Charlotte|Residencial Paraiso|Don Oscar|Residencial Don Óscar|Residencial Belinda|Residencial Paseo de las Rosas	18.533345	-69.838991	1259	8965	Santo Domingo Este	Santo Domingo
+do-8601412-17	Villa Liberación	Perla Antillana|Villa Tropicalia|El Tamarindo|El Tamarindo Adentro|Proyecto José Francisco Peña Gómez|Vista Hermosa|Manzana F|Manzana e|Manzana D|Manzana C|Manzana B|Manzana a|Residencial Paseo de las Rosas|Manzana 13|Manzana 14|Manzana 11|Manzana 15|Manzana 10|Manzana 9|Manzana 16|Manzana 23|Manzana 4|Manzana 3|Manzana 6|Manzana 7|Manzana 1	18.538274	-69.820564	1198	8910	Santo Domingo Este	Santo Domingo
+do-8601412-18	Las Toronjas	Nuevo Renacer|Villa Esfuerzo|Brisas del Edén|Los Solares|El Mango|El Almirante II|La Grúa|La Caña|Invivienda|Residencial Hector III|Residencial Islas Canarias|Residencial Don Hector VI|Residencial Mi Casa|Residencial Palmera Oriental VIII	18.512316	-69.810913	1040	8473	Santo Domingo Este	Santo Domingo
+do-8601412-19	Isabelita	Los Farallones|Antares|Reparto los Tres Ojos|Los Coquitos|Brisas del Mar|Los Tres Ojos|Residencial los Tres Ojos|Brisas del Sur|Valencia 1B|Valencia 2B|Residencial Acuario|Residencial Mike|Residencial Ciudades España|Manzana G|Manzana F|Residencial las Colarinas	18.475255	-69.842167	1275	8447	Santo Domingo Este	Santo Domingo
+do-8601412-20	Prado Oriental	Los Maestros|San Isidro Labrador|Nueva Jerusalén|Brisa Oriental I|Ciudad Satélite II|Pradera Tropical|Residencial Paseo del Este|Residencial los Educadores|Residencial Altagracia II|Residencial Radiante Amanecer|Residencial Paseo del Sol|Residencial las Cayenas	18.492095	-69.779745	1337	6911	Santo Domingo Este	Santo Domingo
+do-8601412-21	Kolosal	Praderas del Este|Don Paco III|Kelvin|Brisa Oriental I|Brisa Oriental II|La Grúa|Profesionales Agropecuarios|Brisa Oriental VIII|Residencial Altagracia|Residencial Amalia|Pradera Tropical|Paseo del Este|Residencial los Educadores|Residencial las Cayenas|Residencial Radiante Amanecer|Residencial Palmera Oriental VI|Residencial Palmera Oriental V|Residencial Palmera Oriental VII|Residencial Palmera Oriental IV|Residencial Palmera Oriental III|Residencial Palmera Oriental II|Residencial Palmera Oriental VIII	18.503929	-69.792551	1398	6137	Santo Domingo Este	Santo Domingo
+do-8601412-22	Juan López	Residencial la Moneda|Residencial Amarilis IV	18.489397	-69.812335	339	591	Santo Domingo Este	Santo Domingo
+do-8601412-23	Este de Santo Domingo Este		18.510560	-69.770222	898	455	Santo Domingo Este	Santo Domingo
+do-8601412-24	Pibuni Fard		18.519080	-69.772419	520	304	Santo Domingo Este	Santo Domingo

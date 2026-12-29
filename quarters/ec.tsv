@@ -1,0 +1,737 @@
+id	name	others	lat	lon	radius	houses	city	region
+ec-3650273-1	Sur de El Empalme		-1.063381	-79.643100	918	1210	El Empalme	Guayas
+ec-3650273-2	Oeste de El Empalme		-1.035886	-79.660769	505	350	El Empalme	Guayas
+ec-3650273-3	Norte de El Empalme		-1.026216	-79.625069	551	318	El Empalme	Guayas
+ec-3650472-1	La Rrinconada	Santa Rosa de Taques|Barrio 5 de Junio|Conjunto residencial el Jardín	0.796054	-77.738060	1258	3292	Tulcán	Carchi
+ec-3650472-2	Angasmayo		0.828879	-77.702561	766	1257	Tulcán	Carchi
+ec-3650472-3	Norte de Tulcán		0.834704	-77.710589	839	1212	Tulcán	Carchi
+ec-3650472-4	Este de Tulcán		0.826149	-77.691622	448	199	Tulcán	Carchi
+ec-3650472-5	Chapuel		0.820035	-77.739117	341	151	Tulcán	Carchi
+ec-3651297-1	Ciudadela del Chofer	Foresa|Cooperativa Patria Nueva|Girasoles|Cooperativa Cristo Vive|Lotización San Jacinto|Cooperativa Nueva Aurora|Puerto Corral|Puerto Coral|La Aurora|Santa Isabel|Manantial de la Aurora|Cooperativa Unión Popular|Cooperativa Alejandro Montesdeoca|Cooperativa Sagradas Escrituras|Cooperativa Fernando Daquilema|Cooperativa Bendición de Dios|Cooperativa 15 de Septiembre|Cooperativa Nueva Provincia	-0.292245	-79.206584	1768	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-2	Colinas del Bombolí	Cooperativa Montoneros de Alfaro|Lotización Buenos Aires|Cooperativa las Playas|Punta Blanca|Cooperativa Ciudad Nueva|Cooperativa Libre Ecuador|Lotización Emmanuel Cuarta Etapa|Lotización San Juan y San Pablo|Cooperativa Dario Kanyat|Tierra Amiga|Cooperativa Heriberto Maldonado|Cooperativa Carlos Ruiz Burneo|La Floresta|Barrio 12 de Octubre|Jardines del Bombolí|La Floresta 2|La Floresta 4|Conjunto residencial Marbella|Conjunto Residencial Sol Gardens|Conjunto privado los Linares	-0.246999	-79.205199	1441	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-3	Cooperativa Asistencia Municipal	Cooperativa Aquepí|Cooperativa Alianza Carchense|Las Islas|María del Carmen|Dilpo|Chanchay|Cooperativa Ierac 69|Los Pambiles|Cooperativa Nuevo Santo Domingo|Marco Tulio Pacheco|La Merced|Cooperativa la Carolina|Muñoz Velazquez|El Condor|Marina Peñaherrera|Las Guadúas|Colegial|San Juan de Rio Verde|Barrio 15 de Noviembre|Cooperativa los Unificados|Urbanización el Madrigal|Urbanización 10 de Agosto	-0.264683	-79.159046	1247	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-4	Cooperativa Nuevo Camino	Cooperativa Chiguilpe|El Condor|La Merced|Cooperativa Miraflores|Mutualista Benalcázar|Cooperativa el Magisterio|Cooperativa Bello Horizonte|Trabajador Municipal 3|Cooperativa Banco de Fomento|Portal del Lago|Del Toachi|Coromoto|Cooperativa los Vergeles|Marina Peñaherrera|Cooperativa los Naranjos|Cooperativa los Unificados|Cooperativa Brisas del Zaracay|Cooperativa Nuevo Santo Domingo|Cooperativa Alianza Carchense|Vista Hermosa|Portón de Galicia|Urbanización el Círculo|Urbanización el Consorcio|Urbanización el Eléctrico|Urbanización el Doral|3re	-0.254224	-79.148061	1479	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-5	Cooperativa Rumiñahui	Cooperativa Juan Montalvo|Cooperativa 16 de Marzo|Cooperativa 4 de Julio|Lotización San Ignacio|Cooperativa Nueva República|Cooperativa 20 de Octubre|Cooperativa Santa Martha Sector 4|Cooperativa 13 de Abril|Cooperativa Santa Martha Sector 2|Cooperativa Santa Martha Sector 6|Cooperativa Santa Martha Sector 3|Cooperativa Santa Martha Sector 1|Cooperativa Santa Martha Sector 5|Urbanización 10 de Agosto	-0.270354	-79.177536	1192	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-6	Lotización dos Esteros	Punta Blanca|Cooperativa Laura Flores|Cooperativa las Playas|Cooperativa Modelo|Cooperativa Dario Kanyat|Lotización San Juan y San Pablo|Comité Alfonso Toledo|Plan de Vivienda Municipal|Cooperativa Carlos Ruiz Burneo|Lotización Emmanuel Cuarta Etapa|Cooperativa 30 de Junio|9 de Mayo|La Floresta|Barrio 12 de Octubre	-0.259095	-79.207758	1301	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-7	Río Verde	Bellavista|Cooperativa Ciudad Verde|La Pontón|Plan de Vivienda los Arroyos|Cooperativa 28 de Octubre|Cooperativa Santa Martha Sector 5|Cooperativa Santa Martha Sector 6|Cooperativa Bendición de Dios|Cooperativa 16 de Marzo|Cooperativa Santa Martha Sector 4|Urbanización el Edén|Urbanización la Castellana	-0.284157	-79.185070	1428	9400	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-8	Cooperativa Paquisha	Lotización San Pedro|Lotización Amazonas|Castelló|Napoleón Ruiz|Abraham Calazacón|Comité de Vivienda Popular|Moreira|Cooperativa Pueblo en Marcha|Cooperativa Villa Florida|Cooperativa Modelo|Cooperativa Unión Santo Domingueña|Plan de Vivienda los Arroyos|Cooperativa Santa Martha Sector 3|Cooperativa Santa Martha Sector 2|Cooperativa Santa Martha Sector 1|Urbanización la Primavera|Urbanización la Castellana	-0.268306	-79.192571	1188	9051	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-9	Urbano Chiguilpe	Cooperativa el Edén|San Luis|Portón del Río|Mujer Trabajadora|Virgen del Cisne|Los Ángeles|Ciudadela San Carlos|Los Álamos|Zaracay|Brisas del Colorado|El Sueño de Bolivar|Los Laureles|Echanique|Caminos Vecinales|Cooperativa Tiwinza|Cooperativa Brisas del Zaracay|Brisas del Colorado Sector 2|Cooperativa 9 de Diciembre|Cooperativa Ucom Sector 1|Cooperativa Ucom Sector 2|Privada el Manantial|Urbanización el Centenario|Conjunto San Ignacio	-0.233102	-79.162369	1585	8344	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-10	José Javier	Echanique Cueva|Cooperativa la Alborada|Cooperativa Jorge Mahuad|Echanique|Cooperativa Che Guevara|Los Laureles|Jaramillo|Las Acacias|Los Rosales Quinta Etapa|Cooperativa 2 de Mayo|Bombolí|Los Álamos|Mirador del Bombolí|Ciudadela San Carlos|Cooperativa Gran Colombia|Cooperativa 11 de Julio|Urbano Palma Real|Caminos Vecinales|Nazareth|Cooperativa Ucom Sector 2|Brisas del Colorado Sector 2	-0.233320	-79.179902	1276	8319	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-11	Cooperativa Víctor López	Bombolí|Maya|Cooperativa las Palmas|Lotización Bombolí|Los Rosales Segunda Etapa|Cooperativa Ciudad Nueva|Ciudadela el Magisterio|Los Rosales Primera Etapa|Mirador del Bombolí|Moreira|Los Rosales Tercera Etapa|Urbano Palma Real|Ciudad Jardín|Santo Domingo de los Tsachilas|Urbanización el Prado|Cooperativa 17 de Diciembre|Valle Bomboli|Conjunto Habitacional SAN Marino|Conjunto privado los Linares	-0.250781	-79.187711	1261	8132	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-12	Paz y Miño	Comité Alfonso Toledo|Cooperativa Unión Popular|Cooperativa 15 de Septiembre|Santa Isabel|La Aurora|Cooperativa el Propletariado|Puerto Corral|Manantial de la Aurora|Cooperativa Alejandro Montesdeoca|Cooperativa Nueva Provincia|Cooperativa María del Rosario	-0.276578	-79.208239	1262	7862	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-13	Bello Horizonte	La Matilde|Bombolí|Cooperativa Che Guevara|Tierra Amiga|Cooperativa Víctor Manuel Bastidas|Cooperativa Gran Colombia|El Carmen|Urbanización el Portón	-0.229609	-79.194359	1286	7050	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-14	Nuevos Horizontes	Cooperativa Ciudad Verde	-0.295677	-79.168781	1876	2856	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-15	Ubr. Manchester	Cooperativa Rochdalle|Turiscol|Lot. Enmanuel|El Arenal|Cdla Maya Moncayo|Hnos Valarezo|Urbanización el Paraíso|Ciudad Colibri|Urbanización el Dorado	-0.258981	-79.122426	1316	2513	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-16	Luz del Día	Cooperativa Dario Kanyat|Plan de Vivienda Municipal	-0.252929	-79.218831	675	1726	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-17	Aldea Colorada		-0.302948	-79.221956	906	1073	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-18	Cooperativa los Naranjos	Cooperativa los Vergeles|Cochas del Chiguilpe|Chigüilpe|Plan de Vivienda Ramiro Gallo	-0.269633	-79.141847	862	929	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-19	Río Toachi	Valle del Toachi|Brasilia del Toachi|Del Toachi	-0.241429	-79.138651	709	838	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-20	San Juan de Rio Verde	Lotización San Ignacio	-0.276366	-79.164681	577	782	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-21	Cañonero	Luz del Día	-0.239267	-79.221125	1083	592	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-22	San Gabriel del Baba		-0.305168	-79.153768	615	513	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-23	Madrid	Reino Unido	-0.219620	-79.182091	635	466	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-24	Provincias Unidas	Recinto 6 de Enero	-0.261379	-79.224964	668	443	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-25	Julio Moreno		-0.321256	-79.165709	537	396	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-26	Cochas del Chiguilpe	Plan de Vivienda Ramiro Gallo|San Antonio de Chiguilpe	-0.274059	-79.150285	612	390	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-27	Aso. de Madereros		-0.207891	-79.181631	681	347	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-28	Libertad del Toachi		-0.211079	-79.113641	380	328	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-29	Chiguilpe		-0.270955	-79.106747	964	261	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-30	Oeste de Santo Domingo de los Colorados		-0.222888	-79.213904	589	224	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-31	Este de Santo Domingo de los Colorados		-0.235195	-79.129014	319	188	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651297-32	Sur de Santo Domingo de los Colorados		-0.278667	-79.157345	440	169	Santo Domingo de los Colorados	Santo Domingo de los Tsáchilas
+ec-3651356-1	Sur de Santa Rosa		-3.464835	-79.966742	1703	8407	Santa Rosa	El Oro
+ec-3651356-2	Norte de Santa Rosa		-3.437599	-79.966496	1019	2797	Santa Rosa	El Oro
+ec-3651356-3	Este de Santa Rosa		-3.442889	-79.948575	1018	2069	Santa Rosa	El Oro
+ec-3651438-1	Ballenita		-2.213484	-80.872164	1609	6695	Santa Elena	Santa Elena
+ec-3651438-2	Oeste de Santa Elena		-2.230194	-80.872289	1339	6651	Santa Elena	Santa Elena
+ec-3651438-3	Sur de Santa Elena		-2.239568	-80.854149	692	1973	Santa Elena	Santa Elena
+ec-3651438-4	Este de Santa Elena		-2.225722	-80.843150	586	1235	Santa Elena	Santa Elena
+ec-3651438-5	Ciudadela el Delfín	Ciudadela Lobo de MAr	-2.232526	-80.839408	672	680	Santa Elena	Santa Elena
+ec-3651438-6	Sur de Santa Elena 2		-2.247491	-80.860548	466	374	Santa Elena	Santa Elena
+ec-3651438-7	Sur de Santa Elena 3		-2.239305	-80.863231	300	252	Santa Elena	Santa Elena
+ec-3651438-8	Sur de Santa Elena 4		-2.245780	-80.845271	398	197	Santa Elena	Santa Elena
+ec-3652100-1	Milagro		-2.207816	-80.973526	465	1033	Salinas	Santa Elena
+ec-3652350-1	Ciudadela las Acacias	Ciudad Balboa|Conjunto Residencial Astromelia	-1.639961	-78.678075	1593	9400	Riobamba	Chimborazo
+ec-3652350-2	Este de Riobamba		-1.666790	-78.634064	1266	9400	Riobamba	Chimborazo
+ec-3652350-3	Norte de Riobamba		-1.652208	-78.644017	1550	9400	Riobamba	Chimborazo
+ec-3652350-4	Oeste de Riobamba		-1.675924	-78.660008	1112	9400	Riobamba	Chimborazo
+ec-3652350-5	Oeste de Riobamba 2		-1.655876	-78.689784	1638	9400	Riobamba	Chimborazo
+ec-3652350-6	San Gerardo de Pacaicaguan	Langos|El Socorro	-1.640941	-78.623747	2308	9400	Riobamba	Chimborazo
+ec-3652350-7	Sur de Riobamba		-1.688386	-78.641516	1347	9400	Riobamba	Chimborazo
+ec-3652350-8	Álamos 3	Condominio a	-1.654276	-78.665760	1343	9400	Riobamba	Chimborazo
+ec-3652350-9	San José del Batán	Álamos 3	-1.666620	-78.671076	1494	9127	Riobamba	Chimborazo
+ec-3652350-10	Viveres Mishell		-1.695266	-78.624524	1961	8936	Riobamba	Chimborazo
+ec-3652350-11	Santa Cruz		-1.688996	-78.660734	1507	6317	Riobamba	Chimborazo
+ec-3652350-12	Este de Riobamba 2	Viveres Mishell	-1.677174	-78.627087	855	2159	Riobamba	Chimborazo
+ec-3652350-13	Norte de Riobamba 2		-1.664238	-78.655170	477	2095	Riobamba	Chimborazo
+ec-3652350-14	El Socorro		-1.649310	-78.601708	1303	1375	Riobamba	Chimborazo
+ec-3652350-15	Sur de Riobamba 2		-1.701271	-78.643669	606	1153	Riobamba	Chimborazo
+ec-3652350-16	Langos		-1.623477	-78.639547	911	1004	Riobamba	Chimborazo
+ec-3652350-17	Oeste de Riobamba 3		-1.680006	-78.682141	615	856	Riobamba	Chimborazo
+ec-3652350-18	Corazon de Jesus		-1.727824	-78.645899	849	797	Riobamba	Chimborazo
+ec-3652350-19	Este de Riobamba 3		-1.669809	-78.603783	835	608	Riobamba	Chimborazo
+ec-3652350-20	Norte de Riobamba 3		-1.627848	-78.647556	779	541	Riobamba	Chimborazo
+ec-3652350-21	Norte de Riobamba 4		-1.637580	-78.652387	596	525	Riobamba	Chimborazo
+ec-3652350-22	Guaslan Grande		-1.727990	-78.658458	568	506	Riobamba	Chimborazo
+ec-3652350-23	Norte de Riobamba 5		-1.640054	-78.659489	644	477	Riobamba	Chimborazo
+ec-3652350-24	Sur de Riobamba 3		-1.720505	-78.652357	643	405	Riobamba	Chimborazo
+ec-3652350-25	El Carmen		-1.623792	-78.677144	606	323	Riobamba	Chimborazo
+ec-3652350-26	Pantaño	Pantús	-1.723704	-78.623850	598	304	Riobamba	Chimborazo
+ec-3652350-27	Norte de Riobamba 6		-1.617641	-78.654396	490	259	Riobamba	Chimborazo
+ec-3652350-28	Sur de Riobamba 4		-1.720649	-78.635384	604	248	Riobamba	Chimborazo
+ec-3652350-29	Este de Riobamba 4		-1.672622	-78.615522	455	230	Riobamba	Chimborazo
+ec-3652350-30	Norte de Riobamba 7		-1.619606	-78.662001	667	228	Riobamba	Chimborazo
+ec-3652350-31	Shilpala		-1.701718	-78.688634	456	214	Riobamba	Chimborazo
+ec-3652350-32	Sur de Riobamba 5		-1.712355	-78.609882	494	212	Riobamba	Chimborazo
+ec-3652462-1	Angamarca	San José Alto|Alangasi|San Marcos|San Pedro del Tingo|Ushimana|San Juan Loma|San Francisco de Baños|Jerusalén|Chinchiloma|Betania|San José del Tingo|San Francisco|Rincón Aleman|Monserrath III|Estancia de Veracruz|Conjunto Residencial|Cifucia Constructores Cía Ltda	-0.294971	-78.428240	1903	9400	Quito	Pichincha
+ec-3652462-2	Armenia II	San Gabriel|San Carlos|Montecatini|Mirasierra|Amazonas del Valle|Palmeras del Valle|Río Amazonas|Piazza Verona|La Pradera|Sweet Home|Genciana|Lan Andres III|La Riada|Orion|Rafaela|Las Cucardas|Sueño Azul|Valencia Plaza|El Fortin|San José|Micaela|Conjunto Valle de Sol|Piazza Nova|Conjunto Tarento|Playa Chica 2|Lafayette|Valderprado de la Armenia|Conjunto el Descanso|Conjunto Jardines de San Rafael	-0.289503	-78.458138	1450	9400	Quito	Pichincha
+ec-3652462-3	Atucucho	Pueblo Nuevo	-0.125909	-78.516934	1259	9400	Quito	Pichincha
+ec-3652462-4	Añoranza	Guamaní|Pablo Lozada|San Fernando|Sierra Hermosa|Guamaní Alto|Portal de Alcalá|El Progreso|Los Pinos|El Rocío|La Perla|La Trinidad|EL Rocio Guamani|Camilo con|EL Progreso Rocio Guamani|Parque San Francisco Esmeralda	-0.331782	-78.558903	1136	9400	Quito	Pichincha
+ec-3652462-5	Bellavista	San Juan de Calderón|Bello Horizonte|Los Pinos|Madrigal|El Pacpo|Santa Clara Alto	-0.059643	-78.424508	1630	9400	Quito	Pichincha
+ec-3652462-6	Calderon	Marianitas|Bellavista|El Portal de Marianitas|La Pradera|Valenciana 2|Lotización Colinas de Bellavista|Laderas de San Francisco|Conjunto Guadalupe|Conjunto Buenaventura|Conjunto Valenciana 1|Conjunto Capulies 4	-0.076292	-78.413285	1522	9400	Quito	Pichincha
+ec-3652462-7	Carcelén	Uraba|Solaqua|Vayez Mileva|Jordao|Arizona|Vermondie|Bbirmingham|Proventza|Terrazas Einstein|Adama|El Zaidín|Torres Blancas|Fontana del Sol|Portal de Florencia|Conjunto Einstein|La Fontana|Albuquerque N.- 22|Horgen N.- 26|El Prado Conjunto Residencial|Troghen N.- 27|St. Gallen N.- 128|Caurimare 3|DeLlemont N.- 29|Patios del Este|Kingston|Terrazas Génesis|Conjunto Helvetia|Conjunto Montana|Conjunto Residencial Euro American|Conjunto Balmoral|Conjunto Irazú|Ariadna 2|Conjunto Ariadna|Conjunto Andrea|Conjunto Vil|Conjunto Estefanía|Conjunto Residencial Shelton|Conjunto Residencial Berna|Conjunto Residencial del Sol|Conjunto Nueva Inglaterra|Multifamiliares Carcelén Sector 4|Veyez 3|Veyez 1|Capri 2|Conjunto las Alondras|Vayez 2|Conjunto Residencial Villaverde|Conjunto San Eduardo|Conjunto Claros del Norte|Conjunto Residencial Richmond|Conjunto Residencial Hampton|Conjunto Residencial Colibries 1|Conjunto Residencial Sinaí|Conjunto Montecarlo 1|Conjunto Suiza 2|Conjunto Suiza 1|Conjunto Montecarlo 2|Conjunto Residencial Castellana 1|Conjunto Residencial Castellana 2|Conjunto Residencial Einstein	-0.094289	-78.475000	1441	9400	Quito	Pichincha
+ec-3652462-8	Carmen Bajo	Hernando Parra|Comite del Pueblo|Puertas del Sol|Conjunto Pueblo Blanco I|Conjunto Habitacional el Roble	-0.117405	-78.458505	1311	9400	Quito	Pichincha
+ec-3652462-9	Chiche Obraje	Libertad de Puembo|Nueva Andalucía|San Pedro del Chiche|La Libertad de Pifo|San José de Puembo|Vivienda|San Francisco|Tola Grande|Grupo Avicola la Pradera|Conjunto San Andrés	-0.205785	-78.362082	2047	9400	Quito	Pichincha
+ec-3652462-10	Chilibulo	La Dolorosa de Chilibulo	-0.241580	-78.543121	1210	9400	Quito	Pichincha
+ec-3652462-11	Chillo Jijón	Chaupitena|La Balvina|Las Fuentes	-0.345810	-78.481257	1744	9400	Quito	Pichincha
+ec-3652462-12	Chimbacalle	Ferroviaria Baja|La Ferroviaria	-0.251843	-78.509939	913	9400	Quito	Pichincha
+ec-3652462-13	Condores		-0.314085	-78.564895	1137	9400	Quito	Pichincha
+ec-3652462-14	Conjunto Portal de Miami	San Francisco II|Portal San José 3|Conjunto Santa Catalina|Conjunto los Eucaliptos|Conjunto Residencial San Camilo	-0.093044	-78.441164	1195	9400	Quito	Pichincha
+ec-3652462-15	Conocoto	Portal de Andalucía|Ciudad de Quito|La Luz Alta|Covicendes|Terrazas del Valle	-0.286199	-78.489849	1499	9400	Quito	Pichincha
+ec-3652462-16	Cooperativa Monserrat	El Eden|Fátima 1|Collaloma 9 de Junio|Rodríguez Aguirre|Santa Lucia Alta|Molineros|Balcón del Río|Colinas del Edén|Conjunto Genesis|Conjunto DC - 3	-0.126660	-78.467554	1108	9400	Quito	Pichincha
+ec-3652462-17	Cooperativa Montserrat	La Argelia|La Luz Alta	-0.279950	-78.510100	1556	9400	Quito	Pichincha
+ec-3652462-18	Cristo Rey	Chillogallo|San Luis|Eugenio Espejo|San Mateo|10 de Mayo|Santa Bárbara Alta|Ribera|San Isidro|Mutualista Pichincha|Esperanza 5A|Esperanza 2|Esperanza 5B|Esperanza 5C	-0.271520	-78.563366	1157	9400	Quito	Pichincha
+ec-3652462-19	Dos Puentes	San Diego|La Libertad|La Victoria|Nueva Aurora Alta	-0.224144	-78.527297	939	9400	Quito	Pichincha
+ec-3652462-20	Ejercito Nacional	Quitumbe|La Concordia 1|Conjunto Habitacional Calicanto|Conjunto Residencial la Arcadia|Conjunto Habitacional Gran Bretaña|Conjunto Residencial Valencia I	-0.302627	-78.549430	1327	9400	Quito	Pichincha
+ec-3652462-21	El Bosque Dorado	Tierra Fresca|La Ponderosa|Alicante|San Carlos|Playa Chica 2|Royal Palm|Las Cucardas|Playa Chica|Entre Bosques|Monserrath III|Estancia de Veracruz|San Nicolás|San Pedro|San Rafael|San Gabriel|Sweet Home|Valle Verde|Playa Chica 1|San Francisco|Nueva Vida|Piazza Verona|Conjunto el Descanso|Río Amazonas|La Riada|Piazza Nova|Rincón Aleman|Micaela|Amazonas del Valle|San José|Conjunto Jardines de San Rafael|Cifucia Constructores Cía Ltda|Conjunto Valle de Sol|Conjunto Residencial|Jardines de San Luis 1|Jardines de San Luis 2	-0.299861	-78.449024	1361	9400	Quito	Pichincha
+ec-3652462-22	El Calzado	Teniente Hugo Ortiz|Union y Justicia|Quito Sur|Clemente Ballén|Los Arrayanes|San Agustin|German Avila|Cooperativa Iess|Mayorista|Nuevo|San Bartolo|Jardin Sur|La Candelaria|Belen Sur 2	-0.261610	-78.532873	1023	9400	Quito	Pichincha
+ec-3652462-23	El Carmen	El Milagro|Las Fuentes|Faijado|Santa Cecilia|Eloy Alfaro|Oasis de la Hacienda|Arupos de la Hacienda|Prados de la Hacienda	-0.346024	-78.463763	1789	9400	Quito	Pichincha
+ec-3652462-24	El Colibrí	Sangolquí|Selva Alegre|Turucocha|La Campiña del Valle|Santa Rosa de Lima|San Ignacio de Castapamba	-0.342522	-78.436293	1453	9400	Quito	Pichincha
+ec-3652462-25	El Sauce	La Primavera I|Los Guabos|Rojas|Cabecera Cumbaya|La Primavera II|La Primavera|Cumbaya|Estoril|Tolagasi|San Antonio|Cunucbamba|Auqui Chico|Zaldumbide|Portal del Sol|Cununyacu|San Luis|Santorini|Bavaria|Cumbres del Valle|Delken|Chambalá|Urbanización la Viña|Colegio Médico|La Viña|Sierra Morena|Portal de Cumbayá 2|Santa Inés|Villa Juliana|La Concepción|Villa Canova|Kassel|Portal de Cumbaya No. 1|Conjunto la Tizona|Conjunto Magnolia|Conjunto Mirabosque|Urbanización la Hondonada|Conjunto Residencial la Victoria	-0.211343	-78.421741	1604	9400	Quito	Pichincha
+ec-3652462-26	Espejo	La Independencia|25 de Diciembre|La Concordia 1|Manzana 5|Manzana 6|Manzana 3|Manzana 4|Manzana 1|Manzana 2	-0.300614	-78.566171	1158	9400	Quito	Pichincha
+ec-3652462-27	Ferroviaria Baja	Ferroviaria Media|La Ferroviaria|Docientas Casas|Clemente Ballén|San Agustin|La Candelaria|Jardin Sur|Belen Sur 2	-0.261119	-78.518947	1098	9400	Quito	Pichincha
+ec-3652462-28	Guamaní	Sierra Hermosa	-0.330134	-78.574439	1401	9400	Quito	Pichincha
+ec-3652462-29	Hernando Parra	Carapungo|Uraba II|Uraba|Camino de los Eucaliptos|Plaza Cívica Carapungo|Uraba 2|Portal de Florencia|Capri 2|Conjunto los Eucaliptos|Conjunto Refugio de Carcelen|Conjunto Residencial Montefioralle|Conjunto Residencial Genova	-0.099758	-78.455423	1459	9400	Quito	Pichincha
+ec-3652462-30	La Argelia		-0.279388	-78.522871	1143	9400	Quito	Pichincha
+ec-3652462-31	La Carolina	Benalcázar|El Batan|Batan Bajo|Voz de los Andes|La Republica|Iñaquito|Batán Alto|Rumipamba|6 de Diciembre|Bellavista|Granda Centeno	-0.179743	-78.483923	1542	9400	Quito	Pichincha
+ec-3652462-32	La Floresta	La Vicentina|Guangacalle|Mariscal Sucre|Urbano las Orquídeas|Suites la Rábida	-0.212233	-78.488222	1369	9400	Quito	Pichincha
+ec-3652462-33	La Florida	La Concepción|Pinar Alto|Olivos|Los Olivares|EMAP|Bloque ADG a|Conjunto Maria Amelia|Conjunto Residencial Nortesol	-0.142346	-78.504197	1408	9400	Quito	Pichincha
+ec-3652462-34	La Josefina	Carcelén|Ciudad dos Hemisferios|Conjunto Atlantis|Conjunto Bélgica|Conjunto Residencial Florencia|Conjunto Ciudad Alisos|Conjunto Residencial Equinoccial|Conjunto las Alondras|Conjunto Santa Fe de Pusuquí|Multifamiliares Carcelén Sector 4|Conjunto Santa Fe de Alcalá	-0.077075	-78.469455	1339	9400	Quito	Pichincha
+ec-3652462-35	La Kennedy	Kennedy|California Bonanza|La Victoria|Baker|Matovelle|La Luz|Hospital Solca|Dammer 2|Fátima 1|Rodríguez Aguirre|Vivienda Fiscal|Arq. Estuardo Jaramillo|Canchas|Balcón del Río|Brasilia 1|Conjunto Marcelo Gabriel|Brasilia 2|Conjunto Ciudad Mediterráneo|Condominio Farsalia|Conjunto DC - 3	-0.138138	-78.479501	1234	9400	Quito	Pichincha
+ec-3652462-36	La Magdalena		-0.238210	-78.532722	902	9400	Quito	Pichincha
+ec-3652462-37	La Morita 2	Tola Chica|Plazapamba|Chiviqui|Villa Vega|San Francisco de la Tola Grande|Tola Grande|Los Girasoles|Conjunto Silente|Conjunto residencial Caroba 3|Conjunto Nuevo Amanecer|Conjunto los Robles|Conjunto la Guajira|Conjunto Verde Ilaló|Conjunto Villa Carrara|Conjunto Terrazas de la Cerámica	-0.221063	-78.378548	1667	9400	Quito	Pichincha
+ec-3652462-38	La Pradera	Batan Alto|La Colón|La Paz|La Republica|Gonzalez Suarez|Mariana de Jesús|Mariscal Sucre|Las Casas Bajo|La Carolina|Suites la Rábida|Altos de Guápulo	-0.194202	-78.487084	1417	9400	Quito	Pichincha
+ec-3652462-39	La Tola	Pío XII|México|La Recoleta|La Tola Baja|La Loma|Chimbacalle|Casales San Pedro|Conjunto Habitacional la Colina	-0.236981	-78.504002	1205	9400	Quito	Pichincha
+ec-3652462-40	Las Casas	Pambachupa|Teresa Silva|La Granja|Belisario Quevedo|Balcón Metropolitano|Mariana de Jesús|Srta. Sara Llumipanta|Residencia|Lote22|Lote20|Lote19|Lote17|Lote16|Lote15|Lote9|Lote10|Lote11|Lote12|Lote8|Lote6|Lotes13|Lote5|Lote14|Lote4|Lote3|Lote2|Las Casas Bajo|Lote1|Conjunto Altos del Parque|Conjunto Residencial la Granja	-0.187912	-78.507986	1246	9400	Quito	Pichincha
+ec-3652462-41	Los Andes	Chimbacalle|Villaflora|Santa Ana|El Camal|Pío XII|México	-0.242789	-78.516674	828	9400	Quito	Pichincha
+ec-3652462-42	Los Retoños	Conjuntos San Mateo|Santo Domingo|Tivanita|Santaluz|Terrazas del Valle|Luxor|Estancia de la Armenia|Habitacional Niza|Conjunto Habitacional Bonsai II|Conjunto Mirador del Valle	-0.268811	-78.482906	1619	9400	Quito	Pichincha
+ec-3652462-43	Los dos Puentes	Santa Ana|Dos Puentes|Panecillo|La Magdalena|Pablo Huras|Parque	-0.234701	-78.524899	877	9400	Quito	Pichincha
+ec-3652462-44	Mangahuantag	Puembo|San Pedro del Chiche|Santa Rosa|Las Peñas	-0.173682	-78.371513	2307	9400	Quito	Pichincha
+ec-3652462-45	Marantha	Rinconada del Sol II|Tinallo|La Capilla	-0.120044	-78.423949	1596	9400	Quito	Pichincha
+ec-3652462-46	Marianitas	San Miguel del Común|Calderon|Santa Marianita|El Portal de Marianitas|Conjunto Guadalupe|Conjunto Rosales|Conjunto Capulies 4|Conjunto Valenciana 1	-0.089939	-78.421108	1275	9400	Quito	Pichincha
+ec-3652462-47	Melo	La Cocha|Florida|Las Retamas|La Floresta|Curiquinge|Palmeras|Santa Rosa|La Merced|Alangasí|San Vicente|San Francisco de Baños|Billivaro|Lomas de la Concepción	-0.310926	-78.396470	2455	9400	Quito	Pichincha
+ec-3652462-48	Mena 2	Vencedores de Pichincha|La Mena|Santa Bárbara Baja|Santa Bárbara Alta|La Isla|Reino de Quito|Ciudadela Reino de Quito|San Isidro|Conjunto Habitacional TerraNova	-0.258791	-78.552285	1144	9400	Quito	Pichincha
+ec-3652462-49	Miraflores Bajo	Larrea|Condominios Pichincha|Santa Clara|América|Miraflores|San Juan|Mariscal Sucre	-0.204639	-78.503110	1280	9400	Quito	Pichincha
+ec-3652462-50	Miravalle	Tanda|Altos del Valle|San Vicente|San Isidro Vista Grande|Trigoloma|Davos|San Juan|Miravalle 1|La Comarca|Miravalle 4|Cub Rancho San Francisco|Rincón del Valle|Miravalle 2|Vista Hermosa|Miravalle 3|San Isidro 1|Kenta|Colinas de Cumbayá|Bakú|Samedan|Villas del Puente|Terrazas de Cumbayá|Kayana|Noah|Las Terrazas de Cumbayá|Vittoria|Ixtapa|San Isidro 2|Vistalegre|Laredo|Puertas de Alcala|El Porton de Almeria|Montepiedra|Sepia|Jacarandá|Piamonte|La Católica|Conjunto San Moritz|Jardines del Este|Santa Lucía 4|Montepiedra 2	-0.190735	-78.446178	1876	9400	Quito	Pichincha
+ec-3652462-51	Navarra I	El Colibrí|San Vicente|Sangolqui|Vittoria|El Colibrí II|ESPE|Santa Rosa de Lima|Cashapamba|Betania|Urbanización la Colina|San Ignacio de Castapamba|Conjunto Habitacional	-0.322658	-78.435517	1747	9400	Quito	Pichincha
+ec-3652462-52	Nazareth	La Ofelia|Rumiñahui|Lucia Alban|E Rocio|Agua Clara|La Luz|Santa Lucia Alta|Condominios Torres|Vista Alegre|San Eduardo|Los Barcinos|Mutualista Benalcázar|Ciudadela Rumiñahui, Quito|Conjunto Nuevo Amanecer|Las Lomas|Jardines de Norte|Conjunto la Colina Campestre|Conjunto Genesis|Condominio la Ronda de Bellavista|Condominio Agua Clara 2	-0.120989	-78.484893	1220	9400	Quito	Pichincha
+ec-3652462-53	Norte de Quito	Pueblo Nuevo	-0.106182	-78.513477	1224	9400	Quito	Pichincha
+ec-3652462-54	Norte de Quito 2		-0.094351	-78.515051	934	9400	Quito	Pichincha
+ec-3652462-55	Nuevo	Los Arrayanes|Atahualpa W|Santa Anita 2|Cooperativa Iess|Atahualpa e|Union y Justicia|El Calzado	-0.250941	-78.535222	973	9400	Quito	Pichincha
+ec-3652462-56	Paquisha	Sultana de los Andes|Balcones del Sur|Mushuk Kawsay|Coral Redondo|Mirador|Plan Victoria|El Rocío|Los Pinos|El Progreso|EL Rocio Guamani|EL Progreso Rocio Guamani	-0.348292	-78.567196	1442	9400	Quito	Pichincha
+ec-3652462-57	Policia Nacional	Iñaquito|San Jose del Inca|Batan Bajo|6 de Diciembre|Zaldumbide|El Inca 1|Chaupicruz|Maldonado|El Inca 2|Jipijapa|Las Acacias|HogarEcuador.com|Condominios el Inca|Mata Cepeda|Ciudad Jardín|Portal de Aragon|Condominios el Batan|Condominios San Fernando|Torres San Isidro|Jardines del Batán|Condominio Santa Elena|Cojunto residencial Granja Azul|Condominio los Granados|Conjunto Residencial Madrigal|Conjunto Residencial la Maestranza|Conjunto Residencial Isla Marchena	-0.164832	-78.477982	1375	9400	Quito	Pichincha
+ec-3652462-58	Ponceano	Agua Clara|Cotocollao|Plaza Egipto|El Condado|Mecánica Jiménez|Los Barcinos|Mutualista Benalcázar|Terrazas Génesis|San Eduardo|Las Lomas|La Fontana|Kingston|Patios del Este|Fontana del Sol|Jardines de Norte|Conjunto San Eduardo|Conjunto Residencial Loyola|Vayez 2|Veyez 1|Veyez 3|Condominio Agua Clara 2	-0.106607	-78.491028	1332	9400	Quito	Pichincha
+ec-3652462-59	Pontevedra	San Mateo	-0.284296	-78.563512	1125	9400	Quito	Pichincha
+ec-3652462-60	Prados del Condado		-0.088824	-78.504977	1191	9400	Quito	Pichincha
+ec-3652462-61	Pueblo Nuevo	San Carlos|San José|Atucucho|Castillos de Cantabría|El Fundador|La Alborada|La Alhambra|Adriana 2|Conjunto Verde Horizonte|Conjunto Acrópolis de Occidente|Conjunto Habitacional Castellet	-0.121974	-78.507893	1072	9400	Quito	Pichincha
+ec-3652462-62	Puengasí	La Lorena|Habitacional Niza|Puertas del sol las Acacias|Conjunto Habitacional Bonsai II	-0.252081	-78.490437	1293	9400	Quito	Pichincha
+ec-3652462-63	Quito Norte	San Carlos|E Rocio|Cotocollao|San Pedro Claver|Nazareth|La Alhambra|El Cortijo|San José|Castillos de Cantabría|Adriana 2|El Fundador|Conjunto Maria Amelia|Conjunto Residencial Thomas II|Condominio el Carmen 2	-0.122126	-78.497071	1129	9400	Quito	Pichincha
+ec-3652462-64	San Francisco II	San José de Morán|Las Lajas|Fuerzas Unidas|Conjunto Santa Catalina|Portal San José 3|Conjunto Valle Monte Real	-0.079419	-78.443164	1311	9400	Quito	Pichincha
+ec-3652462-65	San Isidro del Inca	Los Laureles|San Jose del Inca|Dammer 1|Union y Progreso|Santa Barbara|Dammer 2|El Inca 2|Monteserrin|Residencias Madroños|Condominio Amende|Gardenia|Mata Cepeda|Los Olivos|Cojunto residencial Granja Azul	-0.153052	-78.471642	1082	9400	Quito	Pichincha
+ec-3652462-66	San Martín	San Martín Sur|Los Rosales|Nuevos Horizontes del Sur|El Mirador	-0.300552	-78.521734	1454	9400	Quito	Pichincha
+ec-3652462-67	San Pedro de Taboada	Flores del Valle|Hacienda Capelo|Terranova|Portal del Deán|Las Retamas|Portal de la Hacienda|Cieepi|Ribera de la Hacienda|Alcazar de la Hacienda|Los Viñedos|Conjunto los Arupos|Conocot 2|Conjunto 6 de Junio-2 etapa	-0.319879	-78.468010	1314	9400	Quito	Pichincha
+ec-3652462-68	San Vicente	Salgado|Carlos Gavilanes|Sangolquí|El Rosario|Miraflores|Los Chillos|Luz de América|Selva Alegre|San Fernando|San Francisco de Jijón	-0.361928	-78.430729	2214	9400	Quito	Pichincha
+ec-3652462-69	Santa Ana de Cocotog	Jesús del Gran Poder|La Dolorosa|San Miguel de Cocotog|Álvaro Pamba|San José de Cocotog|Gualo|Zámbiza|La Libertad	-0.139307	-78.429379	1964	9400	Quito	Pichincha
+ec-3652462-70	Santa Isabel	El Tejar|San Sebastián|San Fransisco|Santa Ana|Uyumbicho|Aymesa|Tambillo|San Francisco de Cutuglagua|Santa Rosa Baja|Valle Hermoso|San Cristóbal|Santa Rosa Alta|Florencia|El Capulí|Cuatro Esquinas del Belén|San Francisco 1|Conjunto el Manzanito	-0.391318	-78.535994	2200	9400	Quito	Pichincha
+ec-3652462-71	Santa Rita	Chillogallo|La Isla|Inpira|Mutualista Pichincha|Turubamba|Ciudadela Mariscal de Ayacucho|Estadio Aucas|Ribera|San Isidro|Esperanza 2|Esperanza 5C|Esperanza 5B|Esperanza 5A|Conjunto Habitacional TerraNova	-0.274424	-78.550688	1070	9400	Quito	Pichincha
+ec-3652462-72	Santa Rosa	Rincón de la Cuesta|Villa Vega|Buena Esperanza|Tola Grande|Conjunto el Nogal|Conjunto Caoba|Conjunto Bamboo|Conjunto Stella|Conjunto Tierra & Madera|Conjunto Paraíso|Conjunto Syrah|Conjunto la Cascada|Conjunto Habitacional el Molino II|Conjunto residencial Caroba 3	-0.206654	-78.389090	1359	9400	Quito	Pichincha
+ec-3652462-73	Santa Rosa de Cuendina	Vencedores|Guamba|San Luis|Cuendina|San Juan|Amaguaña|Cachaco|Simon Bolivar|Yanahuayco|La Vaquería|Carapungo Bajo|La Victoria	-0.377369	-78.489141	2237	9400	Quito	Pichincha
+ec-3652462-74	Santa Rosa de Nayón	Nayon|Tanda|San Pedro del Valle|Inchapincho|San Vicente|Miravalle|Cub Rancho San Francisco|Jacarandá|Villas del Puente|Juan Montalvo / Erika Jiménez|Vieja Hacienda|Rincón del Valle|Los Eucaliptos|La Comarca|Vista Nevada|Habitierra|Meneses Pallares|Miravalle 3|San Isidro 2|Miravalle 2|Conjunto Villa Ariana|Jardines del Este|Conjunto Indigo Gardens|Miravalle 1	-0.179537	-78.430274	2079	9400	Quito	Pichincha
+ec-3652462-75	Santo Tomás	Turubamba|Los Jasmines|San José de Guamaní|El Girón|Ciudad Jardin MZ 1	-0.333733	-78.539865	1219	9400	Quito	Pichincha
+ec-3652462-76	Solanda	El Carmen|Mayorista|Quito Sur|Santa Rita|Turubamba|La Isla|Estadio Aucas|Cusubamba Ex Registro Civil|Turubamba Bajo Ex Registro Civil	-0.271511	-78.539378	1082	9400	Quito	Pichincha
+ec-3652462-77	Tena	Chaupitena|Miranda|Conjunto Villas Prado|Conjunto Habitacional Villa Kampu	-0.329851	-78.486034	1521	9400	Quito	Pichincha
+ec-3652462-78	Terra Nostra	Los Retoños|Las Magnolias|Maria Clara|Acacias de la Armenia|Villa Renata|La Quinta|La Armenia|Toulouse Garden|Geranios V|Melissa|King II|San Virgilio|Samara IV|Newcastle|Lafayette|Portón de la Rivera|Aranjuez|Valle Cartago|Theia|Gaia|Paseo de la Armenia|Rafaela|Bosques de la Armenia 1|Acuarela|Valdeprado de la Armenia II|Valderprado de la Armenia|Armenia Gardens 2|Luxor|Estancia de la Armenia|Conjunto Chimborazo|Conjunto Mirador del Valle|Conjunto Tarento	-0.272345	-78.464900	1501	9400	Quito	Pichincha
+ec-3652462-79	Union y Progreso	San Isidro del Inca|Orquídeas del Norte|Matovelle|El Eden|Hospital Solca|Golden Gate|Terrenove II|Balcones del Eden 3|Los Olivos|Valdepenas II|Monte Alamo|Conjunto Mazzuren|Monteserrin|Sol de Oriente|Gardenia|Santa Barbara|Conjunto Residencial las Peñas|Condominio Amende|Conjunto Habitacional Kaya|Conjunto Habitat 5|Conjunto Residencial Entrepinos|La Alianza Conjunto Residencial|Condominio Farsalia|Jardines de Amagasi|Residencias Madroños	-0.146144	-78.462798	1231	9400	Quito	Pichincha
+ec-3652462-80	Urbano el Madrigal	Paluco|Puengasí|Urbano las Orquídeas|La Vicentina|Jardín del Valle|San José de Monjas|Loma Puengasi	-0.226937	-78.485241	1395	9400	Quito	Pichincha
+ec-3652462-81	Valle del Sol1	Valle Grande|San Germán|Conjunto Villas Prado|Altos de la Moya II|Urbanización el Manantial|Conjunto los Arupos|Puente de Piedra Etapa 2|Conjunto 6 de Junio - 1 etapa|Conjunto 6 de Junio-2 etapa	-0.306663	-78.488736	1567	9400	Quito	Pichincha
+ec-3652462-82	Venceremos I	San Blas|Achomec|Ciudadela la Cocha|Las Orquídeas|Ciudad Futura|El Mirador|Los Rosales|28 de Noviembre	-0.320899	-78.530450	1434	9400	Quito	Pichincha
+ec-3652462-83	Yanazarapata	San Francisco de Pinsho|La Primavera II|Lumbisí|Castell Garden|Capri|Fonté|Toscana|La Primavera|Vía Alcántara|Hacienda Malaga|Valle Hermoso|Tangara|Milano|Villaggio|San Patricio|Zagato|Andalucía|Real Alto|Los Almendros|Sevres|Bosque San Antonio|Prados de Cumbayá|Hojas Verdes|La Masia|El Remanso|San Juan|Auquí Chico|Las Hiedras|Piamonte|Montepiedra|Sepia|Lomas de Cumbayá|Puertas de Alcala|Sevres 2|Urbanización la Canada|Florencia|Vistalegre|Laredo|La Católica|La Concepción|Kassel|El Limonar 1|Conjunto Taís|Montepiedra 2|Conjunto residencial Aitana|Urbanización la Hondonada|Urbanización el Limonar 2 y 3	-0.220220	-78.446962	1940	9400	Quito	Pichincha
+ec-3652462-84	Zámbiza	Campo Alegre|San Isidro del Inca|Orquídeas del Norte|Gualo|La Libertad|La Dolorosa|San Felipe|San Miguel de Amagasi|El Batán Alto|Valdepenas II|Sierra del Moral|Los Olivos|La Alianza Conjunto Residencial|Conjunto Mazzuren|Conjunto Residencial Entrepinos|Conjunto Habitacional Kaya|Conjunto Residencial las Peñas|Conjunto Habitat 5	-0.145036	-78.449937	1630	9400	Quito	Pichincha
+ec-3652462-85	Llano Grande	Rinconada del Sol II|Ciudadela Alegría|Conjunto Residencial Santa Mónica|Conjunto Princesa - el Condado|Conjunto los Eucaliptos|Conjunto Pueblo Blanco I|Conjunto Virgen de Calderón|Conjunto Residencial San Camilo	-0.110469	-78.440163	1305	9298	Quito	Pichincha
+ec-3652462-86	Buena Esperanza	Santa Rosa|Rincón de la Cuesta|Tola Grande|Villa Vega|San Francisco de Churoloma|Conjunto Stella|Conjunto Habitacional el Molino II|Conjunto Residencial Villa Verona|Conjunto Tierra & Madera|Conjunto Bamboo|Conjunto Residencial las Hiedras|Conjunto Caoba|Jardines de Algasu|Conjunto San Andrés|Conjunto Paraíso	-0.194017	-78.382735	1677	9258	Quito	Pichincha
+ec-3652462-87	Edén del Valle	Puengasí|Loma Puengasi|San José de Monjas|Urbano el Madrigal|Puertas del sol las Acacias	-0.240108	-78.487115	1329	9100	Quito	Pichincha
+ec-3652462-88	San Jose de Collaqui	Santa Rosa|Rincón de la Cuesta|Caizán|Las Peñas|Albán|Pillagua|San Francisco de Churoloma|Buena Esperanza|Conjunto los Algarrobos|Jardines de Algasu|Conjunto Paraíso|Conjunto Tierra & Madera|Conjunto Bamboo|Conjunto Stella|Conjunto Caoba|Conjunto Habitacional el Molino II	-0.181909	-78.395329	2182	9032	Quito	Pichincha
+ec-3652462-89	Unión Popular	Turubamba|Turubamba Bajo Ex Registro Civil|Cusubamba Ex Registro Civil	-0.287019	-78.535078	1251	8986	Quito	Pichincha
+ec-3652462-90	Cutuglagua	Saguanchi|La Joya|Lourdes|San Antonio|San Miguel|Santo Domingo|El Tambo|Coral Redondo|Florencia|Mirador|Santa María|San Cristóbal|San Francisco 1	-0.371266	-78.555921	1770	8835	Quito	Pichincha
+ec-3652462-91	San José de Morán	Las Lajas|Fuerzas Unidas|San Juan de Calderón|Santa Clara Alto|Conjunto Buenaventura	-0.070994	-78.432726	1298	8739	Quito	Pichincha
+ec-3652462-92	La Chilena	La Independencia|La Libertad	-0.209889	-78.523402	1239	8687	Quito	Pichincha
+ec-3652462-93	Nueva Aurora	Abasto|San José de Guamaní|La Perla|Camilo con	-0.317851	-78.550263	1171	8685	Quito	Pichincha
+ec-3652462-94	Quitumbe	Valle del Sur|Nuevos Horizontes del Sur|Conjunto Residencial la Arcadia|Conjunto Habitacional San Felipe|Conjunto Habitacional Gran Bretaña|Conjunto Residencial Valencia I	-0.302882	-78.535551	1178	8288	Quito	Pichincha
+ec-3652462-95	Ciudadela Amazonas	Amazonas|Pifo|Chantag|El Andrango|Andrango|Wilson|La Florida de Chantag|La Isla|El Corazón|Chaupi Molino|San Francisco	-0.228352	-78.337771	2099	8257	Quito	Pichincha
+ec-3652462-96	Victoria	Cutuglagua|Santa María	-0.354414	-78.539410	1770	8217	Quito	Pichincha
+ec-3652462-97	San Francisco de los Pinos	Cooperativa Montserrat|La Lorena|Santo Domingo|Habitacional Niza	-0.264257	-78.501723	1352	8080	Quito	Pichincha
+ec-3652462-98	El Bosque	Chaupicruz|Voz de los Andes|Almendros-Datiles-Icus|Terrazas del Bosque|Granda Centeno|Plaza del Bosque|El Balcón|Condominio Balcones del Bosque|Conjunto Tierralta|Urbanización la Cascada|Conjunto Evergreen|Torres de Santa Cruz|Condominio Americano|Conjunto 1	-0.164278	-78.498515	1433	7903	Quito	Pichincha
+ec-3652462-99	Mushuk Kawsay	Plan Victoria|La Trinidad|Victoria|Matilde Álvarez|Los Pinos|El Progreso|El Rocío|EL Progreso Rocio Guamani	-0.345955	-78.554311	1143	7893	Quito	Pichincha
+ec-3652462-100	Leopold Chavez	La Dolorosa|Rumihuayco|Tumbaco|Pachosalas|La Cerámica|La Dolorosa, Tumbaco|Tumbaco Central|Ilatoa|Las Nubes|Sierra Morena|Lotización Rumihuaico|Conjunto la Danesa|Conjunto la Danesa II|Conjunto Mirabosque|Conjunto Verde Ilaló|Conjunto la Guajira|Conjunto Villa Carrara|Conjunto las Lilas|Conjunto Magnolia|Conjunto los Robles|Conjunto Nuevo Amanecer|Conjunto Trivento|Conjunto Syrah|Conjunto Terrazas de la Cerámica	-0.226425	-78.404718	1592	7874	Quito	Pichincha
+ec-3652462-101	Lomas de Monteserrín	Campo Alegre|Los Laureles|Comuna Miraflores|San Isidro del Inca|El Batán Alto|Monteserrin|Gabriel Marina|Gabriela Marina|Las Bromelias|El Inca 2|Terrazas del Moral|Sierra del Moral|Condominio Amende|Valdepenas II|Los Olivos|Condominios San Fernando|Condominios el Batan|Santa Barbara|Portal de Aragon|Jardines del Batán|Condominio los Granados|Residencias Madroños|Condominio Santa Elena|Conjunto Residencial Isla Marchena|Conjunto Residencial la Maestranza	-0.160489	-78.459037	1629	7865	Quito	Pichincha
+ec-3652462-102	Maldonado	Las Acacias|La Florida|Pinar|El Carmen|Zaldumbide|Baker|Pinar Alto|Los Olivares|El Bosque|Olivos|Torres del Pinar|Plaza del Bosque|Conjunto Evergreen|Conjunto Tierralta|Conjunto Residencial Nortesol|Conjunto 1	-0.151642	-78.490966	1255	7610	Quito	Pichincha
+ec-3652462-103	San Francisco de Oyacoto	Santa Anita|San Miguel de Común Bajo|La Capilla|San Miguel del Común|Tinallo	-0.110520	-78.404340	2035	7432	Quito	Pichincha
+ec-3652462-104	Atahualpa e	Villaflora|La Magdalena|El Camal|Pablo Huras	-0.247843	-78.524524	889	6915	Quito	Pichincha
+ec-3652462-105	La Inmaculada Concepción	Lomas de la Concepción|La Concepción|San Elias|Las Retamas|Santa Teresa de Pintag|La Floresta|Cashapamba|San Francisco de Alpahuma|Conjunto|Conjunto Militar|Conjunto Habitacional|Conjunto Habitacional Cashapamba	-0.328285	-78.411357	1961	6491	Quito	Pichincha
+ec-3652462-106	El Blanqueado	Uyumbicho|Amaguaña|La Isla|La Vaquería|Angamarca|Conjunto el Manzanito	-0.385660	-78.513051	1612	6075	Quito	Pichincha
+ec-3652462-107	Las Viñas	El Sauce|Huertos de Pillagua|Pillagua|La Viña|San Pellegrino|Chambalá|San Jorge|Urbanización la Viña|Santa Inés|Meneses Pallares|El Aromito|Villa Canova|Jardines de Santa Inés|Conjunto la Cascada|Conjunto la Tizona|Portal de Cumbaya No. 1	-0.199528	-78.409625	1438	5797	Quito	Pichincha
+ec-3652462-108	Greenfield	Blue Garden|Roble Antiguo|Campani II|Altos de la Moya II|San Germán|Conjunto Andorra|Conjunto Habitacional Sabadell|Conjunto Habitacional Maracaibo 1	-0.304083	-78.469113	946	4472	Quito	Pichincha
+ec-3652462-109	San José de Puembo	La Florida de Chantag|Chaupi Molino|Nueva Andalucía|San Francisco	-0.206474	-78.344295	1673	4171	Quito	Pichincha
+ec-3652462-110	Santa Clara		-0.281467	-78.584167	1113	3511	Quito	Pichincha
+ec-3652462-111	Bella Aurora	San Felipe|San Miguel de Amagasi|Colinas del Edén|La Alianza Conjunto Residencial	-0.131014	-78.456759	760	3470	Quito	Pichincha
+ec-3652462-112	Sangolqui	Urbanización la Colina|ESPE|Los Viñedos|Terranova|Conjunto Habitacional Terracota D|Conjunto Habitacional Terracota H|Conjunto Habitacional Terracota B|Conjunto Habitacional Terracota a	-0.320976	-78.450397	982	3373	Quito	Pichincha
+ec-3652462-113	San José Alto	San Pedro del Tingo|San José del Tingo|El Fortin|Valencia Plaza|Sueño Azul|San José|Micaela|Piazza Nova|Rincón Aleman|Orion|Cifucia Constructores Cía Ltda|Conjunto Residencial	-0.283875	-78.443292	1067	3229	Quito	Pichincha
+ec-3652462-114	Sorialoma	Guangopolo|Rumiloma|La Toglla|Balcones de Guayacando Paquihuco|San Virgilio	-0.255962	-78.448249	1589	3031	Quito	Pichincha
+ec-3652462-115	Virgen de Lourdes	Bellavista|Sarahurco|La Merced|San Marcos|San Francisco de Baños	-0.286325	-78.406451	1349	3026	Quito	Pichincha
+ec-3652462-116	Conjunto Valle Monte Real		-0.076415	-78.456510	896	2810	Quito	Pichincha
+ec-3652462-117	Comite del Pueblo	Puertas del Sol	-0.111470	-78.472734	932	2711	Quito	Pichincha
+ec-3652462-118	Carapungo Bajo	Yanahuayco|Cachaco|Carapungo Alto|Amaguaña	-0.366054	-78.497694	1243	2708	Quito	Pichincha
+ec-3652462-119	San Pedro Claver	Conjunto Maria Amelia|Bloque ADG a	-0.133593	-78.492880	797	2688	Quito	Pichincha
+ec-3652462-120	San Carlos	Santa Rosa|La Joya|Tambillo|San José de Oyambarillo|Alpachaca|Yaruqui|El Vergel	-0.171973	-78.332100	1768	2607	Quito	Pichincha
+ec-3652462-121	El Batan	El Rosario|La Victoria|Chachil|Santa Inés	-0.341261	-78.382622	1614	2464	Quito	Pichincha
+ec-3652462-122	Tenerías	La Leticia|Comunidad Catzuqui de Velasco	-0.060882	-78.518281	1459	2143	Quito	Pichincha
+ec-3652462-123	Cotogchoa	Leticia|Miraflores|Cuendina Albornoz	-0.371401	-78.453320	1309	1932	Quito	Pichincha
+ec-3652462-124	Turubamba	Ciudad Jardin Mz 12|Ciudad Jardin MZ 1|Torres del Jardin	-0.335457	-78.526934	846	1903	Quito	Pichincha
+ec-3652462-125	Guápulo	Gonzalez Suarez|La Paz|Altos de Guápulo|Conjunto los Conquistadores	-0.202015	-78.474905	948	1806	Quito	Pichincha
+ec-3652462-126	Urbanización el Manantial		-0.318776	-78.500685	1074	1586	Quito	Pichincha
+ec-3652462-127	Simon Bolivar	Eloy Alfaro|La Victoria	-0.364414	-78.469803	874	1485	Quito	Pichincha
+ec-3652462-128	Lote Rural		-0.178000	-78.514758	704	1458	Quito	Pichincha
+ec-3652462-129	La Alameda		-0.218098	-78.500186	538	1387	Quito	Pichincha
+ec-3652462-130	Palugo		-0.246006	-78.333949	856	1385	Quito	Pichincha
+ec-3652462-131	Sur de Quito		-0.284746	-78.473325	532	1361	Quito	Pichincha
+ec-3652462-132	Ontaneda Alta		-0.297574	-78.505184	751	1217	Quito	Pichincha
+ec-3652462-133	Comunidad Catzuqui de Velasco	La Leticia	-0.065095	-78.508718	1128	1174	Quito	Pichincha
+ec-3652462-134	Oeste de Quito		-0.279436	-78.573562	582	1167	Quito	Pichincha
+ec-3652462-135	Norte de Quito 3		-0.100681	-78.534759	724	1159	Quito	Pichincha
+ec-3652462-136	Bellamaria Santa Rosa	Los Álamos|Los Girasoles|Milán Conjunto Residencial|Green Life Conjunto Residencial|Urbanización la Pampa 2	-0.038467	-78.444282	744	1112	Quito	Pichincha
+ec-3652462-137	Puertas del sol las Acacias		-0.253101	-78.476445	767	1073	Quito	Pichincha
+ec-3652462-138	Norte de Quito 4		-0.073761	-78.483033	680	1060	Quito	Pichincha
+ec-3652462-139	Alpachaca	Santa Rosa	-0.172362	-78.341165	945	1052	Quito	Pichincha
+ec-3652462-140	Norte de Quito 5		-0.082758	-78.528975	847	1008	Quito	Pichincha
+ec-3652462-141	Miranda		-0.331126	-78.501711	727	992	Quito	Pichincha
+ec-3652462-142	Conjunto San Sebastian II y III	Conjunto San Sebastian 1	-0.099438	-78.431603	394	986	Quito	Pichincha
+ec-3652462-143	Este de Quito		-0.269670	-78.349698	793	962	Quito	Pichincha
+ec-3652462-144	El Condado		-0.105224	-78.525810	518	922	Quito	Pichincha
+ec-3652462-145	Sequia	San Francisco de la Tola Grande|Plazapamba	-0.237766	-78.380741	826	911	Quito	Pichincha
+ec-3652462-146	Este de Quito 2	Bellavista	-0.189631	-78.471009	642	907	Quito	Pichincha
+ec-3652462-147	Panecillo	La Recoleta|Conjunto Habitacional la Colina	-0.231878	-78.515716	488	841	Quito	Pichincha
+ec-3652462-148	Oeste de Quito 2		-0.229771	-78.537366	493	799	Quito	Pichincha
+ec-3652462-149	Templete de Alfaro	Portón de Marte|El Zaidín|El Prado Conjunto Residencial|Conjunto Irazú|Conjunto Balmoral|Conjunto Andrea	-0.088142	-78.488312	858	724	Quito	Pichincha
+ec-3652462-150	Lloa		-0.245845	-78.582707	599	689	Quito	Pichincha
+ec-3652462-151	La Libertad		-0.359482	-78.514365	752	664	Quito	Pichincha
+ec-3652462-152	La Muela	San José|Cununyacu	-0.226925	-78.426593	631	661	Quito	Pichincha
+ec-3652462-153	Este de Quito 3	San Vicente	-0.147327	-78.339387	1093	649	Quito	Pichincha
+ec-3652462-154	Nueva Ciudad		-0.131003	-78.409662	553	647	Quito	Pichincha
+ec-3652462-155	San Juanito		-0.330422	-78.368563	928	634	Quito	Pichincha
+ec-3652462-156	Leticia	Cuendina Albornoz|El Pino	-0.375071	-78.462419	813	589	Quito	Pichincha
+ec-3652462-157	Guantugloma	Queserachupa|Manzanapugro|Sarahurco|La Alcantarilla No. 2	-0.274672	-78.394265	1145	584	Quito	Pichincha
+ec-3652462-158	Santa Teresa de Pintag		-0.344403	-78.411418	672	572	Quito	Pichincha
+ec-3652462-159	Este de Quito 4		-0.148682	-78.385823	743	546	Quito	Pichincha
+ec-3652462-160	Norte de Quito 6		-0.084665	-78.516197	357	526	Quito	Pichincha
+ec-3652462-161	Sur de Quito 2		-0.288058	-78.551835	589	524	Quito	Pichincha
+ec-3652462-162	Santa Ana	San Vicente	-0.313028	-78.372052	899	515	Quito	Pichincha
+ec-3652462-163	Este de Quito 5	Zambiza	-0.140814	-78.408991	657	504	Quito	Pichincha
+ec-3652462-164	La y		-0.361945	-78.399072	815	485	Quito	Pichincha
+ec-3652462-165	San Jorge		-0.054632	-78.501380	930	468	Quito	Pichincha
+ec-3652462-166	Cochapamba		-0.144152	-78.518613	497	450	Quito	Pichincha
+ec-3652462-167	Sector Cushing		-0.353884	-78.404298	733	438	Quito	Pichincha
+ec-3652462-168	Reino de Quito	Ciudadela Reino de Quito	-0.253900	-78.562494	366	431	Quito	Pichincha
+ec-3652462-169	San Juan de la Tola		-0.355275	-78.390860	669	401	Quito	Pichincha
+ec-3652462-170	Guambi		-0.173875	-78.347451	552	353	Quito	Pichincha
+ec-3652462-171	La Cristalina		-0.300661	-78.579737	490	335	Quito	Pichincha
+ec-3652462-172	Este de Quito 6		-0.242009	-78.468847	788	332	Quito	Pichincha
+ec-3652462-173	Sur de Quito 3		-0.350126	-78.514067	779	316	Quito	Pichincha
+ec-3652462-174	La Alcantarilla No. 2		-0.265157	-78.392342	789	314	Quito	Pichincha
+ec-3652462-175	Este de Quito 7		-0.247616	-78.371329	456	311	Quito	Pichincha
+ec-3652462-176	Itchimbia		-0.210899	-78.469697	520	295	Quito	Pichincha
+ec-3652462-177	La Vaquería		-0.393660	-78.503613	544	291	Quito	Pichincha
+ec-3652462-178	Este de Quito 8		-0.180442	-78.335019	467	271	Quito	Pichincha
+ec-3652462-179	Sur de Quito 4		-0.355388	-78.579342	515	255	Quito	Pichincha
+ec-3652462-180	San José de Tipan		-0.346323	-78.398945	523	219	Quito	Pichincha
+ec-3652462-181	Alcantarillas		-0.249339	-78.365262	423	215	Quito	Pichincha
+ec-3652462-182	Este de Quito 9		-0.291199	-78.354068	503	213	Quito	Pichincha
+ec-3652462-183	Norte de Quito 7		-0.076093	-78.491998	382	199	Quito	Pichincha
+ec-3652462-184	Olalla		-0.248763	-78.385848	655	199	Quito	Pichincha
+ec-3652462-185	El Olimpo		-0.399097	-78.494314	449	193	Quito	Pichincha
+ec-3652462-186	La Cocha		-0.260713	-78.352166	352	192	Quito	Pichincha
+ec-3652462-187	Sur de Quito 5	La Libertad	-0.384799	-78.424577	502	187	Quito	Pichincha
+ec-3652462-188	El Belén		-0.390597	-78.566069	525	178	Quito	Pichincha
+ec-3652462-189	Norte de Quito 8		-0.058090	-78.492244	493	178	Quito	Pichincha
+ec-3652462-190	Cashaloma		-0.256679	-78.374194	371	168	Quito	Pichincha
+ec-3652462-191	Chuspiyacu		-0.263542	-78.377011	408	162	Quito	Pichincha
+ec-3652462-192	El Pino		-0.372008	-78.466924	349	157	Quito	Pichincha
+ec-3652462-193	Armero		-0.195905	-78.518629	300	150	Quito	Pichincha
+ec-3652567-1	Lotización A.D.U.T.E.Q	Lotización Juan Javier|Ciudadela Mi Pais|Lotización el Bosque|Ciudadela Tungurahuense|Lotización San Vicente|Lotización Jorge Castro|Lotización la Rosita|Lotización María Elena|Lotización Chóez|Lotización Miraflores|ASO. de Empleados U.T.E.Q|Ciudadela A.D.U.T.E.Q #1|El Guayacán|Lotización Jerusalen|Lotización Jorge Ochoa|Lotización el Desquite|Lotización San Ignacio|Lotización la Chachita|Lotización la Carmita|7 de Octubre|Lotización SAN Andres #1|San Jorge|Lotización Gamarra|Lotización Hugo Silva|Lotización San Andrés #2|Lotización la Carolina|Lotización los Sauces|Lotización los Geranios|San Jose Sur|Lotización Osorio Mora|El Desquite|Lotización Manfre|La Virginia|Urbano Nuevo Amanecer#2|ASO. de Empleados U.T.E.Q #1|Lotización Nuevo Amanecer|Lotización el Mirador #2|LA Arboleda|Ciudadela la Salud 2da Etapa|Ciudadela la Salud 1era Etapa|Lotización Desquite #3|Sociedad Union Obrera 9 de Octubre|URB. el Guayacan	-1.053751	-79.475790	1800	9400	Quevedo	Los Ríos
+ec-3652567-2	Lotización San Antonio	San Camilo|San Camilo Norte|Santa Marianita|Lotización Dalito|Promejoras|Lotización Karina Manzana B|Lotización la Palmira|Chapulos|Salvador Allende|25 de Abril|Lotización las Orquideas|Valdramina Alta|Lotización Girasol|Josefina 2|15 de Noviembre|Lotización Leonel Secaira|Josefina 1|Lotización Jardines del Este|Buena Suerte #2|Buena Suerte #1	-1.030998	-79.451168	1420	9400	Quevedo	Los Ríos
+ec-3652567-3	San Cristobal	Las Palmeras|El Pital|Las Palmas|La Cima|Lotización el Porvenir|Colina de los Naranjos|La Judith|Lotización el Guayabo|Playa Grande|Libertad|El Pital 1|Lotización las Mercedes|Lotización Girasol|Elena Maria|Salvador Allende|Isla del Rio Quevedo|Nicolas Infante Diaz|Valdramina Alta|Lotización Jardines del Este|Buena Suerte #1|Buena Suerte #2|Josefina 2|15 de Noviembre|25 de Abril|Josefina 1	-1.003524	-79.444224	2492	9400	Quevedo	Los Ríos
+ec-3652567-4	San Jose Sur	Progreso|El Guayacán|Lotización los Geranios|Lotización el Sol|Lotización America|Lotización los Laureles|Lotización San Vicente|Viva Alfaro|Ciudadela Tungurahuense|Lotización Juan Javier|Lotización Manfre|Lotización San Ignacio|Lotización el Bosque|Lotización los Almendros|El Desquite|Lotización el Mirador|Lotización Miraflores|Lotización Chóez|Lotización María Beatriz Chang|San Jorge|Lotización la Carmita|Ciudadela Mi Pais|La Loreto|Lotización la Rosita|7 de Octubre|Lotización Jerusalen|Lotización Jorge Castro|Lotización A.D.U.T.E.Q|Lotización SAN Andres #1|Lotización San Andrés #2|Lotización el Mirador #2|Ciudadela A.D.U.T.E.Q #1|URB. el Guayacan|Cooperativa 17 de Marzo|LA Arboleda|ASO. de Empleados U.T.E.Q #1|Ciudadela la Salud 1era Etapa|Lotización Vicente Chang Luey 2|Ciudadela la Salud 2da Etapa	-1.041938	-79.476969	1435	9400	Quevedo	Los Ríos
+ec-3652567-5	Venus del Rio Quevedo	Nicolas Infante Diaz|Lotización las Mercedes|Los Almendros|Lotización Emperatriz|Ciudadela Carlos Julio|Ciudadela de Militares|San Rafael|Nueva Esperanza|Playa Grande|Santa Ana|Lotización Gritos de Libertad|Kennedy|Lotización Nuevo Amanecer|Cooperativa Luis Noboa Icaza|Lotización las Tolas #1|20 de Febrero|Sector Virgen del Cisne	-1.006693	-79.469359	1489	8892	Quevedo	Los Ríos
+ec-3652567-6	Damificados de Playa Grande	20 de Febrero|Lotización las Tolas #2|Lotización Nuevo Amanecer|Venus del Rio Quevedo|Lotización las Tolas #1|Sector Virgen del Cisne|Lotización Ciudad del Norte|Lotización Gritos de Libertad	-0.991401	-79.472581	1367	3911	Quevedo	Los Ríos
+ec-3652567-7	San Camilo	Lotización las Orquideas|Lotización la Palmira|El Desquite|Lotización Karina Manzana B|Lotización Leonel Secaira	-1.040835	-79.461620	859	3187	Quevedo	Los Ríos
+ec-3652567-8	Lotización los Sauces	Lotización Gamarra|Lotización la Carolina|Privada Palmar del Sol	-1.062212	-79.492107	833	897	Quevedo	Los Ríos
+ec-3652567-9	Lotización los Almendros	Lotización Vicente Chang Luey 2|Cooperativa 17 de Marzo	-1.040117	-79.490754	615	710	Quevedo	Los Ríos
+ec-3652567-10	Oeste de Quevedo		-1.051796	-79.496457	913	506	Quevedo	Los Ríos
+ec-3652584-1	Oeste de Puyo		-1.497331	-78.013387	1164	2865	Puyo	Pastaza
+ec-3652941-1	Chalet del Norte	Los Rosales|Valdivia|San Luis|Ciudad del Norte|María Grazzia|Portón del Norte|Villas Alaya|Las Américas|Terra Nostra|Villa Nueva|Rey Saúl|Aqualina|Villa Rica|Balcones de Altavista|San Fernando|Urbanización la Coruña|Urbanizaciòn Girasoles|Mercedes|Siloé ll|Portal del Valle|Pedernales|San Marino|Los Álamos|El Refugio|Ceibos del Norte|Portón del valle|Rincón del Sol|Horizonte|Porto Nuevo 2|Condominio Altavista|Predio I-16|Predio I-15|Predio I-1|Predio I-14|Urbanización|Predio I-13|Predio I-2|Predio I-12|Predio K-5|Predio I-3|Predio I-4|Predio I-11|Predio J-1|Predio I-5|Predio I-10|Predio J-2|Predio I-6|Predio J-16|Predio J-3|Predio I-9|Predio B-28|Predio J-15|Perdio I-7|Predio J-4|Predio B-27|Predio J-14|Predio J-5|Predio I-8|Predio B-26|Predio A-1	-1.032176	-80.472246	1725	9400	Portoviejo	Manabí
+ec-3652941-2	Ciudad San Gregorio	Bicentenario	-1.064692	-80.475552	1522	9400	Portoviejo	Manabí
+ec-3652941-3	Santa Gema	Marbella|Fuentes del Río|Rincón del Sol|Pedernales|Mercedes|Urbanizaciòn Girasoles|San Marino|Capitán Santana|Portal del Valle|El Refugio|Urbanización|Urbanización el Madrigal|Villa Rica|Condominio Miravalle|Porto Nuevo 2|Conjunto habitacional Siloé|Conjunto Habitacional las Piedras|Conjunto habitacional la Finca|Condominio Villas de Juanambú	-1.051906	-80.483299	1538	9400	Portoviejo	Manabí
+ec-3652941-4	Urbanización la Riviera	Ciudadela San Francisco	-1.073181	-80.452044	1469	9400	Portoviejo	Manabí
+ec-3652941-5	Los Rosales	Barú Jardín|Guayabo|Saquitopo|Arco Iris|Ceibos del Norte|Horizonte|Mía Victoria|Urbanización|Terra Nostra|Predio B-15|Predio A-10|Predio B-14|Predio A-11|Predio B-13|Predio B-16|Predio B-12|Predio A-9|Predio B-17|Predio B-11|Predio A-8|Predio B-18|Predio B-10|Predio A-7|Predio B-19|Predio A-6|Predio B-20|Predio B-9|Predio J-9|Predio A-5|Predio B-21|Predio B-8|Predio J-10|Predio A-4|Predio B-22|Predio B-7|Predio J-11|Predio J-8|Predio A-3|Predio B-23|Predio J-12|Predio J-7|Predio A-2|Predio B-24|Predio J-13|Predio J-6|Predio A-1|Predio B-25|Predio J-5|Predio J-14|Predio I-8|Predio B-26|Predio J-4|Predio B-27|Predio J-15|Perdio I-7|Predio I-9|Manzana e|Predio J-3|Predio B-28|Predio J-16	-1.009358	-80.467106	2500	9146	Portoviejo	Manabí
+ec-3652941-6	El Limón	Los Ángeles|Urbanización|Urbanización la Riviera	-1.089122	-80.431985	2264	6479	Portoviejo	Manabí
+ec-3652941-7	Urbanización el Manantial		-1.024628	-80.492890	1209	2920	Portoviejo	Manabí
+ec-3652941-8	Fátima		-1.058731	-80.438012	896	2904	Portoviejo	Manabí
+ec-3652941-9	Oeste de Portoviejo		-1.043928	-80.500043	844	1463	Portoviejo	Manabí
+ec-3652941-10	Los Ángeles	El Limón	-1.095204	-80.413366	933	1424	Portoviejo	Manabí
+ec-3652941-11	Oeste de Portoviejo 2		-1.070645	-80.498993	827	1375	Portoviejo	Manabí
+ec-3652941-12	Este de Portoviejo		-1.071601	-80.433380	871	1240	Portoviejo	Manabí
+ec-3652941-13	Oeste de Portoviejo 3		-1.069102	-80.489663	482	598	Portoviejo	Manabí
+ec-3652941-14	Portal de los Bosques	Urbanización el Prado	-1.049286	-80.468077	339	386	Portoviejo	Manabí
+ec-3652941-15	Norte de Portoviejo		-1.032484	-80.454353	516	385	Portoviejo	Manabí
+ec-3652941-16	Oeste de Portoviejo 4		-1.081006	-80.500077	380	252	Portoviejo	Manabí
+ec-3652941-17	Oeste de Portoviejo 5		-1.076095	-80.512185	474	204	Portoviejo	Manabí
+ec-3652941-18	San Pablo		-1.046094	-80.439320	327	194	Portoviejo	Manabí
+ec-3652941-19	Norte de Portoviejo 2		-0.989121	-80.450850	459	181	Portoviejo	Manabí
+ec-3652941-20	Cuatro Esquinas		-1.033255	-80.398256	458	169	Portoviejo	Manabí
+ec-3652977-1	Conjunto Viñas de Pomasqui	Conjunto Habitacional Sirah|Conjunto Habitacional Sirah 2	-0.035910	-78.453158	371	194	Pomasqui	Pichincha
+ec-3653015-1	Norte de Playas		-2.618233	-80.394804	1523	7315	Playas	Guayas
+ec-3653015-2	Este de Playas		-2.644869	-80.377312	1110	4471	Playas	Guayas
+ec-3653015-3	Oeste de Playas		-2.626057	-80.402747	576	1394	Playas	Guayas
+ec-3653015-4	Norte de Playas 2		-2.618157	-80.379890	585	582	Playas	Guayas
+ec-3653015-5	Este de Playas 2		-2.630765	-80.370282	300	247	Playas	Guayas
+ec-3653403-1	Las Nieves	Tierra Prometida|Patria Nueva|Los Laureles|Los Girasoles|Lomas de Pasaje|Simon Bolivar|Nuevos Horizontes 1|Brisas del Jubones|Loma Pelada|Colinas del Sur|Hrds Moreno|Delagdo Mora|Urbano 11 de Nov|Nuevos Horizontes 2|Choferes 1|Naranjo1|Pasaje Libre	-3.328654	-79.788249	1033	3282	Pasaje	El Oro
+ec-3653403-2	El Deportista	Urbano los Angeles|Urbano Buen Pastor|San Vicente	-3.344201	-79.815736	671	835	Pasaje	El Oro
+ec-3653403-3	Urbano Dr. José Tapia	El Cangrejo|Urbano los Jardines|Santa Martha|Luchar es Patria	-3.344854	-79.802969	616	645	Pasaje	El Oro
+ec-3653403-4	Urbano Mogirfa	Urbano las Gaviotas|Las Monjas 2|Las Monjas 1|Santa Ana|Apolinario Barreto|Rosita	-3.325146	-79.826525	605	454	Pasaje	El Oro
+ec-3653403-5	Puerto Garzon	Cerro Picón	-3.310372	-79.799675	754	230	Pasaje	El Oro
+ec-3653693-1	San Nicolas	Conjunto Nuevo Milenium|Conjunto Casa Miranda|Conjunto|Conjunto los Pinos|Conjunto Jardines de Otavalo	0.243557	-78.261191	1765	6948	Otavalo	Imbabura
+ec-3653693-2	Calpaquí	Huacsara	0.209263	-78.252713	970	1380	Otavalo	Imbabura
+ec-3653693-3	La Banda	Yambiro|San Juan Alto	0.234269	-78.280977	764	504	Otavalo	Imbabura
+ec-3653693-4	Imbabuela Alto		0.206023	-78.270233	324	175	Otavalo	Imbabura
+ec-3654215-1	Chirijos	Camilo Andrade	-2.118216	-79.581103	1541	9400	Milagro	Guayas
+ec-3654215-2	Ciudadela San Camilo	Quinta Patricia	-2.152948	-79.602764	1802	9400	Milagro	Guayas
+ec-3654215-3	Ernesto Seminario	Ipanema	-2.139964	-79.581787	1375	9400	Milagro	Guayas
+ec-3654215-4	Coronel Enrique Valdez	Matilde|Ciudadela San Camilo|Quinta Patricia	-2.138796	-79.610351	1382	9207	Milagro	Guayas
+ec-3654215-5	Ipanema		-2.153388	-79.582804	1562	7347	Milagro	Guayas
+ec-3654215-6	La Granja		-2.117027	-79.597256	470	986	Milagro	Guayas
+ec-3654215-7	Este de Milagro		-2.116975	-79.566494	704	748	Milagro	Guayas
+ec-3654215-8	Este de Milagro 2		-2.151233	-79.563386	554	319	Milagro	Guayas
+ec-3654215-9	Este de Milagro 3		-2.147266	-79.569483	463	284	Milagro	Guayas
+ec-3654215-10	Oeste de Milagro		-2.119704	-79.609388	413	213	Milagro	Guayas
+ec-3654410-1	Buena Vista	Ciudadela los Eléctricos|Ciudadela Universitaria|La Época|Abdón Calderón|Las Acacias|El Mediterráneo|Manta Central|Lomas de Barbasquillo|Portal del Sol|San Carlos|Ciudadela Barbasquillo|Umiña|Los Algarrobos|Manta Tennis|Santa Martha|Pedro Balda|Santa Mónica|Ciudadela Naval|Los Jardines|Libertad|Ciudad del Sol|San Rafael|Villaventura|Perpetuo Socorro|Plaza Cultural Centenario|Barbasquillo|Santa Bárbara|La Jolla|Condominio Barlovento|Condominios la Fabella II|Tienda|Condominio Terrazas del Conde	-0.953261	-80.745254	1588	9400	Manta	Manabí
+ec-3654410-2	El Progreso	Eloy Alfaro|Jipijapa|Ciudadela la Aurora	-0.986035	-80.703836	994	9400	Manta	Manabí
+ec-3654410-3	Mar y Cielo	Villamarina|Costa Azul|Niño Jesús|San José|Valle Hermoso|Divino Niño|Millenium|Horizonte Azul|Los Almendros|Los Cactus|El Palmar|Metropoliss|Betania|Los Girasoles|San Patricio|Conjunto Residencial Vittoria	-0.963949	-80.675466	1753	9400	Manta	Manabí
+ec-3654410-4	Maria Auxiliadora #2	Eloy Alfaro	-0.977257	-80.708073	955	9400	Manta	Manabí
+ec-3654410-5	Monte Olivo		-0.981525	-80.685835	1249	9400	Manta	Manabí
+ec-3654410-6	Tarqui	Jocay	-0.966177	-80.712983	1055	9400	Manta	Manabí
+ec-3654410-7	Urbirrios	Los Geranios|Los Ángeles|Palo Santo|Cdla. Azteca|Cdla. da Vinci|Vía Marina|Nuevo Manta|Santa María	-0.980057	-80.722612	1338	9400	Manta	Manabí
+ec-3654410-8	Los Esteros	El Palmar|Los Cactus|Divino Niño|Ciudadela Rocafuerte|Villas del Seguro|Puerta del Sol|Urbanización la Campiña|Cdl. de la Policía Nacional	-0.968659	-80.692845	1206	9385	Manta	Manabí
+ec-3654410-9	Leónidas Proaño	Jipijapa|Monte Olivo|El Progreso|Santa Ana|Ciudad Jardín|Flor Medranda de Chancay|Renacer|Belo Horizonte|Monterrey	-0.994962	-80.696392	1318	8273	Manta	Manabí
+ec-3654410-10	Ciudadela Rocafuerte	Rumiñahui|La Florita|Cenepa|Maratea|Puerta del Sol|Cdl. de la Policía Nacional|Puerto del Sol 2	-0.956033	-80.702447	1154	8256	Manta	Manabí
+ec-3654410-11	Villa María Colonial	Las Cumbres|Riveras del Río|Nueva Comunidad Río Manta|Libertad|Bella Vista|San Antonio|Colinas de Jocay|15 de Septiembre|Sariland|Santa Martha|Los Jardines|Vía Marina|Santa Fe|5 de Junio|4 de Noviembre|Conjunto Habitacional Villa María|Condominio Terrazas del Conde	-0.964897	-80.729106	1248	7885	Manta	Manabí
+ec-3654410-12	Sí Vivienda	Tierra Santa|Cielito Lindo|Ceibo Renacer|Santa Isabella|San Eloy|Nuevo Manta|Cdla. Azteca|Santa Ana|30 de Agosto|Urbirrios 2|Villanueva del Bosque	-0.999972	-80.719627	1568	6480	Manta	Manabí
+ec-3654410-13	Jesús de Nazareth	Ciudad del Sol|Villaventura|Villa Real|Mar Azul|Tienda	-0.965176	-80.757289	969	2472	Manta	Manabí
+ec-3654410-14	La Revancha	La Revancha 2	-0.998548	-80.739083	963	2084	Manta	Manabí
+ec-3654410-15	Altos de Manta Beach	Manta Beach|Álamo|Porto Manta|Villa Real	-0.954465	-80.762309	687	1183	Manta	Manabí
+ec-3654410-16	Sur de Manta		-0.988454	-80.753665	758	817	Manta	Manabí
+ec-3654410-17	Ciudad del Mar	Marina Blue|San Mateo	-0.952805	-80.771710	648	406	Manta	Manabí
+ec-3654410-18	Manta Azul		-0.962967	-80.765505	472	367	Manta	Manabí
+ec-3654410-19	Sur de Manta 2		-0.979737	-80.745361	506	262	Manta	Manabí
+ec-3654533-1	Bellavista	Urbano el Condado|Ciudadela la Seca|El Condado|Villa Fora|La Garzota|Plastioro|Licha Pobres Este|La Ferroviaria|Los Algarrobles|Licha Pobres Org|Cdla la Aurora|Santa Ines|Urdesa Este|La Primavera|Cdla Unioro|Rayito de Luz|Urbano Servidor Universitario|24 Septiembre|Lotización Condado 3|Las Acacias|Puerta del Sol|Porto Verdella|Palermo|Ciudad Verde|Ciudad Palmera|Manzana a|Manzana H|Manzana G|Manzana C|Manzana B|Manzana F|Manzana I|Manzana e|Manzana D|Conjunto Residencial Oro Plaza	-3.273676	-79.929603	1564	9400	Machala	El Oro
+ec-3654533-2	Hipolito Alvarez	Simon Bolivar|Licha Pobres Org|Cdla la Aurora|Cdla Daquilema|Licha Pobres Este|Cdla Unioro|La Ferroviaria|Urdesa Este|La Garzota|Cdla los Jardines|Plastioro|Urbano Esteban Quirola|Cdla Machala Occidental|Urbano Quirola|Bellavista|Villa Fora|El Bosque|Urbano el Condado|Urbano Gemenis|24 Septiembre|Urbanización la Carolina|Palma Dorada|Manzana e|Manzana F|Manzana G|Manzana I|Manzana H|Manzana a|Manzana D|Manzana B|Manzana C|Conjunto Residencial Oro Plaza	-3.268618	-79.943370	1277	9400	Machala	El Oro
+ec-3654533-3	Justicia Popular	Nueva Esperanza|Sauces 2|Los Sauces|Federico Páez|Miracielo|Sauces 1|10 de Septiembre|Sector 5|Sector 4|Sector 6|Sector 1|Sector 2|Sector 3	-3.243082	-79.955977	1321	9400	Machala	El Oro
+ec-3654533-4	Los Esteros	Salinas|Ciudadela del Iees|Virgen de Fatima|La Paz|Urbano los Esteros|Los Pinos|Gonzáles Rubio|Las Tinas|LA Sapera|Abdala Bucaram|Ciudadela Patria Nueva|Carmen Bautista|Lago de Capeira|Martha Bucaram|Los Ceibos|Venecia|Blanca Garcia de Alvares|LA Barraca|Mario Minuche|Abdon Calderon|Puerto Azul|El Pacifico|Empleados Banco de Fomento|Miraflores|22 de Mayo|Urseza 3 Sector 1|Simon Bolivar|Harry Alvarez Garcia|La Union|Tiwinza|Virgen del Cisne|24 de Mayo|Las Tinas 2|Primero de Abril|Empleados de Autoridad Portuaria|Las Tinas 3|12 de Noviembre|8 de Noviembre|9 de Octubre|25 de Diciembre	-3.252586	-79.978879	1376	9400	Machala	El Oro
+ec-3654533-5	Lotización la Primavera	Machala Libre|Israel|Viviendas Populares|Los Algarrobos|Mi Casa|Los Sauces|Urbano Oasis|Urbano los Andes|Santa Elena|Urseza 2|Sauces 1	-3.247162	-79.941886	1235	9400	Machala	El Oro
+ec-3654533-6	Urbano los Andes	Urbano Oasis|Urbano San Gregorio|Mi Casa|Los Algarrobos|Rayito de Luz|Urdesa Este|Los Algarrobles|Cdla Unioro|Viviendas Populares|Santa Elena|Cdla Machala Occidental|La Primavera|Urseza 2|24 Septiembre|Lotización Condado 3|16 de Marzo|Palma Dorada|Urbanización la Carolina|Conjunto Residencial Oro Plaza	-3.255933	-79.936218	1250	9400	Machala	El Oro
+ec-3654533-7	Lilian Maria II	Machalilla|Voluntad de Dios|Liceo Interamericano|Olivia Fadul de Alvarez|El Camen|Jaime Roldos a|Florida Sect. 4|Florida Sect. 2|Maternidad del Sur|Venezuela|San Francisco|Los Girasoles|El Bosque|Las Acacias|Asociación de Empleados HTD|Urbano Gemenis|Lotz. San Ramón|Orquideas|Florida Sect. 5|Florida Sect. 3|Periodista|Florida Sect. 6|Nuevo Pilo|Urbano Quirola|Gabiotas|Urbano Esteban Quirola|El Bosque n5|Florida|Cooperativa 13 de Abril|Florida Sect. 7|12 de Mayo	-3.276906	-79.959060	1310	8984	Machala	El Oro
+ec-3654533-8	Camara de Industrias	Carretas del Sur|Sindicato Choferes|Brisas del Mar|Pampas de Pilo|Gabiotas|San Jacinto|Nuevo Pilo|Periodista|Orquideas|San Martin|Abdon Calderon|Los Girasoles|Jaime Roldos a|Martha Bucaram|25 de Diciembre|8 de Noviembre|9 de Octubre	-3.266809	-79.970712	1122	6961	Machala	El Oro
+ec-3654533-9	Norte de Machala		-3.247826	-79.967220	450	1906	Machala	El Oro
+ec-3654533-10	Este de Machala		-3.248407	-79.920625	454	956	Machala	El Oro
+ec-3654533-11	Los Ceibales 2		-3.312986	-79.953797	950	816	Machala	El Oro
+ec-3654533-12	Los Angeles	Puertas del Sol|Portal de Barú|Milanova 2	-3.297187	-79.956725	862	674	Machala	El Oro
+ec-3654533-13	Arboleia		-3.284962	-79.918961	797	458	Machala	El Oro
+ec-3654533-14	Este de Machala 2	Arboleia	-3.294558	-79.912042	890	329	Machala	El Oro
+ec-3654533-15	Oeste de Machala		-3.252968	-79.998565	409	189	Machala	El Oro
+ec-3654667-1	Isidro Ayora	Ciudadela Época|La Dolorosa|Prados del Bosque|Daniel Alvarez|UNE I Etapa|Obrapia|Menfis Bajo|San Pedro|Ventanas|Colinas Lojanas|Chontacruz|EPOCA	-4.008469	-79.220229	1484	9400	Loja	Loja
+ec-3654667-2	La Banda Alta	Motupe|Aguahedionda|Barrio la Banda|Colinas del Norte|Altos del Valle|Amable Maria|Pucacocha|La Concepción de Carigan Alto|Carigán|Sauces Norte|Valle Hermoso|Caminos del Sol	-3.953974	-79.228242	2232	9400	Loja	Loja
+ec-3654667-3	La Estancia Norte	La Inmaculada|Barrio la Paz|Amable María|Nueva Granada|Jipiro|Barrio la Banda|Colinas del Norte|Altos del Valle|Jipiro Alto|Ciudadela Satélite Mirador|Chinguilanchi|Portal II|Explanada Uide|Caminos del Sol	-3.965563	-79.207623	1719	9400	Loja	Loja
+ec-3654667-4	San Juan de el Valle	Nueva Granada|La Inmaculada|Juan de Salinas|Shushuhuayco|Ciudadela Satélite Mirador|París|Explanada Uide|Portal II	-3.980549	-79.204232	1352	9400	Loja	Loja
+ec-3654667-5	Shushuhuayco	Bolonia	-3.980989	-79.229634	2127	9400	Loja	Loja
+ec-3654667-6	Esteban Godoy II Etapa	Esteban Godoy I Etapa|Zarzas II|Prourvi I Etapa|Sol de los Andes|Esteban Godoy III Etapa|Los Ciprés|Sultana del Sur|Héroes del Cenepa|UNE II Etapa|Punzara|Zarzas I|San Isidro|Punzara Chico|Palmitas|Barrio la Argelia|Juan José Castillo|El Electricista|Los Operadores|APUL|Los Rosales|UNE I Etapa|Daniel Alvarez|Yaguarcuna|Prados del Bosque|Los Geranios|Ciudad Alegría|Asociación de Profesores UNL|Santa Teresita|Julio Ordóñez|Sierra Nevada|La Argelia|Colinas Lojanas|Urbanización de Predesur	-4.026791	-79.208586	1742	8969	Loja	Loja
+ec-3654667-7	Los Geranios	Barrio la Tebaida|Los Apuros|Daniel Alvarez|Yaguarcuna|Prados del Bosque|Barrio la Pradera|El Electricista|Ciudadela Época|Zarzas I|Prourvi I Etapa|Tebaida|Santa Teresita|San Isidro|Sierra Nevada|San Pedro|Isidro Ayora|EPOCA|Urbanización de Predesur	-4.014302	-79.204487	1248	8471	Loja	Loja
+ec-3654667-8	Victor Emilio Valdiviezo	Ciudadela Victor Emilio Validviezo|Menfis Alto	-4.013547	-79.240009	1094	1613	Loja	Loja
+ec-3654667-9	Virgenpamba		-3.943993	-79.206844	1059	1003	Loja	Loja
+ec-3654667-10	Zamora Huayco		-4.005628	-79.186933	827	877	Loja	Loja
+ec-3654667-11	Ciudad Victoria		-4.001420	-79.233339	558	862	Loja	Loja
+ec-3654667-12	Yanacocha		-3.981671	-79.180411	1270	771	Loja	Loja
+ec-3654667-13	Sur de Loja		-4.032543	-79.227796	1038	543	Loja	Loja
+ec-3654667-14	Norte de Loja		-3.967968	-79.190973	353	379	Loja	Loja
+ec-3654667-15	El Capuli		-4.050031	-79.196010	590	300	Loja	Loja
+ec-3654667-16	San Cayetano Alto		-3.986970	-79.190797	430	273	Loja	Loja
+ec-3654667-17	Oeste de Loja		-4.013864	-79.247724	452	194	Loja	Loja
+ec-3654667-18	Este de Loja		-3.991764	-79.185499	377	172	Loja	Loja
+ec-3654667-19	Sur de Loja 2		-4.041752	-79.196608	316	153	Loja	Loja
+ec-3654870-1	Eloy Alfaro	Santa Rosa de Pichul|El Salvario|San Felipe|Venezuela|Pastocalle|San Jose de Pichul|El Calvario|Cuatro Esquinas|Loma Grande|La Estancia|Hurtado	-0.930740	-78.636698	1683	9400	Latacunga	Cotopaxi
+ec-3654870-2	Isimbo	La Matriz|Loma de Alcoceres|San Jose|Ignacio Flores|San Martín|Quiroz|Las Lagunas|El Rosal|La Pedrera|Santa Elena|Campoalegre|La Hacienda|Villas FAE|La Pamba	-0.918058	-78.605695	1868	9400	Latacunga	Cotopaxi
+ec-3654870-3	Tapalan	Ignacio Flores|San Carlos|Las Lagunas|Quiroz|La Pamba|Campoalegre|La Hacienda|Santa Elena|Colegio Vicente León	-0.938901	-78.605271	1391	9400	Latacunga	Cotopaxi
+ec-3654870-4	Zumbalica Centro	Zumbalica Sur|La Calera Sur|Zumbalica Bajo|La Calera Centro|Santo Samana|Tilipulo|Chantan|La Calera Norte|Zumbalica Norte|San Fransisco|Brazales|Pastocalle|Los Sauces|Escalera Loma|Las Parcelas|Tañaló|San Felipe|Cuatro Esquinas|Los Arupos|Campoverde|Nueva Vida	-0.906620	-78.643856	2325	9400	Latacunga	Cotopaxi
+ec-3654870-5	San Felipe	Cuatro Esquinas|Nueva Vida|Venezuela|Villas FAE|Los Arupos	-0.919137	-78.628016	1457	8631	Latacunga	Cotopaxi
+ec-3654870-6	Ignacio Flores	Ashpacruz|Tiobamba|Pillig Tapalan|San Rafael|Betlehemitas|San Fransisco|Bolonia|Valles de Salache	-0.962599	-78.609061	1991	8630	Latacunga	Cotopaxi
+ec-3654870-7	San Silvestre	San Buenaventura|Los Sauces|Bellavista	-0.892368	-78.619959	1463	4036	Latacunga	Cotopaxi
+ec-3654870-8	San Buenaventura	San Silvestre|Villaflora|Bellavista	-0.893450	-78.610184	1424	3831	Latacunga	Cotopaxi
+ec-3654870-9	Santan Grande	Comunidad Vicentina|Pillig Loma|Ignacio Flores|Tapalan|Culaguango Chico|La Hacienda	-0.938946	-78.590392	1367	2235	Latacunga	Cotopaxi
+ec-3654870-10	Tañaló	San Alfonso|San Jose de Pichul|Brazales	-0.929926	-78.657100	1370	2030	Latacunga	Cotopaxi
+ec-3654870-11	Yucsilloma	Villaflora|San Jose|Colatoa|Isimbo	-0.902378	-78.595562	1481	2004	Latacunga	Cotopaxi
+ec-3654870-12	Valle Hermoso	San Rafael|Vásconez Cuvi|Hurtado|Rumipamba 1	-0.945462	-78.621596	846	1989	Latacunga	Cotopaxi
+ec-3654870-13	San Juan		-0.954930	-78.630668	826	847	Latacunga	Cotopaxi
+ec-3654870-14	Taniloma	Valles de Salache	-0.980426	-78.616507	710	833	Latacunga	Cotopaxi
+ec-3654870-15	Locoa		-0.927434	-78.583757	840	768	Latacunga	Cotopaxi
+ec-3654870-16	Sarapamba	Guandabamba	-0.953599	-78.646300	1203	702	Latacunga	Cotopaxi
+ec-3654870-17	Pishicapamba		-0.978065	-78.593541	737	512	Latacunga	Cotopaxi
+ec-3654870-18	Chan		-0.965112	-78.641974	776	466	Latacunga	Cotopaxi
+ec-3654870-19	Manzanapamba		-0.961900	-78.585429	606	314	Latacunga	Cotopaxi
+ec-3654870-20	Culaguango Quesos	San Luis	-0.956833	-78.574701	582	304	Latacunga	Cotopaxi
+ec-3654870-21	Este de Latacunga		-0.924236	-78.574298	548	294	Latacunga	Cotopaxi
+ec-3654870-22	Tunducama		-0.971071	-78.588943	533	287	Latacunga	Cotopaxi
+ec-3654870-23	Santan Chico		-0.938800	-78.573631	519	278	Latacunga	Cotopaxi
+ec-3654870-24	Locoa Pata		-0.927605	-78.567194	605	260	Latacunga	Cotopaxi
+ec-3655131-1	Sur de La Libertad		-2.242838	-80.919106	1156	9400	La Libertad	Guayas
+ec-3655131-2	Sur de La Libertad 2		-2.245825	-80.907224	1116	9400	La Libertad	Guayas
+ec-3655131-3	Sur de La Libertad 3		-2.241198	-80.894222	1136	9400	La Libertad	Guayas
+ec-3655131-4	Este de La Libertad		-2.233523	-80.889123	1241	8897	La Libertad	Guayas
+ec-3655131-5	Ciudadela Costa de Oro	José Luis Tamayo|Ciudadela Sol y Mar|Ciudadela Milina|Sector Quito|Sector San Francisco|Sector Mirador Cosita de Oro	-2.226403	-80.929150	1393	8210	La Libertad	Guayas
+ec-3655131-6	Este de La Libertad 2		-2.222921	-80.893312	938	2789	La Libertad	Guayas
+ec-3655185-1	Los Ceibos	Inmortal Simón Bolívar|Rafael Chica|Julio Marín|Genesis|Santo Domingo|Juan Montalvo|Abdón Calderón|El Vergel|Juan Carrión|Gustabo Andrade|Nueva Esperanza|Mariscal Sucre|Unión y Progreso|Los Alamos|Barrio el Dorado|Oro Negro|La Primera|Ierac|Mirador|Santa Isabel|Las Palmeras|Villa Flora|San Francisco|Jesús del Gran Poder	0.090464	-76.898684	1834	8312	Nueva Loja	Sucumbíos
+ec-3655185-2	Puerto Aguarico		0.066571	-76.877156	852	933	Nueva Loja	Sucumbíos
+ec-3655185-3	Vencedores		0.070093	-76.895044	491	622	Nueva Loja	Sucumbíos
+ec-3655185-4	Amazonas		0.066814	-76.885238	593	508	Nueva Loja	Sucumbíos
+ec-3655185-5	MI Casa		0.080909	-76.865603	654	487	Nueva Loja	Sucumbíos
+ec-3655185-6	Norte de Nueva Loja		0.104425	-76.879962	659	376	Nueva Loja	Sucumbíos
+ec-3655446-1	Ciudadela los Ceibos	Mirador San Antonio|Ciudadela Parrales y Guale|Ciudadela Sultana|Ciudadela Luis Bustamante|Ciudadela las Acacias|Ciudadela el Paraíso|Programa Habitacional Jipijapa	-1.359941	-80.593971	873	3029	Jipijapa	Manabí
+ec-3655446-2	Sur de Jipijapa		-1.364293	-80.580982	349	398	Jipijapa	Manabí
+ec-3655446-3	Los Ángeles		-1.350999	-80.561210	520	310	Jipijapa	Manabí
+ec-3655446-4	Norte de Jipijapa		-1.330524	-80.578957	580	295	Jipijapa	Manabí
+ec-3655673-1	Alpachaca	Miravalle|Conjunto residecial la Foret|Conjunto Residencial Innova	0.371327	-78.126773	1604	9400	Ibarra	Imbabura
+ec-3655673-2	Caranqui	Los Ceibos y Ruinas de Caranqui|Yuyucocha|Los Ceibos|Los Girasoles|San Francisco|Pradera|Polideportivo la Candelaria|Conjunto residencial Genova	0.317334	-78.122949	1779	9400	Ibarra	Imbabura
+ec-3655673-3	Los Girasoles	La Bola Verde|Los Ceibos|La Primavera|La Campiña|La Bola Amarilla|Lulunqui|El Tejar|Los Ceibos y Ruinas de Caranqui|Romerillo Alto|Romerillo Bajo|Caranqui|Barrio la Victoria|Pradera|Polideportivo la Candelaria|Conjunto residencial Genova	0.329618	-78.113769	1608	9400	Ibarra	Imbabura
+ec-3655673-4	San Francisco	Colinas del Sur|Pugacho|Plaza Publica	0.350472	-78.137265	1468	9400	Ibarra	Imbabura
+ec-3655673-5	Yuyucocha	Ciudadela 10 de Agosto|Yacucalle|Caranqui|Conjunto Renacer|Jardines de la Floresta	0.327097	-78.135512	1616	9400	Ibarra	Imbabura
+ec-3655673-6	Chorlavi	Pugacho|Los Soles|Guayllabamba|Colinas del Sur|Bellavista Bajo|Milagro|Moras	0.342035	-78.154535	1905	8972	Ibarra	Imbabura
+ec-3655673-7	Santa Rosa del Tejar		0.308094	-78.105178	897	1237	Ibarra	Imbabura
+ec-3655673-8	Turupamba	Sueño Real|Barrio 19 de Enero	0.308957	-78.142003	1028	1181	Ibarra	Imbabura
+ec-3655673-9	Santo Domingo de Chorlavi	Santo Domingo|Tanguarín|Urbanización el Carmelo	0.321135	-78.158661	1241	986	Ibarra	Imbabura
+ec-3655673-10	Miravalle	Conjunto Residencial Innova|Conjunto residecial la Foret	0.386522	-78.126016	667	891	Ibarra	Imbabura
+ec-3655673-11	San Miguel de Yahuarcocha		0.359572	-78.093073	788	883	Ibarra	Imbabura
+ec-3655673-12	Urbano Valle Hermoso		0.368833	-78.151404	822	551	Ibarra	Imbabura
+ec-3655673-13	La Quinta el Olivo		0.366996	-78.111877	361	434	Ibarra	Imbabura
+ec-3655673-14	Yaracruz Alto	Tambiche|Rumiloma|Veracruz	0.351750	-78.069579	1128	274	Ibarra	Imbabura
+ec-3655673-15	Aloburo		0.388570	-78.086087	530	255	Ibarra	Imbabura
+ec-3655673-16	Este de Ibarra		0.352122	-78.101644	507	240	Ibarra	Imbabura
+ec-3655720-1	Jose Mayon	Union Lojana|Juan Nunez|Hualtaco Viejo|Campos Verdes|Jaime Roldos|Martha Bucaram|Nueva Aurora|Ecuador|Los Vergeles|Urdeza|Rumiñahui|18 de Noviembre|12 de Octubre	-3.479164	-80.220818	1064	5914	Huaquillas	El Oro
+ec-3655720-2	Brisas del Mar	Abdon Calderon|Brisas de America|Las Amazonas|Aso. Empleados|Unión y Progreso|Las Americas|Jambeli|El Carmen|Luz Mundo|Choferes Sportman|Martha Bucaram|Las Mercedes	-3.467267	-80.226270	900	4942	Huaquillas	El Oro
+ec-3655720-3	Piedritas	Villa Primavera|La Curva de Aguas Verdes|La Curva|Nuevo Aguas Verdes|28 de Julio|Prolongación Manco Inca	-3.483617	-80.258762	910	1604	Huaquillas	El Oro
+ec-3655720-4	Sur de Huaquillas		-3.492608	-80.226626	840	340	Huaquillas	El Oro
+ec-3657509-1	Abel Gilbert	Ciudadela el Cisne	-2.203620	-79.935237	889	9400	Guayaquil	Guayas
+ec-3657509-2	Alborada IV etapa	Ciudadela Garzota|Alborada II Etapa|Garzota II|Sauces|Sauces 2|Sauces 1|Alborada V Etapa|Acuarelas del Río|Alborada|Brisas del Río|Sauces 7|Alborada I Etapa|Alborada IX Etapa|Comegua|Garzota I|Alborada III Etapa|Garzota III|Garzota 2|Sauces 9|Garzota 1|Garzota 3|Bloques de Apanor|Centro Comercial Plaza Mayor|El Refugio	-2.139172	-79.890279	1191	9400	Guayaquil	Guayas
+ec-3657509-3	Alborada VI	Alborada VI Etapa|Alborada Oeste|Alborada VII Etapa|Alborada VII|Alborada III Etapa|Alborada VIII Etapa|Alborada I Etapa|Alborada XII Etapa|Urdenor 1|Alborada V etapa|Alborada|Alborada IV Etapa|Alborada X Etapa|Alborada II Etapa|Alborada X|Ciudad Colón|Bosques del Salado|Alborada IX Etapa|Garzota I|Ciudadela Ietel|Centro Comercial - Dicentro|Urbano Bosques del Salado|Urdenor 2|Garzota 1|Parque Empresarial Colón|Centro Comercial Plaza Mayor|Cdla. Herradura|Saint Gallen|María José|Cantabria|Cdla. Camino del Norte|City Office Business 2|ZR-3 a|ZR-2 B|Torres de la Alborada|ZMR 4D	-2.142758	-79.903888	1267	9400	Guayaquil	Guayas
+ec-3657509-4	Alborada XI Etapa	Alborada XIII Etapa|Sauces 8|El Condor|Albonor|Alcance|Alborada XII Etapa|Alborada IX Etapa|Colinas de la Alborada|Colinas de Alborada|Alborada X Etapa|Sauces 6|Rosales 1|Restaurant Pollo el Encanto|Centro Comercial - Riocentro Norte|Ciudadela Francisco de Orellana|Torres de la Alborada	-2.128514	-79.903513	1041	9400	Guayaquil	Guayas
+ec-3657509-5	Balneario - la Playita del Guasmo	Causa Proletaria|Pared de la Armada|Segundo Ramos|Amazonas|Velasco Ibarra|Independiente|Precoop Guayas y Quil|El Condor|Chino|Proletarios Sin Tierra|Unión de Bananeros 5|Florida 2|10 de Agosto|Florida 1	-2.279996	-79.877947	1111	9400	Guayaquil	Guayas
+ec-3657509-6	Bastión Popular	Caracol|Cooperativa los Helechos|Cooperativa la Muralla|Tottori|Lotización los Ranchos|Cooperativa los Jasmines|Coop. los Helechos|Cooperativa Voluntad de Dios|Coop. la Muralla|Coop. Voluntad de Dios|Importadora Guzmán|Cooperativa Santa Teresa II|Coop. Santa Teresa II|Coop. los Jasmines|Cooperativa 22 de Septiembre|Mucho Lote I - Etapa 7|Bastión Popular Bloque 8|Coop. 22 de Septiembre|Bastión Popular Bloque 6|Cooperativa 15 de Septiembre|Coop. 15 de Septiembre|Bastión Popular Bloque 9|Bastión Popular Bloque 7B|Bastión Popular Bloque 7A|Ciudadela Colina del Sol|Ciudadela Montebello|Bloque 9|Mucho Lote I - Etapa 3|Bloque 6|Bastión Popular Bloque 11|Coop. Bastión Popular - Bloque 2|Bloque 11|Coop. Bastión Popular - Bloque 3|Coop. Bastión Popular - Bloque 1A|Bloque 10 a	-2.091423	-79.931439	1183	9400	Guayaquil	Guayas
+ec-3657509-7	Brisas del Norte	Sauces 4|Brisas del Rio|Guayacanes|Sauces 3|Sauces 5|Cooperativa Juan pablo|Sauces|Guayacanes 3ª Etapa|Guayacanes 2ª Etapa|Guayacanes 5ª Etapa|Sauces 9|Sauces 6|Guayacanes 1ª Etapa	-2.125076	-79.888773	1048	9400	Guayaquil	Guayas
+ec-3657509-8	Casas Colectivas	Urdaneta|Bloques Multifamiliares del Iess|Casas Colectivas - Bloque 2	-2.204640	-79.902844	919	9400	Guayaquil	Guayas
+ec-3657509-9	Cdla. Primavera II	Mercado Municipal - las Manuelas|Cdla. Brisas del Guayas|Cooperativa los Algarrobos|Cdla. los Helechos|Cdla. las Terrazas|Coop. los Algarrobos|Cdla. Democrática Sur|Villas Mutualista|Cooperativa Colinas del Valle|Cooperativa Colinas de Durán|Coop. Colinas de Durán|Coop. Colinas del Valle|Cdla. 2 de Mayo|Cdla. Ferroviaria III|Cdla. Ferrroviaria II|Bloques de FAE|Cdla. Maria Piedad|Bloques de la Armada|Ríberas de Durán|Cooperativa Bienestar para Todos|Cdla. Abel Gilbert 3|Cdla. Ferroviaria II|Cdla. Ferroviaria I|Bloques de Vivienda Fiscal|Coop. Bienestar para Todos|Recreo 1 - Antiguo Recreo|Recreo 1|Cdla. Abel Gilbert Pontón 3	-2.178745	-79.848064	1266	9400	Guayaquil	Guayas
+ec-3657509-10	Cinco Esquinas	Unión|Juan Pendola|Floresta 1|Rosa Aguilera|Las Palmas|Los Jardines|Las Brisas|Nueva Guayaquil|9 de Abril|Sandino 2|Precoop Unión de Bananeros|Sandino 1|Reina del Quinche 2|Coop. Floresta 1	-2.262072	-79.889649	1010	9400	Guayaquil	Guayas
+ec-3657509-11	Ciudadela Adace	Ciudadela Vernaza Norte|Ciudadela Simón Bolívar|Garzota III|Ciudadela Ietel|Kennedy Norte|Kennedy|Garzota I|Garzota II|Bosques del Salado|Urdesa Norte|Garzota 3|Centro Comercial - Dicentro|Garzota 1|Estaciones Televisivas|Ágora City Park|Solaris|Ágora|Garzota 2|Urbano Bosques del Salado|Villasol|Torre Medica II|El Refugio|Ciudadela la FAE|Las Garzas|Cdla. Herradura|Torre - Agora Medical Center|Río Guayas|Ciudadela Santa Leonor|ZR - 3 C|Jardines del Salado|ZR-3 a|ZMR 4D	-2.157920	-79.890108	1747	9400	Guayaquil	Guayas
+ec-3657509-12	Ciudadela Luz de America	Institucion	-2.095582	-79.965583	930	9400	Guayaquil	Guayas
+ec-3657509-13	Cooperativa Arcoiris	Cooperativa Hugo Ortiz|Monte Sinaí|Cooperativa Ebenezer|Cooperativa Tres Hermanos|Cooperativa el Aguila|Cooperativa Valle del Cerro Azul|Cooperativa Casas Altas|Cooperativa Cerro Porteño|Cooperativa el Triangulo|Cooperativa los Almendros|Cooperativa las Camilas|Cooperativa Thalía Toral|Voluntad de Dios|Cooperativa los Juanes|Cooperativa Monte Sinai|Cooperativa las Palmeras|Cooperativa 26 de Agosto|Cooperativa Riveras del Arbolito|Cooperativa la Castellana|Cooperativa Promesa de Dios	-2.122921	-80.003024	1076	9400	Guayaquil	Guayas
+ec-3657509-14	Cooperativa Flor de bastión -Bl 16	Cooperativa Flor de bastión -Bl 17|Vernadez|Coop. Corvise|Cooperativa Valerio Estacio 7|Cooperativa Campos Unidos Bl 1|Coop. Flor de bastión -Bl 16|Coop. Valerio Estacio 7|Coop. Campos Unidos Bl 1|Coop. Flor de bastión -Bl 17	-2.105193	-79.968231	956	9400	Guayaquil	Guayas
+ec-3657509-15	Cooperativa Janeth Toral 1	Coop. Janeth Toral 1	-2.109766	-79.981227	1072	9400	Guayaquil	Guayas
+ec-3657509-16	Cooperativa Monte Lindo	Cooperativa Monte Sinai|Cooperativa Casas Altas|Cooperativa Valle Hermoso	-2.115431	-79.993294	957	9400	Guayaquil	Guayas
+ec-3657509-17	Cooperativa Nueva Prosperina	Cooperativa Reynaldo Quiñonez|Consorcio Urvaseo|Cooperativa San Ignacio Loyola|Cooperativa Nueva Prosperina L-8|Coop. San Ignacio Loyola|Cooperativa Nueva Prosperina L-5|Adonis Rodriguez|Socio Vivienda 1|Coop. Socio Vivienda 2|Cooperativa Janeth Toral 3|Coop. Reynaldo Quiñonez|Cooperativa Nueva Prosperina L-1|Cooperativa Valerio Estacio 1-2-3|Condominios - Socio Vivienda 1|Cooperativa Janeth Toral 2|Coop. Nueva Prosperina L-8|Coop. Janeth Toral 3|Coop. Nueva Prosperina L-3|Coop. Nueva Prosperina L-4|Coop. Nueva Prosperina L-5|Coop. Nueva Prosperina L-6|Coop. Socio Vivienda 1|Bloque - Socio Vivienda|Coop. Nueva Prosperina L-2|Coop. Janeth Toral 2|Coop. Nueva Prosperina L-1|Coop. Valerio Estacio 1-2-3|Coop. Nueva Prosperina - Etapa 10|Bloque - Socio Vivienda 1	-2.125983	-79.971766	1267	9400	Guayaquil	Guayas
+ec-3657509-18	Cooperativa San Alejo	Cooperativa los Juanes|Voluntad de Dios|Cooperativa Promesa de Dios|Cooperativa la Karolina|Cooperativa el Triangulo|Cooperativa el Aguila|Cooperativa Vida Nueva 2|Cooperativa Hugo Ortiz|Cooperativa Tres Bocas|Cooperativa Voluntad de Dios|Finca la Melania|Cooperativa las Palmeras|Cooperativa las Camilas|Cooperativa los Almendros|Cooperativa Valle del Cerro Azul|Jardines de Sinahi 3|Jardines de Sinahi 2|Jardines de Sinahi 1	-2.123664	-80.014880	1297	9400	Guayaquil	Guayas
+ec-3657509-19	Cooperativa el Fortín	Lotización Atlanta|Cooperativa Guerreros del Fortin|Cooperativa Fortín Bl 3|Cooperativa el Fortin - Bl 9|Cooperativa Unidos por la Paz|Cooperativa el Fortin - Bl 10|Cooperativa el Fortin - Bl 8|Cooperativa el Fortin - Bl 11|Cooperativa Unidos por la Paz II|Cooperativa Fortín Bl 2|Cooperativa el Fortin - Bl 7|Cooperativa el Fortin - Bl 5|Coop. el Fortín|Cooperativa Valerio Estacio 1|Cooperativa el Fortin - Bl 6|Cdla. Colinas de la Florida|Cooperativa Fortín Bl 1|Cooperativa Coordillera del Condór|Cooperativa el Fortin - Bl 4|Coop. Unidos por la Paz|Coop. el Fortín - Bl 8|Coop. el Fortín - Bl 9|Cooperativa Nueva Prosperina L-7|Coop. Guerreros del Fortin|Coop. el Fortín - Bl 10|Coop. el Fortín - Bl 7|Coop. el Fortin Bl. 11|Coop. el Fortín Bl 6|Coop. Valerio Estacio 1|Coop. el Fortín Bl 5|Coop. Fortín Bl 3|Coop. Fortín Bl 2|Coop. Unidos por la Paz II|Coop. Horizontes de Guerrero|Coop. Coordillera del Condór|Coop. Fortín Bl 1|Coop. Guerrero del Fortín|Residencias del Fortín|Coop. Nueva Prosperina L-7|Coop. Guerrero del Fortín L-2|Coop. Nueva Prosperina - Etapa 10	-2.116845	-79.955354	1042	9400	Guayaquil	Guayas
+ec-3657509-20	Cóndor	Adesdac|Alborada XIV etapa|Alcance|Rosales 2|Samanes 7|Colinas de Alborada|El Condor|Rosales 1|Samanes 3|Los Rosales|Samanes 1|Samanes 2|Coop. las Lomas	-2.116468	-79.911248	1108	9400	Guayaquil	Guayas
+ec-3657509-21	Dios, Patria y Libertad	Batallón del Suburbio|Coop. la Laguna|Coop. Lindos Horizontes|Coop. Isidro Ayora|Coop. Alcance del Suburbio|Coop. 6 de Junio|Coop. Buena Esperanza|Coop. Guayaquil Talario|Coop. José Joaquín de Olmedo|Coop. la Unión|Coop. Rebeldes del Pantano|Coop. la Puntilla|Coop. 19 de Septiembre|Coop. Rodrigo Icaza Cornejo|Coop. Acción, Civismo y Libertad|Coop. 28 de Febrero|Coop. 7 de Septiembre|Coop. 24 de Agosto|Coop. Progreso para el Suburbio|Coop. San Francisco de Asis	-2.226488	-79.942510	1122	9400	Guayaquil	Guayas
+ec-3657509-22	Ecocity	Ciudadela Luz de America|Institucion|La Ladrillera	-2.087388	-79.962553	1245	9400	Guayaquil	Guayas
+ec-3657509-23	Estero Salado	Abel Gilbert|Fe y Alegría|Ciudadela el Cisne	-2.212948	-79.939549	954	9400	Guayaquil	Guayas
+ec-3657509-24	Febres Cordero		-2.194911	-79.924547	927	9400	Guayaquil	Guayas
+ec-3657509-25	Floresta	Floresta 1|Floresta 2|Floresta 3|Muelle QC Terminales|Cooperativa Floresta 2|Muelle - Astillero Maridueña|Cooperativa Floresta 3|Ciudadela las Tejas|Coop. Floresta 2|Coop. Floresta 1|Coop. Floresta 3	-2.252015	-79.882373	994	9400	Guayaquil	Guayas
+ec-3657509-26	Guasmo Este	Mariuxi Febres Cordero|Martha de Roldós|Cuartel Sur - Policia Nacional|Reina del Quinche 1|Derecho de los Pobres|Rosa Aguilera|Precoop Guayas y Quil|Reina del Quinche 2|Francisco de Orellana|Las Brisas|10 de Agosto|Sandino 2|Precoop Unión de Bananeros|Florida 2|Sandino 1|Florida 1|Unión de Bananeros 5	-2.273991	-79.889924	1110	9400	Guayaquil	Guayas
+ec-3657509-27	Isla Trinitaria	Mogollón|Eloy Alfaro|Patria Nueva|Nuevo Rumbo|Coop. Che Guevara|Antártida|Popeye|Coop. Nuevo Ecuador 1|12 de Octubre|Coop. Ángel Duarte|República de Cuba	-2.238907	-79.927429	1121	9400	Guayaquil	Guayas
+ec-3657509-28	Jacobito Bucaram	Esmeraldas Libre|Isla Trinitaria|Los Esteros|Las Malvinas|La Fuerza de los Pobres|Popeye|El Paraíso|Isla del Valle|3 de Mayo|12 de Octubre|Quiñónez 2	-2.238960	-79.915836	1107	9400	Guayaquil	Guayas
+ec-3657509-29	Juan Montalvo	Ficoa Montalvo|Tarqui|Cooperativa la Gaviota|Colinas de Alborada|Colinas de la Alborada|6 de Marzo|Cooperativa 3 de Diciembre|Cooperativa Julio Cartagena	-2.124118	-79.920153	1131	9400	Guayaquil	Guayas
+ec-3657509-30	Kennedy Nueva	Kennedy|Kennedy Vieja|Atarazana|Orellana|Kennedy Norte|Cerro Santa Ana|Cerro del Carmen|Ciudadela Adace|Ciudadela Modelo|Las Garzas|Ciudadela Bolivariana|Residencia Deportiva - FDG|Ciudadela la FAE|Alto Mirador|Condominios el Dragón|ZR-2 a|ZR-3 C|Residencia 1|Zona Tipo Zr-2	-2.172166	-79.893568	1614	9400	Guayaquil	Guayas
+ec-3657509-31	La Florida	Fortaleza|Francisco Jacome|Colinas del Sol|Gallegos Lara|Cooperativa Unidos por la Paz|Cooperativa Unidos por la Paz II|Belén del Norte|Coop. Unidos por la Paz|Coop. 2 de Julio|Coop. Unidos por la Paz II	-2.125321	-79.940708	1253	9400	Guayaquil	Guayas
+ec-3657509-32	Las Orquideas	Las Orquideas Este|Mucho Lote I|Cdla. los Geranios II|Cdla. las Orquídeas|Mucho Lote I - Etapa 4|Altos del Norte|Mucho Lote I - Etapa 3|Mucho lote I - Etapa 5|Mucho Lote I - Etapa 6|Cdla. Orquideas de la Orellana|Mucho Lote I - Etapa 7|Villa España 1|Cdla. Colinas del Maestro|Bloque 10B	-2.087076	-79.916408	1239	9400	Guayaquil	Guayas
+ec-3657509-33	Letamendi	La Chala	-2.213516	-79.910898	799	9400	Guayaquil	Guayas
+ec-3657509-34	Los Ceibos	Santa Cecilia|Olimpus|Túnel San Eduardo|Cumbres de los Ceibos|Las Cumbres|Hospital General - Iess los Ceibos|Centro Comercial - Plaza Ceibos|Cdla. los Cedros|Cdla. los Olivos|Cdla. Olimpus|Fedenador|Cdla. el Manantial|Jardín de los Ceibos|Cdla. los Parques|Ceibos Real|100 Olivos Parc - Bl. a|100 Olivos Parc - Bl. B|100 Olivos Parc - Bl. C|Cdla. Parques de los Ceibos|Condominio Vizcaya Gardens|Conjunto Residencial - San Nicolás|Sector 3	-2.166166	-79.936966	1577	9400	Guayaquil	Guayas
+ec-3657509-35	Los Esteros	Jacobito Bucaram|Coop Empleados del Municipio|Fertisa|La Fuerza de los Pobres|Jaime Nebot|Isla del Valle|El Paraíso|3 de Mayo|Precooperativa Santa Monica	-2.247860	-79.909098	1255	9400	Guayaquil	Guayas
+ec-3657509-36	Lotización Salcedo	Cooperativa Bella Visión|Cooperativa Mayaycu|Cumbres del Sol|Cumbres del Sol II|Cooperativa Coordillera del Condór|Coop. Bella Visión|Cooperativa Fortín Bl 1|Coop. Mayaycu|Cooperativa Fortín Bl 2|Cooperativa Fortín Bl 3|Cooperativa Campos Unidos Bl 1|Cooperativa Valerio Estacio 7|Residencias del Fortín|Coop. Campos Unidos Bl 1|Coop. Coordillera del Condór|Coop. Fortín Bl 1|Coop. Fortín Bl 2|Coop. Valerio Estacio 7|Coop. Fortín Bl 3	-2.102415	-79.953500	1153	9400	Guayaquil	Guayas
+ec-3657509-37	Mapasingue	Martha de Roldós|Martha Bucaram de Roldós|Coop. el Cerro|Fasco|Coop. Union Paz y Progreso|Sector la Olla|Coop. 27 de Enero	-2.151103	-79.923925	1074	9400	Guayaquil	Guayas
+ec-3657509-38	Neo Arcoíris	Ciudad Victoria|La Ladrillera|Residencia Agropecuaria AgentKGB|Institucion|Ciudad Victoria - Etapa 2|Ciudad Victoria - Etapa 1	-2.088166	-79.981268	1307	9400	Guayaquil	Guayas
+ec-3657509-39	Oeste de Guayaquil		-2.213742	-79.925000	847	9400	Guayaquil	Guayas
+ec-3657509-40	Paquisha	Cueva del Lobo|Vilcabamba|Bastión Popular Bloque 9|Bastión Popular Bloque 8|Bastión Popular Bloque 11|Bloque 10 a|Bloque 10B|Villa España 1|Bloque 11|Bastión Popular Bloque 7B|Bloque 9	-2.077823	-79.927878	1065	9400	Guayaquil	Guayas
+ec-3657509-41	Pie de Lucha	Las Vegas|Pascuales|Paquisha|Villa Italia|Cueva del Lobo|Perugia - Villa Italia|Palermo - Urb. Villa Italia|Bay Park - Urb. Villa Italia|Padova - Urb. Villa Italia|Nápoles - Urb. Villa Italia|Verona - Urb. Villa Italia|Genova - Urb. Villa Italia|Toscana - Urb. Villa Italia|Bastión Popular Bloque 11|Bloque 11	-2.069933	-79.939055	1596	9400	Guayaquil	Guayas
+ec-3657509-42	Pre Cooperativa Flor del Norte	Cooperativa el Mirador|Cooperativa Nueva Frontera|Cooperativa Guerrero del Fortín|Cooperativa Lomas de la Florida|Socio Vivienda 1|Coop. Nueva Frontera|Cooperativa Paracaidistas|Cdla. Colinas de la Florida|Condominios - Socio Vivienda 1|Cooperativa Guerreros del Fortin|Coop. el Mirador|Coop. Colinas de la Florida II|Coop. Lomas de la Florida|Coop. Enner Parrales|Coop. Paracaidistas|Coop. Guerrero del Fortín|Coop. Socio Vivienda 1|Bloque - Socio Vivienda|Adonis Rodriguez|Coop. Horizontes de Guerrero|Coop. Guerreros del Fortín 1 L-3|Coop. Guerreros del Fortin|Coop. Socio Vivienda 3|Coop. Nueva Prosperina - Etapa 10|Coop. Guerrero del Fortín L-2|Coop. Nueva Prosperina L-6|Bloque - Socio Vivienda 1	-2.129852	-79.957939	1066	9400	Guayaquil	Guayas
+ec-3657509-43	Puerto Lisa		-2.204471	-79.922350	817	9400	Guayaquil	Guayas
+ec-3657509-44	Recreo IV Etapa		-2.157457	-79.791034	1252	9400	Guayaquil	Guayas
+ec-3657509-45	Saiba	La Saiba|Cristo del Consuelo|Guangala|Las Américas|Ciudadela Luis Morejón Almeida|Ciudadela la Ronda|Centenario|García Moreno|Bloques de las Acacias|Ciudadela Villamil|Cdla los Almendros|Ciudadela la Saiba|Ciudadela las Acacias|Bloques de la Saiba|Bloques de la Saiba -3|Bloques de la Saiba -1|Bloques de la Saiba -2|Vmrv60_minum|Vrmv60_minum	-2.220869	-79.896242	1099	9400	Guayaquil	Guayas
+ec-3657509-46	San Pedro	Ciudadela Bellavista|Hipermercados el Coral|Bellavista|Mirador Cerro Paraíso|Sol Naciente|Ciudadela Ferroviaria|Ciudadela la Fuente|LHermitage|Condominios el Dragón|Jonathan|Zr-2-a|Zona Tipo Zr-2	-2.186319	-79.908714	1234	9400	Guayaquil	Guayas
+ec-3657509-47	Unión	Río Guayas|El Pedregal|Patria y Libertad|Proletarios Sin Tierra|Estación Metrovía - Guasmo Sur|Andec S.a|Precoop Unión de Bananeros|Unión de Bananeros 5	-2.264908	-79.877802	1083	9400	Guayaquil	Guayas
+ec-3657509-48	Urdaneta	Puerto Lisa|Jonathan	-2.198394	-79.911974	884	9400	Guayaquil	Guayas
+ec-3657509-49	Urdesa	El Portón de las Lomas|Lomas de Urdesa|Urbanor|Urdesa Norte|Miraflores|Ciudadela Miraflores|Urdesa Central|Ciudad Colon|Urbano el Portón de las Lomas|Tecnológico Universitario Argos|Fasco|ZR-2 a|ZMR 4D|ZR2 a|Alto Mirador|Alta Gracia|Facultad de Ciencias Agrarias|ZR - 3 C|ZR-2A|Urb. el Portón de las Lomas|ZR-2|ZR-3 B|Jardines del Salado|ZR-2 B	-2.162253	-79.912318	1225	9400	Guayaquil	Guayas
+ec-3657509-50	Veranda	Cdla. Metrópolis I|Cdla. Metrópolis II|Ciudad del Rio 2|Las Orquideas|Metropolis 2|Horizonte Dorado|Brisas de la Perla I|Plaza Victoria|Urbanización la Romadera|Paraíso del Río|Arcos del Rio|Salamanca|Segovia|Riviera del Rio|Valle Victoria|Victoria del Rio|Jardines del Rio|Villa Ensueño|Brisas de la Perla II|Marbella|Toledo|Villa España 2|Alameda del Río|Paraíso del Río II|Centro Comercial - Plaza Design|Bali|Portón del Río|Volare|Cdla. Metrópolis II - Etapa a|Altos del Río|Urbanización la Perla|Ciudad del Rio 1|Cdla. Metrópolis II - Etapa C|Cdla. Metrópolis II - Etapa B|Onix - la Joya|Rubí - la Joya|Cdla. Metrópolis II - Etapa G|Cdla. Metrópolis II - Etapa e|Plaza Madeira|Cdla. Metrópolis II - Etapa H|Cdla. Metrópolis II - Etapa D|Cdla. Metrópolis II - Etapa F|Cdla. Colinas del Maestro	-2.062609	-79.905715	1995	9400	Guayaquil	Guayas
+ec-3657509-51	Villas del Rey	La Joya|Principe Guillermo | Villa del rey|Reina Beatriz Villa del rey|Rey Arturo - la Joya|Reina Isabel | Villa del rey|Perla - la Joya|Ópalo - la Joya|Topacio - la Joya|Gema - la Joya|Villa del rey Etapa rey Eduardo|Turquesa - la Joya|Rey Carlos - Villa del Rey|Oro - la Joya|Quarzo - la Joya|Etapa Príncipe Felipe|Platino - la Joya|Granate - la Joya|Villa del rey Etapa Princesa kate|Aguamarina - la Joya|Ámbar - la Joya|Rey Eduardo - Villa del Rey|Tiara - la Joya|Princesa Diana - Villa del Rey|Murano - la Joya|Corona - la Joya|Principe Harry - Villas del Rey|Reina Maxima - Villa del rey	-2.025285	-79.917133	1505	9400	Guayaquil	Guayas
+ec-3657509-52	Ximena	Esmeraldas Chiquito|Guangala|Esmeraldas Libre|Cristo del Consuelo|Luz del Guayas|Del Maestro|Huancavilca|Ciudadela Luis Morejón Almeida|Monumento - Cristo del Consuelo|Ciudadela las Acacias|Bloques de las Acacias|Condominio los Jardines	-2.226098	-79.907434	1015	9400	Guayaquil	Guayas
+ec-3657509-53	Los Vergeles	Las Orquideas|Quinto Guayas Este|Cdla. Estrella del Mar|Las Orquideas Este|Cdla. Ciudad del Norte|Altos del Norte|Cdla. Huancavilca Norte|Cdla. Riosol|Cdla. las Orquídeas|Ciudadela Valle de los Geranios|Cdla. Orquideas de la Orellana|Ciudadela Estrella del Mar	-2.090453	-79.902687	1512	9339	Guayaquil	Guayas
+ec-3657509-54	Batallón del Suburbio	Estero Mogollón|Puente de la e|Coop. San Francisco de Asis|Coop. Progreso para el Suburbio|Coop. Buena Esperanza|Coop. la Puntilla|Coop. Lindos Horizontes|Coop. 24 de Agosto|Coop. Rodrigo Icaza Cornejo|Coop. Rebeldes del Pantano	-2.223938	-79.931434	976	9283	Guayaquil	Guayas
+ec-3657509-55	Consorcio Urvaseo	Cooperativa Nueva Prosperina|Cooperativa Valerio Estacio 1-2-3|Cooperativa Janeth Toral 2|Vernadez|Cooperativa Valerio Estacio 2|Cooperativa Janeth Toral 3|Cooperativa Flor de bastión -Bl 17|Cooperativa Nueva Prosperina L-1|Coop. Janeth Toral 2|Cooperativa Flor de bastión -Bl 16|Coop. Janeth Toral 3|Coop. Valerio Estacio 1-2-3|Coop. Valerio Estacio 2|Coop. Flor de bastión -Bl 17|Coop. Nueva Prosperina L-1|Coop. Nueva Prosperina L-4|Coop. Flor de bastión -Bl 16|Coop. Nueva Prosperina L-3|Coop. Nueva Prosperina L-2	-2.115521	-79.969551	991	9045	Guayaquil	Guayas
+ec-3657509-56	Monte Sinaí	Cooperativa el Sol|Cooperativa Valle Verde|Cooperativa Trinidad de Dios|Cooperativa las Marias|Cooperativa Caminos Reales|Bloques de Valle Verde|Cooperativa Valle Hermoso|Cooperativa 31 de Octubre|Cooperativa Sin nombre 1	-2.128228	-79.990788	1067	9015	Guayaquil	Guayas
+ec-3657509-57	Farmagro	Quinto Guayas Oeste|Bastión Popular|Mucho Lote I|Importadora Guzmán|Coop. los Lirios|Cooperativa Emerita Valencia|Cooperativa 8 de Mayo|Coop. Emerita Valencia|Lotización los Ranchos|Coop. Luz del Guayas|Cooperativa los Helechos|Coop. 8 de Mayo|Coop. Bastión Popular - Bloque 1B|Mucho Lote I - Etapa 6|Cooperativa Santa Teresa II|Cooperativa Voluntad de Dios|Coop. Voluntad de Dios|Coop. Santa Teresa II|Coop. los Helechos|Mucho lote I - Etapa 5|Coop- Bastión Popular - Bloque 5|Coop. Bastión Popular - Bloque 1A|Coop. Bastión Popular - Bloque 4|Coop. Bastión Popular - Bloque 2|Cooperativa 22 de Septiembre|Coop. Bastión Popular - Bloque 3|Coop. 22 de Septiembre	-2.103059	-79.927742	1455	8604	Guayaquil	Guayas
+ec-3657509-58	Ayacucho	Bloques Multifamiliares del Iess|Casas Colectivas|Del Astillero|Bolívar|Bolívar-Sagrario|Las Américas|García Moreno|Parroquia Bolivar|Casas Colectivas - Bloque 2	-2.209214	-79.892850	1132	8602	Guayaquil	Guayas
+ec-3657509-59	Nueva Guayaquil	Cooperativa Santiago Roldós|Jaime Nebot|Los Jardines|Precooperativa Santa Monica|Fertisa|Juan Pendola|Santa Martha 2|Guevara Moreno|Ciudadela las Tejas|Cooperativa Floresta 1|Coop. 9 de Octubre|Coop. Floresta 1	-2.254199	-79.899247	1108	8551	Guayaquil	Guayas
+ec-3657509-60	Celec EP Electroguayas	La Vielocia|La Germania|Penitenciaría del Litoral|Pabellón 01|Pabellón 02|Pabellón 03|Pabellón 12|La Palma - la Rioja|Pabellón 11|Pabellón 10|Pabellón 04|La Mancha - la Rioja|Pabellón 05|Pabellón 09|Pabellón 06|Pabellón 08|Marbella - la Rioja|Pabellón 07|Canaria - la Rioja	-2.047984	-79.948924	1682	8420	Guayaquil	Guayas
+ec-3657509-61	Cumbres de los Ceibos	Las Cumbres|Ceibos Norte|Santa Cecilia|Centro Comercial - Plaza Ceibos|Jardín de los Ceibos|Condominio Vizcaya Gardens	-2.155196	-79.939427	1168	8367	Guayaquil	Guayas
+ec-3657509-62	Sambo City	Hermes|Iris|Omega|Village II|Condos|Business Center|CC. Shops II|Plaza Parque - Town Center|Millenium Village|Santa María de Casa Grande|Portón del Río|Etapa Madison Park|Etapa Manhattan Park|Etapa Paradisa - Casa Laguna|Etapa Brisana - Casa Laguna|Etapa Hollywood Park|Etapa Floreana - Casa Laguna|Etapa Manantial - Casa Laguna|Etapa Brisas - Casa Laguna|Etapa Florentina - Casa Laguna	-2.041632	-79.891701	1517	8330	Guayaquil	Guayas
+ec-3657509-63	Monte Bello	Huancavilca|Del Maestro|Cuba|Coop Empleados del Municipio|Cdla. Valdivia|Floresta 3|Pradera 1|Bloques de la Valdivia|Cdla los Almendros|Cooperativa los Tulipanes|Pradera 2|Coop. los Tulipanes|Ciudadela Coviem|Cdla Urbasur - los Cipreses|Cooperativa Floresta 1|Pradera 3|Cooperativa Floresta 3|Ciudadela 9 de Octubre|Coop. Floresta 3|Condominio los Jardines	-2.239571	-79.895099	1260	8286	Guayaquil	Guayas
+ec-3657509-64	Centro Comercial - Plaza Río Durán	Recreo IV Etapa|Bloque UVC - Recreo	-2.166719	-79.800666	1099	8103	Guayaquil	Guayas
+ec-3657509-65	Oeste de Guayaquil 2		-2.080172	-80.000963	1347	8099	Guayaquil	Guayas
+ec-3657509-66	Samanes	Ciudadela Polaris|Polaris|Samanes 4|Alborada XIV etapa|Samanes 1|Samanes 5|Samanes 2|Guayacanes|Albonor|Guayacanes 4ª Etapa|Samanes 3|Guayacanes 1ª Etapa|Samanes 6|Guayacanes 2ª Etapa|Rosales 1	-2.114335	-79.899206	1030	7758	Guayaquil	Guayas
+ec-3657509-67	Isla del Río	Bonaire|Río Lindo|Bellagio|Ventura|Mirasol|Manresa|Puerta de Hierro|Lugano|Paz|Guayacanes 5ª Etapa|Granollers|Sotonovo|Castelago|Aires del Río|Mónaco|Almería|Montego Bay|Singapur|RIU|Lago Sol|River Park|Topacio|Pacífica|River Towers|Rio 600|Atlantis|Mocolí Gardens|Puerto Mocolí|El Quintanar|Barlovento|Vía al Río|Entre Lagos|L'Isola Mocoli|Blue Bay Mocolí|Britannia 2|Sotavento|Veleros del Río|Toscana|Britannia 1|Península Mocolí|Jardines de Alcalá|Costa Verde|Esmeralda del Río|Río Plata|Ensenada|Flor del Río|San Isidro|Urbanización la Cascada|Vista Sol|Terrasol|Sendero al Río|Urbanización el Dorado|Dubái|Apolo|Urbanización la Ensenada|Bosques de Rioja|Sainte Claire|Arrecife|Las Pirámides|Sotileza	-2.103230	-79.870126	2500	7480	Guayaquil	Guayas
+ec-3657509-68	Milán - Altagracia	Piamonte|Sambo City|Milán - Verona|Brisas del Norte|Milán - Turín|Milán - Ferrara|Bonaterra|Cataluña|San Antonio|Vilanova - Etapa I|Napoli|Mallorca|Castilla|Vilanova|Vilanova - Etapa II|Marina d'Or Park|Vilanova - Etapa III|Ecotec - Campus Samborondón|Urbanización - Recreo|Laguna Azul|Millenium Village|Ciudad del Valle|Departamentos Millennium Gardens|Urbanización la Delicia|La Gran Vittoria - Etapa Rosetta|Málaga 1|Etapa Hollywood Park|Etapa Madison Park|Etapa Manhattan Park	-2.040899	-79.869270	1757	7271	Guayaquil	Guayas
+ec-3657509-69	Prosperina	Gallegos Lara|Francisco Jacome|Lotización Santa Adriana	-2.139149	-79.940063	1133	7205	Guayaquil	Guayas
+ec-3657509-70	Marbella	Lomas de Prosperina|Valladolid|Martha Bucaram de Roldós|Cooperativa la Gaviota|Juan Montalvo|Ciudadela Camino del Norte|Cooperativa 3 de Diciembre|Mirador del Norte|Patio|Douzuie|Lotización Santa Adriana|El Mirador|Cooperativa Julio Cartagena|Ciudadela Camino Real|Lavista Towers|Condominios - Marbella|Cdla. Camino del Norte|Condominios Santa Fé|Sector la Olla	-2.135473	-79.923449	1228	7005	Guayaquil	Guayas
+ec-3657509-71	Oeste de Guayaquil 3		-2.102038	-79.988680	1046	6987	Guayaquil	Guayas
+ec-3657509-72	La Vielocia	Celec EP Electroguayas	-2.052043	-79.956792	1275	6944	Guayaquil	Guayas
+ec-3657509-73	Isla Trinitaria - Nigeria	Monumento - Cristo del Consuelo|La Pista	-2.224526	-79.920758	907	6854	Guayaquil	Guayas
+ec-3657509-74	Cdla. Villa Bonita	Terrenova|Terrenova - Etapa 2|13ava. Etapa|Terrenova - Etapa 3|Terrenova - Etapa 9|Terrenova - Etapa 4	-2.057387	-79.986742	1782	6271	Guayaquil	Guayas
+ec-3657509-75	Importadora Guzmán	Monte Bello|Cooperativa Bella Visión|Lotización Salcedo|Cooperativa Fortín Bl 1|Coop. Luz del Guayas|Coop. Bella Visión|Cooperativa Fortín Bl 2|Ciudadela Colina del Sol|Loma Vista|Coop. Fortín Bl 1|Residencias del Fortín|Coop. Bastión Popular - Bloque 1A	-2.106214	-79.942129	1344	6141	Guayaquil	Guayas
+ec-3657509-76	Iris	Hermes|Omega|Bosquira|Village II|Etapa Manantial - Casa Laguna|Etapa Brisana - Casa Laguna|Etapa Florentina - Casa Laguna|Etapa Pontiana - Casa Laguna	-2.033499	-79.898233	1372	6132	Guayaquil	Guayas
+ec-3657509-77	Isla Sol	Samborondón|Río Grande|Palmira Valle Colombia|Las Riveras|Aguamarina|Villa Madero|Villa Nueva|Parque del Río|Ciudadela Entre Ríos|Laguna Dorada|Los Lagos|Plaza Real|Bosques de Castilla|Vista al Río|Camino Real|Biblos|Santa Fe|Taormina II|Florencia|Anahí|Villa del Sol|Torre la Esmeralda|Terranova|Villa Real|Río Sol Towers|San Jose|Arrayanes|Paseo de la Alameda|Ibiza|Balearia|Las Condes|Triana|Entre Olivos|Ciudadela Santa Leonor|Bouganville|Plaza del Rosal|La Giralda|Tornero del Río|Capri|San Bernardo|Los Cedros|Rinconada del Río|Capella|El Greco|Urbanización la Puntilla|Urbanización el Río|Santa María 1|Verona 1|Verona 2|San Bernardo 2|Residencias Liz	-2.146801	-79.862498	1930	5821	Guayaquil	Guayas
+ec-3657509-78	La Joya	Zafiro - la Joya|Diamante - la Joya|Brillante - la Joya|Rubí - la Joya|Coral - la Joya|Condado de Viconlinci|Esmeralda - la Joya|Plaza Madeira|Corona - la Joya|Onix - la Joya|Altos del Río|Volare|Tiara - la Joya|Murano - la Joya|Platino - la Joya|Ámbar - la Joya|Turquesa - la Joya	-2.043284	-79.914079	1311	5789	Guayaquil	Guayas
+ec-3657509-79	San Nicolás	La Ría|La Serena|La Riviera|La Marina|La Dorada|La Península|La Coralía|La Estela|La Brisa|Estribor|Ribera del Buijo|La Cristalina|La Delfina|La Costanera|Cdla. Ágora City Park|Buijó Historico|Vizcaya Residencias|Babor|La Arboleda|Vereda del Río|Jardines - Etapa Fuentes|Jardines de Parque Magno|Urbanización el Cortijo|Urbanización - la Costa	-2.071752	-79.844951	1980	5490	Guayaquil	Guayas
+ec-3657509-80	Ciudadela el Paraíso	Paraíso|Miraflores|Ciudadela Miraflores|Mirador Cerro Paraíso|Bellavista|Urdesa Central|Túnel San Eduardo|Alta Gracia|Stella Maris|ZR-2|ZR-2A|Zr-2-a|ZR2 a	-2.171665	-79.917746	1255	5481	Guayaquil	Guayas
+ec-3657509-81	Porto Vita	Belohorizonte|Cdla. Torres del Salado|Portal al Sol|Dept. Torres de la Costa|Portofino|Torres del Salado|Cdla. Portal al Sol|Colinas del Bosque|Lienzo de Tábara|Sector Camino Real	-2.183906	-79.982893	1036	3658	Guayaquil	Guayas
+ec-3657509-82	Puerto Azul Sur	Urbano Puerto Azul|Cdla. Puertas del Sol|Puerto Azul|Condominios|Baja Densidad|Conjunto Costa Plaza|Departamentos - Bosque de la Costa|Condominio la Floreana Mz D15	-2.190857	-79.966022	893	2965	Guayaquil	Guayas
+ec-3657509-83	LA Delia	NightClub - el Imperio|Mercado Mayorista - Durán	-2.217259	-79.808066	1388	2589	Guayaquil	Guayas
+ec-3657509-84	Río Guayas	Andec S.a|Patria y Libertad|Estación Metrovía - Guasmo Sur	-2.256239	-79.871274	783	2343	Guayaquil	Guayas
+ec-3657509-85	Girasol	San Eduardo|Policia Judicial - PJ|Renacer|Jardines del Salado|Villa Nova|Ceibos Point|Cooperativa el Crisol|Conjunto Habitacional San Eduardo	-2.191519	-79.944016	1116	2293	Guayaquil	Guayas
+ec-3657509-86	Cdla. Valles de Beata		-2.067057	-79.954959	1157	2048	Guayaquil	Guayas
+ec-3657509-87	Montebello	Ciudadela Montebello|Tottori|Caracol	-2.085509	-79.945800	1013	1997	Guayaquil	Guayas
+ec-3657509-88	Bolonia - la Rioja	Asturias - la Rioja|Almeria - la Rioja|Urb. la Rioja|Canaria - la Rioja|Manzana 4|La Mancha - la Rioja|Marbella - la Rioja|Portil - la Rioja|Toreno - la Rioja|Salamanca - la Rioja|Verona - Urb. Villa Italia|Manzana 14|Manzana 13|Manzana 12|Nápoles - Urb. Villa Italia|Manzana 11|Toscana - Urb. Villa Italia|Manzana 5|Manzana 10|Manzana 1|Manzana 3|Manzana 16|Manzana 15|Manzana 7|Manzana 8|Manzana 2|Manzana 6|Manzana 9	-2.053835	-79.933143	623	1721	Guayaquil	Guayas
+ec-3657509-89	Ciudad Santiago	Ciudad Santiago VIII|Ciudad Santiago XIII|Ciudad Santiago XII|Ciudad Santiago XI	-2.023920	-79.944534	801	1705	Guayaquil	Guayas
+ec-3657509-90	Matices	Estancias del Río|Casole - la Dolce Vita|San Sebastian	-2.061492	-79.877535	737	1674	Guayaquil	Guayas
+ec-3657509-91	Puerto Azul Norte	Bosque Azul|Bosques de la Costa|Departamentos - Bosque de la Costa|Departamento - Bosque de la Costa|Ubr. Bosque Azul|Baja Densidad|Colinas del Bosque|Conjunto Costa Plaza|Condominio la Floreana Mz D15	-2.180847	-79.968871	954	1561	Guayaquil	Guayas
+ec-3657509-92	La Condolencia	Recinto Tierra Blanca|Savali|Lógare|Arboletta|Amalfi|Compostela|Oryza|Aires del Valle|Málaga 2|Urbanización - Sivera|Jardines del Valle	-2.016681	-79.867365	1126	1527	Guayaquil	Guayas
+ec-3657509-93	República de Cuba	Parque Ecológico - Isla Trinitaria|Quiñónez 2	-2.250194	-79.923166	576	1402	Guayaquil	Guayas
+ec-3657509-94	Reina Isabel | Villa del rey	Principe Guillermo | Villa del rey|Rey Juan Carlos | Villa del rey|Reina Maxima - Villa del rey	-2.013914	-79.926226	626	1390	Guayaquil	Guayas
+ec-3657509-95	Centro Comercial - Plaza Soho	The Hills|Yoo Gye|Puerto Santa Ana|Río Guayas|Torres Bellini	-2.171765	-79.877601	784	1367	Guayaquil	Guayas
+ec-3657509-96	Limonal del Rio	Cdla Limonal del Rio|Comegua|Cooperativa Juan pablo|Acuarelas del Río	-2.132665	-79.880455	617	1346	Guayaquil	Guayas
+ec-3657509-97	Urbano Costalmar 2	Costabrisa|Costamar II|Conjunto Residencial los Españas	-2.192022	-80.050293	1093	1275	Guayaquil	Guayas
+ec-3657509-98	Cooperativa San Nicolás	Vilcabamba	-2.067834	-79.923530	525	1207	Guayaquil	Guayas
+ec-3657509-99	Brisas de Santay		-2.204956	-79.819121	941	1197	Guayaquil	Guayas
+ec-3657509-100	Sector 3	Sector 7	-2.176618	-79.928971	467	1161	Guayaquil	Guayas
+ec-3657509-101	San Eduardo		-2.186471	-79.929503	451	1025	Guayaquil	Guayas
+ec-3657509-102	Oeste de Guayaquil 4		-2.099501	-79.976089	366	1004	Guayaquil	Guayas
+ec-3657509-103	Santa Teresita		-2.203856	-79.944866	351	974	Guayaquil	Guayas
+ec-3657509-104	Oeste de Guayaquil 5		-2.195909	-79.900981	308	908	Guayaquil	Guayas
+ec-3657509-105	Cdla. Valle Alto	Costa Real|Cdla. Valle Alto - EtapaNew York|Cdla. Valle Alto - Etapa Londres|Viasole|Oporto	-2.203764	-80.061035	605	875	Guayaquil	Guayas
+ec-3657509-106	Los Lojas	Ciudad Santiago XIII	-2.014438	-79.941479	954	871	Guayaquil	Guayas
+ec-3657509-107	Durán City Amaranto	Cdla. Durán City|Durán City Bromelia|Durán City Camelia	-2.196524	-79.762506	541	701	Guayaquil	Guayas
+ec-3657509-108	Este de Guayaquil		-2.138670	-79.835191	717	682	Guayaquil	Guayas
+ec-3657509-109	Puerto Hondo	Balneario - Puerto Hondo|Casas y Jardines|Las Piedras|Ciudad Royale	-2.190277	-80.026980	834	671	Guayaquil	Guayas
+ec-3657509-110	Bari - Urb. Villa Italia	Florencia - Urb. Villa Italia|Genova - Urb. Villa Italia|Toscana - Urb. Villa Italia	-2.059318	-79.927935	431	662	Guayaquil	Guayas
+ec-3657509-111	Socio Vivienda 3	Cooperativa Nuevos Ceibos|Coop. Nuevos Ceibos|Coop. Socio Vivienda 3	-2.137873	-79.966890	545	610	Guayaquil	Guayas
+ec-3657509-112	El Papayo		-2.131172	-79.749179	1426	545	Guayaquil	Guayas
+ec-3657509-113	La Gran Vittoria - Etapa Violetta	Laguna Azul|La Gran Vittoria - Etapa Rosetta|Urb. la Gran Vittoria|Departamentos Millennium Gardens|La Gran Vittoria - Etapa Carlota|Jardines del Valle	-2.026320	-79.874391	691	538	Guayaquil	Guayas
+ec-3657509-114	Bellavista	San Lorenzo|El Rosario	-2.023899	-79.805819	735	535	Guayaquil	Guayas
+ec-3657509-115	Fuentes del Río	Aires Norte|Ciudadela Parque Norte	-2.058208	-79.870218	468	503	Guayaquil	Guayas
+ec-3657509-116	Norte de Guayaquil		-2.024902	-79.952460	481	485	Guayaquil	Guayas
+ec-3657509-117	Santa Martha	Las 70 Cuadras	-2.030232	-79.811180	505	414	Guayaquil	Guayas
+ec-3657509-118	Oeste de Guayaquil 6		-2.112266	-80.020657	327	410	Guayaquil	Guayas
+ec-3657509-119	Paraíso del Río I	Paraíso del Río II	-2.059286	-79.886723	428	373	Guayaquil	Guayas
+ec-3657509-120	Vista al Parque	Urbanización la Laguna	-2.075377	-79.876223	408	372	Guayaquil	Guayas
+ec-3657509-121	Norte de Guayaquil 2		-2.074691	-79.890393	534	337	Guayaquil	Guayas
+ec-3657509-122	Plaza Real	Vista al Río	-2.142157	-79.869566	327	328	Guayaquil	Guayas
+ec-3657509-123	Aires de Batán		-2.077045	-79.869198	447	306	Guayaquil	Guayas
+ec-3657509-124	Bonavila		-2.064515	-79.968760	488	285	Guayaquil	Guayas
+ec-3657509-125	Bosques de los Ceibos		-2.152629	-79.954646	739	283	Guayaquil	Guayas
+ec-3657509-126	Cdla. Centro Vial	Urbano Valencia|Urbano Villa Ventura|Valencia|Villa Ventura	-2.190380	-79.802391	451	252	Guayaquil	Guayas
+ec-3657509-127	Este de Guayaquil 2		-2.194231	-79.835202	441	244	Guayaquil	Guayas
+ec-3657509-128	Guayaquil Por Guayaquil		-2.269612	-79.904016	498	243	Guayaquil	Guayas
+ec-3657509-129	Ciudadela el Dorado		-2.196354	-79.799812	300	230	Guayaquil	Guayas
+ec-3657509-130	Casiguana		-2.143555	-79.764630	894	229	Guayaquil	Guayas
+ec-3657509-131	Villas del Bosque	Villas del Bosque Etapa 2|Villas del Bosque Etapa 1|Villas del Bosque Etapa 3	-2.201649	-80.069656	546	229	Guayaquil	Guayas
+ec-3657509-132	Barranca		-2.055008	-79.836286	300	224	Guayaquil	Guayas
+ec-3657509-133	Oeste de Guayaquil 7		-2.196611	-79.953458	397	214	Guayaquil	Guayas
+ec-3657509-134	Norte de Guayaquil 3		-2.040750	-79.974699	575	210	Guayaquil	Guayas
+ec-3657509-135	Valle Norte I		-2.004580	-79.866977	348	210	Guayaquil	Guayas
+ec-3657509-136	Este de Guayaquil 3		-2.214352	-79.825473	399	207	Guayaquil	Guayas
+ec-3657509-137	Candelaria	Palma Sola	-2.034529	-79.937557	423	202	Guayaquil	Guayas
+ec-3657509-138	Norte de Guayaquil 4		-2.039423	-79.982009	420	191	Guayaquil	Guayas
+ec-3657509-139	Sur de Guayaquil		-2.277524	-79.906560	395	177	Guayaquil	Guayas
+ec-3657509-140	Norte de Guayaquil 5		-2.038009	-79.841257	424	165	Guayaquil	Guayas
+ec-3657509-141	Oeste de Guayaquil 8		-2.178027	-80.040404	441	160	Guayaquil	Guayas
+ec-3657509-142	Socio Vivienda 4		-2.139904	-79.974794	300	160	Guayaquil	Guayas
+ec-3657509-143	Sur de Guayaquil 2		-2.267198	-79.826839	331	158	Guayaquil	Guayas
+ec-3657509-144	Sur de Guayaquil 3		-2.266843	-79.864624	374	155	Guayaquil	Guayas
+ec-3657509-145	María Clementina		-2.039932	-79.776874	472	152	Guayaquil	Guayas
+ec-3657509-146	Los Ángeles		-2.212502	-80.069674	300	151	Guayaquil	Guayas
+ec-3657990-1	Las Palmas		0.983228	-79.656511	957	9400	Esmeraldas	Esmeraldas
+ec-3657990-2	Oeste de Esmeraldas		0.972572	-79.661849	1029	9400	Esmeraldas	Esmeraldas
+ec-3657990-3	Plantel Educativo		0.951705	-79.650071	1197	9400	Esmeraldas	Esmeraldas
+ec-3657990-4	Sur de Esmeraldas		0.957260	-79.660881	977	9400	Esmeraldas	Esmeraldas
+ec-3657990-5	Ciudadela la Nueva Concordia	Ciudadela la Victoria|Codesa	0.927369	-79.664333	1372	9378	Esmeraldas	Esmeraldas
+ec-3657990-6	Ciudadela la Victoria	Ciudadela Estupiñán|Ciudadela la Nueva Concordia|Codesa	0.930517	-79.674264	1322	9173	Esmeraldas	Esmeraldas
+ec-3657990-7	Este de Esmeraldas		0.959558	-79.639373	596	461	Esmeraldas	Esmeraldas
+ec-3657990-8	Oeste de Esmeraldas 2		0.932254	-79.689427	468	227	Esmeraldas	Esmeraldas
+ec-3658192-1	Ciudadela los Arbolitos	SECAP|Ciudadela Hector Cobos|San Gabriel|Secap - Durán	-2.150847	-79.828187	1256	9400	Eloy Alfaro	Guayas
+ec-3658192-2	Este de Eloy Alfaro		-2.158657	-79.811061	1333	8765	Eloy Alfaro	Guayas
+ec-3658192-3	Cooperativa 28 de Agosto	Ciudad Doral|Bloque UVC - Recreo	-2.173045	-79.814324	1222	8674	Eloy Alfaro	Guayas
+ec-3658192-4	SECAP	Liga Deportiva Cantonal de Durán|Secap - Durán|Cdla. Democrática Norte|Estación Antigua del Tren - Durán|Ejemplo2	-2.156613	-79.840511	1333	8657	Eloy Alfaro	Guayas
+ec-3658192-5	UESFA	CC. Paseo Shopping Durán|Ciudadela Panorama|Panorama Real|Cdla. San Enrique|Ciudad Doral|Urb.Panorama Real|Urb. la Martina	-2.185780	-79.823659	1427	6450	Eloy Alfaro	Guayas
+ec-3658192-6	Cdla. el Bosque		-2.180921	-79.836282	387	929	Eloy Alfaro	Guayas
+ec-3658666-1	Bellavista el Valle	Baguanchi del Valle|Ayasana|El Salado|Cochapamba|Paseo Desarrollo|Santa Catalina del Valle|Despacho del Valle|El Despacho|Laguna del Sol|Santa Sofia|Baguanchi el Valle|El Valle|Conchan|Corazon de Jesus del Valle|Baguanchi Chico|Maluay|Corazon de Jesus	-2.941216	-78.955280	2054	9400	Cuenca	Azuay
+ec-3658666-2	Cañaribamba	Hospital Regional|Perezpata|Solca|Sauces Norte|Clinica la Paz|El Vergel|Banco Central|Ciudadela la Policia|Ciudadela de la Policia|La Republica|San Blas|Parque Huagra Uma|Ciudadela la Prensa|Centro de Salud Pumapungo|Ciudadela el Cisne|Barrio la Policía|Registro Civil Centro|Mercado 12 de Abril|Escuela Luis Cordero|Huayna Cápac|Santa Teresita de Monay|Coral Sucre|El Dorado|Ciudadela Tomebamba|Ciudadela Chaguarchimbana|Departamentos el Jardin|Autopista Gapal - el Valle|Central Telefónica Totoracocha|Santa Maria del Vergel|Banco del Austro de la Chola|Paseo del Sol|Plaza del Herrero|Sector el Carbonazo|Edificios Arias	-2.906980	-78.989808	1283	9400	Cuenca	Azuay
+ec-3658666-3	Chilcapamba	El bosque de Chilcapamba|Primero de Enero|Castilla Cruz|San Juan Loma|Ciudadela de las Enfermeras|Barrio el Coco|Sarahuayco|San José|Los Geranios|Bomba Via al Valle|Emilio Sarmiento|La Libertad|El Despacho|Corazon de Jesus del Valle|Subida a Ictocruz|Niño de Praga|Virgen del Cisne|Corazon de Jesus|Despacho del Valle|Guncay|San Miguel|Autopista Gapal - el Valle|El Valle|San Antonio de Gapal|Chicapamba|Santa Maria del Vergel	-2.927407	-78.976271	1873	9400	Cuenca	Azuay
+ec-3658666-4	Ciudadela el Rosal	Ciudadela las Orquideas|Villa Dorada|Los Trigales|El Tablon de las Orquideas|San Vicente de Sinincay|Ciudadela Barzallo|El Tablon de Miraflores|Playas del Machangara|Cruce del Carmen|Central de Miraflores|Virgen de las Nieves|Los Angeles|Condominio la Pradera|Condominio el Portón 2|Condominio el Portón 1	-2.859224	-78.993459	1693	9400	Cuenca	Azuay
+ec-3658666-5	Colina de Cullca	Barrio la Floresta|Bellavista|Lazareto|Tercera Zona Militar|Bella Vista|Primera División Cuenca|Central de Miraflores|Ciudadela Artesanal|Jep 9 de Octubre|Zona Militar|Sector Clínica España|Condominio Miraflores	-2.882737	-79.000861	1222	9400	Cuenca	Azuay
+ec-3658666-6	Del Molino del Arco	La y del Cebollar|Edificios la Cuadra|Banco del Pacifico|Hospital Latino|Plaza del Arte|Corazón de Jesús|Bella Vista|San Pedro del Cebollar|Convención del 45|La Verbena II|Plaza Santa Cecilia|Los Geranios|Corazon de Jesus de Pumayunga|Zona Rosa|Condominio Santa Rosa|Condominio la Verbena|Paseo de los Cerezos|Condominio Terrazas de la Verbena	-2.883857	-79.021431	1396	9400	Cuenca	Azuay
+ec-3658666-7	El Batán	Banco del Pacifico|Zona Rosa	-2.898145	-79.029003	1229	9400	Cuenca	Azuay
+ec-3658666-8	La Hermita	Las Cabañas|La Libertad|Templo Chino|Sayausi|Corazón de Jesús|SantaTeresita|Bellavista|Los Ramales|San Vicente|San Miguel de Putusí|Pinchizana Bajo|Praderas de Buenos Aires|Colinas de San Miguel|Condominio Jacaranda|Condominio Canal del Bosque	-2.873657	-79.067485	1933	9400	Cuenca	Azuay
+ec-3658666-9	La Merced dos	San Martin de Ricaute|Corazón de Jesus|San Pedro|La Alborada|San Martin|Capulispamba|La Dolorosa|Huayraloma|Molino Pamba|Santa Cruz|La Nueva Dolorosa|Ventanillas|Jalshi|Lourdes|La Unión|La Playa|El Mirador|Buena Esperanza|El Cisne|Reina de la Paz|Nulti|Los Nogales|3 de Noviembre|Mira Valle	-2.857340	-78.945239	2060	9400	Cuenca	Azuay
+ec-3658666-10	Las Antenas	Ciudadela Corcho Cordero|Misicata|La Unión Alta|Cumbres de Loreto|Ciudadela las Palmeras|Vista Sol|Plaza del Arenal Sta. Marianita|Los Álamos|Condominio	-2.914067	-79.048777	1361	9400	Cuenca	Azuay
+ec-3658666-11	Las Cuatro Esquinas	San Francisco|Ciudadela de los Medicos|Ciudadela Kennedy|Molino Pamba|Ricaurte|Condominnio Riviera|Condominio Malaga|Condominio la Toscana|Condominios del Ejército|Condominio Ricuarte	-2.870907	-78.967094	1451	9400	Cuenca	Azuay
+ec-3658666-12	Narancay Bajo	Los Laureles|Narancay Alto|Ciudadela Corcho Cordero|Ucholoma|Guarivina|El Chorro|Rumiloma|Carmen de Guzho|La Pradera|Guadalupano Alto|El Calvario|Lomas de Narancay|Condominios Narancay|Ciudad del Río|Condominio Galicia|Ciudadela las Palmeras	-2.935013	-79.049328	1908	9400	Cuenca	Azuay
+ec-3658666-13	Naranjos de Paccha	Cuatro Esquinas|Autopista Ucubamba|HigosPamba|Terrazas de Machangara|Viola|Condiminios la Ronda|Condominios Arikana|Condominios Copenhague|Condominios Granada|Condominios del Río|Oslo II|Virgen de la Nube|Naranjos|Colinas de Ucubamba|Ucubamba Alto|Nulti|El Salado de Paccha|Union y Progreso|Tres Esqinas los Naranjos|Condominios Portal del Valle|Molino Pamba|Zoologico Amaru|Condominios Arikana 2|Los Naranjos|Naranjos Tres Esquinas|La Dolorosa de Paccha|Ucubamba|Machangara 4|Machangara 3|Machangara 2|Cabullín|San Vicente|Auzhangata|La Playa|Condominio las Tunas|La Dolorosa|Orillas del Rio|Condominio Miravalle|Casablanca|Miduvi|Jardines del Rio|Condominio Viena|Jardines de Machangara|Condominio Vida Nueva|Condominio Villasol|Condominio Isabela|Condominio Paris|Condominios Araucana|Condominios del Ejército|Cdla. de los Ingenieros|Condominio Jardines del Machangara	-2.881840	-78.944397	2018	9400	Cuenca	Azuay
+ec-3658666-14	Primera División Cuenca	El Tablon de Miraflores|Los Trigales|El Vecino|Central de Miraflores|Ciudadela Barzallo|Villa Dorada|Ciudadela las Orquideas|Virgen de las Nieves|El Tablon de las Orquideas|Departamentos|Condominio Miraflores	-2.874429	-78.991833	1385	9400	Cuenca	Azuay
+ec-3658666-15	Pumayunga Alto	San José|El Chorro|El Carmen de Sinincay|San Miguel|Pumayunga|Fátima|San Sebastián|Jesús del Gran Poder|Yanaturo Alto|Racar|Sinincay|San Pedro del Cebollar|Corazon de Jesus de Pumayunga	-2.862164	-79.025918	1877	9400	Cuenca	Azuay
+ec-3658666-16	Retamas Bajas	Banco de la Vivienda|El Dorado|Herlinda Toral|Ciudadela la Castellana|Totoracocha|Barrio la Policía|Parque Tosi|Ciudadela UNE|Ciudadela Andalucia|Parque Huagra Uma|Sauces Norte|Ciudadela de la Policia|Lavadoras de Monay|Ciudadela la Policia|Ciudadela el Cisne|Central Telefónica Totoracocha|Perezpata|Río Sol|Bosque de Monay|Ciudadela Tomebamba|Vidal|Sector el Carbonazo|Sector Hostal la Paz|Sector Hostal Amazonas	-2.895758	-78.983081	1138	9400	Cuenca	Azuay
+ec-3658666-17	Rio Amarillo	San Joaquín|Balzay Bajo|Las Palmeras|Parque San Joaquin|Balzay Alto|Francisco Xavier|Cruz Verde|Chacarrumi|Juan Pablo|Misicata|Cristo del Consuelo|Barabón Chico Alto|La Florida|Medio Ejido|Barabón Chico Bajo|Rio Amarillo Putuzhi	-2.891800	-79.048468	1577	9400	Cuenca	Azuay
+ec-3658666-18	Rio Sol	Milchichig|Ciudadela Kennedy|Hospital del Iess|Ciudadela UNE|Hospital del Rio|Ciudadela Calderón|Quinta Chica Alta|Del Austro|Quinta Chica Baja|Condominios Iess|Cdla. de los Ingenieros|Condominio Rio Machangara|Condominio Jardines del Machangara	-2.888407	-78.970582	1333	9400	Cuenca	Azuay
+ec-3658666-19	San Francisco de Tixán	San Andres Alto|San Vicente de Sinincay|El Salado|Mayancela|Cica Ochoa Leon|Los Capulies|Patamarca Bellavista|Ochoa León|San Andrés|San José|San Miguel|La Rioja Condominio|Condominio los Robles|Condominio Buenaventura|Condominio el Portón 1|Condominio el Portón 2	-2.837594	-78.998915	2073	9400	Cuenca	Azuay
+ec-3658666-20	San Jacinto	Los Capulies|Cica Ochoa Leon|La Dolorosa|Jesus del Gran Poder|San Miguel|María Auxiliadora de la Dolorosa|Pampa de Zamora|Ochoa León|Altos de Machangara|Corazon de Jesus|Patamarca Bellavista|Los Angeles|El Calvario|La Caldera|San Pedro|San Jose|San Antonio|San Francisco de Tixán|La Rioja Condominio|Mira Valle|Cial|Condominio los Robles|Condominio Buenaventura|Condominio el Portón 1|Condominio el Portón 2	-2.837964	-78.975736	2213	9400	Cuenca	Azuay
+ec-3658666-21	San José	San Jacinto|Los Tilos Bajos|Baños|Los Tilos|Shinshín|Ensayana|Guadalupano Alto|Ciudadela Corcho Cordero|Huishil|Capillapamba|Las Antenas|La Unión Alta|El Chorro|San José Barabon|Callacsí|Ucholoma|CondominioTurin|Condominio Altamisa|Condominio los Tilos|Altos del Horizonte 2	-2.918773	-79.067479	1901	9400	Cuenca	Azuay
+ec-3658666-22	San Sebastián	Templo Chino|Rio Amarillo|San Miguel de Putusí|Los Cerezos|Colinas de San Miguel|Paseo de los Cerezos|Condominio San Sebastián|Condominio Canal del Bosque	-2.872717	-79.043878	1618	9400	Cuenca	Azuay
+ec-3658666-23	Sucre		-2.910491	-79.018922	1194	9400	Cuenca	Azuay
+ec-3658666-24	Yanuncay	Puerto de Palos|Carmen de Guzho|Plaza del Arenal Sta. Marianita|Portón de Sevilla|Condominio Tarqui|Condominio|Urbanización el Arroyo	-2.915121	-79.034149	1234	9400	Cuenca	Azuay
+ec-3658666-25	Chicta Rrumi	Santa Fe|Cruce del Carmen|San Miguel|Central de Miraflores|San José|Barrio la Floresta|Yanaturo Alto|Jesús del Gran Poder|Yanaturo Bajo|Lazareto|Colina de Cullca|Bellavista|Virgen de las Nieves|Corazon de Jesus de Pumayunga	-2.869193	-79.008316	1568	9037	Cuenca	Azuay
+ec-3658666-26	Autopista Subida a Turi	San Isidro|Ciudadela la Aurora|Huayna Cápac|Gapal|Asunción|Santa María del Vergel|El Vergel|Solca|Banco Central|Turi|Terrreno|Plaza del Herrero|Cámara de Industrias|El Huasi	-2.918365	-79.003514	1554	8676	Cuenca	Azuay
+ec-3658666-27	Los Almendros	Baguanchi Bajo|Santa Sofia|Tablon de Monay|Carapungo|Guncay|Los Geranios|Despacho del Valle|El Aguacate|Rayoloma|El Despacho|Cruce de Monay|Emilio Sarmiento|Via a Rayoloma|Barrio el Aguacate|Cabullin|Barrio la Alborada|El Tablón|El Cedillo|Baguanchi|Monay Chico|El Carmen|La Libertad|Baguanchi el Valle|Castilla Cruz|Reina del Cisne|Urbanización la Campania	-2.914550	-78.958473	1796	7243	Cuenca	Azuay
+ec-3658666-28	Santa Martha	Quillopungo|La Victoria|La Playa|Paseo Desarrollo|Paredones|Boquerón|Gualalcay|Morochoquigua|Solispay|San Miguel|Tutapa|Los Laureles|Totoracocha Baja	-2.952216	-78.981043	1997	6029	Cuenca	Azuay
+ec-3658666-29	Punta Corral	El Calvario|Trinidad|Bella Vista|La Merced|Puerto de Palos|Corazón de Jesús|TURI	-2.939215	-79.022066	2018	5834	Cuenca	Azuay
+ec-3658666-30	Ciudadela Calderón	El Vecino|Milchichig|Del Austro|Departamentos	-2.882678	-78.982143	825	3682	Cuenca	Azuay
+ec-3658666-31	El Chorro	Cabañas Caracol	-2.845721	-79.028073	1194	2729	Cuenca	Azuay
+ec-3658666-32	Talleres Mirasol	Pasamaneria Tosi|Ciudadela Artesanal|Hospital Catolico|Parque Tosi|Banco Pichincha de la Chola|Sector Hostal Amazonas|Sector Clínica España|Sector Hostal la Paz|Vidal	-2.891107	-78.992532	625	2454	Cuenca	Azuay
+ec-3658666-33	San Antonio	San Jose|La Dolorosa|Bibin|La Caldera|San Andrés|Altos de Machangara|La Playa|Cial	-2.815559	-78.981680	1403	2256	Cuenca	Azuay
+ec-3658666-34	San Pedro	El Calvario|El Balcon del Guabo|El Guabo de Sidcay|Los Angeles|Santa Maria|Cristo Rey|Sidcay	-2.828363	-78.960878	1366	2082	Cuenca	Azuay
+ec-3658666-35	Monay	Barrio la Alborada|Ciudadela Tomebamba|Bosque de Monay|Barrio el Aguacate|Via a Rayoloma|Ciudadela Andalucia|Lavadoras de Monay|Ciudadela Bello Horizonte|Ciudadela el Cisne|Cuidadela Jardin de laSierra	-2.905011	-78.974695	816	1949	Cuenca	Azuay
+ec-3658666-36	Aguacolla	El Arenal|Comosloma|Nulti|San Vicente|Cashaloma|La Dolorosa|Viola	-2.880954	-78.922078	1314	1523	Cuenca	Azuay
+ec-3658666-37	Corazon de Jesus	Playas del Machangara|Condominio Ricuarte|Condominio la Pradera	-2.859881	-78.975934	565	1472	Cuenca	Azuay
+ec-3658666-38	Auquilula	Laureles|Llanda Pata|Tacalzhapa|San Pedro|San Antonio de los Laureles	-2.938603	-78.931081	1123	1288	Cuenca	Azuay
+ec-3658666-39	Totoracocha de el Valle	Yanaturo|Tutapa|Totoracocha Baja|Gualalcay	-2.970262	-78.990660	1059	1029	Cuenca	Azuay
+ec-3658666-40	Baguanchi Centro	San Miguel de Baguanchi	-2.917102	-78.939609	823	895	Cuenca	Azuay
+ec-3658666-41	Toctepamba	Cochas	-2.913865	-78.923224	1140	822	Cuenca	Azuay
+ec-3658666-42	Gullanzhapa		-2.979895	-78.998021	1043	798	Cuenca	Azuay
+ec-3658666-43	Oeste de Cuenca		-2.897744	-79.016973	338	758	Cuenca	Azuay
+ec-3658666-44	Nero	Manzanoloma	-2.951968	-79.067196	1002	677	Cuenca	Azuay
+ec-3658666-45	Norte de Cuenca	San José	-2.820225	-79.006573	705	665	Cuenca	Azuay
+ec-3658666-46	Oeste de Cuenca 2		-2.886107	-79.034576	300	542	Cuenca	Azuay
+ec-3658666-47	Zhucay		-2.961720	-79.051367	841	531	Cuenca	Azuay
+ec-3658666-48	Minas	Callacsí|Barabon	-2.927331	-79.086162	759	530	Cuenca	Azuay
+ec-3658666-49	Acchayacu		-2.968756	-79.022696	591	436	Cuenca	Azuay
+ec-3658666-50	Cochas	Toctepamba	-2.915842	-78.931261	647	412	Cuenca	Azuay
+ec-3658666-51	San Pedro Hierbabuena	Agua Santa	-2.942160	-78.998207	708	400	Cuenca	Azuay
+ec-3658666-52	La Dolorosa	La Playa|Checa	-2.809064	-78.990067	593	360	Cuenca	Azuay
+ec-3658666-53	Santa Anita		-2.965297	-79.025924	564	352	Cuenca	Azuay
+ec-3658666-54	Patapamba		-2.959846	-79.014323	563	286	Cuenca	Azuay
+ec-3658666-55	Sidcay	Pueblo Viejo	-2.817478	-78.965424	547	283	Cuenca	Azuay
+ec-3658666-56	Tres Claveles		-2.960414	-79.030901	536	280	Cuenca	Azuay
+ec-3658666-57	Gulag		-2.866842	-79.086554	436	246	Cuenca	Azuay
+ec-3658666-58	Peñasol		-2.907615	-78.935276	374	240	Cuenca	Azuay
+ec-3658666-59	El Verde		-2.966651	-79.002089	451	226	Cuenca	Azuay
+ec-3658666-60	El Cáñaro		-2.892830	-79.076973	454	204	Cuenca	Azuay
+ec-3658666-61	Tierra Blanca		-2.963450	-78.963414	417	194	Cuenca	Azuay
+ec-3658666-62	Sur de Cuenca		-2.967804	-79.038636	468	193	Cuenca	Azuay
+ec-3658666-63	El Rosario		-2.907038	-78.941814	454	191	Cuenca	Azuay
+ec-3658666-64	Norte de Cuenca 2	San Antonio	-2.813041	-79.012240	375	170	Cuenca	Azuay
+ec-3659139-1	Ciudadela San Cayetano	Ciudadela 30 de Marzo|Departamentos	-0.699135	-80.111026	1406	3817	Chone	Manabí
+ec-3659139-2	Este de Chone		-0.698681	-80.078089	852	2709	Chone	Manabí
+ec-3659139-3	Norte de Chone		-0.686393	-80.098032	685	1788	Chone	Manabí
+ec-3659139-4	Sur de Chone		-0.718009	-80.098302	647	508	Chone	Manabí
+ec-3659139-5	Este de Chone 2		-0.691008	-80.083621	364	324	Chone	Manabí
+ec-3659578-1	Junta Parroquial de Juan Montalvo	Helechos|Laura Guzman|Los Girasoles|Residencia Tuquerres Tuquerres|Conjunto Angel del Luz	0.024652	-78.148233	1389	5150	Cayambe	Pichincha
+ec-3659578-2	Norte de Cayambe		0.056753	-78.134335	1011	2024	Cayambe	Pichincha
+ec-3659578-3	Sigsal Bajo	Patarata	0.049119	-78.159786	1256	1150	Cayambe	Pichincha
+ec-3659578-4	Norte de Cayambe 2		0.059978	-78.148218	781	355	Cayambe	Pichincha
+ec-3659578-5	Santo Domingo 1		0.043615	-78.122163	481	277	Cayambe	Pichincha
+ec-3659578-6	Este de Cayambe		0.045443	-78.126249	320	158	Cayambe	Pichincha
+ec-3660418-1	Muñoz Rubio	LA Malaria|Obreros Municipales|Equipo Comunero|Ciudadela Universitaria|LA Ventura|Lotización Arriaga|Virgilio Zúñiga 1|M. Apostolicas|Ansede|Virgilio Zúñiga 2	-1.810509	-79.512534	1211	5299	Babahoyo	Los Ríos
+ec-3660418-2	Luz Marina	Las Lauritas|Emelrios|EL Pireo|Sindicato de Choferes|Las Mercedes|Carlos Alvarado	-1.809178	-79.544133	680	1389	Babahoyo	Los Ríos
+ec-3660418-3	La Chorrera		-1.780947	-79.538526	425	160	Babahoyo	Los Ríos
+ec-3660434-1	La Calera	Guindilig|Uchupucún|Ciudadela Izquierdo|Buil Tabacay|Guapán|Vintimilla Bajo|Vintimilla Alto|Chacapamba|Macas|Buil Guapan Loma Blanca|Buil Chacapamba|San Pablo|Leg Abuga|Plaza CAC|Romero Heredia	-2.724186	-78.848537	1858	9400	Azogues	Cañar
+ec-3660434-2	Ingaloma	La Esperanza|San Pedro|Bolivia Zhalao|Ciudadela Flores|Virgen Pamba|Los Olivos|Barrio el Calvario|Zhapacal|Cruz Loma|Bolivia|Bellavista|Ayazamana|Peleusi|Alcala del Valle|Condominio Santa Clara|Urbanización la Campiña	-2.755436	-78.845851	1795	6646	Azogues	Cañar
+ec-3660434-3	Bayas		-2.729558	-78.830370	606	858	Azogues	Cañar
+ec-3660434-4	Quimandel	Llimpi Bajo|Guablincay|Mururco Llimpi	-2.732627	-78.865947	841	846	Azogues	Cañar
+ec-3660434-5	Cruz Blanca	San Marcos - Luis Cordero	-2.747474	-78.828799	602	414	Azogues	Cañar
+ec-3660434-6	Guazhun		-2.738420	-78.827439	586	237	Azogues	Cañar
+ec-3660434-7	Tres Aguas		-2.747481	-78.863521	522	237	Azogues	Cañar
+ec-3660689-1	El Vergel	Las Paralelas|Ingahurco|La Península|Conjunto Habitacional Guadalupana	-1.233093	-78.607143	1440	9400	Ambato	Tungurahua
+ec-3660689-2	La Rioja	Atocha|Atahualpa|Urbanización el Educador	-1.204608	-78.598441	2060	9400	Ambato	Tungurahua
+ec-3660689-3	La Vicentina		-1.253780	-78.641397	1336	9400	Ambato	Tungurahua
+ec-3660689-4	Laquigo	Obrero|Pinllo|Cashapamba	-1.226960	-78.633460	1715	9400	Ambato	Tungurahua
+ec-3660689-5	Presidencial		-1.258655	-78.624539	1059	9400	Ambato	Tungurahua
+ec-3660689-6	San Pedro	Picaihua|Santa Cruz|San Vicente Ferrer de Pishilata|Venecia|Venecia II|Conjunto Valparaiso|Conjunto Vista Hermosa	-1.272227	-78.595003	1838	9400	Ambato	Tungurahua
+ec-3660689-7	Santa Rosa	Bellavista|Bella Vista Bajo|Primavera|Venezuela|Venezuela Sur|Guangana|Bella Vista el Rosario|Carmelitas Alto|San Jose|Cooperativa de Taxis|Nuevos Horizontes|Carmelitas Estadio|Emapa|La Canchita de Marcelo|Coop Villa Flora|Elevación Tilulún|Conjunto Habitacional|Conjunto Mirador Santa Rosa	-1.288602	-78.663804	2015	9400	Ambato	Tungurahua
+ec-3660689-8	Solis	Magdalena|Villa Palermo|Condominio San Marino|Conjunto Habitacional Santorini	-1.276635	-78.633963	1272	9400	Ambato	Tungurahua
+ec-3660689-9	Sur de Ambato	Solis	-1.273026	-78.615128	1380	9400	Ambato	Tungurahua
+ec-3660689-10	Huachi Grande	Guangana|Santa Marianita|El Belen|Bellavista|Nuevos Horizontes|Bella Vista el Rosario|Magdalena|4 Esquinas	-1.298652	-78.639983	1887	9215	Ambato	Tungurahua
+ec-3660689-11	El Recreo	Miravalle|La Península|Miraloma	-1.252276	-78.615255	1332	8890	Ambato	Tungurahua
+ec-3660689-12	Tangaiche	Santa Cruz|10 de Agosto	-1.292507	-78.599797	1816	8169	Ambato	Tungurahua
+ec-3660689-13	San Francisco	Huachi Totoras|Huachi Grande|Colinas del Sur|4 Esquinas	-1.297042	-78.618084	1762	8089	Ambato	Tungurahua
+ec-3660689-14	Quillan Loma	Izamba	-1.218836	-78.573262	2263	7312	Ambato	Tungurahua
+ec-3660689-15	Techo Propio	Tiuhua|San Pedro|San Vicente Ferrer de Pishilata|Venecia III|Venecia II|Venecia|Conjunto Valparaiso|Conjunto Vista Hermosa	-1.255750	-78.586422	2147	7195	Ambato	Tungurahua
+ec-3660689-16	Villa Palermo		-1.265325	-78.636859	762	3872	Ambato	Tungurahua
+ec-3660689-17	Constantino Fernández	Pondoa|San Juan|San Antonio de Llatantoma	-1.197867	-78.634719	1797	3513	Ambato	Tungurahua
+ec-3660689-18	Puganza Chico	Quillalli|San Pedro|Quisapincha|Ambatillo	-1.232535	-78.672914	1385	2925	Ambato	Tungurahua
+ec-3660689-19	Oeste de Ambato		-1.240002	-78.647753	1012	2296	Ambato	Tungurahua
+ec-3660689-20	Ambatillo Alto	Puganza Grande	-1.211848	-78.664219	1370	2125	Ambato	Tungurahua
+ec-3660689-21	Este de Ambato		-1.225354	-78.595664	658	2016	Ambato	Tungurahua
+ec-3660689-22	Chumalica	San Pedro|Condezan|Quillalli	-1.245131	-78.673847	1104	1522	Ambato	Tungurahua
+ec-3660689-23	Angamarquillo	San Bartolomé de Pinllo	-1.202679	-78.652396	1081	1453	Ambato	Tungurahua
+ec-3660689-24	Augusto Martínez		-1.213183	-78.621413	738	1290	Ambato	Tungurahua
+ec-3660689-25	Elevación Tilulún	Venezuela Sur|Venezuela|Cooperativa de Taxis	-1.272102	-78.666732	809	1215	Ambato	Tungurahua
+ec-3660689-26	Norte de Ambato		-1.204842	-78.613727	826	1180	Ambato	Tungurahua
+ec-3660689-27	Este de Ambato 2		-1.267308	-78.572312	972	1158	Ambato	Tungurahua
+ec-3660689-28	Samanga	La Dolorosa	-1.181833	-78.615373	908	889	Ambato	Tungurahua
+ec-3660689-29	Norte de Ambato 2		-1.195236	-78.617743	680	751	Ambato	Tungurahua
+ec-3660689-30	Este de Ambato 3		-1.286385	-78.580164	745	703	Ambato	Tungurahua
+ec-3660689-31	Condezan	San Pedro	-1.249230	-78.678675	900	699	Ambato	Tungurahua
+ec-3660689-32	El Galpon	Pucara Grande|Putugleo Grande	-1.219332	-78.689425	902	630	Ambato	Tungurahua
+ec-3660689-33	Norte de Ambato 3		-1.217458	-78.649502	889	546	Ambato	Tungurahua
+ec-3660689-34	Agua Santa	Augusto Martinez|San Juan	-1.179140	-78.628153	837	489	Ambato	Tungurahua
+ec-3660689-35	Este de Ambato 4		-1.253904	-78.562595	1152	403	Ambato	Tungurahua
+ec-3660689-36	Norte de Ambato 4		-1.189298	-78.647345	667	403	Ambato	Tungurahua
+ec-3660689-37	San Jose de Angahuana		-1.174618	-78.635463	546	336	Ambato	Tungurahua
+ec-3660689-38	Norte de Ambato 5		-1.202064	-78.642709	423	320	Ambato	Tungurahua
+ec-3660689-39	Quindialo		-1.254957	-78.660601	580	300	Ambato	Tungurahua
+ec-3660689-40	Oeste de Ambato 2		-1.265727	-78.679659	793	260	Ambato	Tungurahua
+ec-3660689-41	Norte de Ambato 6		-1.184584	-78.590727	471	238	Ambato	Tungurahua
+ec-3660689-42	Cachilbana		-1.216129	-78.678437	457	223	Ambato	Tungurahua
+ec-3660689-43	Oeste de Ambato 3		-1.225871	-78.694409	600	218	Ambato	Tungurahua
+ec-3660689-44	Oeste de Ambato 4		-1.207655	-78.677749	503	176	Ambato	Tungurahua
+ec-3660689-45	Oeste de Ambato 5		-1.223330	-78.678803	372	155	Ambato	Tungurahua

@@ -1,0 +1,79 @@
+id	name	others	lat	lon	radius	houses	city	region
+pa-3700563-1	Monte Rico	Villa Marta|Altos de Tocumen|Vista Hermosa|Altos de Cabuya|24 de Diciembre|Sector 3|Asentamiento Informal	9.105731	-79.370847	1720	9400	Tocumen	Panamá
+pa-3700563-2	Emmanuel	Brisa del Río|Villa Luchin|La Siesta|Villa de la Siesta|Altos del Lago|Santa Lucía|Rubén Darío Paredes|Buena Vista|24 de Diciembre|Reserva de Santa Fé|Los Cantaros|Sector 4|Hacienda Santa Fé|Residencial Altos de los Angeles	9.084720	-79.362601	1683	7559	Tocumen	Panamá
+pa-3700563-3	Ciudad Jardín las Mañanitas	La Colorada|Génesis|Las Mañanitas	9.100581	-79.404314	1623	7351	Tocumen	Panamá
+pa-3700563-4	Norte de Tocumen		9.109789	-79.389181	616	797	Tocumen	Panamá
+pa-3701117-1	La Luz	Villa María|Barriada la Luz|Barriada Santa Eduviges|Santa Eduviges|Villa Farissa|Barriada San Martin|Barriada Villa Farissa|Barriada Jesus Nazareno|Villas del Sol|Jesus Nazareno|Barriada las Delicias|La Hilda #2	8.109751	-80.963250	673	1471	Santiago de Veraguas	Veraguas
+pa-3701117-2	El Educador	Valle de Barbarena|Barbarena|Villas de Barbarena|Miramar|Altos de Miramar|Altos de Barbarena|Las Veraneras|Barriada las Acacias|Las Acacias|Residencial Miramar|Residencial Villas de Barbarena|Residencial Altos de Miramar|Residencial Altos de Barbarena	8.091562	-80.961141	785	1094	Santiago de Veraguas	Veraguas
+pa-3701117-3	Las Barreras	Don Pablo|El Porvenir	8.106220	-81.000461	539	488	Santiago de Veraguas	Veraguas
+pa-3701117-4	Villa Belén	La Lega|La Estrella|La Cantera|Barriada la Cruz de los Reyes	8.082722	-80.995531	495	412	Santiago de Veraguas	Veraguas
+pa-3701329-1	Altos de Villalobos	Camino Real II|Brisas del Golf|Villalobos|San Antonio|Calle Carrara|Calle Turín|Calle Otranto|Calle Mantua|P.H. la Rotonda	9.075911	-79.450807	1525	9400	San Miguelito	Panamá
+pa-3701329-2	Camino Real II	Cerro Viento|San Antonio|Rufina Alfaro|Riviera Colonial|Brisas del Pacífico|Calle Mantua|P.H. la Rotonda|Calle del Prado|Calle Carrara	9.062229	-79.449423	1260	9400	San Miguelito	Panamá
+pa-3701329-3	Crystal Springs	Condado del Rey II|Golden Springs|Condado del Rey I|Dorado Springs|Nuevo Paraiso|Condado del Rey III|Miraflores|Villa Cáceres|Sara Sotillo|Lakehill|Linda Vista|Lakeside|Lakeview|Fuente del Fresno|Santa María|Colinas de Miraflores|Luzcando|La Gloria|Villas de Vizcaya|The Springs|Condado del Rey|PH Rokas|P.H. King's Park|Green Park|Parque de Toscana|Barriada San Jose|Dorado Lakes|P.H. Torres de Toscana|Los Libertadores|P.H. Torres de Milan|P.H. Altos de Nazareth|El Milagro|P.H. McGregor Hills|Edificios Tuira y Chucunaque|P.H. McGregor Heights|P.H. McGregor Valley|Residencial el Country|P.H. McGregor Point|PH Brisas de Miraflores|Castilla de Oro|Alcasia|P.H. Dorado Village|Terrazas de Miraflores|La Nueve de Enero|P.H. Paseo Dorado|P.H. Central Park|PH. Madison|Nuevo Altos de Miraflores|Colina Real|Beverly Hills|La Rivera|P.H. Lupita|Vista Magna|Altos de Panama I|Corona Gardens|PH Altos del Parque|Altos de Panama II|Apartamentos Team Hermanos|Residencial Royal Country|Residencial Bariloche	9.029148	-79.523516	1600	9400	San Miguelito	Panamá
+pa-3701329-4	La Felicidad	Mano de Piedra|Diamante|Cerro Batea	9.061155	-79.491775	947	9400	San Miguelito	Panamá
+pa-3701329-5	La Pradera	Pueblo Nuevo|Los Pinos|Altos de los Sauces|Carmen Cecilia|Loma Morgan|Loma Bonita|Atlos de los Laureles|Valle de la Esperanza|La Rosita|Panamá la Vieja|Altos de Correza|Victoriano Lorenzo|Altos del Rio|Santa Elena|El Progreso #1|El Ingenio|El Progreso #2|Monte Claro #1|P.H. Villas de Bonanza|Hato Pintado|P.H. Pan Habitacional|P.H. Villa Bonita|P.H. las Piramides|P.H. Morada do Sol|La Loma|P.H, Montana|P.H. Señorial del Rio|P.H. Villas del Golf|Anapolis|P.H. Bella Luna|P.H. las Orquidias|P.H. la Estancia Real|P.H. la Plazuela|P.H. el Crebol|P.H. Aspen Tower|Residencial la Amistad|Villas de la Loma|Los Antares|P.H. Villa Natura|P.H. Paradise Towers|P.H. Elaine|P.H. Residencial los Pinos|P.H. Parque de Versalles|Vista del Golf|P.H. Altos de la Colina|P.H. la Residencial los Corales|Villas de Vistamar|P.H. Towers Montserrat|Villa Carrasquilla|Rue Royale|P.H. Montego Bay|P. H. Residencial del Parque|P.H. Residencial Villa Margarita|Cosmopolitan Towers|Bianco Loft|Minimal House|P.H. Down River Place|Puerta del Golf|P.H. Residencial las Palmeras|P.H. Carrasquilla Place	9.008848	-79.506615	1577	9400	San Miguelito	Panamá
+pa-3701329-6	Ojo de Agua	Samaria|Belisario Porras	9.051498	-79.499350	990	9400	San Miguelito	Panamá
+pa-3701329-7	Pan de Azúcar	Gelabert|San Antonio|Santa Rosa|Los Andes No.1|Los Andes No.1, Sector 8|Amelia Denis de Icaza|Victoriano Lorenzo|Los Andes Nº2|Los Andes N° 1|Residencial el Bosque	9.040420	-79.505296	1099	9400	San Miguelito	Panamá
+pa-3701329-8	Suntrac	Valencia|Santa Librada|Residencial la Reserva|Residencial Palma de Mallorca	9.082734	-79.501928	1101	9400	San Miguelito	Panamá
+pa-3701329-9	Tinajita	San Isidro|Mallorca Park|Santa Librada|Cerro Batea|P.H. Calas de Mallorca|P.H. Fuentes de Mallorca Park I|P.H. Mallorca Park Village|P.H. Mallorca Park Gardens II|P.H. Fuentes de Mallorca Park II|P.H. Mallorca Park Gardens I	9.064532	-79.503622	1077	9400	San Miguelito	Panamá
+pa-3701329-10	Torrijos Carter	Belisario Frías	9.076525	-79.491961	1003	9400	San Miguelito	Panamá
+pa-3701329-11	Valle de San Isidro	San Isidro|Santa Librada|Villa Zaita|Sonsonate|Cipreses II|Portal de las Cumbres|Green Village|Residencial San Remo	9.072989	-79.513088	1253	9400	San Miguelito	Panamá
+pa-3701329-12	Valle de Urracá	Arnulfo Arias|El Futuro|Diamante|La Felicidad	9.067335	-79.481767	1143	9400	San Miguelito	Panamá
+pa-3701329-13	Villa Lucre	La Pulida|Las Lomas|Samaria|PH Villa Lucía	9.043930	-79.490388	1072	9400	San Miguelito	Panamá
+pa-3701329-14	Villas de Vizcaya	Fuente del Fresno|Linda Vista|Condado del Rey I|Condado del Rey III|Sara Sotillo|Condado del Rey II|Amelia Denis de Icaza|Pan de Azúcar|Los Andes No.1, Sector 8|Los Andes Nº2|Los Andes No.1|Limajo|Bosque de los Cibeles|PH. Madison|Vista Magna|P.H. Bellanatura|La Nueve de Enero|Condado del Rey|P.H. Jardines de Santa Maria|Altos de Panama III|Altos del Country|Altos de Panama II|Castilla de Oro|Colinas de Santa Barbara|La Rivera|Altos de Santa Maria #2|Altos de Panama I|Alcasia|Residencial el Country|Colina Real|Residencial Bariloche|Horizontes|El Milagro|Los Andes N° 1|Residencial Royal Country|Residencial el Bosque|P.H. 4 Horizontes	9.042753	-79.518450	1400	9400	San Miguelito	Panamá
+pa-3701329-15	Ernesto Córdoba Campos		9.095069	-79.494664	1217	7474	San Miguelito	Panamá
+pa-3701329-16	Altos de Villalobos Sur	El Naranjal|Altos de Villalobos|Olympus|Montblanc	9.094521	-79.450375	1732	5898	San Miguelito	Panamá
+pa-3701329-17	Altos del Hipodromo	Nuevo Hipodromo|El Laurel Villa Venus|Llano Bonito|San Pedro las Casitas|San Cristóbal|San Pedro #1|San Pedro #2|Juan Díaz|San Pedro|P.H. Mystic Park|P.H. Mystic Blue|Villa Ines P.H. Girasol|Residencial Llano Bonito	9.040926	-79.459595	1011	3804	San Miguelito	Panamá
+pa-3701329-18	Marcasa	Santa Clara|Campo Lindbergh|Altos del Romeral|P.H. Plaza las Arcadas|Villa Ines P.H. Girasol|Residencial Parque del Este	9.033564	-79.473135	989	3212	San Miguelito	Panamá
+pa-3701329-19	Cerro Viento	Villas del Golf|Palmeras del Golf|Lomas del Golf|Brisas del Pacífico|Riviera Colonial|Colinas del Golf|Villa Alta|Villa Lido|Quintas de Monticello II|Quintas de Monticello I	9.059993	-79.461319	824	2694	San Miguelito	Panamá
+pa-3701329-20	Palmera del Este	Costa Bella|Royal Pacific|Veranda|Begonias|Costa Dorada|Residencial Antigua|Camelias|Costa Bay|Costa del Este|Costa Azul|Magnolias|Balmoral|Costa de las Perlas|Toscana del Este|Residencial Costa Serena|Island Estates|Puerta del Mar|Villas del Mar|P.H. Paseo del Mar|P.H. Acqua II|P.H. Acqua I|Residencial Paseo del Parque	9.019661	-79.461858	1014	1850	San Miguelito	Panamá
+pa-3701329-21	La Pulida	Cristo Rey|Las Lomas|La Florida	9.035033	-79.485080	724	1660	San Miguelito	Panamá
+pa-3701329-22	P.H. Aventura	Sierra Nevada|Montblanc|Olympus	9.088278	-79.466586	883	1069	San Miguelito	Panamá
+pa-3701329-23	Llano Bonito	Juan Díaz|Island Estates|Palmera del Este	9.029209	-79.457726	859	836	San Miguelito	Panamá
+pa-3701329-24	Coco del Mar	Don Óscar|P.H. las Ramblas	8.995051	-79.497782	559	815	San Miguelito	Panamá
+pa-3701329-25	Mallorca Park	P.H. Calas de Mallorca|P.H. Mallorca Park Gardens I|P.H. Fuentes de Mallorca Park II|P.H. Mallorca Park Gardens II|P.H. Mallorca Park Village	9.055027	-79.511093	492	628	San Miguelito	Panamá
+pa-3701329-26	Norte de San Miguelito		9.066687	-79.470698	489	602	San Miguelito	Panamá
+pa-3701329-27	P.H. The Grove	P.H. Península Estates	9.024777	-79.449230	407	221	San Miguelito	Panamá
+pa-3703227-1	P.H. Riviera Park	Jorge Illueca|Puerta del Este|Belén|Las Mañanitas|Parque de Alicante|Las Américas|Barriada los Nogales|P.H. Filia|Santa Eduviges|Santa Mónica|P.H. Amitié|Parque Real|Villas del Bosque	9.080457	-79.406574	1523	9400	Pedregal	Panamá
+pa-3703227-2	San Martín	La Esperanza|El Naranjal|Rana de Oro|PH Villas del Naranjal	9.089257	-79.430024	1289	3248	Pedregal	Panamá
+pa-3703227-3	Este de Pedregal		9.064595	-79.409132	717	511	Pedregal	Panamá
+pa-3703833-1	El Tecal	Chorrillito|Ciudad Esperanza|Corotú|La Constancia|Los Cerezos #2	8.911270	-79.709889	1085	4940	Nuevo Arraiján	Panamá Oeste
+pa-3703833-2	Ciudad del Futuro	Villa las Palmeras|Valle de San Bernandino|Praderas de Arraiján|Residencial Apeiba	8.939173	-79.733242	1078	4096	Nuevo Arraiján	Panamá Oeste
+pa-3703833-3	Villa Karla		8.938803	-79.707759	658	1659	Nuevo Arraiján	Panamá Oeste
+pa-3703833-4	Norte de Nuevo Arraiján		8.945669	-79.720896	668	540	Nuevo Arraiján	Panamá Oeste
+pa-3706567-1	P.H. Valles del Lago	P.H. Lagos del Norte|P.H. Brisas del Lago	9.110171	-79.513974	648	1092	Las Cumbres	Panamá
+pa-3706567-2	Sonsonate	Residencial Villa Bella	9.066495	-79.525424	709	1045	Las Cumbres	Panamá
+pa-3706567-3	Villa Cárdenas		9.067897	-79.551010	814	820	Las Cumbres	Panamá
+pa-3706567-4	Santa Librada Rural		9.064040	-79.534711	630	279	Las Cumbres	Panamá
+pa-3707899-1	Virginia 2	Los Bosques|Santa Clara|Residencial el Encanto|Residencial los Bosques|Residencial la Paz	8.516472	-82.642489	1114	1864	La Concepción	Chiriquí
+pa-3707899-2	Villa Delin	Barrio 20 de Enero|La Gloria|Residencial los Guayacanes	8.502802	-82.611827	1029	1785	La Concepción	Chiriquí
+pa-3707899-3	El Porvenir		8.535099	-82.620932	564	595	La Concepción	Chiriquí
+pa-3707899-4	El Congo	Los Senderos|Residencial la Candelaria	8.505131	-82.639758	576	406	La Concepción	Chiriquí
+pa-3707961-1	Villas del Campo	Ciudad Pequeña|Barriada el Maestro|Villas de Costa del Oeste|Porto Viejo|Residencial Vista Mar|Residencial Altos del Campo|Calle 37	8.873065	-79.762296	1679	9400	La Chorrera	Panamá Oeste
+pa-3707961-2	Trapichito	Barriada Villa Cristina|La Loma|Las Piedras o Quebrada Piedra|Residencial los Flamingos|Villas San Francisco	8.899040	-79.791611	1824	7840	La Chorrera	Panamá Oeste
+pa-3707961-3	Verde Real	María Leticia|Villas de las Lomas	8.894342	-79.765013	1412	6463	La Chorrera	Panamá Oeste
+pa-3707961-4	Residencial los Laureles		8.873578	-79.791798	571	1593	La Chorrera	Panamá Oeste
+pa-3707961-5	Sur de La Chorrera		8.867734	-79.777963	361	448	La Chorrera	Panamá Oeste
+pa-3708306-1	Don Bosco	Los Robles|Villa Catalina|Los Robles Sur|Bello Horizonte|Las Acacias|Anasa|P.H. Nirvana|Barlovento del Este|Colonial Towers|Mystic Village|Cantabria IV|P.H. Gala|P.H. Sion|Villa Magma|P.H. Torres de Cantabria II|P.H. Acacias Versalles|Cantabria III|P.H. Paradise|P.H. Torres de Cantabria I|Torres del Este|Quintas de las Acacias	9.053982	-79.417581	1174	9400	Juan Díaz	Panamá
+pa-3708306-2	Los Robles Sur	Bello Horizonte|La Riviera|Don Bosco|Villas de Andalucía|Altos de Plaza Tocumen|Reserva de Versalles|P.H. Acacias Versalles|P.H. Sion|P.H. Versalles I|Torres de Versalles II|Quintas Versalles|Torres de Versalles I	9.045361	-79.411147	1226	7673	Juan Díaz	Panamá
+pa-3708306-3	El Doral	Villa Valencia Costa Sur|Sunset Coast|Costa Sur Village	9.032664	-79.423554	432	555	Juan Díaz	Panamá
+pa-3708306-4	Sur de Juan Díaz		9.020265	-79.437649	663	203	Juan Díaz	Panamá
+pa-3711668-1	Altos del Lago	La Libertad|Lassonde|Villa Zia Elena|Los Ángeles|Guillermo de Roux|Nuevo Amanecer|San Mateo|El Cabrero|San Cristóbal|Villa Universitaria|Jerusalén|Villa Roca|La Princesa|Altos de San Cristóbal|San José|Villa Mercedes|Villa Praga|El Retiro|El Bosque|El Carmén|Mirador|El Santo|David Sur|Barriada Victoriano Lorenzo|Urbanización la Feria	8.424410	-82.444475	1538	8330	David	Chiriquí
+pa-3711668-2	Francisco Clark	San Vicente|La Esperanza|Sosa y Barbero|Dos Ríos|Los Paulinos|El Terronal|Doleguita|El Rocío|Villa del Sol|Las Palmas|Altos de San Vicente|Villa Dora|Los Faroles|Villa Venice|Estudiante|Santa Cruz|Golden Hills|Campo Alegre|Altos del Terronal|Arco Iris|Villa Olga|Lomas de San Carlos|El Varital|Las Perlas|Manuel Quintero Villareal|Manuel Quintero Villarreal|Barriada 22 de Septiembre|Barriada 20 de Diciembre|Colinas del Valle	8.444323	-82.425456	1681	7329	David	Chiriquí
+pa-3711668-3	Villa Gricelda	Nazhared|Barriada Altamira|Loma Colorada|Loma Linda|Loma Esmeralda|Los Andes|Jardienes Villareal|Villa Belén|La Prosperidad|Barriada Monte Fresco|Los Almendros|El Alba|Bajo del Río|Brisas del Rio|Barriada Lourdes|Valle de la Luna|Las Flores|Las Moras|Villa Esperanza|Nova Sur|Alto de las Moras|Villa Paredes|Villa Gabriela|La Florida|Alto del Río|Residencial María|Residencial el Palito|Urbanización la Aurora|Residencial Ivu dos Pinos	8.405762	-82.415820	1356	7176	David	Chiriquí
+pa-3711668-4	Villa San Cristóbal	La Pradera|El Retorno|Ivu Primavera|Alto Verde|Villa Clara|Los Abanicos|Jerusalén|Altos de San Cristóbal|La Alameda|Barriada Victoriano Lorenzo|Santa Lucia|Villa Fonseca|El Santo|Country Vedado|Brisas de San Cristóbal|Villa Isabella|San Cristóbal|Mirador|La Lealtad|Ciudad Orión|Villa Esperanza|Jardienes de la Riviera|Sueño Dorado|David Sur|Jardines de San Cristóbal|Urbanización la Feria|Residencial Ciudad Malek	8.408089	-82.437923	1349	6959	David	Chiriquí
+pa-3711668-5	Valbuena	Residencial San Antonio	8.434752	-82.406624	564	270	David	Chiriquí
+pa-3712884-1	La Feria	La Verbena|Límite|Nueva Primavera|Los Portales de San Judas Tadeo	9.354080	-79.852791	1231	4882	Cativá	Colón
+pa-3712884-2	Alborada	Martín Luther King|San Martín de Porres|Oasis|Villa Linda|Vista Alegre	9.358065	-79.817494	852	1703	Cativá	Colón
+pa-3712884-3	Sur de Cativá		9.346704	-79.841561	300	310	Cativá	Colón
+pa-3712884-4	Norte de Cativá		9.378122	-79.822043	376	176	Cativá	Colón
+pa-3714637-1	Burunga Omar	Barriada Omar Torrijos|Burunga|13 de Febrero|Sector e	8.972486	-79.663347	1570	9400	Arraiján	Panamá Oeste
+pa-3714637-2	Peñas Blancas	Las Cascadas|Valle de las Rosas|Altos de Valle del Sol|Las Nubes|La Polvareda|28 de Noviembre|El Cristal|26 de Diciembre|11 de Octubre|Sector 5|Sector 7|Sector 6|Sector 11|Sector 2	8.939044	-79.634410	1436	6672	Arraiján	Panamá Oeste
+pa-3714637-3	La Cantera	Altos de Valle del Sol|Loma de Piedra|11 de Octubre|Peñas Blancas|Alto Bonito|La Polvareda|Las Nubes|La Sardina|28 de Noviembre|Valle de la Mina|Sector 5	8.929068	-79.646145	1781	6521	Arraiján	Panamá Oeste
+pa-3714637-4	Barriada Montevista		8.952857	-79.678903	1169	4037	Arraiján	Panamá Oeste
+pa-3714637-5	Sur de Arraiján		8.931735	-79.672628	817	709	Arraiján	Panamá Oeste
+pa-3714637-6	Oeste de Arraiján		8.942068	-79.669145	500	588	Arraiján	Panamá Oeste
+pa-3714637-7	Norte de Arraiján		8.967569	-79.648260	300	419	Arraiján	Panamá Oeste
+pa-3714932-1	Villa Grecia		9.118665	-79.557018	2237	8460	Alcalde Díaz	Panamá
+pa-3714932-2	Residencial San Lorenzo		9.135801	-79.534800	940	2016	Alcalde Díaz	Panamá
+pa-10180082-1	Puerta del Este	Torremolinos|Belén|Jorge Illueca|Santa Eduviges|P.H. Amitié	9.073093	-79.392575	1100	3598	Nuevo Belén	Panamá

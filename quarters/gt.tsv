@@ -1,0 +1,465 @@
+id	name	others	lat	lon	radius	houses	city	region
+gt-3587587-1	Colonia el Chaparro	La Fragua|Barrio la Reforma|Barrio la Estación|Puente Blanco	14.957506	-89.545399	1591	4851	Zacapa	Zacapa
+gt-3587587-2	Residencial Vista Hermosa		14.992668	-89.531449	927	2681	Zacapa	Zacapa
+gt-3587587-3	Cruz de Mayo		14.973741	-89.514227	648	1132	Zacapa	Zacapa
+gt-3587587-4	Sur de Zacapa		14.960325	-89.521589	632	854	Zacapa	Zacapa
+gt-3587587-5	Este de Zacapa		14.966753	-89.510403	758	621	Zacapa	Zacapa
+gt-3587587-6	Este de Zacapa 2		14.955867	-89.511430	402	354	Zacapa	Zacapa
+gt-3587587-7	El Tocino		14.987390	-89.518338	401	316	Zacapa	Zacapa
+gt-3587587-8	Este de Zacapa 3		14.981900	-89.514136	396	225	Zacapa	Zacapa
+gt-3587902-1	Asentamiento Unidos por la Paz	Lomas de Villalobos|Asentamiento el Éxodo|Ciudad Real|Monte de los Olivos|El Mezquital|Villalobos 1|Residenciales Vientos del Valle|Ciudad Real 2|Colinas de Monte María Norte|Mezquital Villa Nueva|Zona 12|Zona 12 de Villa Nueva|Villa Lobos 1 - Villa Nueva|Zona 7 de Villa Nueva|Zona 7|Villa Lobos 2 - Villa Nueva	14.558058	-90.563818	1145	9400	Villa Nueva	Guatemala
+gt-3587902-2	Bárcena	Colonia la Primavera|Colonia la Joya|San Miguel Ramírez|Las Terrazas de San José|Residenciales la Encenada|Fuentes de San José 1|Colonia el Maestro|Fuentes de San José 2|Fuentes de San José 3|Villa de las Flores|Lotificación paseo San José|Altos de Bárcenas 1|Lo de Ramirez|Condominio las Margaritas|Condominio Mirador del Valle|Condominio Lomas de San José 2|Altos de Bárcena 1|Residencial Valles de Promisión 2|Condominio Lomas de San José 1	14.542549	-90.614963	1295	9400	Villa Nueva	Guatemala
+gt-3587902-3	Colonia el Tamarindo	Nuevo Amanecer|La Libertad|Colonia la Isla|Guajitos|Morse|Cañadas de Elgin|Eureka|Vásquez|Santa Fé|Villas de la Aurora|Los Cedros|Monte Azul|Villas Fiorentina|Iridia I|Residenciales Eureka|Condominio Lomas de San Fermín	14.561207	-90.538490	1302	9400	Villa Nueva	Guatemala
+gt-3587902-4	Comunidad Candelaria	Residenciales Catalina|Condado Santa Catalina|Catalina Villa Nueva|Llano Alto 3|Planes del Frutal|Llano Alto 6|LLano Alto 1|Los Celajes|Condado Catalina|Llano Alto 4|Llano Alto 2|Llano Alto 5|Las Margaritas|Colonia el Búcaro|Cumbres de San Gabriel|El Mezquital|Colinas de Monte María Sur|Residenciales Lomas del Sur|Terranova 1|Residenciales Colinas del Sur|Residenciales Altos de San José|Terranova 2|Residencial Villa Lobos|El Búcaro VN|Terranova|Mariano|Zona 6 de Villa Nueva|Zona 6|Zona 7 de Villa Nueva|Zona 7	14.542719	-90.575963	1295	9400	Villa Nueva	Guatemala
+gt-3587902-5	El Renacimiento	La Paz|El Frutal 3|Solana de Entre Valles|El Frutal - Villa Nueva|Panorámica del Frutal|Prados del Tabacal 2|Paraíso del Frutal|Alaia|El Frutal 5|El Frutal 4|El Frutal 2|Residenciales la Toscana|Prados del Tabacal 1|Villas del Frutal|Colonia el Bosque|Papal-ha|Los Planes|El Frutal 1|Paseo de las Fuentes 4|Paseo de las Fuentes 2|Fuentes del Valle 2|Colinas del Paraíso 2|Paseo de las Fuentes 3|Fuentes del Valle 1|Paseo de las Fuentes 1|Colonia el Frutal|La Joyita|Condominio Entre Valles|Paraíso del Frutal Villa Nueva|La Toscana - Villa Nueva|El Bosque|Zona 5 de Villa Nueva|Colegio el Frutal|Zona 5	14.519853	-90.562763	1093	9400	Villa Nueva	Guatemala
+gt-3587902-6	Las Marías	Loma Blanca|Cavihode|Olivos de Loma Blanca|Vásquez|Colonia la Paz Loma Blanca|Girasoles de Loma Blanca|Prados Nimajuyú I|Venezuela|Prados Nimajuyú II|San Juan de los Encinos|Nimajuyú|Eureka|Las Macadamias|Monte San Pablo|Justo Rufino Barrios|Atanasio 3|Nimajuyú 2|Villas Fiorentina|Residenciales Eureka|Sector Barreros Loma Blanca|Zona 21|Condominio Lomas de San Fermín	14.546230	-90.543260	1157	9400	Villa Nueva	Guatemala
+gt-3587902-7	Loma Real Villa Nueva	La Arenera|Aguilar|Asentamiento el Esfuerzo|Monte de los Olivos|Colonia la Esperanza|Asentamiento Nuevo Amanecer|Asentamiento el Éxodo|Ciudad Real|El Mezquital|Bello Horizonte|Cerro Gordo|Las Margaritas|Nimajuyú|Las Macadamias|Nimajuyú 2|Loma Blanca|Ciudad Real 2|Monte San Pablo|Bellos Horizontes|Mezquital Villa Nueva|Cerro Gordo Zona 21|Torres Petapa|Zona 21|Zona 12 de Villa Nueva	14.546840	-90.558466	1153	9400	Villa Nueva	Guatemala
+gt-3587902-8	Lomas de San Cristóbal	Pinares de San Cristóbal|Asentamiento Anexo|Balcones de San Cristobal|Vista Hermosa|Residenciales los Calistemos|Residenciales Cerro Azul|Real de San Cristóbal|Nazaret	14.582391	-90.591533	1391	9400	Villa Nueva	Guatemala
+gt-3587902-9	Marianita	Planes de Buena Vista|La Isla|Enriqueta|Los Planes|San Miguelito|Los Siquibaches|Covitigss|Alaia|Lomas del Prado|Los Celajes|Fuentes del Valle 2|Solana de Entre Valles|Terranova 2|Terranova 3|El Frutal 1|Terranova 1|Prados del Tabacal 1|Villas del Frutal 2|Prados del Tabacal 3|Villas del Frutal 1|El Tabloncito|Terranova|Vista al Valle|Cañadas del Valle|Los Rosales|Santiaguito|Residencial Cañadas del Valle|Zona 5 de Villa Nueva|Zona 5|Torres Prados del Tabacal 3	14.527022	-90.572846	996	9400	Villa Nueva	Guatemala
+gt-3587902-10	Mario Alioto	Villas Guadalupe|Colinas de Villa Nueva|Brisas del Lago|Prados de Linda Vista|Mártires del Pueblo 1|Altos de Primavera|Valle Nazareth|La Paz|Colonia 9 de Julio|Mártires del Pueblo 2|Linda Vista|Ciudad Reformadores|Zona 4 de Villa Nueva|Zona 4|Residencial el Rosario|Jardines de la Virgen	14.504324	-90.588376	1088	9400	Villa Nueva	Guatemala
+gt-3587902-11	Monte María	Prados de Monte Maria Villa Nueva|Villalobos 2|Castañas|Primavera|Villalobos 1|Monte Maria Villa Nueva|Villas Coppelia|Puerta Grande|Asentamiento Luz de Cristo|Castañas - Villa Nueva|Primavera - VIlla Nueva|Villa Lobos 2 - Villa Nueva|Zona 12|Villa Lobos 1 - Villa Nueva	14.573563	-90.563358	1487	9400	Villa Nueva	Guatemala
+gt-3587902-12	Residenciales San José	Las Jacarandas|Colonia la Amistad|San José los olivos|San José Villa Nueva|Colonia la Nueva Villa|San Fernando|Villas de las Rosas|San José el Pino|Vistas de San José 2|Valles de Promisión|Lotificacion la Arenera|Prados del Sur|Casas del Campo|Residenciales Cerro Alto|Tierra de Promisión|Colonia la Perlita|San José la Laguna|La Cumbre|Santa Mónica|San José del Valle|Valles de San José|Mariano|San José Buena Vista|Valles de Promisión 1|Tierra de Promisión 1|Lotificacion Superior|Residenciales San José el Placer|San Carlos 2|Residenciales Colinas del Sur|San Carlos 1|Residenciales Vistas de San José|Residenciales Altos de San José|Colonia el Edén 3|Colonia el Edén 1|Condominio Villa Blanca|Celajes de San José|La Villa|Condominio Campos de San José|Condominio Valle Verde|Residencial los Tanques|Condominio la Esperanza|Jardines de San José|Torre Celajes de San José|Condominio Valle de las Brisas|Condominio Villas de Buenaventura|Residenciales Lomas del Sur|Zona 2 de Villa Nueva|Zona 2|Condominio los Tanques 1	14.544600	-90.594731	1059	9400	Villa Nueva	Guatemala
+gt-3587902-13	San Luis	Fuentes del Valle 5|Condado el Carmen|Colegio Campo Real|Villa Metro|Colonia el Frutal|Los Ángeles|Los Planes Villa Nueva|Luminela|Colegio las Marías|Fuentes del Valle 4|Cendist|Alamedas|Fuentes del Valle 3|El Tabacal|La Arada|Villas del Condado 1|Villas del Condado 2|La Arada 2|Condominio Vila Nova|Condominio Torres Vivas|Jardines del Carmen 2|Jardines de la Virgen|Los Planes|Residencial el Rosario|Fuentes del Valle 4 y 5|Colegio el Frutal|Condominio los Amates|Jardines del Carmen 1|Pasaje Monte Bello|Prados de Castilla|Pasaje Castillo|Pasaje Tres Flores|Pasaje la Felicidad|Condominio Villa Metro|Condominio Prados de Castilla|Condominio Luminela|Prados del Tabacal 3|Torres Prados del Tabacal 3	14.510385	-90.576065	1045	9400	Villa Nueva	Guatemala
+gt-3587902-14	San Miguel Ramírez	Colonia la Joya|Colonia la Primavera|Bárcena|Aníbal Archila|Comunidad Carmen del Monte|Lo de Ramirez|El Carmen|Los Olivos	14.549146	-90.624032	1345	9400	Villa Nueva	Guatemala
+gt-3587902-15	Villa Hermosa 1	Colinas del Paraíso|Alamedas de Villa Flores|Los Álamos|Villa Hermosa 2|Villa Hermosa|Terrazas de Villaflores|VIllaFlores|Alamedas de Villaflores|Villas del Sur|Zona 7	14.523049	-90.542868	1145	9400	Villa Nueva	Guatemala
+gt-3587902-16	Vista al Lago	El Prado de Linda Vista|Brisas del Lago|Altos de Primavera|Prados de Linda Vista|Villas Guadalupe|Eterna Primavera|Guatel|Linda Vista|Mártires del Pueblo 2|Colinas de Villa Nueva|La Paz|La Barca|Colonia 9 de Julio|Mártires del Pueblo 1|Zona 4 de Villa Nueva|Zona 4|Condominio Viñas del Sur 3	14.498361	-90.594869	1052	9400	Villa Nueva	Guatemala
+gt-3587902-17	Altos de Verona	Colonia el Maestro|Altos de Bárcenas 2 y 3|Santa Mónica|Residenciales Campo Bello|Santa Isabel 1|Residenciales Villa Ofelia|Santa Isabel 2|Ciudad Santa Clara|Altos de Bárcenas 1|Jardines de Tívoli|Jardines de Verona|Jardines de Siena|Jardines de Genova|Santa Isabel I y II|Altos de Bárcena 2|Residencial los Tanques|Condominio los Tanques 2|Altos de Bárcena 1|Condominio los Tanques 1	14.529086	-90.603704	1141	8717	Villa Nueva	Guatemala
+gt-3587902-18	Prados de Villa Hermosa	Residenciales Petapa I|Residenciales Petapa II|Monte San Pablo|Cerro Gordo|Las Macadamias|Prados Nimajuyú II|Fuentes del Valle 1|Atanasio 3|Caserio el Frutal|Torres Petapa|Zona 7	14.533003	-90.552281	1018	8461	Villa Nueva	Guatemala
+gt-3587902-19	Vila Nova	Delta Bárcenas|Catalina Linda Vista|Vistas de la Colina|Bella Vista|Naciones Unidas 1|Residenciales Prados de la Sonora|Santa Isabel 2|Santa Isabel 1|Sonora|Santa Isabel I y II|Alamedas de Santa Clara	14.515040	-90.603279	1108	8375	Villa Nueva	Guatemala
+gt-3587902-20	Las Terrazas	Asentamiento Anexo|Jerusalén|Ciudad Peronia|Hacienda de las Flores|Villas del Amanecer II|La Selva|Balcones de San Cristobal|Zona 8 de Villa Nueva|Ciudad Peronia Villa Nueva|Zona 8	14.568323	-90.600538	1112	7460	Villa Nueva	Guatemala
+gt-3587902-21	Villas del Amanecer II	Villas del Amanecer I|Jerusalén|La Selva|Ciudad Peronia|Valle Alto|Ciudad Peronia Villa Nueva|Zona 8 de Villa Nueva|Zona 8	14.573205	-90.608944	1060	6846	Villa Nueva	Guatemala
+gt-3587902-22	Planes de Bárcena	Covinta|Ulises Rojas|Los Olivos|Zona 3 de Villa Nueva|Zona 3	14.528428	-90.625690	1426	6744	Villa Nueva	Guatemala
+gt-3587902-23	Valles de Sevilla	Valle Dorado|Valle de San Alfonso|Castañas|Residenciales San Antonio|Valles de María|Lomas de Villalobos|Colinas de Monte María Norte|Valles de Sevilla - Villa Nueva|Castañas - Villa Nueva|Zona 11 de Villa Nueva|Valles de María - Villa Nueva|Zona 11	14.563613	-90.581127	1347	5961	Villa Nueva	Guatemala
+gt-3587902-24	Morse	Residenciales Vientos del Valle|Ciudad Real|Eureka|Colonia el Tamarindo|Bello Horizonte|Los Cedros|Residenciales Eureka|Bellos Horizontes	14.562594	-90.551041	1187	5864	Villa Nueva	Guatemala
+gt-3587902-25	Colonia el Cafetal	Zona 3|Zona 4	14.536495	-90.528991	825	3296	Villa Nueva	Guatemala
+gt-3587902-26	Pinares del Lago	La Barca|Eterna Primavera|Viñas del Sur|Condominio Viñas del Sur 2|Condominio Viñas del Sur 1|Condominio Viñas del Sur 3	14.488076	-90.588687	1106	3072	Villa Nueva	Guatemala
+gt-3587902-27	Alamedas de Santa Rita	Plan Grande|Naciones Unidas 2|Icta Guatemala|Villas la Rambla|Zona 10 de Villa Nueva|Zona 10	14.507017	-90.619122	1156	2610	Villa Nueva	Guatemala
+gt-3587902-28	La Embaulada	Parcelamiento Santa Rosa|Zorzoya II|Santa Rosa|La Pinada	14.571998	-90.641909	1849	2369	Villa Nueva	Guatemala
+gt-3587902-29	Alamedas	Villas del Condado 2|Condado el Carmen|Villas del Condado 1|Condominio Adhara|Condominio los Amates|Prados de Castilla|Condominio Prados de Castilla	14.499815	-90.576946	692	2284	Villa Nueva	Guatemala
+gt-3587902-30	Aldea Cerritos	Edén Internacional|El Relleno	14.457467	-90.574062	1560	1901	Villa Nueva	Guatemala
+gt-3587902-31	Llano de Ánimas		14.462990	-90.600798	888	1684	Villa Nueva	Guatemala
+gt-3587902-32	Oeste de Villa Nueva		14.562238	-90.666853	507	1309	Villa Nueva	Guatemala
+gt-3587902-33	Villa Alborada	Flores del Lago	14.461051	-90.643944	965	1284	Villa Nueva	Guatemala
+gt-3587902-34	Prados de San José	San Rafael|Panoramas San José|Villa de las Flores|San José del Valle|Lotificacion Superior|Valles de San José|San José Buena Vista|La Cumbre|San Carlos 1|Colonia el Edén 1|Jardines de San José|Condominio la Esperanza|Condominio Valle Verde|Condominio Mirador del Valle	14.550810	-90.604295	500	1191	Villa Nueva	Guatemala
+gt-3587902-35	San Rafael los Tanques	Las Vegas|Mariano|Residenciales Vistas de San José	14.536106	-90.588392	368	920	Villa Nueva	Guatemala
+gt-3587902-36	Villa Romana		14.502346	-90.609491	518	870	Villa Nueva	Guatemala
+gt-3587902-37	Los Olivos		14.542311	-90.636747	627	810	Villa Nueva	Guatemala
+gt-3587902-38	Buena Vista		14.545954	-90.658217	447	702	Villa Nueva	Guatemala
+gt-3587902-39	Aldea los Humitos		14.442171	-90.569665	566	588	Villa Nueva	Guatemala
+gt-3587902-40	Oeste de Villa Nueva 2		14.508578	-90.651872	665	556	Villa Nueva	Guatemala
+gt-3587902-41	San Juan Bautista		14.451016	-90.630728	564	527	Villa Nueva	Guatemala
+gt-3587902-42	Aldea el Durazno		14.442597	-90.589122	782	498	Villa Nueva	Guatemala
+gt-3587902-43	El Tablón	El Tablón - Villa Nueva	14.542294	-90.652241	647	456	Villa Nueva	Guatemala
+gt-3587902-44	El Solano, Villa Nueva		14.551537	-90.586994	364	414	Villa Nueva	Guatemala
+gt-3587902-45	Este de Villa Nueva		14.528473	-90.532683	300	354	Villa Nueva	Guatemala
+gt-3587902-46	Aldea Tacaton		14.443229	-90.562029	523	313	Villa Nueva	Guatemala
+gt-3587902-47	Aldea Laguna Seca		14.443960	-90.604457	465	292	Villa Nueva	Guatemala
+gt-3587902-48	Aldea Loma Larga		14.448306	-90.613211	562	288	Villa Nueva	Guatemala
+gt-3587902-49	Norte de Villa Nueva		14.557909	-90.606826	484	243	Villa Nueva	Guatemala
+gt-3587902-50	Sur de Villa Nueva		14.449238	-90.598252	520	219	Villa Nueva	Guatemala
+gt-3587902-51	Sur de Villa Nueva 2		14.442062	-90.620716	497	195	Villa Nueva	Guatemala
+gt-3587902-52	Este de Villa Nueva 2		14.513024	-90.519280	318	154	Villa Nueva	Guatemala
+gt-3587923-1	El Arenal	El Zapote|Villa las Mercedes|Punta de Ayala|El Relleno|Aldea Cerritos|Villa Mercedes	14.461986	-90.558192	1618	4113	Villa Canales	Guatemala
+gt-3587923-2	Colmenitas	Villas Capri|Real del Campo|Ojo de Agua|El Durazno|Villas Europeas|Comunidad Bosques de Santa Elena|Villa Capri|Toscana Campestre	14.477582	-90.499855	1899	2491	Villa Canales	Guatemala
+gt-3587923-3	Chichimecas	Rustrián	14.502354	-90.522407	978	2392	Villa Canales	Guatemala
+gt-3587923-4	Residencial Brisas del Valle		14.457392	-90.536084	614	612	Villa Canales	Guatemala
+gt-3587923-5	El Tapacun	Nueva Esperanza	14.458407	-90.510970	779	576	Villa Canales	Guatemala
+gt-3587923-6	Norte de Villa Canales		14.508908	-90.512166	326	231	Villa Canales	Guatemala
+gt-3587923-7	Sur de Villa Canales		14.465030	-90.519163	364	227	Villa Canales	Guatemala
+gt-3588258-1	Chuixchimal	Chiyax II	14.888396	-91.365795	2033	9400	Totonicapán	Totonicapán
+gt-3588258-2	Chuicruz		14.916381	-91.381616	1811	6813	Totonicapán	Totonicapán
+gt-3588258-3	Chuculjuyub		14.896666	-91.382033	1512	4682	Totonicapán	Totonicapán
+gt-3588258-4	Chotacaj	Aldea Chotacaj|Chusimiel Totonicapan	14.929145	-91.368838	1262	3480	Totonicapán	Totonicapán
+gt-3588258-5	Norte de Totonicapán		14.936309	-91.384510	847	1252	Totonicapán	Totonicapán
+gt-3588258-6	Chuicaxtum		14.899595	-91.337838	714	634	Totonicapán	Totonicapán
+gt-3588258-7	Chuipachec	Aprismo Chuipachec Totonicapan	14.922567	-91.341921	675	531	Totonicapán	Totonicapán
+gt-3588258-8	Oeste de Totonicapán		14.914437	-91.394937	725	461	Totonicapán	Totonicapán
+gt-3588258-9	Sur de Totonicapán		14.886967	-91.342238	744	426	Totonicapán	Totonicapán
+gt-3588258-10	Norte de Totonicapán 2		14.940074	-91.374895	443	340	Totonicapán	Totonicapán
+gt-3588476-1	Sur de Tecpán Guatemala		14.743476	-91.002118	714	896	Tecpán Guatemala	Chimaltenango
+gt-3588476-2	Este de Tecpán Guatemala		14.762264	-90.971805	644	675	Tecpán Guatemala	Chimaltenango
+gt-3588476-3	Norte de Tecpán Guatemala		14.780354	-90.983233	583	452	Tecpán Guatemala	Chimaltenango
+gt-3588476-4	Este de Tecpán Guatemala 2		14.746594	-90.976050	477	369	Tecpán Guatemala	Chimaltenango
+gt-3588476-5	Sur de Tecpán Guatemala 2		14.743492	-90.982569	393	293	Tecpán Guatemala	Chimaltenango
+gt-3588476-6	Este de Tecpán Guatemala 3		14.752644	-90.974187	410	237	Tecpán Guatemala	Chimaltenango
+gt-3588694-1	Pueblo Nuevo	Yacxab|Yulichal|Yinxul|Majchá|Chonó|San Miguelito|Ixlahuitz|Salitre	15.678511	-91.427857	1716	5599	Soloma	Huehuetenango
+gt-3588694-2	Jolompetzal	Salitre	15.666349	-91.409736	1029	754	Soloma	Huehuetenango
+gt-3588694-3	Bacaú		15.635916	-91.438319	589	387	Soloma	Huehuetenango
+gt-3588694-4	Vecagüich		15.641899	-91.417913	475	293	Soloma	Huehuetenango
+gt-3588694-5	Yincú		15.661201	-91.454014	460	276	Soloma	Huehuetenango
+gt-3588694-6	Gelná		15.645607	-91.411662	513	198	Soloma	Huehuetenango
+gt-3588694-7	Ixnanconop		15.640981	-91.447590	455	193	Soloma	Huehuetenango
+gt-3588698-1	San Jorge la Laguna		14.751040	-91.172191	300	669	Sololá	Sololá
+gt-3588698-2	Chuaxic		14.772025	-91.206545	619	635	Sololá	Sololá
+gt-3588698-3	Monte Mercedes		14.773098	-91.160015	503	521	Sololá	Sololá
+gt-3588698-4	Norte de Sololá		14.791538	-91.175099	536	334	Sololá	Sololá
+gt-3588698-5	Norte de Sololá 2		14.793358	-91.182509	300	240	Sololá	Sololá
+gt-3589101-1	Tzanjay	Arcos de Santa María	14.640337	-90.698974	493	561	Santiago Sacatepéquez	Sacatepéquez
+gt-3589289-1	Buenos Aires	Prados de Santa Lucía|Condado Premier|Prados de la Esperanza|El Relicario|El Palmar Sur|San Martín|El Rosario|Villas Ángelas|La Joyita|Residenciales San Mateo|La Jordania|Colonia la Libertad|La Esperanza|El Triunfo|Colonia 8 de Febrero|Cruce de Camantulul|El Bosque	14.323497	-91.039110	1550	8676	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-2	Ciudad España	Cañaverales|La Bolsa|Río Santiago|Maya|Adelina|Las Delicias|Tarde Linda|Residenciales Santa Lucía|Vista Linda|San Judas	14.353853	-91.016866	1655	7823	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-3	Vista Linda	Tarde Linda|Cañaverales|San Judas	14.347851	-91.006757	1003	4888	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-4	El Triunfo	San Martín|Cruce de Camantulul|El Zapote	14.309043	-91.044816	1031	1454	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-5	Este de Santa Lucía Cotzumalguapa		14.333554	-90.992951	588	469	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-6	Barrio la Estación		14.318127	-91.020809	337	206	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589289-7	Oeste de Santa Lucía Cotzumalguapa		14.332183	-91.058505	631	163	Santa Lucía Cotzumalguapa	Escuintla
+gt-3589384-1	Modelo	Ciudad Satélite|El Esfuerzo|Segunda Lotificación|Apartamentos Villa Méndez|Zona 2 de Santa Elena	16.908720	-89.884561	1127	4112	Santa Elena	Petén
+gt-3589404-1	La Paz	Los Cipresales|Xatinap Quinto Centro|Los Celajes|Lomas de Gumarkaaj|La Comunidad|Paxcalté|Xatinab	15.007356	-91.149179	2163	7454	Santa Cruz del Quiché	Quiché
+gt-3589404-2	Prados de Santa Rosa	Pakiacaj|El Carmen Chitatul	15.032766	-91.126024	1377	2336	Santa Cruz del Quiché	Quiché
+gt-3589404-3	Chorecales	Javier García	15.046245	-91.156146	898	1681	Santa Cruz del Quiché	Quiché
+gt-3589404-4	Xesic Primero		15.045506	-91.140560	667	622	Santa Cruz del Quiché	Quiché
+gt-3589404-5	Xesic Segundo Centro		15.057285	-91.150706	1064	606	Santa Cruz del Quiché	Quiché
+gt-3589404-6	Chicorral	Los Perales	15.033632	-91.169225	899	556	Santa Cruz del Quiché	Quiché
+gt-3589404-7	Este de Santa Cruz del Quiché		15.046620	-91.125485	855	533	Santa Cruz del Quiché	Quiché
+gt-3589404-8	Las Ruinas		15.021596	-91.164778	489	335	Santa Cruz del Quiché	Quiché
+gt-3589452-1	La Nueva Concepción		14.562629	-90.479641	543	457	Santa Catarina Pinula	Guatemala
+gt-3589452-2	Sur de Santa Catarina Pinula		14.555798	-90.504938	376	439	Santa Catarina Pinula	Guatemala
+gt-3589452-3	Zona 3		14.553111	-90.485699	812	379	Santa Catarina Pinula	Guatemala
+gt-3589452-4	Residenciales Bellas Luces	Bellas Luces	14.554583	-90.495343	370	204	Santa Catarina Pinula	Guatemala
+gt-3589626-1	Champollap	El Tesoro	14.951975	-91.770356	1296	2680	San Pedro Sacatepéquez	San Marcos
+gt-3589626-2	San José Caben		14.981932	-91.768964	706	1686	San Pedro Sacatepéquez	San Marcos
+gt-3589626-3	Chamac		14.968105	-91.758784	699	1026	San Pedro Sacatepéquez	San Marcos
+gt-3589626-4	Norte de San Pedro Sacatepéquez		14.987154	-91.776672	532	615	San Pedro Sacatepéquez	San Marcos
+gt-3589626-5	Norte de San Pedro Sacatepéquez 2		14.980398	-91.778267	375	328	San Pedro Sacatepéquez	San Marcos
+gt-3589805-1	Las Lagunas	Agua Tibia	14.949896	-91.800945	1621	9400	San Marcos	San Marcos
+gt-3589805-2	Norte de San Marcos		14.981773	-91.792511	1480	9400	San Marcos	San Marcos
+gt-3589805-3	San Rafael Soche		14.967990	-91.809873	1388	9400	San Marcos	San Marcos
+gt-3589805-4	Mávil		14.945527	-91.783764	596	442	San Marcos	San Marcos
+gt-3589885-1	Los Guamuch	Parcelamiento Agrario Santa Fe	14.711701	-90.671586	1876	9400	San Juan Sacatepéquez	Guatemala
+gt-3589885-2	Oeste de San Juan Sacatepéquez		14.726676	-90.663093	1669	9400	San Juan Sacatepéquez	Guatemala
+gt-3589885-3	Ciudad Jardin Lantana	Sajcavillá|Cruz Verde|Caserío Cruz de Piedra	14.707316	-90.616796	2169	8954	San Juan Sacatepéquez	Guatemala
+gt-3589885-4	Sajcavillá	Ciudad Jardin Lantana|Caserío Cruz de Piedra|Camino de San Pedro|Cruz Verde	14.703694	-90.627997	1692	8547	San Juan Sacatepéquez	Guatemala
+gt-3589885-5	Comunidad de Ruiz		14.747286	-90.637866	1246	2681	San Juan Sacatepéquez	Guatemala
+gt-3589885-6	Norte de San Juan Sacatepéquez		14.748026	-90.658697	989	2041	San Juan Sacatepéquez	Guatemala
+gt-3589885-7	Sur de San Juan Sacatepéquez		14.700127	-90.655206	1172	1777	San Juan Sacatepéquez	Guatemala
+gt-3589885-8	Comunidad de Zet	Cañadas	14.726182	-90.627425	862	1632	San Juan Sacatepéquez	Guatemala
+gt-3589885-9	Sector V los Set		14.743170	-90.627022	852	961	San Juan Sacatepéquez	Guatemala
+gt-3589885-10	Norte de San Juan Sacatepéquez 2		14.734276	-90.646843	610	846	San Juan Sacatepéquez	Guatemala
+gt-3589885-11	Sur de San Juan Sacatepéquez 2		14.682961	-90.661762	1198	640	San Juan Sacatepéquez	Guatemala
+gt-3589885-12	Norte de San Juan Sacatepéquez 3		14.735154	-90.634674	527	529	San Juan Sacatepéquez	Guatemala
+gt-3589885-13	Oeste de San Juan Sacatepéquez 2		14.693745	-90.673062	468	249	San Juan Sacatepéquez	Guatemala
+gt-3589977-1	Cristo Rey	Camelias|Bromelias|Residenciales Westfalia|Ciénega Grande|El Pajón|Piedra Parada|Ciénaga Grande|Buranas|Westfalia|Condominio Dalias|Zona 7|Zona 5	14.565471	-90.437265	1926	9400	San José Pinula	Guatemala
+gt-3589977-2	Villas de Anacapri IV	Villas de Anacapri I|Villas de Anacapri II|Villas de Anacapri III|Los Manantiales|Villas de Santa Mónica|El Pajón|El Manzano|Lo de Valdez|Residenciales Westfalia|Bromelias|Residenciales Villa los Pinabetes|Portal Santo Domingo|Residenciales el Porvenir|Residenciales Villas los Pinabetes|Santa Anita II|Villa Real|Santa Inés Pinula|Don Justo|Santa Ana|Villas de Pinula|Condominio Vista Verde|Providencia|Monte Vista|Condominio Victoria|Lomas de San Rafael|Condominio Villa Montana|Real Providencia 2|Westfalia|Residencial Santa Mónica IV|Condominio Monte Alto|Residencial Santa Mónica V|Residencial Santa Mónica VI|Residencial Santa Mónica I|Residencial Santa Mónica II|Residencial Santa Mónica III|Cortijo 3|Condominio Cañadas del Pajon 2|Zona 7	14.546564	-90.439596	1674	9400	San José Pinula	Guatemala
+gt-3589977-3	Santa Cruz del Valle	Residenciales San José|Las Anonas|Condominio Girasoles I|Condominio Girasoles II|Condominio las Margaritas|Residenciales San José Pinula	14.520971	-90.410537	1619	5107	San José Pinula	Guatemala
+gt-3589977-4	El Matasano	Villas de Montecristo|Condominio Montecristo	14.558821	-90.398424	777	1392	San José Pinula	Guatemala
+gt-3589977-5	Hacienda las Mercedes 2		14.533399	-90.399494	580	1159	San José Pinula	Guatemala
+gt-3589977-6	Coventry Park	Bosques de Arrazola|Brisas del Campo|Colinas de Andalucía|Cesar Urrutia|Hacienda las Viñas|Villas de Doña Marina	14.528553	-90.438430	910	995	San José Pinula	Guatemala
+gt-3589977-7	San Luis Puerta Negra	Villa Montesinos I|Villas el Renacer 2	14.565609	-90.390677	683	809	San José Pinula	Guatemala
+gt-3589977-8	Condado Almería	Almería|Condado Florenza	14.537676	-90.390676	757	667	San José Pinula	Guatemala
+gt-3589977-9	Aldea el Platanar	Los Achotillos	14.566883	-90.413144	607	664	San José Pinula	Guatemala
+gt-3589977-10	Navarra		14.544519	-90.382257	363	259	San José Pinula	Guatemala
+gt-3589977-11	Este de San José Pinula		14.526231	-90.389945	548	192	San José Pinula	Guatemala
+gt-3589977-12	Las Flores		14.519768	-90.429831	343	158	San José Pinula	Guatemala
+gt-3590389-1	Tikal	Panorama|La Paz|Santa Isabel|Bellos Horizontes|Veinte de Mayo|Itzá|Caridad|Juárez|San Juan	16.915466	-89.932713	1791	9400	San Benito	Petén
+gt-3590389-2	Las Flores	La Nueva Esperanza|San Juan|La Democracia|Itzá|Caridad|Barrio el Porvenir|Panorama|Casasola	16.906120	-89.914394	1475	8588	San Benito	Petén
+gt-3590616-1	Valle del Sol		15.109511	-90.301199	1123	3029	Salamá	Baja Verapaz
+gt-3590616-2	Sur de Salamá		15.085373	-90.311194	810	1140	Salamá	Baja Verapaz
+gt-3590616-3	Este de Salamá		15.094505	-90.300354	841	1015	Salamá	Baja Verapaz
+gt-3590616-4	Este de Salamá 2		15.091245	-90.292326	883	679	Salamá	Baja Verapaz
+gt-3590616-5	Sur de Salamá 2		15.081302	-90.301651	713	309	Salamá	Baja Verapaz
+gt-3590858-1	Cisnes	Mangales|Peralta|Los Patos|Municipal|Pamelita|Cifuentes|Navas|Córdova|El Milagro|Perú|Manuel de Jesús|Kech|Barillas|Marinas del Rey|Monterrey|17 de Febrero|Las Palmeras|Fátima|España|Costa Real|Prados de Flamenco Fase 2|Prados de Flamenco Sector 1|Ana Lucía 2	14.535060	-91.693633	1502	9019	Retalhuleu	Retalhuleu
+gt-3590858-2	Tres de Enero	La Gracia|Tableros|Dolores|Lotificación Rodríguez|Nueva Esperanza|El Pedregal II|Berlín|Nuevo Amanecer|La Chácara|Residenciales Monte Bello|Villas del Pedregal 1	14.525934	-91.668465	1005	3903	Retalhuleu	Retalhuleu
+gt-3590858-3	La Bendición	Costa Real|Xulá|La Hortaliza|San Luis|Residenciales Ciudad Don Carlos	14.516230	-91.691927	1225	1976	Retalhuleu	Retalhuleu
+gt-3590858-4	Lotificación Vista Hermosa	Ciudad Modelo|Berlín|San Luis|Tableros	14.519359	-91.676850	847	1475	Retalhuleu	Retalhuleu
+gt-3590858-5	Santa Rita	Residenciales del Centenario|Concepción|Residenciales las Palmeras|San Antonio|El Río|Residencial las Palmas|Casas Finca Bruselas|Recidenciales las Palmeras	14.549884	-91.677820	773	1413	Retalhuleu	Retalhuleu
+gt-3590858-6	Lotificación Premier	Recuerdo Ocosito|Ciudad Palmera	14.562610	-91.680559	841	1246	Retalhuleu	Retalhuleu
+gt-3590858-7	El Bosque	Española	14.543799	-91.665754	574	758	Retalhuleu	Retalhuleu
+gt-3590858-8	Cabañas		14.555868	-91.703143	471	334	Retalhuleu	Retalhuleu
+gt-3590858-9	Pedregal	Villa el Paraíso	14.534163	-91.660259	517	333	Retalhuleu	Retalhuleu
+gt-3590858-10	Ocosito		14.550450	-91.695631	481	294	Retalhuleu	Retalhuleu
+gt-3590979-1	Cerezos II	La Chacara II|Chitux|Villa Hermosa|San José|Delco 2|San Angel|Las Obras Públicas|El Adelanto|Altos del Valle|Altos del Valle 2|Residencial los Cerezos II|Jardines de Santa María|Condominio San Angel	14.853868	-91.559961	1773	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-2	Las Almendros	Olimpia|Santa Isabel|Peter Oestram|San José|El Vaquero|El Roble|Nuevo León|Perito de Ingenieros Agrónomos|El Paraíso|Guzmán Pineda|Cervecero|Los Cerezos|Evangelístico del Niño|Minerva|Los Pinos|Los Cerezos I|Mirian|Rubio|Villas del Calvario|Hanover Stone|Residencial el Bosque|Alta Villa|Residencial Desco I|Condominio Santa Fe	14.842424	-91.536329	1233	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-3	Los Agapantos	La Democracia|El Bombero|Villa Florencia|Villa Andrea|Residenciales el Pilar|Valle Dorado|La Villa|La Floresta|Villas de Oviedo|La Cañada|Los Tulipanes|Del Valle|Valle Verde|Residenciales Altamira|Residenciales el Bosque|Mirian|San José|San Angel|Las Obras Públicas|Luisa Fernanda|El Maestro|Villa Morelia|Los Cerezos I|Villa Victoria|Las Charcas II|Santa Mónica|Los Cerezos|La Chacara II|Condominio la Floresta|Residencial Desco I|Condominio el Camino|Condominio Villa Andrea|Jardines de Santa María|Condominio del Valle|Condominio San Angel|Condominio Portal de la Floresta|Condominio la Pinada|Condominio las Charcas II	14.860309	-91.537712	1401	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-4	Paseo del Pedregal	Planes del Pedregal|Los Pinos|Las Orquídeas|Tierra Prometida|Portal del Llano|El Paraíso|Pojom Puerta del Llano|Evangelístico del Niño|Valle Dorado|Olimpia|Residenciales los Pinos|Lotificación Santa María del Pinal|Perito de Ingenieros Agrónomos|Residenciales Prados del Encinal|Residencial Altos del Pedregal|Residencial el Bosque|Villas del Calvario|Jardines los Pinos	14.827928	-91.538922	1440	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-5	Puerta del Valle I	Residenciales las Rosas|Puerta del Valle II|Vista Bella|Chitay|Residenciales Lomas de San José|La Colina|Residenciales Valle de las Rosas|Las Rosas|Residenciales los Alamos|Residenciales Loma Linda|Choquí|La Cañada|Bamaca|Colonia el Esfuerzo|Urbina|Chichihuitán|Residencial Valle Dorado|Zona 11|Residencial Vista al Valle|Zona 6	14.852485	-91.482224	2110	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-6	San Antonio	Prados de Santa María|San Rafael|Arboleda y Alameda|Diaz|El Rosario|San Jorge|Bella Vista|Castilla|Los Trigales|Residenciales las Acacias|Residenciales las Margaritas|Residencial San Gabriel|Residencial Panorama I	14.851863	-91.517183	1141	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-7	Villa Victoria	Villa Zarca|Transvalle|Residenciales del Bosque|Del Empleado Municipal|Residenciales Altos de Florencia|Molina|Choquí|Vista Bella|El Rosario|Bella Vista|Condominio los Arcos|Residencial Vista al Valle	14.843078	-91.500396	1414	9400	Quetzaltenango	Quetzaltenango
+gt-3590979-8	Villas del Campo	Residenciales el Sol|Pradera II|Los Laureles|Los Pinos|Los Arcos|Los Trigales|Castilla|Santa Rita II|Santa Virgina|Llano de Olintepeque|San Jorge|Villa Victoria|Santa Mónica|Las Charcas II|Arboleda y Alameda|Villa Morelia|Prados de Santa Maria II|Residenciales los Eucaliptos|Lotificación Villa Don Luis|Residenciales las Margaritas|Jardines de Xelajú|Condominio Pinal del Río|Residencial Panorama I|Residencial San Gabriel|Condominio las Charcas II	14.866425	-91.518575	1429	9088	Quetzaltenango	Quetzaltenango
+gt-3590979-9	Bella Aurora	Prados de Santa Maria II|La Perla 2|Ciudad del Monte|Llano de Olintepeque|Los Arcos|Lotificación Villa Don Luis|San José Chiquilajá|Condominio Pinal del Río|Zona 6	14.869652	-91.500228	1603	6346	Quetzaltenango	Quetzaltenango
+gt-3590979-10	Xecaracoj	Tierra Colorada Baja|Llano de Pinal|Candelaria Xecac|Xepache|Zona 10	14.802714	-91.545628	1583	6141	Quetzaltenango	Quetzaltenango
+gt-3590979-11	San Isidro	Residenciales el Bosque|La Cañada|Villa Morelia|El Maestro|Las Charcas II|Santa Mónica|Las Ramblas I y II|Villa Victoria|Condominio la Pinada|Condominio las Charcas II	14.878761	-91.536751	1832	5903	Quetzaltenango	Quetzaltenango
+gt-3590979-12	Residenciales los Pinos	Residenciales Prados del Encinal|Jardines los Pinos|Nueva Ciudad de los Altos|Alta Villa	14.835787	-91.552140	946	1546	Quetzaltenango	Quetzaltenango
+gt-3590979-13	Piedra Azul	Valle Dorado|Tierra Colorada Baja	14.818581	-91.550536	624	780	Quetzaltenango	Quetzaltenango
+gt-3590979-14	Xetuj		14.820575	-91.516103	485	583	Quetzaltenango	Quetzaltenango
+gt-3590979-15	Este de Quetzaltenango		14.803422	-91.481514	326	426	Quetzaltenango	Quetzaltenango
+gt-3590979-16	Residenciales los Sauces		14.858636	-91.577747	436	320	Quetzaltenango	Quetzaltenango
+gt-3591060-1	San Juan el Paraíso		13.939636	-90.820028	1146	4290	Puerto San José	Escuintla
+gt-3591060-2	Santa Rosa	San Juan|Las Ilusiones	13.931466	-90.805210	894	2481	Puerto San José	Escuintla
+gt-3591060-3	Oeste de Puerto San José		13.921760	-90.836107	652	594	Puerto San José	Escuintla
+gt-3591062-1	El Mirador	Colonia el Mitch|El Pantanal|Brisas del Mar|La Refinería Guatcal Cobigua|Plaza Israel	15.714248	-88.583618	1608	9400	Puerto Barrios	Izabal
+gt-3591062-2	Bethania	Colonia el Mitch|San Manuel|El Mirador|Brisas del Mar|Buenos Aires|El Pantanal|La Refinería Guatcal Cobigua|Plaza Israel	15.700350	-88.583614	1473	5116	Puerto Barrios	Izabal
+gt-3591062-3	Marleny		15.718542	-88.562233	359	308	Puerto Barrios	Izabal
+gt-3591093-1	Villa López	Zanjón de Arena	14.303461	-91.372951	1002	2479	Tiquisate	Escuintla
+gt-3591093-2	Sur de Tiquisate		14.271281	-91.373291	972	1483	Tiquisate	Escuintla
+gt-3591093-3	Sur de Tiquisate 2		14.271541	-91.360298	556	430	Tiquisate	Escuintla
+gt-3591093-4	Norte de Tiquisate		14.304404	-91.358693	386	189	Tiquisate	Escuintla
+gt-3591181-1	Ixobel	Barrio el Milagro	16.319892	-89.406842	1897	6466	Poptún	Petén
+gt-3591181-2	Norte de Poptún		16.347109	-89.427324	864	1783	Poptún	Petén
+gt-3591181-3	Oeste de Poptún		16.325152	-89.435664	747	1316	Poptún	Petén
+gt-3591181-4	Oeste de Poptún 2		16.338082	-89.436396	686	443	Poptún	Petén
+gt-3591415-1	Cañadas del Rio	Los Álamos|Las Joyas|Granjas Gerona|Apartamentos Altavista|Villa Hermosa 2|Gerona|Residencial Ribera del Rio|Torres Villa Hermosa|Villa Hermosa|Jardines de la Mansión 1|Zona 13|Jardines de la Mansión 2|Zona 6|Zona 8	14.510996	-90.545832	1155	9400	Petapa	Guatemala
+gt-3591415-2	La Arenera	Las Palmas|Los Eucaliptos|Residenciales las Palmas|Zona 3	14.493723	-90.551566	464	1299	Petapa	Guatemala
+gt-3591415-3	Atria	Playa de Oro|Residencial Playa de Oro|Zona 11	14.488684	-90.559911	443	350	Petapa	Guatemala
+gt-3591415-4	Playa de Oro		14.484263	-90.569249	512	247	Petapa	Guatemala
+gt-3591833-1	Villas de Palín	Las Victorias|María Matos	14.409794	-90.683782	959	4199	Palín	Escuintla
+gt-3591833-2	San Benito	Bella Vista|El Cortijo|Palinché	14.394405	-90.714813	1031	2971	Palín	Escuintla
+gt-3591833-3	Este de Palín		14.414611	-90.674367	629	515	Palín	Escuintla
+gt-3591833-4	Oeste de Palín		14.387968	-90.722237	524	484	Palín	Escuintla
+gt-3591833-5	Oeste de Palín 2		14.394635	-90.725549	300	200	Palín	Escuintla
+gt-3591997-1	Norte de Ostuncalco		14.885548	-91.628823	1110	4141	Ostuncalco	Quetzaltenango
+gt-3591997-2	Los Duraznales	Tuipox	14.858555	-91.604121	1243	3769	Ostuncalco	Quetzaltenango
+gt-3591997-3	Este de Ostuncalco		14.873905	-91.607358	719	1562	Ostuncalco	Quetzaltenango
+gt-3591997-4	Telená		14.847306	-91.612154	355	542	Ostuncalco	Quetzaltenango
+gt-3591997-5	Sigüilá		14.875839	-91.599471	533	479	Ostuncalco	Quetzaltenango
+gt-3591997-6	Oeste de Ostuncalco		14.864898	-91.641037	524	318	Ostuncalco	Quetzaltenango
+gt-3591997-7	Este de Ostuncalco 2		14.882937	-91.603907	522	252	Ostuncalco	Quetzaltenango
+gt-3591997-8	Tuitzisbil		14.847051	-91.634221	400	248	Ostuncalco	Quetzaltenango
+gt-3592237-1	Sur de Nebaj		15.394255	-91.136152	1031	2277	Nebaj	Quiché
+gt-3592237-2	Norte de Nebaj		15.420008	-91.156118	815	1550	Nebaj	Quiché
+gt-3592237-3	Norte de Nebaj 2		15.422739	-91.141843	586	800	Nebaj	Quiché
+gt-3592519-1	Belén	Montserrat 1|Jacarandas|Villa Verde I	14.650833	-90.587498	930	9400	Mixco	Guatemala
+gt-3592519-2	Colonia el Campanero	Prados de San Cristóbal|Olivares II|Pinares de San Cristóbal|Residenciales G&T Santa Bárbara|Granjas de San Cristóbal|Paisajes I|Residenciales G&T Santa Bárbara 3|Residenciales G&T Santa Bárbara 2|Residenciales G&T Santa Bárbara 1|Los Olivares|Cañadas de San Cristóbal|Bosque de San Marino|Condominio Girona|Los Encinos|Los Fresnos|Condomino Piramir|Colinas de Picasso|Villas del Pinar|Condominio Cristalinas|Real de San Cristóbal|Polermo|Estocolmo|Jardin de San Cristobal|Residencial Jardines|Portofino|Los Arcos|Barcelona|Colinas de San Cristobal|Altavista|Las Georginas|Vistas del|Del Valle|Jardines de San Cristóbal|Altos de Santa Ana|San Nicholas|Portales San Cristóbal|Bella Vista|Orleans II|Condominio Monet|Colinas San Cristobal V|Orleans|El Exito|Villas Eugenia|Villa Venecia|Atlantis|Nazaret|SOS Guatemala|Vista Hermosa|Bristol|Loma Linda|San Remo|Residenciales G&T 1|Condominio las Fuentes|Condominio el Álamo|Residenciales Buena Vista|Condominio Doña Elena|Condominio del Valle III|Colinas de San Cristobal 1|Condominio Real del Campo|Condominio San Patricio III	14.598775	-90.598462	1345	9400	Mixco	Guatemala
+gt-3592519-3	Granjas de San Cristóbal	Olivares II|Pinares de San Cristóbal|Residenciales G&T Santa Bárbara|Residenciales G&T Santa Bárbara 2|Bella Vista|Residenciales G&T Santa Bárbara 3|Vistas del|Residenciales G&T Santa Bárbara 1|Los Álamos Condominio|Nazaret|Residencial Jardines|Condominio Cristalinas|Condominio el Álamo|Jardin de San Cristobal|Los Olivares|Condominio Doña Elena|Ciudad San Cristóbal|Condominio Girona|Residenciales G&T 1|Residenciales Cerro Azul|Condomino Piramir|Los Encinos|Colinas de Picasso|Estocolmo|Condominio Real del Campo|Jardines de San Cristóbal|Vista Hermosa|Colinas de San Cristobal|Condominio las Fuentes|Zona 8|Condominio Monet|Condominio San Sebastián|Sector B1	14.598156	-90.588103	1228	9400	Mixco	Guatemala
+gt-3592519-4	La Nueva Joya	Pinares de San Jacinto|Proyecto Jireh|Colonia el Periodista|Pérez Guisasola|Fuentes de Alvarado|Bosques de San Jacinto|Doraldina|Modelo|Valles de San Jacinto|El Tesoro|Las Maravillas|San Lorenzo|Eben Ezer|Residenciales Don Ramón|La Ceiba|Villas del Horizonte|El Durazno|Bella Vista|Lomas de Portugal|Lotificación la Corona|Aldea la Comunidad Mixco|Primavera|San Gabriel|El Tesoro Banvi|Lomas de San Jacinto|Villas de San Jacinto|Molino de las Flores|Buena Vista|La Libertad|Manantial|Campos de San Jacinto|Molino de las Flores 2|Santa Mónica|Jardines de San Jacinto|Zona 2|Zona 10	14.626062	-90.588257	1191	9400	Mixco	Guatemala
+gt-3592519-5	Nimajay	San Ignacio|Colonia el Álamo|Alemania|Colonia la Suiza II|Luces del Encinal|Pablo VI|Altos del Encinal|Colonia la Suiza III|Residenciales Roosevelt|Colonia el Paraíso 2|Las Brisas|Colonia el Paraíso 1|Villas Magnolia|San Carlos1|Condominio Mallorca|Residencial Alemania|San José los Pinos|Zona 7|Quinta los Encinos I|Villas de Palos Altos 2	14.645079	-90.599328	1086	9400	Mixco	Guatemala
+gt-3592519-6	Nueva Montserrat	Lomas del Rodeo|Monte Real|Colonia el Castaño|Villa Verde|Lomas de Cotió|Alvarado|Monte Verde|Residenciales San Angel y Santiago|González|Valle del Sol|Monte Real 1|Monte Real 2|Villa Verde 1|Montserrat 1|Villa Verde III|Jacarandas|Villa Verde I|Apartamentos|Condominio la Fontana|Zona 3|Condominio Villa del Bosque	14.641308	-90.575284	1164	9400	Mixco	Guatemala
+gt-3592519-7	Paisajes I	Lo de Coy|Berlin|Nueva Vida|Nueva Empagua|Colonia el Chipatalito|Campos de San Jacinto|Lotificación Tierra Blanca|Jardines las Orquídeas|Villas Eugenia|El Exito|SOS Guatemala|Condominic Real Villa|Villas de Pasanahi|Colinas San Cristobal V|Villa Venecia|Loma Linda|Bristol|Orleans|Orleans II|San Remo|Barcelona|San Nicholas|Del Valle|Portales San Cristóbal|Residenciales Buena Vista|Las Georginas|Portofino|Polermo|Los Fresnos|Los Arcos|Atlantis|Cañadas de San Cristóbal|Bosque de San Marino|Altos de Santa Ana|Condominio del Valle III|Condominio San Patricio III|Torre Alta Paisajes Sector A-3	14.613990	-90.607138	1415	9400	Mixco	Guatemala
+gt-3592519-8	San Francisco	Santa Marta|Carolingia|San José las Rosas|Zona 6	14.664864	-90.582819	988	9400	Mixco	Guatemala
+gt-3592519-9	Villas Palermo	Los Ángeles|Los Olivos|Colonia la Arbolada|Barrio la Unión|Colonia la Alborada|Manantial|Buenos Aires|La Joyita|Aldea la Comunidad Mixco|La Libertad|El Durazno|Primavera|Villa Santa Ana|Bella Vista|Joya de la Comunidad|San Gabriel|Residenciales Don Ramón|Las Maravillas|Valles de San Jacinto|Pérez Guisasola|San Lorenzo|Eben Ezer|Proyecto Jireh|Santa Rita 1|Residenciales Santa Anna|Condominios Villas de Valencia|Zona 10|Condominio Villas da Vinci	14.615881	-90.579221	1177	9400	Mixco	Guatemala
+gt-3592519-10	Las Majaditas Fase II	Granjas de San Cristóbal|Las Majaditas|Panorama San Cristóbal|San Antonio la Comunidad|Residenciales las Margaritas|Residenciales Cerro Azul|Los Álamos Condominio|Nazaret|Bella Vista|Vistas del|Sector B1|Residenciales los Calistemos|Condominio Doña Elena|Condominio el Álamo|Condominio Real del Campo|Zona 8	14.595197	-90.577274	1415	9330	Mixco	Guatemala
+gt-3592519-11	Lotificación el Encino	Alamedas de Yumar|El Encino|Las Brisas|Naranjito|El Paraíso Feliz|Los Pinos|Vistas del Encinal|San Jorge Yumar|Suncin|Luces del Encinal|Villas Magnolia|Villa Flor|Colonia la Suiza II|Lotificación Granjas Yumar|La Pinada|Residenciales el Encinal|Villa Victoria|San José los Pinos|Quinta los Encinos I|10 de Mayo|Residenciales Villa Fernanda	14.660245	-90.605559	1534	7221	Mixco	Guatemala
+gt-3592519-12	Colonia el Rosario	Pablo VI|Molino de las Flores|El Tesoro|Villa Verde|Belén|Residenciales Roosevelt|Villa Verde 1|Colonia el Paraíso 1|Molino de las Flores 2|Villa Verde III|Condominio Villa del Bosque|Zona 2	14.638143	-90.588433	1015	6426	Mixco	Guatemala
+gt-3592519-13	Las Limas	El Aguacate|Vista Hermosa	14.677164	-90.620626	1370	6076	Mixco	Guatemala
+gt-3592519-14	Vista Hermosa		14.679430	-90.610029	1149	5729	Mixco	Guatemala
+gt-3592519-15	Choacorral	Entre Encinos|Zorzoya II|Colinas de San Lucas Choacorral|Cañadas del Choacorral	14.592164	-90.637029	1645	4001	Mixco	Guatemala
+gt-3592519-16	Ciudad Satélite	Residenciales Saturno|Lomas de San Cristóbal	14.587001	-90.607079	922	3630	Mixco	Guatemala
+gt-3592519-17	Los Faroles	La Libertad|Zorzoya I|La Meseta|Hacienda Santo Domingo|Villas del Choacorral	14.589958	-90.660649	1287	3387	Mixco	Guatemala
+gt-3592519-18	Alta Vista	El Manzanillo|Residenciales el Roconal|Residenciales las Hojarascas|Residenciales las Maravillas	14.635341	-90.627685	1629	2935	Mixco	Guatemala
+gt-3592519-19	Pachalí	Jardines de Emanuel	14.634961	-90.649726	1059	2392	Mixco	Guatemala
+gt-3592519-20	Buena Vista		14.669168	-90.644444	886	2115	Mixco	Guatemala
+gt-3592519-21	El Aguacate		14.595678	-90.620503	716	1723	Mixco	Guatemala
+gt-3592519-22	Sur de Mixco		14.616313	-90.621341	779	1186	Mixco	Guatemala
+gt-3592519-23	La Presa	El Encinal	14.655644	-90.639177	1024	1033	Mixco	Guatemala
+gt-3592519-24	Colinas de San Cristobal 1		14.611851	-90.591381	460	923	Mixco	Guatemala
+gt-3592519-25	Santa Mónica	Colonia la Escuadrilla|Villas de Santa Rita	14.628307	-90.576194	385	854	Mixco	Guatemala
+gt-3592519-26	Los Pinos	Residenciales el Encinal	14.652634	-90.615829	723	774	Mixco	Guatemala
+gt-3592519-27	Bosques del Encinal 1	Los Pinos|Colonia la Suiza III|Villas Magnolia	14.645037	-90.610439	437	636	Mixco	Guatemala
+gt-3592519-28	Pacul		14.653559	-90.653129	596	499	Mixco	Guatemala
+gt-3592519-29	Oeste de Mixco		14.649000	-90.645298	429	470	Mixco	Guatemala
+gt-3592519-30	Norte de Mixco		14.663622	-90.628623	798	399	Mixco	Guatemala
+gt-3592519-31	Norte de Mixco 2		14.669400	-90.634144	457	232	Mixco	Guatemala
+gt-3592519-32	Residenciales el Encinal		14.655347	-90.621894	417	175	Mixco	Guatemala
+gt-3592609-1	San Andrés	Lotificación Ramírez|Lotificación Calvillo|Monte Líbano|Chilíon	14.528126	-91.484276	2136	8835	Mazatenango	Suchitepéquez
+gt-3592609-2	Bilbao	Valles del Norte|Villas de Zapotitlán|Chitalón|Condominio la Giralda|Residencial Bello Jardin	14.547737	-91.514190	1725	7380	Mazatenango	Suchitepéquez
+gt-3592609-3	Oeste de Mazatenango		14.525275	-91.520096	1347	4890	Mazatenango	Suchitepéquez
+gt-3592609-4	Norte de Mazatenango		14.558302	-91.483992	397	214	Mazatenango	Suchitepéquez
+gt-3592609-5	Oeste de Mazatenango 2		14.525847	-91.530142	365	185	Mazatenango	Suchitepéquez
+gt-3592753-1	Luisiana	Nuevo San Carlos|Las Margaritas|Veinte de Octubre|La Montañita|San Bartolo|Los Olivos|El Triunfo|Malacatan, Casco Urbano	14.915603	-92.077646	2044	9400	Malacatán	San Marcos
+gt-3592753-2	El Triunfo	La Montañita	14.897824	-92.080638	1099	2380	Malacatán	San Marcos
+gt-3592753-3	La Lima		14.907830	-92.028815	902	1139	Malacatán	San Marcos
+gt-3592753-4	Nuevo Egipto	Colima	14.924440	-92.042690	724	1045	Malacatán	San Marcos
+gt-3592753-5	Santa Bárbara		14.883605	-92.065988	1192	1032	Malacatán	San Marcos
+gt-3592753-6	Oeste de Malacatán		14.931296	-92.080115	1196	621	Malacatán	San Marcos
+gt-3592753-7	Este de Malacatán		14.915222	-92.040105	409	571	Malacatán	San Marcos
+gt-3592753-8	Sisiltepeque		14.881170	-92.041035	665	542	Malacatán	San Marcos
+gt-3592753-9	Villa Nueva		14.903323	-92.089772	537	406	Malacatán	San Marcos
+gt-3592753-10	Sur de Malacatán		14.892028	-92.048290	597	387	Malacatán	San Marcos
+gt-3592753-11	Colima		14.928316	-92.053987	531	386	Malacatán	San Marcos
+gt-3592753-12	Sur de Malacatán 2		14.880451	-92.053048	622	292	Malacatán	San Marcos
+gt-3592753-13	Este de Malacatán 2		14.931673	-92.033351	312	218	Malacatán	San Marcos
+gt-3594703-1	Norte de La Esperanza		14.888703	-91.564411	1417	3550	La Esperanza	Quetzaltenango
+gt-3594703-2	Oeste de La Esperanza		14.867724	-91.578996	720	1831	La Esperanza	Quetzaltenango
+gt-3595069-1	Tunas	Cuna del Sol|Cerro Gordo	14.296990	-89.920690	2001	6358	Jutiapa	Jutiapa
+gt-3595069-2	Los Alcarabanes	El Barrial|Trancas|Majadas|Piedrecitas|Cuzún|El Chiltepe	14.267894	-89.871839	1963	4747	Jutiapa	Jutiapa
+gt-3595069-3	San Antonio	El Tablón	14.309449	-89.869513	1393	2122	Jutiapa	Jutiapa
+gt-3595069-4	Norte de Jutiapa		14.316558	-89.910624	917	927	Jutiapa	Jutiapa
+gt-3595069-5	Norte de Jutiapa 2		14.309635	-89.891097	499	426	Jutiapa	Jutiapa
+gt-3595069-6	Sur de Jutiapa		14.253221	-89.892617	629	186	Jutiapa	Jutiapa
+gt-3595069-7	Este de Jutiapa		14.300160	-89.856678	350	157	Jutiapa	Jutiapa
+gt-3595237-1	Bosques de Viena	Los Laureles|El Terrero|Barrientos|Colonia la Bonilla|Santa Cruz|Quebrada Honda	14.644776	-89.997096	1413	9400	Jalapa	Jalapa
+gt-3595237-2	Oeste de Jalapa		14.630184	-89.999643	1321	9400	Jalapa	Jalapa
+gt-3595237-3	Residenciales Alcázar	Llano Grande	14.621282	-89.975718	541	806	Jalapa	Jalapa
+gt-3595237-4	Los Pinos		14.599629	-89.977098	927	714	Jalapa	Jalapa
+gt-3595237-5	Norte de Jalapa		14.661860	-89.959618	678	506	Jalapa	Jalapa
+gt-3595237-6	Achiotes Jumay		14.665035	-89.993331	928	489	Jalapa	Jalapa
+gt-3595237-7	Sur de Jalapa		14.617672	-89.995241	596	378	Jalapa	Jalapa
+gt-3595237-8	Norte de Jalapa 2		14.670647	-89.986666	715	376	Jalapa	Jalapa
+gt-3595237-9	Oeste de Jalapa 2		14.624148	-90.018227	866	335	Jalapa	Jalapa
+gt-3595237-10	Sur de Jalapa 2		14.611663	-89.978473	423	152	Jalapa	Jalapa
+gt-3595416-1	Cambote	Residencial las Luces	15.307759	-91.489247	1428	9400	Huehuetenango	Huehuetenango
+gt-3595416-2	Monte Verde	José ernesto Monzón|Chilojá	15.307363	-91.463693	1684	9400	Huehuetenango	Huehuetenango
+gt-3595416-3	Zaculeu	El Terrero|Terrero Alto|Recidencial el Pedregal	15.326791	-91.490787	1421	9400	Huehuetenango	Huehuetenango
+gt-3595416-4	Segundo Carrizal	El Carrizal|Buena Vista|Buenos Aires|San Valentín	15.335109	-91.457200	1733	8102	Huehuetenango	Huehuetenango
+gt-3595416-5	Oeste de Huehuetenango		15.317261	-91.501560	664	1413	Huehuetenango	Huehuetenango
+gt-3595416-6	Terrero Alto		15.338111	-91.480133	722	806	Huehuetenango	Huehuetenango
+gt-3595416-7	Tojocás		15.293752	-91.480894	881	711	Huehuetenango	Huehuetenango
+gt-3595416-8	Cholá		15.341261	-91.493108	777	682	Huehuetenango	Huehuetenango
+gt-3595416-9	Este de Huehuetenango		15.316449	-91.439874	533	379	Huehuetenango	Huehuetenango
+gt-3595416-10	Norte de Huehuetenango		15.347895	-91.482454	420	232	Huehuetenango	Huehuetenango
+gt-3595803-1	Hunapu	Magnolias|Prados de la Costa|Cañaveral|Las Palmas|Quetzal|La Popular|El Ferrocarrilero|Ferrocarril|Esmeralda|El Pito|La Isla|Popular|San Pedro|Alamedas de Conacaste|San Pedrito|Lotificación Hacienda Concepción|Conacaste|Modelo 2|La Oportunidad|El Maestro|Línea Férrea|Modelo 1|La Independencia|Lourdes|El Esfuerzo|Mercado Cantonal y 4a Avenida	14.315675	-90.795709	1563	9400	Escuintla	Escuintla
+gt-3595803-2	La Ceiba	Málaga|Puente de Palo|Cañadas de Buena Vista|Solares del Campo|Palmeras del Sur|Residenciales Palama Real|El Vesubio|El Recreo|San Felipe|Lotificación Premier|Santa Cecilia III|La Industria|La Paz|Madrid|San José|Colinas de Mauricio|Naranjales|Los Naranjales|La Isla|Las Brisas|Sicilia 2|Residencial Bosque	14.280978	-90.792687	1811	9400	Escuintla	Escuintla
+gt-3595803-3	Línea Férrea	Lourdes|La Independencia|Ferrocarril|Alamedas de Conacaste|Popular|Conacaste|El Ferrocarrilero|Las Palmas|La Popular|El Maestro|Colonia|Costa Bella|Palmeras del Norte|Prados de la Costa|Vista Hermosa|Las Brisas|El Paraíso|Quetzal|Carmelo|Arco Iris|Km 56 Salida a Guatemala|San Pedro|La Isla|El Pito|Aguas Vivas|San Pedrito|Hunapu|Villas del Sol|Modelo 2|Modelo 1|Mercado Cantonal y 4a Avenida|Residencial Palma de Oro|Quintas Aguas Vivas	14.315939	-90.782083	1432	9400	Escuintla	Escuintla
+gt-3595803-4	Madrid	Las Orquídeas|Portales|Rosalinda|Santa Marta|San Felipe|La Isla|Jacarandas 1|Solares del Campo|Lotificación Premier|Sebastopol|Las Brisas|Jacaranda 2|El Recreo|El Edén|Jacarandas 2|Las Trozas|Las Ilusiones|Guatelinda|Nueva Primavera|Los Portales|Residencial Bosque	14.287121	-90.776325	1159	9400	Escuintla	Escuintla
+gt-3595803-5	Villa Esmeralda	Prados de San Jorge|Prados del Río|Las Palmas|La Cascada III|San Luis|Santa Clara|Los Voladores|Los Portales|Pabellón|Albanova|Agua Blanca|Lotificación Prados del Río|Vistas de Cecilia|Lotificación Costa Paraíso|Charcas los Voladores|El Mango|La Cascada 1|La Cascada 2|Residencial Jerusalén|Residencial los Prados	14.300510	-90.761374	1561	9400	Escuintla	Escuintla
+gt-3595803-6	Morela	La Estancia|Marcella|Cicilia III|Monterrey|Nueva Primavera|Guatelinda|Santa Marta|San Miguel|Residencial las Acacias|Residencial Bosque	14.273157	-90.766764	1284	3856	Escuintla	Escuintla
+gt-3595803-7	El Carmen	El Carmen II|Prados del Carmen|Lotificación San Miguel|Villas del Sol|Altos del Premier|Cañadas de Guatelinda|San Antonio Calvillo|San Miguel	14.325276	-90.766268	1431	3178	Escuintla	Escuintla
+gt-3595803-8	El Esfuerzo	Ciudad Palmares|El Esfuerzo 2|La Oportunidad|Callejón Arita|Esmeralda|San José	14.300167	-90.799089	751	1619	Escuintla	Escuintla
+gt-3595803-9	Villas del Sol	Prados del Carmen	14.323526	-90.772665	628	910	Escuintla	Escuintla
+gt-3595803-10	El Valle	El Mango|Residencial el Valle	14.292277	-90.747156	400	674	Escuintla	Escuintla
+gt-3595803-11	Pacific Gardens		14.266449	-90.777871	527	271	Escuintla	Escuintla
+gt-3595803-12	Sur de Escuintla		14.263058	-90.797842	440	253	Escuintla	Escuintla
+gt-3598034-1	Sur de Comalapa		14.723167	-90.881039	540	1098	Comalapa	Chimaltenango
+gt-3598034-2	Oeste de Comalapa		14.738967	-90.903468	401	317	Comalapa	Chimaltenango
+gt-3598119-1	El Esfuerzo	Residenciales Cacic|Los Jasmines|Militar|Zona 12	15.465131	-90.405969	1386	9400	Cobán	Alta Verapaz
+gt-3598119-2	Zona 8	Villa los Robles|Zona 7|Zona 3	15.454341	-90.367476	1751	9018	Cobán	Alta Verapaz
+gt-3598119-3	Los Jasmines	Chichochoc|El Esfuerzo|Residenciales Cacic|San Pablo|Militar|Zona 5|Zona 12	15.468955	-90.394728	1232	8581	Cobán	Alta Verapaz
+gt-3598119-4	Zona 10	Zona 4|Zona 3	15.476435	-90.358517	1451	7323	Cobán	Alta Verapaz
+gt-3598119-5	Villa los Robles	Residenciales Bouganvilas de Cacic|Israel|Zona 6|Zona 7|Zona 2	15.458871	-90.386919	1402	7076	Cobán	Alta Verapaz
+gt-3598119-6	Zona 11	Zona 10	15.485063	-90.371965	1273	5573	Cobán	Alta Verapaz
+gt-3598119-7	San José la Colonia	La Trinidad Chipatí|Rubel Quiché|La Trinidad 2|La Trinidad 1|Zona 9	15.466786	-90.336817	2045	5537	Cobán	Alta Verapaz
+gt-3598119-8	Sur de Cobán		15.434501	-90.406282	1174	1177	Cobán	Alta Verapaz
+gt-3598119-9	Norte de Cobán		15.497857	-90.365708	769	600	Cobán	Alta Verapaz
+gt-3598119-10	Sur de Cobán 2		15.426630	-90.387844	808	491	Cobán	Alta Verapaz
+gt-3598119-11	Sur de Cobán 3		15.423065	-90.366264	1011	463	Cobán	Alta Verapaz
+gt-3598119-12	Chinichab		15.510990	-90.353177	592	459	Cobán	Alta Verapaz
+gt-3598119-13	Sur de Cobán 4		15.445388	-90.398357	721	446	Cobán	Alta Verapaz
+gt-3598119-14	Seconti		15.493881	-90.332709	742	415	Cobán	Alta Verapaz
+gt-3598119-15	Oeste de Cobán		15.460441	-90.422795	523	251	Cobán	Alta Verapaz
+gt-3598119-16	Chiraxcaj		15.501888	-90.346270	431	216	Cobán	Alta Verapaz
+gt-3598119-17	Lamná	Amay	15.493039	-90.348670	609	194	Cobán	Alta Verapaz
+gt-3598119-18	Norte de Cobán 2		15.487929	-90.387583	300	191	Cobán	Alta Verapaz
+gt-3598119-19	Oeste de Cobán 2		15.453544	-90.423309	430	150	Cobán	Alta Verapaz
+gt-3598122-1	Los Robles	San Isidro|Nuevo Coatepeque	14.708250	-91.880127	1459	6625	Coatepeque	Quetzaltenango
+gt-3598122-2	Magnolia	Nuevo Chuatuj|Miguel Ángel Asturias	14.685374	-91.880437	1581	5615	Coatepeque	Quetzaltenango
+gt-3598122-3	Satélite		14.701404	-91.846765	824	2241	Coatepeque	Quetzaltenango
+gt-3598122-4	San Jorge Sintaná	Nuevo Coatepeque	14.724330	-91.875604	1223	2208	Coatepeque	Quetzaltenango
+gt-3598122-5	Prados de Coatepeque	Guayacán	14.698618	-91.837486	835	823	Coatepeque	Quetzaltenango
+gt-3598122-6	Santa Inés		14.689120	-91.853205	558	617	Coatepeque	Quetzaltenango
+gt-3598122-7	San Francisco	Mazariegos	14.736423	-91.851422	633	603	Coatepeque	Quetzaltenango
+gt-3598122-8	Juncá		14.737804	-91.865286	589	457	Coatepeque	Quetzaltenango
+gt-3598122-9	Oeste de Coatepeque		14.699330	-91.896026	808	290	Coatepeque	Quetzaltenango
+gt-3598122-10	Los Ochoa		14.734816	-91.879705	629	237	Coatepeque	Quetzaltenango
+gt-3598122-11	Barrios		14.675679	-91.859696	731	218	Coatepeque	Quetzaltenango
+gt-3598122-12	El Arenal		14.723576	-91.861461	328	208	Coatepeque	Quetzaltenango
+gt-3598122-13	Este de Coatepeque		14.682132	-91.834009	653	203	Coatepeque	Quetzaltenango
+gt-3598122-14	San Isidro Canoj		14.726246	-91.849362	328	156	Coatepeque	Quetzaltenango
+gt-3598122-15	Norte de Coatepeque		14.716488	-91.849363	300	154	Coatepeque	Quetzaltenango
+gt-3598132-1	Abril	La Limonada|Asentamiento San José el Esfuerzo|El Edén|Arrivillaga|Vivibien|El Administrador|Gerona|Colonia la Palmita|Saravia|San José la Chacara|Covías|5 de Octubre|Santo Domingo|Jardines de la Asunción|Zona 5|Arco 3	14.629707	-90.498006	1043	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-2	Atlántida	Lavarreda|Militar Atlántida|Miralvalle|Lomas de Lavarreda|Renacimiento Municipal|San Judas Tadeo|San Jose|Holanda|San Antonio|Juana de Arco|Candelaria|Italia|San Juan de Dios|Colonia 30 de Junio|Quinta Ruiz	14.654901	-90.478546	1219	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-3	Barrio la Parroquia	Martinico I|Martinico II|Noruega|Melgar Díaz|Quintanal|Ciudad Nueva|Las Victorias|Colonia el Carmen	14.653578	-90.497472	1002	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-4	Bienestar Social	Cipresales|Colonia el Roble|Proyecto 4.4|San Juan de Dios|La Reinita|El Molino|El Molino II|Quintanal|San Rafael|Proyecto 4.10|Residenciales San Angel III|Proyecto 4.3|Colonia 30 de Junio|Residenciales Cipresales|La Floresta|Zona 6	14.669024	-90.491478	1233	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-5	Castillo Lara	San Vicente|Landívar|Colonia la Verbena|Aguilar|Recidenciales Villas de San Juan|Kaminal Juyu 1|Kaminal Juyú 2|Colonia 6 de Octubre|Quinta Samayoa|Kaminal Juyú II|Zona 7	14.623767	-90.541788	1127	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-6	Ciudad Quetzal	San Juan Juaneros|Villa Verde|Las Fuentes|Los Robles I y II|Altos de Castilla|Jardín de Jesús|Los Robles II y IV|Linda Vista I y II|Colinas I|La Estrella|Ciudad Gótica|Bosques 3|Los Sanjuaneritos	14.700839	-90.578545	1092	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-7	Ciudad de Plata	Julio Salazar|Ciudad de Plata 1|Santa Elena|San Martín|Ciudad de Plata 2|Centro América|Bosques de Villa Linda|Colonia el Incienso|Kaminal Juyú 2|Villa Linda 2|Condominios Villas de San Martín|Villa Linda 3|Kaminal Juyú 1|Recidenciales Villas de San Juan|Tulam Tzu 4|Kaminal Juyú II|Centroamérica|Jardines de Tikal 3|Jardines de Tikal 1|Zona 7	14.636729	-90.547886	1145	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-8	El Milagro	Gracias a Dios|Lo de Bran 2|Linda Vista de Carranza|Las Arcadias|Colonia la Economica|Lo de Carranza|Condado San Nicolas|Condado San Nicolás III-1	14.682021	-90.562419	1288	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-9	El Molino	Ciudad Gótica|Las 2 Marías|Gracias a Dios|Bendición de Dios|Las Arcadias|La Estrella|Los Robles I y II|Colonia la Economica|Linda Vista de Carranza|La Ensenada|Villa Verde|Villa Juárez I|Lo de Carranza|Lo de Quintanilla|Los Robles II y IV|Los Sanjuaneritos	14.694287	-90.567975	1164	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-10	Guarda Viejo	Aguilar|Exposición|Landívar|Zona 8|Vivo Z4|Modra Z4|Zona 4|Zona 3	14.622508	-90.525199	1236	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-11	Italia	Juana de Arco|Colonia la Joya|Colonia el Limón|Colonias Galilea I y II|Candelaria|Galilea|Limón II|Holanda|San Judas Tadeo|Santa Elena II|Santa Elena III|El Refugio de San Rafael|Lomas de Lavarreda|Miralvalle|Los Caracoles|Renacimiento Municipal|John F. Kennedy|Residenciales el Atlántico|Residenciales Panoramas del Norte|San Jose|Pasaje Norte|Condominio Casa Florentina|Sector 2 Colonia los Olivos	14.660664	-90.466712	1151	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-12	Joya San Rafael	Santa Luisa|Joya Tecún Uman|Rich|San Julián|Sauzalito|La Esperanza|El Cervecero|Santa Faz|El Sauzalito|El Sauzal|Jocotales|6 de Marzo|Santa Isabel|El Paraíso II|Asunción 20 de Octubre|El Paraíso|Buena Vista|20 de Octubre|San Rafael|Arimany|Senahú 2|Santa Marta|Senahú 1|Santa Isabel 1 y 2	14.687222	-90.486374	1248	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-13	Korea Town	Toledo|Centro América|Prados de Santa Rita|El Rodeo|Utatlán 1|Lomas de Cotió|Residenciales Torremolinos|Villas de Santa Rita|Residenciales 5|Apartamentos Di-Fiori|Santa Rita 2|Jardines de Utatlán II|Apartamentos|Tikal|Centroamérica|Jardines de Tikal 2|Jardines de Tikal 1	14.630113	-90.563608	1231	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-14	Las Guacamayas	La Florida|Montserrat 2|Monte Real 2|Bosques de la Fontana|Condominio la Fontana|Zona 19|Zona 4|Zona 5|Condominio Barrio San Nicolás 2|Condominio Barrio San Nicolás 1	14.657491	-90.569665	1128	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-15	Las Torres	La Trinidad|Asentamiento el Esfuerzo|Santa Rita|Martínez de Lejarza|Bethania|Madre Dormida|Las Calaveras|El Cerrito|Kjell Eugenio Laugerud|Las Margaritas|La Ruedita|San Lázaro|Barrio el Gallito|Tecun Umán|Niño Dormido|Otthem Prado|Colonia el Incienso|Bran|Colonia 4 de Febrero|Banvi 2|Banvi 1	14.643126	-90.531177	1255	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-16	Las Vistas	Lotificación las Margaritas|Bella Vista|San Gabriel|Colonia Lo de Mejía|San Juan Panorama|Linda Vista I y II|San Francisco del Bosque|Colinas I|Monte Carmelo|San Juan Juaneros|Ciudad Quetzal|Monte Carmelo 2	14.693083	-90.590424	1473	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-17	Los Olivos	Maya|Santa Elena II|San Ramón|Las Tapias|Limón II|Los Caracoles|Colonia la Joya|Colonia el Limón|Las Ilusiones|Residenciales Panoramas del Norte|El Refugio de San Rafael|Las Cumbres|Santa Elena III|Colonia el Rosario|Sector 6 Colonia los Olivos|Sector 2 Colonia los Olivos|Sector 3 Colonia los Olivos	14.671835	-90.465071	1200	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-18	Monja Blanca	Santo Domingo|Residenciales Citadella|Sábana Arriba|El Edén|Los Ángeles|Aldea las Vacas|San José la Chacara|Abril|Las Victorias|Altos de la Sabana|Jardines de la Asunción|Arco 3	14.637937	-90.490292	1238	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-19	Oakland	Oakland II|Colonia el Maestro I|Villa de Guadalupe|Tecun Umán|Villa el Pedregal|Colonia el Maestro II|Condomino Reina Sofia|Salvattore|Santa Clara Norte|Urbana|Reserva 10|El Jardin de Oakland|Pasaje Oakland|Jardines de Minerva|Broken Sound|Girasol|Zona 10|Condominio Firenze|Militar San Miguel Arcángel	14.599918	-90.507248	1479	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-20	Pamplona	Lomas de Pamplona|Tivoli|Colonia el Progreso|La Reformita|Guarda Viejo|Zona 9	14.606352	-90.531054	1260	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-21	Primero de Julio	Aldea Lo de Bran|Carolingia|El Milagro|Zona 5	14.671920	-90.571329	1185	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-22	Pueblo Ralo	El Bordo|Canalitos|Las Delicas|Puerta de Hierro|Los Encuentros|El Porvenir|El Jaguey|Las Pilas|Las Huertas|Residenciales Hacienda Real|Portal de San Isidro III Zona 16|Zona 24|Villas de Montesano|Montesolar|Home Sixteen|Residenciales San Carlos|Alcazar de Santa Amelia|Portal de San Isidro 3|Portal de San Isidro 1|Portal de San Isidro 2|Torreones de Santa Amelia|Porto Grande 2|Residencial Bouganvilias	14.624173	-90.448193	1916	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-23	Residenciales Hacienda Real	Residenciales San Isidro|El Porvenir|Las Pilas|San Gaspar|Las Delicas|Canalitos|Portal de San Isidro III Zona 16|Condominio Montefiore|Flowers Casa|Cumbres de San Gaspar|Portales de San Gaspar|Alameda de San Isidro|Ensenada San Isidro|Siena|Campos de San Isidro 2|Jardines de San Isidro|Campos de San Isidro 1|Portal de San Isidro 1|Portal de San Isidro 2|Condominio el Cafetal|San Isidro 20-21|Zona 16|Condominio Refugio de Lourdes|Residencial las Fuentes 1|Residencial las Fuentes 2	14.609029	-90.458814	1753	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-24	San Antonio	Valle San Carlos|Residenciales Valladolid|Colonia el Cerrito|Fátima|Pinares del Norte|Residenciales Casa Grande|Asentamiento la Loma|Residenciales Valle del Atlántico|Los Encinos|Colonia el Paraíso II|Óscar Berger|Residenciales Santa Clara|Los Ángeles|Plaza Israel	14.655226	-90.432826	1228	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-25	San Lázaro	Colonia el Refugio|Residenciales la Mirada|Loma Alta I|Lomas de Ciudad Vieja I|Concepción las Lomas|Camposeco|Lotificacion la Montaña|Vista Hermosa I|Lotificacion las Nubes|Mirador|Vista Hermosa 2|Residenciales Montebello II|Altos de la Montaña|Condominio la Boscana|Condominio St. Tropez|Las Cumbres|Condominio Vistas del Ángel|Residenciales Villa Delfina|Zona 15|San Gaspar 2|Torres San Gaspar|Condominio Joya de Florencia	14.587293	-90.483325	1606	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-26	San Pedrito	Ciudad Olímpica|Asentamiento Lourdes|Colonia la Palmita|Exposición|Providencia|Colonia 25 de Junio|El Administrador|Vivibien|Santa Ana|Colonia 20 de Octubre|Asentamiento San José el Esfuerzo|5 de Octubre|Centrico|Inara Z4|Militar San Miguel Arcángel|Vivo Z4|Modra Z4|Zona 4|Zona 5	14.621137	-90.508591	1298	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-27	San Rafael la Laguna II	Colonia el Paraíso I|San Rafael la Laguna III|San Rafael la Laguna I|Alameda I|Alameda IV|Panamericana|Colonia el Paraíso II|Alameda III|San Rafael Buena Vista|San Jorge|Alameda II|Colombia|Asentamiento la Loma|Villas de San Rafael|Residenciales Villa Atlántis|Condominio el Manantial|Zona 18	14.656830	-90.447973	1024	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-28	Valles de Almeria	Villas de Mariscal|Mariscal|La Reformita|Valle de Almería|Las Brisas|Residenciales Sevilla|Granai & Townson IV|Residenciales la Ceiba|Miraflores II|Roosevelt|Colonia el Progreso|Residenciales Miraflores II|Colonia 23 de Julio|Angelandia|Servirestaurantes|Residencias Exclusivas de Mariscal|Zona 11|Parque 11	14.604449	-90.546684	1154	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-29	Victoria	Villa de Guadalupe|Las Victorias|Oakland II|Las Villas|Tadeus|Cantón Victoria|Girasol|Residenciales Villas de Guadalupe|Zona 14|Cantabria|El Jardin de Oakland|Broken Sound	14.585639	-90.512885	1362	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-30	Villas Granada II	La Cañada|Aldea la Cuchilla del Carmen|Cañadas de Elgin|Residencial Alboreto|Prados del Carmen|Lomas del Carmen IV|Condominio Tanta Premier|Coloña la Cañada|Condominio Vista Azul|El Carmen|Las Ilusiones|Monte Azul|Condominio las Vistas|Residencial Villas de Fátima|Zona 2|Zona 13	14.564429	-90.518181	1474	9400	Ciudad de Guatemala	Guatemala
+gt-3598132-31	Cañadas del Naranjo	La Floresta|Villas del Rosario|El Rodeo|Villas de San José II|San Martín|Valle del Sol|Santa Elena|Tulam Tzu 4|Tulam Tzu 3|San Nicolas Naranjo|Centro América|Ciudad de Plata|Condominios Villas de San Martín|Residenciales Villas de San José 3|Villa Linda 2|Monte Real 1|Torres de Tulam Tzu|Tikal|Jardines de Zaragoza|Centroamérica|Condominio la Fontana|Bosques de la Fontana|Jardines de Tikal 2|Jardines de Tikal 3|Jardines de Tulam Tzu Sector 2	14.642280	-90.559858	1185	9259	Ciudad de Guatemala	Guatemala
+gt-3598132-32	Villas de Alameda	El Rinconcito|Lomas de Santa Faz|Colombia|Colonia la Alameda II|Alameda II|Las Ilusiones|Alameda III|Alameda del Norte|Altos de Sinaí|Alameda IV|Asentamiento Nueva Jerusalem|John F. Kennedy|Condominio el Manantial|San Rafael Buena Vista|Zona 18	14.668763	-90.451841	1029	9208	Ciudad de Guatemala	Guatemala
+gt-3598132-33	Granai & Towson	San Carlos IV|Colonia el Carmen|Las Charcas|Residenciales la Ceiba|Residenciales Sevilla|Las Brisas|Javier|Valle de Almería|Santa Rosa|Primavera|Plaza de los Mártires|Servirestaurantes|Primavera - VIlla Nueva|Parque 11	14.594976	-90.557583	1327	8538	Ciudad de Guatemala	Guatemala
+gt-3598132-34	Valles de Vista Hermosa	Providencia|Tecun Umán|Santa Ana|Covías|Villa el Pedregal|Vivibien|Moda|Arrivillaga|San Pedrito|Colonia 20 de Octubre|Acantos de Cayalá|Bouganvilias de Cayalá|Ciudad Cayalá|Nova de Cayalá|Centrico|Jacarandas de Cayalá|Condominio la Joya|Encinos de Cayalá 1|Encinos de Cayalá 3|Jardines de Minerva|Foresta de Cayalá|Residenciales Olmos de Cayalá|Militar San Miguel Arcángel|Residencial Ramblas de Cayalá|Residencial Vista Hermosa 3	14.612619	-90.496737	1445	8467	Ciudad de Guatemala	Guatemala
+gt-3598132-35	Asentamiento Josué 1:9	Colonia el Amparo 2|Otthem Prado|Colonia el Sauce|Colonia el Zapote|San Miguel|Colonia el Granizo 1|Colonia el Granizo 2|Bran|Colonia la Foresta|Tecun Umán|Colonia el Amparo 1|Santa Irene|San Lázaro|El Cerrito|Encinos del Naranjo|Sakerti 2|Sakerti 1|Colonia 26 de Julio|Colonia el Granizo 3|Colonia 21 de Septiembre|Banvi 2|Banvi 1|Jardines del Zapote	14.660627	-90.523490	1508	8459	Ciudad de Guatemala	Guatemala
+gt-3598132-36	Boca del Monte	Cañadas de Elgin|San Agustin|Colonia la Isla|Colonia el Edén|Nuevo Amanecer|Aldea la Cuchilla del Carmen|Iridia I|Las Ilusiones|Prados del Carmen|Monte Azul|San Jorge|Residencial Villas de Fátima|Zona 2|Zona 1|Condominio Monte Alto	14.554889	-90.523737	1205	7957	Ciudad de Guatemala	Guatemala
+gt-3598132-37	Lotificacion las Nubes	Residenciales Montebello II|Mirador|Loma Alta I|Los Altos|Residenciales Prado Alto|Residenciales Vista Al Valle|Residenciales la Mirada|Residenciales la Encantada|Lomo Real|Las Luces|Colonia el Refugio|Lomas de Piedra Parada|San Lázaro|Colonia el Prado|Lotificacion la Montaña|La Nueva Concepción|Condominio la Laguna|Las Cumbres|Lomas Verdes|Altos de la Montaña|Altos de Casa Bella|Condominio Vistas del Ángel	14.575486	-90.473622	1642	7757	Ciudad de Guatemala	Guatemala
+gt-3598132-38	Villas del Milagro	Altos de las Villas|Planes del Milagro|Sacoj Grande|Prados del Milagro|Joyas del Milagro|Metropolitana|Reservas de Minerva|El Mirador|Lasalle|Sacojito|Residenciales los Volcanes|Ipala - Residencial los Volcanes	14.701780	-90.532054	2013	7709	Ciudad de Guatemala	Guatemala
+gt-3598132-39	Santa Elisa	Reyna Barrios|Aurora I|Forestal|Aurora II|Santa Rosa|Miles Rock|Colonia 23 de Julio|Plaza de los Mártires|Insivumeh|Villa Sol|Zona 12	14.584192	-90.539296	1612	7461	Ciudad de Guatemala	Guatemala
+gt-3598132-40	Santa Luisa	Los Encinos|Guamilco|Villas de Alcala|San Martín|Colonia el Hermano Pedro|Residenciales Orión|Vistas del Atlántico|Colonia la Esperanza|Valle Encantado|Condado San Rafael|Aldea Lo de Rodríguez|Mirador de la Cruz|Colonia el Gran Cañón|Villas de Llano Largo|Santa Bárbara|Residenciales Valle del Norte|Sector Soto	14.677296	-90.416756	1740	7356	Ciudad de Guatemala	Guatemala
+gt-3598132-41	Colonia el Mirador I	Mirador II|Miraflores|Colonia la Rivera|Residenciales San Jorge|Carabanchel|Miraflores II|Villas de Miraflores|Granai & Townson IV|Roosevelt|Residenciales Miraflores II|Villas de San Juan|La Rivera|San Jorge|Residencias Exclusivas de Mariscal|Zona 11	14.616844	-90.553942	1191	7198	Ciudad de Guatemala	Guatemala
+gt-3598132-42	Meyer	Lomas del Norte|Los Pinos|Residenciales Covitic|Colonia de Salud Publica|Residenciales del Norte|Residenciales Colegio de Maestros|Aceituno|Residenciales Villa Atlántis|Senderos Apartamentos|Residencial Vistasur|Alcazar de Santa Amelia|Home Sixteen|Villas de Montesano|Zona 17|Pasaje Norte|Torreones de Santa Amelia|Condominio Casa Florentina|Residencial Bouganvilias|Porto Grande 2	14.642209	-90.462087	1481	6639	Ciudad de Guatemala	Guatemala
+gt-3598132-43	Aldea Acatán	Santa Rosita|Lourdes|Villas de Lourdes|Valles de Acatán|Villas de San Isidro|La Loma de los Pinos|Residenciales Canajuyú|Villas de Cantabria 3|Villas de Cantabria 2|Ensenada San Isidro|Alameda de San Isidro|Villas de Cantabria 1|Residenciales Fatima|Residenciales San Carlos|Vistas de Kanajuyú|Bosques de Kanajuyú|Santa Amelia 6|Montesolar|San Isidro 20-21|Siena|Santa Amelia 5|Santa Amelia 1|Santa Amelia 2|Santa Amelia 3|Jardines de Maribel|Santa Amelia 4 los Pinos|Santa Amelia 4 los Cedros|Santa Amelia 4 los Encinos|Condominio Refugio de Lourdes|Jardines Rosario de San Isidro|Zona 16|Residencial las Fuentes 2|Residencial las Fuentes 1	14.622746	-90.474025	1391	6549	Ciudad de Guatemala	Guatemala
+gt-3598132-44	San Gaspar	Camposeco|Concepción las Lomas|Residenciales San Isidro|Moda|Lomas de Ciudad Vieja I|Altos de San Gaspar|Terrazas de San Gaspar|Residenciales San Gaspar|Condominio Alta Bosque|Acacias de Cayalá|Portales de San Gaspar|Ciudad Cayalá|Cumbres de San Gaspar|Vista al Bosque|Shift Cayalá|Residenciales Villa Delfina|Bosques de Alacalá 1|Condominio Peña Dorada|Residenciales Alta bosque|Las Terrazas 2|Bosques de Alcalá 2|Siena|San Gaspar 2|Bosques de San Gaspar 2|Jardines de San Gaspar|Flowers Casa|Torres San Gaspar|Bosques de Kanajuyú|Condominio el Cafetal|Jacarandas de Cayalá|Vistas de Kanajuyú|Campos de San Isidro 1|Zona 16|Campos de San Isidro 2|Jardines de San Isidro|Jardines Rosario de San Isidro|Residencial Ramblas de Cayalá|Residencial las Fuentes 1|Residencial las Fuentes 2|Residencial Vista Hermosa 3	14.603654	-90.477175	1481	6460	Ciudad de Guatemala	Guatemala
+gt-3598132-45	Ciudad Nueva	Moderno|Martinico II|Melgar Díaz|Martinico I|Jardines del Zapote|Zona 2	14.656362	-90.508737	1094	6054	Ciudad de Guatemala	Guatemala
+gt-3598132-46	Villas del Quetzal	Prados de Ciudad Quetzal|Villas de Carranza|Lo de Quintanilla|Residenciales los Volcanes|La Ensenada|Monte Carmelo 1|San Juan|Ipala - Residencial los Volcanes	14.705652	-90.554902	1171	4702	Ciudad de Guatemala	Guatemala
+gt-3598132-47	Lomas del Bosque	Condado San Nicolas|Condado San Nicolás III-1	14.663907	-90.558306	1249	4568	Ciudad de Guatemala	Guatemala
+gt-3598132-48	La Isla	La Bendición|La Franja|Milagro de Amor|Tierra Nueva 2|Siete de Noviembre|Metropolitana|Tierra Nueva I|Minerva|Reservas de Minerva|Colonia el Granizo 3|Colonia 21 de Septiembre	14.680750	-90.522758	1285	4526	Ciudad de Guatemala	Guatemala
+gt-3598132-49	San Martín	Arenales|El Carrizo|Callejón 18|Tres Sabanas|Cumbre del Durazno|El Mirador del Durazno|La Bendición I|El Durazno|La Bendicion II|El Chan II|Los Pocitos|El Guayabito	14.712949	-90.471103	1752	4443	Ciudad de Guatemala	Guatemala
+gt-3598132-50	La Leyenda	Lagunilla|Lo de Reyes|Grufes Sector de Mujeres|El Pinalito|Los Suretes	14.733849	-90.450769	1310	4065	Ciudad de Guatemala	Guatemala
+gt-3598132-51	Colonia el Rosario	Anexo el Rosario|Portal del Valle|Las Cumbres|San Ramón|Las Tapias|Sector 6 Colonia los Olivos	14.682677	-90.462152	1035	3347	Ciudad de Guatemala	Guatemala
+gt-3598132-52	La Cañada	Aurora II|Cantabria|Coloña la Cañada|Zona 13	14.576873	-90.525195	895	3207	Ciudad de Guatemala	Guatemala
+gt-3598132-53	La Reinita	El Molino|El Molino II|Bienestar Social|Proyecto 4.3|Proyecto 4.10	14.671372	-90.479268	765	2791	Ciudad de Guatemala	Guatemala
+gt-3598132-54	Loma Real	Aldea la Pascua|El Prado|Greystone Vistas de Loma Real|Vistas del Prado|La Estancia|Residenciales Jardines del Norte|Residenciales Valle de Jesús 2|Residenciales Valle de Jesús 1	14.683671	-90.445508	1036	2762	Ciudad de Guatemala	Guatemala
+gt-3598132-55	Las Conchas	Colonia el Buen Pastor|Zona 25	14.645087	-90.408394	1549	2656	Ciudad de Guatemala	Guatemala
+gt-3598132-56	Residenciales San Angel III	Villas de San Angel|Reserva San Angel|El Peñón de San Angel|Parque San Angel|Altos de San Angel|Cañadas de San Angel|Alamedas de San Gabriel|La Floresta|Residenciales San Angel 4	14.674024	-90.504060	871	2597	Ciudad de Guatemala	Guatemala
+gt-3598132-57	Norte de Ciudad de Guatemala		14.724953	-90.540032	1971	2337	Ciudad de Guatemala	Guatemala
+gt-3598132-58	Las Perlas	La Laguneta|Cumbre del Guayabo|El Guayabito	14.696692	-90.462502	1069	2216	Ciudad de Guatemala	Guatemala
+gt-3598132-59	Las Maravillas	El Chan I|El Guayabito	14.706106	-90.447220	1254	2179	Ciudad de Guatemala	Guatemala
+gt-3598132-60	Condominio Real Minerva		14.686383	-90.550479	594	2118	Ciudad de Guatemala	Guatemala
+gt-3598132-61	Residenciales los Diamantes	Altos de Muxbal|Residenciales San Antonio|San Antonio|Alta Loma I|Alta Loma II|Montes Claros|Zona 8	14.543728	-90.465241	941	2054	Ciudad de Guatemala	Guatemala
+gt-3598132-62	San Daniel	Encinos del Naranjo|Santa Cristina|Santa Irene|San Agustín|San Bastilo|San Miguel|Santa Natalia|Condado Naranjo	14.661085	-90.538169	842	2042	Ciudad de Guatemala	Guatemala
+gt-3598132-63	La Española de Muxbal	Los Cipreses|Altos de Muxbal|Residenciales Altos de Muxbal|Alta Loma II|Alta Loma I|Muxbal|Residencial Puerta Grande|Zona 8	14.552317	-90.468199	918	1718	Ciudad de Guatemala	Guatemala
+gt-3598132-64	San Antonio las Flores	Los Ruches	14.748428	-90.498707	654	1187	Ciudad de Guatemala	Guatemala
+gt-3598132-65	Los Ángeles		14.645932	-90.425783	613	1169	Ciudad de Guatemala	Guatemala
+gt-3598132-66	Zona 9		14.611085	-90.518363	530	1083	Ciudad de Guatemala	Guatemala
+gt-3598132-67	Piedra Parada	Zona 6	14.590199	-90.446075	868	1042	Ciudad de Guatemala	Guatemala
+gt-3598132-68	Valles del Ensueño	Santa Bárbara I|Santa Bárbara II|Santa Bárbara III|Los Olmos V|Santa Bárbara IV|Los Olmos III|Los Olmos II|Los Olmos I|Los Olmos IV|Las Flores|El Horizonte	14.552641	-90.457483	460	971	Ciudad de Guatemala	Guatemala
+gt-3598132-69	La Ciénaga		14.726066	-90.584227	896	967	Ciudad de Guatemala	Guatemala
+gt-3598132-70	Plaza Israel		14.645767	-90.443726	683	945	Ciudad de Guatemala	Guatemala
+gt-3598132-71	Los Ocotes		14.605404	-90.414596	593	929	Ciudad de Guatemala	Guatemala
+gt-3598132-72	Colonia 6 de Octubre		14.631775	-90.534680	387	879	Ciudad de Guatemala	Guatemala
+gt-3598132-73	Sacoj Chiquito		14.692701	-90.552058	496	796	Ciudad de Guatemala	Guatemala
+gt-3598132-74	Este de Ciudad de Guatemala		14.593352	-90.434185	582	627	Ciudad de Guatemala	Guatemala
+gt-3598132-75	Villas de San Rafael		14.666642	-90.440770	480	616	Ciudad de Guatemala	Guatemala
+gt-3598132-76	El Guachoco		14.614827	-90.412359	580	535	Ciudad de Guatemala	Guatemala
+gt-3598132-77	Labor Vieja		14.717211	-90.448051	461	522	Ciudad de Guatemala	Guatemala
+gt-3598132-78	Este de Ciudad de Guatemala 2		14.661014	-90.419460	401	517	Ciudad de Guatemala	Guatemala
+gt-3598132-79	Residenciales Valle del Norte		14.668301	-90.431044	300	447	Ciudad de Guatemala	Guatemala
+gt-3598132-80	Colonia el Buen Pastor		14.654742	-90.416718	535	436	Ciudad de Guatemala	Guatemala
+gt-3598132-81	Norte de Ciudad de Guatemala 2		14.708340	-90.570173	300	405	Ciudad de Guatemala	Guatemala
+gt-3598132-82	Lourdes		14.602255	-90.443996	480	401	Ciudad de Guatemala	Guatemala
+gt-3598132-83	Los Encuentros		14.721161	-90.593087	451	293	Ciudad de Guatemala	Guatemala
+gt-3598132-84	Este de Ciudad de Guatemala 3		14.635719	-90.424513	900	282	Ciudad de Guatemala	Guatemala
+gt-3598132-85	Norte de Ciudad de Guatemala 3		14.720610	-90.562756	413	256	Ciudad de Guatemala	Guatemala
+gt-3598132-86	Sur de Ciudad de Guatemala		14.543631	-90.479041	491	216	Ciudad de Guatemala	Guatemala
+gt-3598132-87	El Platanar		14.578672	-90.418242	573	205	Ciudad de Guatemala	Guatemala
+gt-3598132-88	Aldea la Salvadora 2		14.541075	-90.490443	518	201	Ciudad de Guatemala	Guatemala
+gt-3598132-89	Tzaljá		14.716314	-90.497505	301	155	Ciudad de Guatemala	Guatemala
+gt-3598465-1	Jardines de Concepción	Manzana 1|Manzana 2|Manzana 15|Manzana 3|Manzana 14|Manzana 4|Manzana 13|Manzana 5|Manzana 12|Manzana 6|Manzana 7|Manzana 8|Manzana 10|Manzana 9|Zona 1	14.787408	-89.551789	1577	9400	Chiquimula	Chiquimula
+gt-3598465-2	Prados de San Andrés	Perimetro Colonia G&T|Zona 2|Zona 1|Zona 6	14.804276	-89.531746	1649	7932	Chiquimula	Chiquimula
+gt-3598465-3	Shusho Enmedio	Residencial las Jacarandas	14.813909	-89.549438	1045	3224	Chiquimula	Chiquimula
+gt-3598465-4	Norte de Chiquimula		14.826803	-89.535644	1171	1100	Chiquimula	Chiquimula
+gt-3598465-5	Residenciales Canaán	Zona 3	14.801772	-89.560234	602	726	Chiquimula	Chiquimula
+gt-3598465-6	Lotificación Condado Ticanto		14.820299	-89.524066	602	647	Chiquimula	Chiquimula
+gt-3598465-7	La Ponderosa		14.778050	-89.531204	769	438	Chiquimula	Chiquimula
+gt-3598465-8	San Jorge I		14.827760	-89.520528	448	291	Chiquimula	Chiquimula
+gt-3598572-1	Bosques del Porvenir	Villa Bethania	14.675350	-90.803587	1719	9400	Chimaltenango	Chimaltenango
+gt-3598572-2	Las Victorias	Colonia la Floresta|El Rosario|Canaan|Fuente de Amor|Residenciales los Pinos|Bosques de la Alameda|Villas del Pilar|San Gabriel|Villas de San Lorenzo|Zona 1|Condado Chimaltenango|Zona 5	14.650047	-90.811636	1201	9400	Chimaltenango	Chimaltenango
+gt-3598572-3	Resienciales San Rafael	Valle de Santa Otilia|Colonia la Joya|Las Bougambilias|San José las Flores	14.661712	-90.831342	1190	9400	Chimaltenango	Chimaltenango
+gt-3598572-4	Las Bougambilias		14.666830	-90.843016	1411	7224	Chimaltenango	Chimaltenango
+gt-3598572-5	Xejuyú	Colegio el Stan|San Francisco|Colinas de San Andrés|El Rosario|Colonia la Floresta|Las Hortalizas|Estancia de la Virgen|Lotificación Villa Real|Villas Orlando|Residencial Villas de San Andrés	14.637245	-90.828348	1434	1595	Chimaltenango	Chimaltenango
+gt-3598572-6	La Alameda	Los Aposentos|Carlos Ramos	14.634495	-90.809867	722	1133	Chimaltenango	Chimaltenango
+gt-3598572-7	Caserio San Marcos Pacoc		14.691969	-90.828287	1127	708	Chimaltenango	Chimaltenango
+gt-3598572-8	Valle de Santa Otilia		14.651959	-90.824522	341	602	Chimaltenango	Chimaltenango
+gt-3598572-9	Norte de Chimaltenango		14.671967	-90.820593	300	382	Chimaltenango	Chimaltenango
+gt-3599069-1	La Estancia	Xecam|Chuisuc	14.818711	-91.434840	1436	5840	Cantel	Quetzaltenango
+gt-3599069-2	Chiparón		14.831256	-91.453548	645	962	Cantel	Quetzaltenango
+gt-3599069-3	Norte de Cantel		14.829349	-91.464055	408	393	Cantel	Quetzaltenango
+gt-3599069-4	Pachaj		14.830276	-91.445641	300	182	Cantel	Quetzaltenango
+gt-3599699-1	Plaza Conquistador	San Pedro el Panorama|Fernando Cofiño|San Bartolomé Becerra|Refugio de la Condesa|Barrio de Antonelli|Santa Margarita|Castilla de Belén	14.545415	-90.747083	1076	2949	Antigua Guatemala	Sacatepéquez
+gt-3599699-2	San Pedro el Alto	El Paraíso|Concepción|Villas de San Juan|San Gaspar Vivar|San Pedro las Huertas|Juan XXIII|El Cerrito|La Bendición San Pedro las Huertas|Santa Catarina Bobadilla	14.533083	-90.735768	1084	2274	Antigua Guatemala	Sacatepéquez
+gt-3599699-3	San Cristóbal el Bajo	Santa Isabel|Plaza San Cristobal el Bajo	14.542038	-90.724942	532	549	Antigua Guatemala	Sacatepéquez
+gt-3599699-4	Del Hermano Pedro	Sector 1|Sector 2	14.548659	-90.715347	496	327	Antigua Guatemala	Sacatepéquez
+gt-3599735-1	Los Conacastes	Naciones Unidas 2|San Jorge	14.490672	-90.623883	1357	9400	Amatitlán	Guatemala
+gt-3599735-2	Residenciales los Esparragos	Los Conacastes|Las Trojes|San Jorge|Los Espárragos	14.487666	-90.639180	1855	9400	Amatitlán	Guatemala
+gt-3599735-3	Transuama	Residenciales los Esparragos|Santa Clara|Bella Vista|Los Almendros|La Mariposa|Villa Alborada|Valles de la Mariposa|Residencial los Almendros|Flores del Lago|Los Espárragos	14.466922	-90.630294	1488	9400	Amatitlán	Guatemala
+gt-3599735-4	Colonia el Salitre	Llano de Ánimas|El Prado|Residenciales Cerro de Corado|Valles de la Mariposa	14.473709	-90.607765	1518	9166	Amatitlán	Guatemala
+gt-3599735-5	Altos de la Cruz		14.455406	-90.619771	605	1231	Amatitlán	Guatemala
+gt-3599735-6	Sur de Amatitlán		14.459181	-90.607482	300	193	Amatitlán	Guatemala

@@ -1,0 +1,241 @@
+id	name	others	lat	lon	radius	houses	city	region
+uy-3439748-1	Norte de Trinidad		-33.508410	-56.907383	872	2664	Trinidad	Flores
+uy-3439748-2	La Criolla		-33.533829	-56.893405	815	1308	Trinidad	Flores
+uy-3439748-3	Este de Trinidad		-33.525143	-56.888270	516	1186	Trinidad	Flores
+uy-3439748-4	Oeste de Trinidad		-33.525631	-56.908988	539	1139	Trinidad	Flores
+uy-3439748-5	Norte de Trinidad 2		-33.505652	-56.896425	391	552	Trinidad	Flores
+uy-3439748-6	Norte de Trinidad 3		-33.508985	-56.888575	321	385	Trinidad	Flores
+uy-3439781-1	Los Arrayanes	Ruben Lena	-33.221691	-54.375020	1331	9400	Treinta y Tres	Treinta y Tres
+uy-3439781-2	Nelsa Gómez	Valle Alto	-33.245011	-54.377269	1269	5688	Treinta y Tres	Treinta y Tres
+uy-3439781-3	Norte de Treinta y Tres		-33.214225	-54.386356	981	2750	Treinta y Tres	Treinta y Tres
+uy-3439781-4	Oeste de Treinta y Tres		-33.234135	-54.400252	730	1615	Treinta y Tres	Treinta y Tres
+uy-3439781-5	Este de Treinta y Tres		-33.233211	-54.365378	712	1162	Treinta y Tres	Treinta y Tres
+uy-3439781-6	Ruben Lena		-33.225715	-54.360056	555	470	Treinta y Tres	Treinta y Tres
+uy-3439781-7	Norte de Treinta y Tres 2		-33.222357	-54.394365	300	320	Treinta y Tres	Treinta y Tres
+uy-3440034-1	Barrio el Molino	Artigas|Alibe|Vignoly|Barrios Torres- Menendez y Jaridin	-31.729103	-55.988602	1184	9400	Tacuarembó	Tacuarembó
+uy-3440034-2	Mullin- Diego Lamas	Libertad|Artigas	-31.715896	-55.998117	1158	9400	Tacuarembó	Tacuarembó
+uy-3440034-3	Águilas Blancas	Don Audemar|Centenario|Ferrocarril|Vignoly|Alibe	-31.728181	-55.969277	1382	9400	Tacuarembó	Tacuarembó
+uy-3440034-4	López	Etcheverry|Barrios Villa Nueva - Curbelo	-31.696588	-55.965972	1249	5110	Tacuarembó	Tacuarembó
+uy-3440034-5	Oeste de Tacuarembó		-31.706586	-56.007140	604	870	Tacuarembó	Tacuarembó
+uy-3440034-6	La Concordi Odriozola		-31.727858	-55.953282	441	309	Tacuarembó	Tacuarembó
+uy-3440639-1	Plaza Arriaga	Plaza Independencia	-34.330802	-56.702962	1254	9400	San José de Mayo	San José
+uy-3440639-2	San José	Plaza 4 de Octubre|Plaza 33 Orientales	-34.346542	-56.721558	1276	9400	San José de Mayo	San José
+uy-3440639-3	Plaza Juan Zorrilla de San Martín		-34.343600	-56.700147	640	1835	San José de Mayo	San José
+uy-3440639-4	Oeste de San José de Mayo		-34.333775	-56.727987	856	1639	San José de Mayo	San José
+uy-3440639-5	Norte de San José de Mayo		-34.319281	-56.716188	315	154	San José de Mayo	San José
+uy-3440696-1	Lavagna	Abasolo|Fígoli|Adams|Martín Vidal	-34.792281	-54.931720	774	3026	San Carlos	Maldonado
+uy-3440696-2	Asturias	Fátima|Cugnetti y del Core|La Estación|Vialidad|Sanabria|17 Ombúes|Ángel de León	-34.777242	-54.923822	942	2788	San Carlos	Maldonado
+uy-3440696-3	Manantiales Park	Huelmo	-34.776615	-54.911779	612	1026	San Carlos	Maldonado
+uy-3440696-4	Arturo Matta	Covisancar 2	-34.804002	-54.926057	423	404	San Carlos	Maldonado
+uy-3440696-5	Parque Medina		-34.799217	-54.896325	406	246	San Carlos	Maldonado
+uy-3440696-6	Frigorífico		-34.786819	-54.889979	636	225	San Carlos	Maldonado
+uy-3440696-7	Parque Anita		-34.804101	-54.930842	346	220	San Carlos	Maldonado
+uy-3440714-1	Cerro	La Humedad|Los Laureles|Dos Naciones|Villa España|Fátima|Universitario	-31.373448	-57.966680	1251	9400	Salto	Salto
+uy-3440714-2	Delgue	Gallino|Arralde|Victor Lima|Talleres Norte|Parque Solari|Fátima|Grattone|Villa España|Calafí|Los Laureles|Universitario|Gautrón|Zona Este	-31.375053	-57.946782	1397	9400	Salto	Salto
+uy-3440714-3	El Vasco	Rodó Oeste|Chincurreta|Barbieri|La Tablada|La Amarilla|Umpierre|Malvasio|Talleres Norte|Caballero|Calafí|Arralde|Barrio Mi Tío|Caballero Viejo|Grattone|Parque Solari|Calafí 1 y 2|Zona Este	-31.385140	-57.937332	1244	9400	Salto	Salto
+uy-3440714-4	Patulé	San Martin|Cien Manzanas|Saladero|Horacio Quiroga|La Estrella|Programa Viviendas Dignas|Jardines de Don Bosco	-31.398921	-57.978598	1335	9400	Salto	Salto
+uy-3440714-5	Los Ingleses	Cooperativa Covin|Ceibal Sur|Lazareto|Huracán|Luján|Federico Moreira|El Progreso|Almagro|25 de Mayo	-31.402469	-57.952610	1332	9380	Salto	Salto
+uy-3440714-6	Minervine	Programa Viviendas Dignas|Don Atilio|Horacio Quiroga|Patulé	-31.406721	-57.970776	1109	7932	Salto	Salto
+uy-3440714-7	San Agustín	General Belgrano Sur|Amigos de Salto Uruguayo|Lezca|25 de Mayo|Toronjal|General Lamadrid|Chacho Peñaloza|Nebel	-31.381592	-57.997760	1280	6483	Salto	Salto
+uy-3440714-8	General Belgrano Sur	25 de Mayo|Sargento Cabrera|Lezca|Nebel|San Agustín|Nebel Sur|Toronjal|General Lamadrid|Chacho Peñaloza|Vélez Sarsfield	-31.391327	-57.998047	1240	6079	Salto	Salto
+uy-3440714-9	Oeste de Salto		-31.386040	-57.972881	326	543	Salto	Salto
+uy-3440714-10	Burton		-31.389354	-57.917902	432	523	Salto	Salto
+uy-3440714-11	Norte de Salto		-31.361885	-57.939190	977	449	Salto	Salto
+uy-3440777-1	Norte de Rocha		-34.467733	-54.324600	900	2776	Rocha	Rocha
+uy-3440777-2	Union	Treinta y Tres|Alejandro|La Alegria|Jardines de Rocha	-34.495614	-54.323119	981	2421	Rocha	Rocha
+uy-3440777-3	Norte de Rocha 2		-34.464747	-54.341214	756	1887	Rocha	Rocha
+uy-3440777-4	Juan Antonio Lavalleja		-34.494870	-54.340607	487	709	Rocha	Rocha
+uy-3440777-5	Barrio el Plata		-34.474673	-54.312191	548	504	Rocha	Rocha
+uy-3440777-6	Hipódromo		-34.483262	-54.354168	597	457	Rocha	Rocha
+uy-3440777-7	Estanislao Barrios		-34.490558	-54.352532	594	295	Rocha	Rocha
+uy-3440781-1	Caqueiro	Umbu|Ceballos|Magisterial|Pirineos|Siñeriz|Misiones|Internacional|Jardins|Hidráulica|Cohab do Armour|Vivienda Municipal|Viviendas Policiales|Edifício Kreta Residence	-30.900209	-55.516200	1322	9400	Rivera	Rivera
+uy-3440781-2	Centro	Hidráulica|Sant'Ana do Livramento|Fluminense|Edifício Kreta Residence	-30.889408	-55.528548	1032	9400	Rivera	Rivera
+uy-3440781-3	Divisa		-30.884324	-55.546064	870	9400	Rivera	Rivera
+uy-3440781-4	Legislativo	Cerro del Estado|Don Bosco|La Alegria|Pueblo Nuevo	-30.913119	-55.533982	1137	9400	Rivera	Rivera
+uy-3440781-5	Prado	Vila Soares|Vila Emília|Divisa|Cerro do Depósito	-30.874316	-55.538745	1264	9400	Rivera	Rivera
+uy-3440781-6	Rivera Chico	Plaza 18 de Julio	-30.891053	-55.564110	1233	9400	Rivera	Rivera
+uy-3440781-7	Máximo Xavier	Rivera Chico|Saavedra|Plaza 18 de Julio	-30.898277	-55.554623	958	9366	Rivera	Rivera
+uy-3440781-8	La Hormiga	Viviendas Idea Vilariño|Viviendas del Plan Juntos	-30.880953	-55.558214	1075	8539	Rivera	Rivera
+uy-3440781-9	Argiles	Kennedy|Fluminense|Jardins|Planalto|Cerro do Depósito|Edifício Kreta Residence	-30.882061	-55.516581	1290	8214	Rivera	Rivera
+uy-3440781-10	Mandubí	La Pedrera|La Racca|La Arenera|Viviendas Municipales	-30.927128	-55.549611	1354	4373	Rivera	Rivera
+uy-3440781-11	Santa Teresa	La Colina|Viviendas Dinisu	-30.914700	-55.567768	1398	2623	Rivera	Rivera
+uy-3440781-12	Oeste de Rivera		-30.893892	-55.576912	1183	2303	Rivera	Rivera
+uy-3441243-1	Asimovil	Paysandú Sur|Olimpico	-32.332412	-58.077132	1332	9400	Paysandú	Paysandú
+uy-3441243-2	Barrio IC 10	Jardín|Curupí|Barrio P3|Covihel|Covisam X|Covife II|Paycap|Coviose IV|Broncis II|Covipay- Coviose|Viviendas Barrio Covipaylana|IC 32|Covisan 8|IC 18|Covisan 9|PVC 1|4 de Noviembre|Barrio IC 16	-32.298234	-58.082884	1474	9400	Paysandú	Paysandú
+uy-3441243-3	Barrio el Espejo	Amanecer|Chaplin|Aires de Jacaranda|Andresito - Industrias	-32.313594	-58.061481	1176	9400	Paysandú	Paysandú
+uy-3441243-4	Chaplin	Barrio el Espejo|Amanecer|Rio Uruguay|Covipay- Coviose|Andresito - Industrias|Aires de Jacaranda|Barrio IC 16|Coviose IV|Broncis II|Paycap|Covife II|Covisam X|Covihel|Covisan 9|Viviendas Barrio Covipaylana|4 de Noviembre|IC 18|Covisan 8|IC 32	-32.301896	-58.067669	1294	9400	Paysandú	Paysandú
+uy-3441243-5	Oeste de Paysandú		-32.321775	-58.094733	1031	9400	Paysandú	Paysandú
+uy-3441243-6	Olimpico		-32.327519	-58.063624	1337	9400	Paysandú	Paysandú
+uy-3441243-7	Oeste de Paysandú 2		-32.310882	-58.092716	615	2834	Paysandú	Paysandú
+uy-3441243-8	Este de Paysandú		-32.310192	-58.048006	888	1241	Paysandú	Paysandú
+uy-3441243-9	Jardines del Hipodromo		-32.338638	-58.092304	876	1157	Paysandú	Paysandú
+uy-3441243-10	Sur de Paysandú		-32.342210	-58.063528	579	832	Paysandú	Paysandú
+uy-3441243-11	Sur de Paysandú 2		-32.346103	-58.077000	488	238	Paysandú	Paysandú
+uy-3441243-12	Este de Paysandú 2		-32.321899	-58.046672	558	187	Paysandú	Paysandú
+uy-3441354-1	Estadio	Citrama|Viejo Molino San Bernardo	-34.705363	-55.958614	1466	6680	Pando	Canelones
+uy-3441354-2	Castellana Grande	Castellana Chica|Villa Santa Rita	-34.737304	-55.972538	736	1466	Pando	Canelones
+uy-3441354-3	Oeste de Pando		-34.715819	-55.980582	674	1209	Pando	Canelones
+uy-3441354-4	Oeste de Pando 2		-34.727306	-55.983014	430	244	Pando	Canelones
+uy-3441354-5	Sur de Pando		-34.733892	-55.946556	335	200	Pando	Canelones
+uy-3441575-1	Aires Puros	Brazo Oriental|Parque Posadas	-34.856839	-56.183907	1089	9400	Montevideo	Montevideo
+uy-3441575-2	Asentamiento el Sueño	Manga	-34.806006	-56.136424	1374	9400	Montevideo	Montevideo
+uy-3441575-3	Asentamiento los Reyes	Los Reyes|Asentamiento Nuestros Hijos|Asentamiento 20 de Julio	-34.819247	-56.157992	1271	9400	Montevideo	Montevideo
+uy-3441575-4	Bella Vista	Prado|Atahualpa|Capurro|Plaza Cuba|Solanas del Prado|Cooperativa San Felipe y Santiago|Jardines de Buschental	-34.870044	-56.199866	1399	9400	Montevideo	Montevideo
+uy-3441575-5	Carrasco Norte	Carrasco|Acosta y Lara|Cooperativa Banrep|Covimisu|COVIM|COVHI|Viviendas Acosta y Lara|Coviplaz|Covi 89	-34.878757	-56.060621	1354	9400	Montevideo	Montevideo
+uy-3441575-6	Casabó	Barrio 20 de Julio|Cerro Oeste|Barrio 2 de Enero|Covinfu	-34.881608	-56.274255	1172	9400	Montevideo	Montevideo
+uy-3441575-7	Casavalle	Borro|Gruta de Lourdes|Barrio el Milagro|Barrio la Santa|Nuevo Ellauri|Tercer Milenio|Brazos Unidos|Asentamiento Nuestros Hijos|Unidad Misiones|Unidad Casavalle|CH88|CH84	-34.827862	-56.171756	1206	9400	Montevideo	Montevideo
+uy-3441575-8	Cerrito	Pérez Castellanos|Cóppola	-34.851383	-56.168382	1103	9400	Montevideo	Montevideo
+uy-3441575-9	Cerro Norte	Primero de Mayo|Barrio el Tobogán|El Tobogán	-34.870469	-56.256874	1060	9400	Montevideo	Montevideo
+uy-3441575-10	Cooperativa Covipalma	Las Palmas|Las Cañas|Barrio de los Dominicanos|Pororó|La Carbonera|Covisap 2|Covisunca 7|Colón|Covipostal 2|Ambientalista|Cooperativa 6 de Mayo	-34.794963	-56.227618	1595	9400	Montevideo	Montevideo
+uy-3441575-11	Coviaute II	Las Torres|Conciliación|Covico|Nuevo Colón|Ambientalista|Sayago Norte|Torre 8|Cooperativa 6 de Mayo	-34.815014	-56.232130	1135	9400	Montevideo	Montevideo
+uy-3441575-12	Covitinm	Nuevo París|Covi 7 de Setiembre	-34.838754	-56.235365	1166	9400	Montevideo	Montevideo
+uy-3441575-13	Flor de Maroñas	Vista Linda|Nuestros Sueños|Pablo Estramín|Parque Guaraní|CH Pantaleón Pérez|Asentamiento Carlomagno|Talimir II|Covimabe|Covifami II|Coviluyfa|Coviplac|Covit Fono|Covitesol|Covifami|Jucovipostal|Covifami 3|Covine 5	-34.849333	-56.115226	1404	9400	Montevideo	Montevideo
+uy-3441575-14	Ituzaingó	Cooperativa Manchega|Jardines del Hipódromo|Covine 5	-34.847538	-56.136502	1109	9400	Montevideo	Montevideo
+uy-3441575-15	Jacinto Vera	Brazo Oriental|La Figurita|Bolívar|Plaza del Ejército	-34.868281	-56.172140	1171	9400	Montevideo	Montevideo
+uy-3441575-16	Juntos	Nuevo París|Nuevo Sarandí|19 de Abril|6 de Diciembre|Covi 7 de Setiembre	-34.838010	-56.252296	1315	9400	Montevideo	Montevideo
+uy-3441575-17	La Paloma Tomkinson	Cotravi|La Paloma|Maracaná|Nuevo las Torres|Cerro Oeste|Nuevo las Torres 2|Asentamiento 25 de Agosto|Covinfu	-34.860164	-56.271155	1387	9400	Montevideo	Montevideo
+uy-3441575-18	La Teja	Tres Ombúes	-34.867742	-56.233420	1164	9400	Montevideo	Montevideo
+uy-3441575-19	Larrañaga	Bolívar|Jacinto Vera	-34.876247	-56.158660	1216	9400	Montevideo	Montevideo
+uy-3441575-20	Las Acacias	Marconi|Cóppola|Cooperativa Santa María	-34.840482	-56.156375	1099	9400	Montevideo	Montevideo
+uy-3441575-21	Malvín Nuevo	Buceo|Plaza de los Olimpicos|Plaza Eduardo Fabini|CH98	-34.893031	-56.120550	1284	9400	Montevideo	Montevideo
+uy-3441575-22	Mendoza	Manga|Asentamiento 21 de Enero|23 de Octubre|Asentamiento 20 de Julio	-34.803935	-56.154674	1738	9400	Montevideo	Montevideo
+uy-3441575-23	Nueva Vida	Boix y Merino|Malvín Norte|Malvín Nuevo|Cooperativa de Viviendas Coopovi|Cooperativa con Nuestro Esfuerzo|Plaza de los Olimpicos|Euskal Erría 70|Inve CH16 a|Malvín Alto|Euskal Erría 71	-34.884115	-56.117950	1181	9400	Montevideo	Montevideo
+uy-3441575-24	Oeste de Montevideo		-34.881232	-56.261292	923	9400	Montevideo	Montevideo
+uy-3441575-25	Pablo Estramín	Covit Fono|Bella Italia|Covitesol|Covifami II|Coviplac|Coviluyfa|Covimabe|Jardines del Hipódromo|Covifami 3	-34.839328	-56.123473	1100	9400	Montevideo	Montevideo
+uy-3441575-26	Paso Molino	La Teja|Espacio Arquitecto Pablo Terra	-34.858690	-56.220012	1118	9400	Montevideo	Montevideo
+uy-3441575-27	Peñarol	Covigu	-34.824813	-56.201711	1210	9400	Montevideo	Montevideo
+uy-3441575-28	Piedras Blancas	Asentamiento los Reyes|Los Reyes	-34.827555	-56.146598	1134	9400	Montevideo	Montevideo
+uy-3441575-29	Pueblo Ferrocarril	Colón	-34.811256	-56.214280	1185	9400	Montevideo	Montevideo
+uy-3441575-30	Punta Gorda	Carrasco|Plaza de la Armada	-34.890663	-56.071374	1308	9400	Montevideo	Montevideo
+uy-3441575-31	Punta Rieles	Villa Farre|El Viñedo|Barrio 50 Semanas|Santo Domingo de Guzmán	-34.824181	-56.105145	1384	9400	Montevideo	Montevideo
+uy-3441575-32	Pérez Castellanos	Cooperativa Manchega|Ituzaingó	-34.855589	-56.150529	1090	9400	Montevideo	Montevideo
+uy-3441575-33	Reducto	Reus|La Figurita|Villa Muñoz|Arroyo Seco|Plaza Goes|Jacinto Vera|Plaza 1º de Mayo	-34.880528	-56.183039	1234	9400	Montevideo	Montevideo
+uy-3441575-34	Santa María	Los Milagros|Piedras Blancas|5 de Abril|Santo Domingo de Guzmán|30 de Abril|17 de Junio	-34.825911	-56.130329	1067	9400	Montevideo	Montevideo
+uy-3441575-35	Tres Cruces	La Comercial|Villa Muñoz|Plaza de la Democracia|Plaza John Adams	-34.891611	-56.168254	1297	9400	Montevideo	Montevideo
+uy-3441575-36	Tres Ombúes	CH67|CH83 Anv Mvotma|CH86 BPS|CH87 BPS	-34.853916	-56.238003	983	9400	Montevideo	Montevideo
+uy-3441575-37	Ucovizeta	Covidima|Coviadeom|Cooperativa de Viviendas Coopovi|Ideal|Cooperativa con Nuestro Esfuerzo|Parque Rivera|Malvín Norte|La Cruz de Carrasco|Cooperativa Jardín de la Cruz|Coviama|Covine8|Cooperativ de Viviendas Coal|Malvín Alto|Cooperativa Zapicán|Covifunsa 2|Euskal Erría 92|Inve CH16 a|Cooperativa de Vivienda Vicman|Euskal Erría 71|Euskal Erría 70	-34.873709	-56.108629	1291	9400	Montevideo	Montevideo
+uy-3441575-38	Unión		-34.884851	-56.140077	1117	9400	Montevideo	Montevideo
+uy-3441575-39	Villa Dolores	La Mondiola|Parque Batlle|Buceo|Plaza Armenia|Torres Náuticas|CH98|Torres del Puerto	-34.899289	-56.141598	1324	9400	Montevideo	Montevideo
+uy-3441575-40	Villa Española	Viviendas Coetc	-34.870615	-56.144518	1118	9400	Montevideo	Montevideo
+uy-3441575-41	Nuevo las Torres	Nuevo las Flores|Maracaná|Nuevo las Torres 2	-34.841384	-56.275508	1554	9069	Montevideo	Montevideo
+uy-3441575-42	Lezica	Las Cañas|Las Palmas|Ambientalista|Barrio de los Dominicanos|Covipostal 2|Covisunca 7|Covisap 2|Cooperativa 6 de Mayo	-34.798409	-56.248066	1508	9027	Montevideo	Montevideo
+uy-3441575-43	Lavalleja	40 Semanas|Covimt 9|Cooperativa Coinfa|Cooperativa Vicote|Cooperativa Tacuabé	-34.841308	-56.189411	1198	8595	Montevideo	Montevideo
+uy-3441575-44	Parque Rivera	Covicofu|Coviama|La Cruz de Carrasco|Covidima|Ucovizeta|Coviadeom|Cooperativ de Viviendas Coal|Cooperativa Jardín de la Cruz|Covine8|Álamos de Carrasco|Cooperativa Zapicán|Covifunsa 2	-34.874078	-56.091389	1490	8547	Montevideo	Montevideo
+uy-3441575-45	Sayago	Sayago Norte|Covigu	-34.826549	-56.220077	1092	8491	Montevideo	Montevideo
+uy-3441575-46	Paso de las Duranas	Cooperativa Coinfa	-34.837227	-56.203850	999	8392	Montevideo	Montevideo
+uy-3441575-47	Cerro		-34.887023	-56.251411	1094	8234	Montevideo	Montevideo
+uy-3441575-48	Cooperativa Tacuabé	Paso de las Duranas|Cooperativa Vicote|Cooperativa Coinfa|Parque Posadas	-34.850976	-56.203032	1155	8155	Montevideo	Montevideo
+uy-3441575-49	Belvedere		-34.844586	-56.217305	1066	8056	Montevideo	Montevideo
+uy-3441575-50	Malvín	Covicofu|Covipostal 4	-34.890000	-56.094480	1250	8033	Montevideo	Montevideo
+uy-3441575-51	Nuevo Capra	Nuevo Rumbo|Capra II|Asentamiento el Sueño|Asentamiento Berges|Asentamiento Nuevo Siglo	-34.802434	-56.119357	1652	6382	Montevideo	Montevideo
+uy-3441575-52	La Paloma	Maracaná|Nuevo Sarandí|La Boyada|Juntos|La Paloma Tomkinson|Asentamiento 25 de Agosto|Asentamiento Nueva Esperanza	-34.854007	-56.259932	1185	6282	Montevideo	Montevideo
+uy-3441575-53	Los Bulevares		-34.822181	-56.282278	1384	3913	Montevideo	Montevideo
+uy-3441575-54	Santa Catalina	San Miguel|Lateral T	-34.889850	-56.293511	837	2556	Montevideo	Montevideo
+uy-3441575-55	Puntas de Manga	Asentamiento Nuevo Siglo|23 de Octubre	-34.790341	-56.138737	1177	2141	Montevideo	Montevideo
+uy-3441575-56	Pajas Blancas		-34.866895	-56.332320	1021	2137	Montevideo	Montevideo
+uy-3441575-57	Parque Miramar	El Muelle	-34.861895	-56.032019	701	1673	Montevideo	Montevideo
+uy-3441575-58	Las Casilas		-34.825960	-56.240936	730	1615	Montevideo	Montevideo
+uy-3441575-59	Carrasco		-34.887801	-56.050286	816	1563	Montevideo	Montevideo
+uy-3441575-60	Capurro		-34.870385	-56.217376	583	1465	Montevideo	Montevideo
+uy-3441575-61	Oeste de Montevideo 2		-34.823722	-56.314726	1351	1436	Montevideo	Montevideo
+uy-3441575-62	Parques		-34.869297	-56.072528	662	1407	Montevideo	Montevideo
+uy-3441575-63	Este de Montevideo		-34.878773	-56.043607	660	1328	Montevideo	Montevideo
+uy-3441575-64	Este de Montevideo 2		-34.876698	-56.130661	381	1145	Montevideo	Montevideo
+uy-3441575-65	Tercer Milenio	Asentamiento 20 de Julio	-34.814324	-56.173235	618	1121	Montevideo	Montevideo
+uy-3441575-66	Norte de Montevideo		-34.825956	-56.260631	853	1074	Montevideo	Montevideo
+uy-3441575-67	Norte de Montevideo 2		-34.836072	-56.136915	316	919	Montevideo	Montevideo
+uy-3441575-68	Norte de Montevideo 3		-34.811306	-56.098368	744	885	Montevideo	Montevideo
+uy-3441575-69	El Renuevo	Asentamiento Carlomagno	-34.839514	-56.103044	620	860	Montevideo	Montevideo
+uy-3441575-70	Norte de Montevideo 4		-34.779143	-56.223414	668	745	Montevideo	Montevideo
+uy-3441575-71	Oeste de Montevideo 3		-34.873225	-56.286749	724	712	Montevideo	Montevideo
+uy-3441575-72	La Blanqueada		-34.888872	-56.152789	384	693	Montevideo	Montevideo
+uy-3441575-73	San Nicolás	San Felipe y Santiago|Los Olivos	-34.860459	-56.074333	611	677	Montevideo	Montevideo
+uy-3441575-74	Nueva España	Barrio la Chancha	-34.818746	-56.089526	424	672	Montevideo	Montevideo
+uy-3441575-75	Verdisol	La Tablada	-34.819821	-56.248515	419	542	Montevideo	Montevideo
+uy-3441575-76	23 de Diciembre		-34.786500	-56.157292	587	455	Montevideo	Montevideo
+uy-3441575-77	Norte de Montevideo 5		-34.807862	-56.194447	665	440	Montevideo	Montevideo
+uy-3441575-78	Norte de Montevideo 6		-34.775873	-56.220686	417	411	Montevideo	Montevideo
+uy-3441575-79	Norte de Montevideo 7		-34.788768	-56.165960	636	347	Montevideo	Montevideo
+uy-3441575-80	Carrasco Country		-34.848652	-56.032392	641	317	Montevideo	Montevideo
+uy-3441575-81	Servando Gómez	Santa Eugenia	-34.847261	-56.062893	319	291	Montevideo	Montevideo
+uy-3441575-82	Nuevo Comienzo	Lateral Este	-34.878377	-56.296677	451	277	Montevideo	Montevideo
+uy-3441575-83	Oeste de Montevideo 4		-34.849489	-56.314773	714	273	Montevideo	Montevideo
+uy-3441575-84	Norte de Montevideo 8		-34.818580	-56.301001	342	255	Montevideo	Montevideo
+uy-3441575-85	Oeste de Montevideo 5		-34.853246	-56.293164	362	253	Montevideo	Montevideo
+uy-3441575-86	Oeste de Montevideo 6		-34.868131	-56.319477	403	218	Montevideo	Montevideo
+uy-3441575-87	Oeste de Montevideo 7		-34.862069	-56.290239	445	204	Montevideo	Montevideo
+uy-3441575-88	Monterrosa		-34.879564	-56.320057	511	195	Montevideo	Montevideo
+uy-3441575-89	Este de Montevideo 3		-34.837884	-56.087979	387	158	Montevideo	Montevideo
+uy-3441575-90	Norte de Montevideo 9		-34.791599	-56.174866	351	153	Montevideo	Montevideo
+uy-3441665-1	Este de Minas		-34.368523	-55.222304	1320	6705	Minas	Lavalleja
+uy-3441665-2	Estación		-34.359879	-55.243484	918	3765	Minas	Lavalleja
+uy-3441665-3	Escriu	España|Lavalleja	-34.380969	-55.259530	672	1287	Minas	Lavalleja
+uy-3441684-1	Hipódromo		-33.259645	-58.038452	1078	9400	Mercedes	Soriano
+uy-3441684-2	Sur de Mercedes		-33.258340	-58.019165	1121	9400	Mercedes	Soriano
+uy-3441684-3	San Isidro Country		-33.249316	-58.009408	1113	3849	Mercedes	Soriano
+uy-3441684-4	Sur de Mercedes 2		-33.268012	-58.027577	719	3345	Mercedes	Soriano
+uy-3441684-5	Oeste de Mercedes		-33.251469	-58.047180	539	1907	Mercedes	Soriano
+uy-3441684-6	Los Arrayanes		-33.235891	-58.038549	465	402	Mercedes	Soriano
+uy-3441684-7	Norte de Mercedes		-33.229204	-58.025480	810	259	Mercedes	Soriano
+uy-3441702-1	Barrio la Salud	Falcon|Mendoza|Flor de la canela|Diego Lamas|Sur|Barrio el Fogón|Tiririca|Santa Cruz|Murgia|Collazo|Souza|Plaza Constitución	-32.381588	-54.159764	1253	9133	Melo	Cerro Largo
+uy-3441702-2	Los Vascos	Leandro Gómez|Feder|Nuevo Paggiola|Ruffino Pérez|Murgia|Aguas Hermosas|Anido|Souza|Tiririca|Bella Vista 2	-32.369810	-54.147333	1246	7768	Melo	Cerro Largo
+uy-3441702-3	López	Ruiz|Darsena|Leone|Castagnet|Arpí|Hipódromo|Cencelli|Garcia|Progreso|Prieto|Castro|Anido	-32.354695	-54.161431	1203	7072	Melo	Cerro Largo
+uy-3441702-4	Soñora		-32.360472	-54.186284	494	713	Melo	Cerro Largo
+uy-3441702-5	Hipódromo		-32.369992	-54.194360	447	411	Melo	Cerro Largo
+uy-3441894-1	Pinares	Las Delicias|Inve|Villa Lazare|Maldonado Park|Lumiere|Andalucía de Melgar|Parque Lobos	-34.908840	-54.982184	1788	9400	Maldonado	Maldonado
+uy-3441894-2	San Francisco	Los Olivos|Mussio|San Gabriel|La Sonrisa|Cylsa|Perlita|Los Eucaliptus|Maldonado Park|Villa Lazare|Lavalleja|Covima III|Manzana I|Manzana J|Manzana K|Manzana L|Andalucía de Melgar|Manzana H|Manzana C|Manzana B|Las Calas|Sector a|Sector B|Sector D|Sector C	-34.891809	-54.963867	1287	9400	Maldonado	Maldonado
+uy-3441894-3	Treinta y tres	Lomas de Sta. Teresíta|San Martin|San Jorge|San Fernando|Rivera|San Antonio 5|San Antonio 3	-34.903400	-54.938754	1238	9400	Maldonado	Maldonado
+uy-3441894-4	Villa Delia	Los Aromos|Cerro Pelado|Barrio el Cortijo|La Sonrisa|Mazzoni|Lausana|Los Ciruelos|San Gabriel|Covima III|Andalucía de Melgar	-34.886846	-54.982154	1618	9400	Maldonado	Maldonado
+uy-3441894-5	La Residence	La Arbolada Village|Beverly Hills|La Cañada|Sarubbi|Green Leaves|Le Jardin Residence|Fendi Chateau Residences|Boulevard Park|Lincoln Center|Sea and Forest|Venetian Luxury Residences|Torre Aquarela	-34.927975	-54.945440	1949	8845	Maldonado	Maldonado
+uy-3441894-6	Biarritz	Las Cooperativas|Cañada Aparicio|San Jorge|La Canderlaria|Barrio el Molino|San Antonio 3|Lomas de Sta. Teresíta|Treinta y tres|Perlita|San Antonio 5	-34.891893	-54.942732	1175	8794	Maldonado	Maldonado
+uy-3441894-7	Sur de Maldonado		-34.920575	-54.966247	396	739	Maldonado	Maldonado
+uy-3441894-8	Este de Maldonado		-34.909067	-54.925711	550	322	Maldonado	Maldonado
+uy-3442057-1	Gallo	Vista Linda|Campistegui|Ruta 67	-34.718091	-56.199328	1343	9400	Las Piedras	Canelones
+uy-3442057-2	La Pilarica		-34.739798	-56.223755	1114	9400	Las Piedras	Canelones
+uy-3442057-3	Plaza José Batlle y Ordóñez		-34.723910	-56.230130	1424	9400	Las Piedras	Canelones
+uy-3442057-4	Barrio el Dorado	Villa Dorado|San Marcos|Villa Regina|Vista Linda|Campistegui|San Francisco|18 de Mayo	-34.703851	-56.218599	1545	6755	Las Piedras	Canelones
+uy-3442057-5	Sur de Las Piedras	La Pilarica	-34.741749	-56.211650	790	2720	Las Piedras	Canelones
+uy-3442057-6	Este de Las Piedras		-34.733258	-56.203035	588	1150	Las Piedras	Canelones
+uy-3442057-7	Este de Las Piedras 2		-34.738754	-56.193534	1028	611	Las Piedras	Canelones
+uy-3442057-8	Oeste de Las Piedras		-34.719136	-56.248580	734	281	Las Piedras	Canelones
+uy-3442057-9	Barrio la Lucha		-34.747798	-56.242521	300	237	Las Piedras	Canelones
+uy-3442585-1	Coviesperanza	Covicuatro|Coviciuf	-34.094754	-56.233945	1308	6472	Florida	departamento de Florida
+uy-3442585-2	Norte de Florida		-34.084103	-56.219823	1149	5358	Florida	departamento de Florida
+uy-3442585-3	Oeste de Florida		-34.110704	-56.230111	359	196	Florida	departamento de Florida
+uy-3442585-4	Este de Florida		-34.091292	-56.199467	401	165	Florida	departamento de Florida
+uy-3442727-1	Plaza Sainz	Plaza de las Llamadas|Plaza|Plaza 1	-33.379597	-56.536605	914	4480	Durazno	Durazno
+uy-3442727-2	Sur de Durazno		-33.394896	-56.520199	967	4134	Durazno	Durazno
+uy-3442727-3	Plaza la Guayreña	Plaza Artigas|Plaza 1	-33.369384	-56.527801	810	4132	Durazno	Durazno
+uy-3442727-4	Este de Durazno		-33.390745	-56.504995	1133	4015	Durazno	Durazno
+uy-3442727-5	Las Higueras		-33.393536	-56.536802	905	2394	Durazno	Durazno
+uy-3442727-6	Santa Bernardina		-33.359668	-56.516726	674	464	Durazno	Durazno
+uy-3442727-7	Oeste de Durazno		-33.381946	-56.548055	375	279	Durazno	Durazno
+uy-3442750-1	Oeste de Dolores		-33.523574	-58.229678	732	2651	Dolores	Soriano
+uy-3442750-2	Sur de Dolores		-33.544201	-58.209570	622	1211	Dolores	Soriano
+uy-3442750-3	Este de Dolores		-33.533626	-58.201674	419	547	Dolores	Soriano
+uy-3443341-1	Sur de Carmelo		-34.013603	-58.279911	647	849	Carmelo	Colonia
+uy-3443341-2	Norte de Carmelo		-33.979232	-58.279519	589	688	Carmelo	Colonia
+uy-3443758-1	Zorilla	AFE|Zorrilla|Humedad|Cala|Las Flores|Olimpico|Cuchilla|Villa Lola|Cheveste|Guayabos|ByPass|Blas Melo|Chana|Reductora|Colombes|Independencia|Sur	-30.408128	-56.480456	1193	9400	Artigas	Artigas
+uy-3443758-2	Exodo	Progreso|Villa Victoria|Ayui|America|Renart|Independencia|Blas Melo|25 de Agosto|Colombes|San Miguel	-30.416065	-56.463288	1108	5983	Artigas	Artigas
+uy-3443758-3	Bairro Centro	Bairro José de Abreu|Bairro Beira Rio|Quaraí	-30.386461	-56.450912	907	4620	Artigas	Artigas
+uy-3443758-4	Vila Popular	Vila dos Sargentos|Vila do Hospital|Vila Olimpo I e II|Jorge Japur|Vila Jesus Carreiro|Vila Celina Martins|Vila Jorge Japur|Loteamento Plano Alto|Loteamento Nunes|Vila Soares Andréa|Loteamento Orlando Osório|Bairro Beira Rio|Bairro Centro|Vila Morelle|Quaraí|Loteamento Chácara Branca|Loteamento Santa Helenara	-30.380383	-56.459531	904	4329	Artigas	Artigas
+uy-3443758-5	Vila Gaudêncio Conceição	Vila Promorar I|Loteamento Novo Horizonte	-30.397344	-56.441918	625	1126	Artigas	Artigas
+uy-3443758-6	Bairro Saladeiro		-30.386050	-56.480310	339	247	Artigas	Artigas
+uy-7602710-1	Pinares de Solymar	Lomas de Solymar	-34.807303	-55.933910	1241	9400	Ciudad de la Costa	Canelones
+uy-7602710-2	Lomas de Solymar		-34.818480	-55.941650	1326	9364	Ciudad de la Costa	Canelones
+uy-7602710-3	El Bosque	Lagomar	-34.841156	-55.977941	1252	9305	Ciudad de la Costa	Canelones
+uy-7602710-4	Haras del Lago	La Asunción|Las Higueritas|San José de Carrasco|Lagomar|General Liber Seregni|Quintas del Bosque	-34.826881	-55.995643	1672	9213	Ciudad de la Costa	Canelones
+uy-7602710-5	Shangrila	San José de Carrasco|Lagomar	-34.846107	-55.992482	1378	8773	Ciudad de la Costa	Canelones
+uy-7602710-6	Colinas de Solymar	Nueva Esperanza	-34.805041	-55.959380	1304	4032	Ciudad de la Costa	Canelones
+uy-7602710-7	Este de Ciudad de la Costa		-34.815330	-55.922176	698	2127	Ciudad de la Costa	Canelones
+uy-7602710-8	Norte de Ciudad de la Costa		-34.798700	-55.944799	564	1357	Ciudad de la Costa	Canelones
+uy-7602710-9	Viñedos de la Tahona	La Tahona|Huerta de los Horneros|Huertas de los Horneros|Casahona	-34.798072	-55.979952	759	817	Ciudad de la Costa	Canelones
+uy-7602710-10	Norte de Ciudad de la Costa 2		-34.812457	-55.977751	614	326	Ciudad de la Costa	Canelones
+uy-7914622-1	Norte de Parque del Plata		-34.746546	-55.714046	1830	9400	Parque del Plata	Canelones
+uy-7914622-2	Oeste de Parque del Plata		-34.761185	-55.741868	725	2389	Parque del Plata	Canelones
+uy-10098279-1	Villa los Manzanos	Villa Santa Rita|Castellana Grande|Triángulo Abreu|Villa Anita	-34.741114	-55.979333	900	2000	Barros Blancos	Canelones
+uy-10098279-2	Villa Hermosa	Villa Manuela|Villa Izestel|Villa las Margaritas|Villa Electrón|Cooperativa de Viviendas Primavera	-34.762626	-56.021342	931	1724	Barros Blancos	Canelones
+uy-10098279-3	Villa Altamira		-34.773337	-56.004328	377	525	Barros Blancos	Canelones
+uy-10098279-4	Villa Aviación		-34.753240	-55.974395	326	288	Barros Blancos	Canelones
+uy-10861472-1	Oeste de El Pinar		-34.789241	-55.929445	1528	8593	El Pinar	Canelones
+uy-10861472-2	Este de El Pinar		-34.792981	-55.889643	1252	3893	El Pinar	Canelones

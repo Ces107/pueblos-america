@@ -1,0 +1,278 @@
+id	name	others	lat	lon	radius	houses	city	region
+py-3436583-1	Ypané Centro		-25.444544	-57.507193	1510	9400	Ypané	Central
+py-3436583-2	Paso de Oro	Ypané Centro	-25.457767	-57.489188	2201	7729	Ypané	Central
+py-3436583-3	Cerrado San Diego	Cerrado Pilar del Este	-25.444407	-57.526269	1224	3051	Ypané	Central
+py-3436583-4	Oeste de Ypané		-25.461662	-57.529671	869	1008	Ypané	Central
+py-3436583-5	Sur de Ypané		-25.475914	-57.507354	457	243	Ypané	Central
+py-3436714-1	Santa Librada	Estación|Centro|Santa Lucía	-25.795477	-56.446746	1589	9400	Villarrica	Guairá
+py-3436714-2	Santa Lucía	Ybaroty|Centro	-25.775297	-56.434664	1509	9400	Villarrica	Guairá
+py-3436714-3	Tuyutí Mi	Lomas Valentinas	-25.774730	-56.459765	1495	9400	Villarrica	Guairá
+py-3436714-4	Este de Villarrica		-25.793198	-56.429213	832	1135	Villarrica	Guairá
+py-3436728-1	Picada	Villa Bonita|Villa Hermosa|Remanso|Colegio Presbiteriano Cerritos	-25.382740	-57.598681	1501	9400	Villa Elisa	Central
+py-3436728-2	Villa Anita	Espiritu Santo|Arroyo Seco|San José|8 de Diciembre	-25.363435	-57.567657	1194	9400	Villa Elisa	Central
+py-3436728-3	Ypatí	Gloria María|Rosedal|8 de Diciembre	-25.359161	-57.585549	813	5169	Villa Elisa	Central
+py-3436728-4	Remanso	Picada	-25.393140	-57.585044	1150	4496	Villa Elisa	Central
+py-3436929-1	Los Cocos		-26.876632	-57.006134	401	376	San Ignacio Guazú	Misiones
+py-3437056-1	Capilla del Monte	Pai Ñu|Santo Tomás	-25.369913	-57.535505	1189	9400	San Lorenzo	Central
+py-3437056-2	Reducto	Virgen del Rosario|Mitai	-25.385728	-57.495723	1286	9400	San Lorenzo	Central
+py-3437056-3	Santa María	San José|Los Laureles|Las Mercedes	-25.328995	-57.494398	1118	9400	San Lorenzo	Central
+py-3437056-4	Santo Rey	Virgen de los Remedios	-25.312413	-57.497514	1172	9400	San Lorenzo	Central
+py-3437056-5	Tayazuape	Lerida|Santa Cruz|Santa Librada|Santa Ana|Plaza Tayazuapé|Plaza de la Paz	-25.366737	-57.493215	1196	9400	San Lorenzo	Central
+py-3437056-6	Virgen de Fatima	San Luis|Plaza Virgen de Fátima|LA Amistad	-25.346876	-57.490220	1296	9400	San Lorenzo	Central
+py-3437056-7	Virgen de los Remedios	Isla Bogado|Los Laureles|Ñu Pora	-25.318499	-57.480324	1433	9400	San Lorenzo	Central
+py-3437056-8	Virgen del Rosario		-25.381924	-57.512949	1138	9400	San Lorenzo	Central
+py-3437056-9	Villa Amelia	San Miguel|Laurelty Sur - San Lorenzo	-25.308775	-57.517269	1187	9288	San Lorenzo	Central
+py-3437056-10	Lucerito	Florida|La Encarnación|San Antonio|Santa Ana|Santissima Trinidad|Los Nogales|San Luis|Plaza de la Paz	-25.358002	-57.506590	1097	8972	San Lorenzo	Central
+py-3437056-11	Santissima Trinidad	Los Nogales|La Encarnación|Caacup Miraflores	-25.368839	-57.514078	1197	8948	San Lorenzo	Central
+py-3437056-12	San Rafael	Nuestra Señora de la Asunción|Santo Tomás|Villa del Agronomo|San Felipe|Caacup Miraflores	-25.355170	-57.526948	1259	8755	San Lorenzo	Central
+py-3437056-13	San Isidro	Villa Universitaria|Villa Amelia	-25.325425	-57.515640	1395	7682	San Lorenzo	Central
+py-3437056-14	Villa Universitaria	Domingo Savio	-25.331522	-57.528470	1285	6436	San Lorenzo	Central
+py-3437056-15	San Ramón	Las Mercedes	-25.333869	-57.482070	556	2097	San Lorenzo	Central
+py-3437056-16	Mitai		-25.374720	-57.502785	300	646	San Lorenzo	Central
+py-3437105-1	Oeste de San Estanislao		-24.653119	-56.459221	794	867	San Estanislao	San Pedro
+py-3437105-2	Oeste de San Estanislao 2		-24.672511	-56.465211	920	713	San Estanislao	San Pedro
+py-3437105-3	Sur de San Estanislao		-24.685800	-56.457573	405	240	San Estanislao	San Pedro
+py-3437105-4	Este de San Estanislao		-24.663161	-56.418864	433	208	San Estanislao	San Pedro
+py-3437444-1	San Rafael	Santa Rosa|Las Mercedes|San António|San Sebastián|Fray Luis Bolaños|Luis Bolaños	-25.569455	-54.614808	1461	9400	Presidente Franco	Alto Paraná Department
+py-3437444-2	Vila Ouro Verde	Vila Yolanda|Condomínio Residencial Safira|Vila Jardim Morenita	-25.565639	-54.577393	1811	6335	Presidente Franco	Alto Paraná Department
+py-3437444-3	Sur de Presidente Franco		-25.579530	-54.602538	579	366	Presidente Franco	Alto Paraná Department
+py-3437526-1	Norte de Pilar		-26.841586	-58.295338	1730	4953	Pilar	Ñeembucú Department
+py-3437526-2	Sur de Pilar		-26.875201	-58.305192	944	3090	Pilar	Ñeembucú Department
+py-3437526-3	Este de Pilar		-26.868937	-58.289184	832	2270	Pilar	Ñeembucú Department
+py-3437526-4	Sur de Pilar 2		-26.870872	-58.318074	517	255	Pilar	Ñeembucú Department
+py-3437547-1	Fracción Amambay	Fracción Amistad|Obrero|San Blas|Jardín Aurora|San Geraldo|San Gerardo	-22.569154	-55.733726	1287	9400	Pedro Juan Caballero	Amambay
+py-3437547-2	General Genes	Bernardino Caballero|Spence	-22.542446	-55.754383	1411	9400	Pedro Juan Caballero	Amambay
+py-3437547-3	Mariscal Estigarribia	María Victoria|Bernardino Caballero	-22.530528	-55.741248	1321	9400	Pedro Juan Caballero	Amambay
+py-3437547-4	Obrero	Solares de Amambay|San Juan Neuman|Asentamento San Miguel|Virgen de los Pobres|Santa Ana	-22.567678	-55.752315	1406	9400	Pedro Juan Caballero	Amambay
+py-3437547-5	San Antonio	San Blas|San Geraldo|San Gerardo|General Díaz|Fracción Amambay|Granja	-22.557617	-55.722793	1417	9400	Pedro Juan Caballero	Amambay
+py-3437547-6	Centro	Perpetuo Socorro|Vila Dr. Rezende|General Díaz|Vila Vitória|Mariscal Estigarribia|Bairro da Saudade|Guaraní|Ponta Porã|Vila Torres|Residencial Vila Verde	-22.538927	-55.727053	1550	9225	Pedro Juan Caballero	Amambay
+py-3437547-7	Vila dos Professores	Bairro da Saudade	-22.524040	-55.728762	415	485	Pedro Juan Caballero	Amambay
+py-3437547-8	Callejón Genes		-22.561322	-55.769598	550	221	Pedro Juan Caballero	Amambay
+py-3437665-1	Caaguazú		-25.404896	-57.524696	1295	9400	Nemby	Central
+py-3437665-2	Mbokajaty	San Francisco|Mbocayaty|Mbocayty	-25.388146	-57.568183	1212	9400	Nemby	Central
+py-3437665-3	Rincón	San Carlos	-25.385460	-57.530208	1260	9400	Nemby	Central
+py-3437665-4	San Roque	Vista Alegre|Salinas|3 de Mayo	-25.406790	-57.552544	1120	9400	Nemby	Central
+py-3437665-5	Villa Concepción	Pai Ñu|Pa'i Ñu|Villa Anita	-25.373465	-57.554154	1238	9400	Nemby	Central
+py-3437665-6	Naranjaty	Antigua Imagen|San Jorge|Acosta Ñu|San Roque|San Blas|San Antonio	-25.422185	-57.553655	1362	9143	Nemby	Central
+py-3437665-7	Este de Nemby	Rincón	-25.394996	-57.514809	1155	8157	Nemby	Central
+py-3437665-8	Acosta Ñu	Cañadita|Caaguazú|3 de Mayo	-25.418612	-57.534651	1362	6720	Nemby	Central
+py-3437665-9	Oeste de Nemby		-25.398522	-57.561127	300	659	Nemby	Central
+py-3437809-1	Cañada San Rafael	Isla Bogado|Ycuá Duré	-25.298877	-57.477817	1464	9400	Luque	Central
+py-3437809-2	Cuarto Barrio	Campo Grande	-25.275131	-57.517354	1465	9400	Luque	Central
+py-3437809-3	Grupo Habitacional	Loma Merlo|Ykua Karanda'y|Ycua Caranday|Alta Vida Luque|Zona Segura|Cerrado Betharram|OL AH PM	-25.240537	-57.493159	1601	9400	Luque	Central
+py-3437809-4	Hugua de Seda	Cuarto Barrio	-25.278345	-57.502915	1199	9400	Luque	Central
+py-3437809-5	Maka'i	Makai|Hugua de Seda	-25.292864	-57.495329	1346	9400	Luque	Central
+py-3437809-6	Marambure	Yaguareté Corá|Cañada Garay	-25.273538	-57.453719	1677	9400	Luque	Central
+py-3437809-7	Mora Kue	Ykua Karanda'y|Naturalis - Mora Cue	-25.228325	-57.477688	1545	9400	Luque	Central
+py-3437809-8	Yaguareté Corá	Tercer Barrio	-25.275910	-57.475889	1275	9400	Luque	Central
+py-3437809-9	Yka'a	Ykaa|Segundo Barrio	-25.253147	-57.475618	1389	9400	Luque	Central
+py-3437809-10	Costa Sosa	Cañada San Rafael|Ycuá Duré	-25.295749	-57.457844	1690	9324	Luque	Central
+py-3437809-11	Laurelty	Laurelty Sur - San Lorenzo	-25.294844	-57.510645	1206	8978	Luque	Central
+py-3437809-12	Itupamí I	Marin Ka'aguy|Marín Kaaguy|Mora Kue	-25.232841	-57.460864	1684	8803	Luque	Central
+py-3437809-13	Cañada Garay	Marin Ka'aguy|Marín Kaaguy	-25.253343	-57.450018	1763	8563	Luque	Central
+py-3437809-14	Primer Barrio	Loma Merlo|Grupo Habitacional|Cerrado Betharram|Cerrado - las Piedras|Residencia Privada|Escuela|Cerrado Monte Alto|Alta Vida Luque|Zona Segura	-25.253032	-57.504359	1480	8415	Luque	Central
+py-3437809-15	Makai	Maka'i|Tercer Barrio|Park	-25.281359	-57.487787	847	4461	Luque	Central
+py-3437809-16	Ycua Caranday		-25.217214	-57.494511	1329	1849	Luque	Central
+py-3437809-17	Zárate Isla	Ycua Caranday|Cerrado|Cerrado Alterra	-25.228161	-57.502394	1115	1474	Luque	Central
+py-3437809-18	Este de Luque		-25.264406	-57.468093	486	1108	Luque	Central
+py-3437809-19	Valle Pucú		-25.287126	-57.439588	937	1100	Luque	Central
+py-3437842-1	Este de Limpio		-25.182529	-57.454481	1634	9400	Limpio	Central
+py-3437842-2	Norte de Limpio		-25.149418	-57.489998	1950	9400	Limpio	Central
+py-3437842-3	Sur de Limpio		-25.186217	-57.492362	1586	9400	Limpio	Central
+py-3437842-4	Sur de Limpio 2		-25.196183	-57.472975	1617	9400	Limpio	Central
+py-3437842-5	Villa Madrid		-25.160734	-57.453847	1673	8783	Limpio	Central
+py-3437842-6	Norte de Limpio 2		-25.147958	-57.469911	1551	8657	Limpio	Central
+py-3437842-7	Oeste de Limpio		-25.169379	-57.496490	872	2601	Limpio	Central
+py-3437842-8	Surubii		-25.180700	-57.511314	1103	601	Limpio	Central
+py-3437842-9	Sur de Limpio 3		-25.204206	-57.487496	431	306	Limpio	Central
+py-3437863-1	San Antonio	Villa Cerro Corá|Mbachió I|San Roque González	-25.357271	-57.614571	1041	9400	Lambaré	Central
+py-3437863-2	Santa Ana	Santa Rosa II|Felicidad	-25.333567	-57.639021	1383	9400	Lambaré	Central
+py-3437863-3	Santa Luisa	Santa Lucía|Valle Apua II	-25.339120	-57.605833	1108	9400	Lambaré	Central
+py-3437863-4	Itá Enramada	Cañada San Miguel|Parques del Yatch|Mbachió I|Kennedy|Centro|Condominio Anna Bella	-25.358091	-57.636227	1538	8783	Lambaré	Central
+py-3437863-5	Valle Apua I		-25.348093	-57.611306	543	2409	Lambaré	Central
+py-3437863-6	Valle Ybaté		-25.332992	-57.615956	397	1247	Lambaré	Central
+py-3437905-1	Este de Doctor Juan Eulogio Estigarribia		-25.375002	-55.688714	454	631	Doctor Juan Eulogio Estigarribia	Caaguazú Department
+py-3437905-2	Oeste de Doctor Juan Eulogio Estigarribia		-25.364424	-55.730649	557	228	Doctor Juan Eulogio Estigarribia	Caaguazú Department
+py-3437905-3	Este de Doctor Juan Eulogio Estigarribia 2		-25.361375	-55.686920	431	205	Doctor Juan Eulogio Estigarribia	Caaguazú Department
+py-3437905-4	Oeste de Doctor Juan Eulogio Estigarribia 2		-25.357025	-55.726802	426	203	Doctor Juan Eulogio Estigarribia	Caaguazú Department
+py-3437918-1	Cuarto	Ybyraty	-25.401064	-57.332620	2069	9400	Itauguá	Central
+py-3437918-2	Primo	San Roque	-25.393238	-57.375457	2001	9400	Itauguá	Central
+py-3437918-3	Virgen del Rosario	Cuarto|Cañadita	-25.379864	-57.340071	1726	6837	Itauguá	Central
+py-3437918-4	Valle Care	Primo	-25.378453	-57.363601	1061	2604	Itauguá	Central
+py-3437918-5	Sur de Itauguá		-25.411069	-57.367660	1070	1953	Itauguá	Central
+py-3437918-6	Sur de Itauguá 2		-25.419569	-57.364652	871	672	Itauguá	Central
+py-3437954-1	Oeste de Itá		-25.501318	-57.378767	1252	3327	Itá	Central
+py-3437954-2	Oeste de Itá 2		-25.516342	-57.380120	1093	2066	Itá	Central
+py-3437954-3	Este de Itá		-25.504083	-57.343088	771	1315	Itá	Central
+py-3437954-4	Norte de Itá		-25.488539	-57.359602	820	732	Itá	Central
+py-3437954-5	Este de Itá 2		-25.519036	-57.346797	697	352	Itá	Central
+py-3438001-1	Ba. Mariscal Lopez	Ba. Azucena|Ba. Santa Teresa|Villa Deportiva|Ba. Virgen de Caacupe	-25.382896	-54.652836	1356	6667	Hernandarias	Alto Paraná Department
+py-3438001-2	Ba. Bella vista	San Isidro Asentamiento|Ba. Fatima|Fátima|Ba. Santa Teresa|Ba. San Isidro Asentamiento|NF San Isidro Ii - Colonia Acaray|NF Barrio San Ignacio	-25.398312	-54.660971	1410	5743	Hernandarias	Alto Paraná Department
+py-3438001-3	Caacupemi	Ba. Juan Pablo II|San Francisco|Ba. Aurora|Ba. San Miguel|San Pablo|Ba. Santo Domingo|San Lorenzo|NF Villa Che Jazmín|Villa San Francisco	-25.423938	-54.647193	1623	5405	Hernandarias	Alto Paraná Department
+py-3438001-4	Este de Hernandarias		-25.418621	-54.610633	561	375	Hernandarias	Alto Paraná Department
+py-3438115-1	Barcequilllo	Zona Sur	-25.339153	-57.537263	1244	9400	Fernando de la Mora	Central
+py-3438115-2	Bernardino Caballero	San Pablo|Kokue Guasú	-25.324903	-57.566675	1091	9400	Fernando de la Mora	Central
+py-3438115-3	Itá Kaaguy	Tres Bocas	-25.345224	-57.556977	1017	9400	Fernando de la Mora	Central
+py-3438115-4	Laguna Satí	Laguna Grande|San António|Villa Ofelia|Domingo Savio	-25.317055	-57.536691	1230	9400	Fernando de la Mora	Central
+py-3438115-5	Las Residentas	Villa Aurelia|Santa María|Luis Alberto de Herrera|Towncenter Cañada|Estanzuela|Centro	-25.311143	-57.554510	1206	9400	Fernando de la Mora	Central
+py-3438115-6	Sur de Fernando de la Mora		-25.355490	-57.549295	1084	9400	Fernando de la Mora	Central
+py-3438115-7	San Juan	Bernardino Caballero	-25.339157	-57.571955	1033	9071	Fernando de la Mora	Central
+py-3438115-8	Sur de Fernando de la Mora 2		-25.353702	-57.561662	389	1746	Fernando de la Mora	Central
+py-3438735-1	Buena Vista	Pacú Cuá|Ciudad Nueva|Poti'y|San Roque González|Circuito Comercial	-27.357503	-55.857328	1428	7860	Encarnación	Itapúa
+py-3438735-2	Juan León Mallorquín		-27.339152	-55.841206	1498	4956	Encarnación	Itapúa
+py-3438735-3	Bernardino Caballero	La Paz|Boquerón|Padre Bolik	-27.323034	-55.860279	926	4663	Encarnación	Itapúa
+py-3438735-4	Mboi Ka'e	Santa Rosa|John Kennedy|San Pedro|Ka'aguy Rory|María Auxiliadora|Padre Bolik	-27.313553	-55.876382	1457	4155	Encarnación	Itapúa
+py-3438735-5	Baradero	Villa Sarita|Bajada Vieja|Los Aguacates|Cerro Pelón|Torres Alicurá	-27.357691	-55.892366	874	811	Encarnación	Itapúa
+py-3438735-6	Norte de Encarnación		-27.311540	-55.854789	676	648	Encarnación	Itapúa
+py-3438819-1	San Miguel	Cerrito Rugua|Primero de Mayo	-25.436968	-56.430527	1524	9400	Coronel Oviedo	Caaguazú Department
+py-3438819-2	Calle Marista	Villa del Maestro|Boquerón|Azucena|12 de Junio	-25.462463	-56.428251	1526	9194	Coronel Oviedo	Caaguazú Department
+py-3438819-3	Costa Alegre	Capitán Roa	-25.438779	-56.453932	1408	9175	Coronel Oviedo	Caaguazú Department
+py-3438819-4	San Isidro	José Alfonso Godoy	-25.460673	-56.454745	1426	8461	Coronel Oviedo	Caaguazú Department
+py-3438834-1	Jardín de Europa	Fátima|Itacurubí|San Antonio|Santo Domingo de Guzmán|Conavi	-23.417740	-57.432697	1583	9400	Concepción	Concepción
+py-3438834-2	Villa Armando	Obrero|San José Obrero|San José Olero|San Luís	-23.395582	-57.437375	1299	9400	Concepción	Concepción
+py-3438834-3	Este de Concepción		-23.401817	-57.425251	717	2029	Concepción	Concepción
+py-3438834-4	San José Obrero	San José Olero	-23.393053	-57.452624	711	1992	Concepción	Concepción
+py-3438995-1	Comunidad Indígena Maká	Central II|Universo|María Auxiliadora	-25.190888	-57.533743	1393	9400	Mariano Roque Alonso	Central
+py-3438995-2	Privado	Rosa Mística|Bañado|Villa Margarita|San Ramón|Defensores del Chaco	-25.216818	-57.550650	1582	9400	Mariano Roque Alonso	Central
+py-3438995-3	Arecayá	Kaaguy Kupe|Monseñor Bogarín	-25.203072	-57.512601	1431	8529	Mariano Roque Alonso	Central
+py-3438995-4	San Luis	La Asunción|Monseñor Bogarín|Cerrado Alterra	-25.223182	-57.521480	1409	8529	Mariano Roque Alonso	Central
+py-3438995-5	Remanso	María Auxiliadora	-25.197919	-57.548334	895	2701	Mariano Roque Alonso	Central
+py-3438995-6	Norte de Mariano Roque Alonso		-25.186576	-57.519244	690	1150	Mariano Roque Alonso	Central
+py-3439101-1	Asentamiento Union	23 de Octubre|Asentamiento San Miguel|Asentamiento Santa Helena|Asentamiento Maria Auxiladora	-25.533093	-54.669037	1490	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-2	Bernardino Caballero	Remansito|Maria Auxiliadora|San Miguel|Hijos San Miguelino|Santa Librada|Kuwait|Barco Cue|San Antonio|Niño Jesus|8 de Diciembre	-25.538886	-54.607434	1214	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-3	Carolina	Villa Elvira|San Miguel IV	-25.484563	-54.660422	1496	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-4	Centro	Vila Maracanã|Vila Yolanda|Condomínio Estrela Azul|Edifício Arpoador|Foz do Iguaçu|Edifício Santa Cruz|Vila Guarda Mirim|Residencial Maison Mont Blanc|Residencial Villa Mirafiori	-25.544358	-54.581212	1626	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-5	Che la Reina	La Blanca|Villa Elvira|Union|Juan Pablo II|San Antonio II|NIño Jesus|Maria Auxiliadora|Belen I|Cristo Rey|Mariscal Lopez|Medalla Milagrosa|Villa Verde|Santisima Trinidad|Sadrita|Carolina|Jesus de la Divina Misericordia	-25.491615	-54.642849	1263	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-6	Condomínio Central Park	Vila Militar|Jardim Tarobá|Vila Yolanda|Vila Guarda Mirim	-25.543200	-54.560078	1433	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-7	Condomínio Terras Alpha II	Jardim Lancaster|Vila a|Jardim das Laranjeiras	-25.488259	-54.572162	1423	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-8	EcoVillas Barrio Cerrado	Santa Ana|23 de Octubre	-25.536770	-54.647710	1336	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-9	Fátima I	Santo Tomás|Bernardino Caballero|Santa Ana	-25.538384	-54.628738	1323	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-10	San Blas	Pablo Rojas|San Antonio|Turi Par|Turing Park|San Agustin|San Rafael Sector Embudo|Mariscal Lopez|Microcentro|San Rafael Sector 3|San Rafael Sector 1|San Rafael Sector 2	-25.500937	-54.621464	1649	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-11	San Isidro	Villa Elvira|Carolina|San Miguel IV	-25.502591	-54.665764	1437	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-12	San Miguel	Sagrado Corazón|Asentamiento San Antonio	-25.558504	-54.649124	1596	9400	Ciudad del Este	Alto Paraná Department
+py-3439101-13	Ciudad Nueva	Jesuitas|San Jorge|Condominio Terra Nova	-25.516302	-54.676365	1447	9364	Ciudad del Este	Alto Paraná Department
+py-3439101-14	Villa Fanny	San Alfredo|Ciudad Nueva|Los Angeles|Paraguay Poty|Caacupemi	-25.518409	-54.658744	1283	9145	Ciudad del Este	Alto Paraná Department
+py-3439101-15	San Lorenzo	Santo Tomás|San Sebastián|Fátima I	-25.552984	-54.628550	1371	8702	Ciudad del Este	Alto Paraná Department
+py-3439101-16	Jardim Alice	Parque Presidente|Vila Militar|Campos do Iguaçu|Morumbi II|Vila das Batalhas	-25.522930	-54.554094	1493	8698	Ciudad del Este	Alto Paraná Department
+py-3439101-17	Don Bosco	Asentamiento San Miguel l|Asentamiento San Miguel ll|Asentamiento los Angeles|Asentamiento Paz del Chaco|Asentamiento Santisima Trinidad|Asentamiento 15 de Mayo|Jesus de la Divina Misericordia	-25.473217	-54.646827	1323	8114	Ciudad del Este	Alto Paraná Department
+py-3439101-18	Sagrado Corazón	Santa Clara|Santo Domingo|Asentamiento San Antonio|Asentamiento Maria Auxiladora|Asentamiento San Miguel|Asentamiento Union|Asentamiento Santa Helena	-25.551073	-54.664813	1434	7743	Ciudad del Este	Alto Paraná Department
+py-3439101-19	San José	San Alfredo|Villa Fanny|San Lucas|San Isidro	-25.512564	-54.642048	1454	7668	Ciudad del Este	Alto Paraná Department
+py-3439101-20	Vila Militar	Jardim Tarobá|Vila Maracanã|Campos do Iguaçu|Condomínio Central Park	-25.532996	-54.566762	1268	7541	Ciudad del Este	Alto Paraná Department
+py-3439101-21	Jardim das Nações	Vila Portes|Jardim América|Jardim Jupira|Vila Paraguaia|Foz do Iguaçu|Condomínio Moradas do Parque|Vila Jardim Jupira|Condomínio Solar dos Girassóis	-25.516661	-54.587569	1951	6909	Ciudad del Este	Alto Paraná Department
+py-3439101-22	Jadrim Ipê IV	Vila a|Jardim Lancaster|Vila Brás|Vila a Park|Vila Jardim Canadá|Residencial Arco di Roma	-25.499476	-54.557704	1470	6008	Ciudad del Este	Alto Paraná Department
+py-3439101-23	Porto Belo	Cortezia Miguel Otávio Botzen|ZR4|Condomínio Terra Nova	-25.470892	-54.587775	1310	3853	Ciudad del Este	Alto Paraná Department
+py-3439101-24	Norte de Ciudad del Este		-25.483085	-54.618320	1203	1697	Ciudad del Este	Alto Paraná Department
+py-3439101-25	Este de Ciudad del Este		-25.500248	-54.578560	750	1563	Ciudad del Este	Alto Paraná Department
+py-3439101-26	San Lucas		-25.526572	-54.635969	649	1334	Ciudad del Este	Alto Paraná Department
+py-3439101-27	Oeste de Ciudad del Este		-25.492892	-54.677396	1159	1271	Ciudad del Este	Alto Paraná Department
+py-3439101-28	Vila B		-25.493134	-54.591235	413	247	Ciudad del Este	Alto Paraná Department
+py-3439214-1	Barrio B	Casco Urbano	-25.338557	-57.443540	1322	9400	Capiatá	Central
+py-3439214-2	Barrio M		-25.394402	-57.432702	1421	9400	Capiatá	Central
+py-3439214-3	Capsa	Barrio C|Villa Militar|Caacupemí|Carumbe Cuá	-25.363046	-57.418426	1439	9400	Capiatá	Central
+py-3439214-4	Copaco		-25.339513	-57.405607	2467	9400	Capiatá	Central
+py-3439214-5	Oeste de Capiatá		-25.365592	-57.468402	1183	9400	Capiatá	Central
+py-3439214-6	Oeste de Capiatá 2		-25.354654	-57.473677	1272	9400	Capiatá	Central
+py-3439214-7	Reducto		-25.378555	-57.480334	1259	9400	Capiatá	Central
+py-3439214-8	Roberto L. Pettit		-25.339795	-57.466798	1447	9400	Capiatá	Central
+py-3439214-9	San Lorenzo	Arrua|Caacupemí	-25.375252	-57.433995	1369	9400	Capiatá	Central
+py-3439214-10	Santo Domingo	San Miguel	-25.358873	-57.455625	1281	9400	Capiatá	Central
+py-3439214-11	Sur de Capiatá		-25.376141	-57.460113	1293	9400	Capiatá	Central
+py-3439214-12	Fraccion Don Luis I y II		-25.392667	-57.467967	1375	8888	Capiatá	Central
+py-3439214-13	Norte de Capiatá		-25.324603	-57.451566	1681	7981	Capiatá	Central
+py-3439214-14	Barrio L		-25.395203	-57.447767	1348	7690	Capiatá	Central
+py-3439214-15	Carumbe Cuá	Barrio C	-25.371863	-57.402658	1501	7285	Capiatá	Central
+py-3439214-16	Yukuty		-25.316355	-57.421657	2304	7149	Capiatá	Central
+py-3439214-17	Aldana Cañada		-25.386132	-57.413546	1432	6462	Capiatá	Central
+py-3439214-18	Casco Urbano	Barrio B	-25.343803	-57.430599	938	2378	Capiatá	Central
+py-3439317-1	Empalado	Las Palmeras|Inmaculada Concepción|6 de Enero|Cerrado las Palmeras	-25.477090	-56.033447	1538	9400	Caaguazú	Caaguazú Department
+py-3439317-2	Sur de Caaguazú		-25.478679	-56.006531	1429	9400	Caaguazú	Caaguazú Department
+py-3439317-3	Tacuru	Villa Margarita|Santa Isabel	-25.452670	-56.016299	1698	9400	Caaguazú	Caaguazú Department
+py-3439317-4	Santa Isabel	Ipvu|Villa Margarita	-25.456172	-56.034394	1315	7373	Caaguazú	Caaguazú Department
+py-3439317-5	Este de Caaguazú		-25.459265	-55.993650	1171	1609	Caaguazú	Caaguazú Department
+py-3439317-6	Sur de Caaguazú 2		-25.488647	-56.021012	750	955	Caaguazú	Caaguazú Department
+py-3439320-1	Norte de Caacupé		-25.367023	-57.141547	1501	3354	Caacupé	Cordillera
+py-3439320-2	Sur de Caacupé		-25.406076	-57.150599	990	1875	Caacupé	Cordillera
+py-3439320-3	Yboty		-25.392285	-57.161310	947	1594	Caacupé	Cordillera
+py-3439320-4	Este de Caacupé		-25.377495	-57.122243	635	798	Caacupé	Cordillera
+py-3439320-5	Aquino Cañada		-25.403445	-57.124237	846	461	Caacupé	Cordillera
+py-3439320-6	Oeste de Caacupé		-25.374544	-57.161371	695	384	Caacupé	Cordillera
+py-3439320-7	Este de Caacupé 2		-25.386747	-57.114567	495	296	Caacupé	Cordillera
+py-3439320-8	Este de Caacupé 3		-25.368489	-57.120876	499	188	Caacupé	Cordillera
+py-3439389-1	29 de Septiembre	Cuatro Mojones	-25.345604	-57.587478	1057	9400	Asunción	Asunción
+py-3439389-2	Bañado Norte	Botánico|Santa Rosa	-25.244777	-57.583873	1210	9400	Asunción	Asunción
+py-3439389-3	Bañado Santa Ana		-25.319030	-57.646896	820	9400	Asunción	Asunción
+py-3439389-4	De la Residenta	Loma Pytá	-25.243567	-57.550092	1374	9400	Asunción	Asunción
+py-3439389-5	Jara	Las Mercedes|Virgen del Huerto|Mariscal López	-25.277940	-57.606613	1271	9400	Asunción	Asunción
+py-3439389-6	Libertad	Centro|Itatí|San Antonio|Clorinda|Virgen del Rosario	-25.287123	-57.719065	1349	9400	Asunción	Asunción
+py-3439389-7	Mbocayaty	Madame Lynch|Mburucuyá|Salvador del Mundo|Ñu Guazú|Secretaria del Ambiente	-25.265971	-57.555777	1367	9400	Asunción	Asunción
+py-3439389-8	Obrero	Roberto L. Pettit|Roberto Luis Pettit	-25.302707	-57.641415	939	9400	Asunción	Asunción
+py-3439389-9	Orilla del Campo Grande	Santa María|Comunidad San Roque	-25.295649	-57.540248	1247	9400	Asunción	Asunción
+py-3439389-10	Panambí Retã	Pilar|Santo Domingo	-25.325337	-57.605830	968	9400	Asunción	Asunción
+py-3439389-11	Perseverancia	Virgen del Huerto|Virgen de la Asunción|Bella Vista	-25.267752	-57.593439	1159	9400	Asunción	Asunción
+py-3439389-12	Pettirossi	Añaretãí|Ciudad Nueva	-25.299283	-57.627064	1018	9400	Asunción	Asunción
+py-3439389-13	Pinozá	Vista Alegre|Palomar	-25.311464	-57.610108	875	9400	Asunción	Asunción
+py-3439389-14	Puerto Pabla	San Roque González|Mbachió II	-25.372808	-57.612631	1240	9400	Asunción	Asunción
+py-3439389-15	Republicano	Ymaguaré	-25.318909	-57.636317	934	9400	Asunción	Asunción
+py-3439389-16	San Antonio	Doctor Francia|Itá Pytã Punta	-25.282896	-57.655957	1016	9400	Asunción	Asunción
+py-3439389-17	San Blas	Loma Pytá|De la Residenta|San Jorge	-25.239025	-57.532753	1496	9400	Asunción	Asunción
+py-3439389-18	San Jorge	Ytay|Salvador del Mundo|Villa Policial|Madame Lynch|Altea	-25.280384	-57.549462	1412	9400	Asunción	Asunción
+py-3439389-19	San Juan	San Isidro|Rosedal|Sol de América|Santa Rosa I	-25.362824	-57.597143	1056	9400	Asunción	Asunción
+py-3439389-20	San Miguel	Comunidad San Roque	-25.296055	-57.526266	1204	9400	Asunción	Asunción
+py-3439389-21	San Pablo	Hipódromo|Los Laureles	-25.321559	-57.576218	1183	9400	Asunción	Asunción
+py-3439389-22	San Rafael	Santo Domingo|Palomar	-25.323534	-57.619040	978	9400	Asunción	Asunción
+py-3439389-23	Santa Ana	Bañado Tacumbú|San Cayetano	-25.313272	-57.658027	1291	9400	Asunción	Asunción
+py-3439389-24	Santa Rosa I	Valle Apua II	-25.351221	-57.597953	944	9400	Asunción	Asunción
+py-3439389-25	Sur de Asunción		-25.331789	-57.585303	1049	9400	Asunción	Asunción
+py-3439389-26	Tablada Nueva	Virgen de Fátima|Virgen de la Asunción|Santa Rosa	-25.255830	-57.595265	1193	9400	Asunción	Asunción
+py-3439389-27	Tacumbú		-25.295279	-57.650222	952	9400	Asunción	Asunción
+py-3439389-28	Toba	Centro|25 de Mayo|Clorinda|29 de Septiembre|Barrio 29 de Septiembre|Suburbano Beterete Cué	-25.301222	-57.716459	1731	9400	Asunción	Asunción
+py-3439389-29	Tres Bocas	Ypatí|8 de Diciembre	-25.353746	-57.574894	1076	9400	Asunción	Asunción
+py-3439389-30	Zeballos Cué	San Francisco|San Ramón|Caacupemí	-25.230800	-57.561252	1371	9400	Asunción	Asunción
+py-3439389-31	Itatí	Libertad|300 Viviendas	-25.282560	-57.733396	1646	9312	Asunción	Asunción
+py-3439389-32	San Vicente	Ymaguaré|Republicano	-25.311095	-57.628292	960	9256	Asunción	Asunción
+py-3439389-33	Sajonia		-25.296965	-57.664109	1220	9165	Asunción	Asunción
+py-3439389-34	Nazareth	Vista Alegre|Hipódromo	-25.317453	-57.594629	1097	9148	Asunción	Asunción
+py-3439389-35	Mburicaó	Bernardino Caballero|Gral. Bernardino Caballero	-25.299547	-57.601244	1244	9121	Asunción	Asunción
+py-3439389-36	Mariscal Estigarribia	San Cristóbal|Mcal. José Félix Estigarribia	-25.300006	-57.572365	1292	9024	Asunción	Asunción
+py-3439389-37	San Roque	Las Mercedes|Ciudad Nueva|Dinapi|Parque Refugio	-25.287158	-57.616830	1168	8811	Asunción	Asunción
+py-3439389-38	Recoleta	Tembetary	-25.302008	-57.587716	1235	8469	Asunción	Asunción
+py-3439389-39	Luis Alberto de Herrera	San Cristóbal|Santa María|Ycuá Satí|Altea|City.: Ycuá Satí	-25.295690	-57.557115	1158	8160	Asunción	Asunción
+py-3439389-40	Santísima Trinidad	Cañada del Ybyray|Virgen de la Asunción|Mburucuyá|Palacio de los Patos|Jade Park at Trinidad|Torres Mirador	-25.261360	-57.575833	1251	7724	Asunción	Asunción
+py-3439389-41	Bella Vista	Santo Domingo|Villa Morra|Virgen del Huerto	-25.284201	-57.590112	1259	7563	Asunción	Asunción
+py-3439389-42	Ciudad Nueva	Añaretãí|Bernardino Caballero|Pinozá|Gral. Bernardino Caballero	-25.298948	-57.616158	963	7508	Asunción	Asunción
+py-3439389-43	Las Lomas	Manorá|Ycuá Satí|City.: Ycuá Satí	-25.279287	-57.570092	1263	7447	Asunción	Asunción
+py-3439389-44	1º de Mayo	300 Viviendas	-25.289561	-57.749839	1243	5629	Asunción	Asunción
+py-3439389-45	Remansito		-25.166494	-57.562008	1728	4865	Asunción	Asunción
+py-3439389-46	Banco San Miguel	Tablada Nueva	-25.260465	-57.610130	1298	3972	Asunción	Asunción
+py-3439389-47	La Victoria	Pilar	-25.331464	-57.595966	767	3018	Asunción	Asunción
+py-3439389-48	General Díaz		-25.293359	-57.638519	518	2844	Asunción	Asunción
+py-3439389-49	El Porteño Norte		-25.260150	-57.731453	982	1879	Asunción	Asunción
+py-3439389-50	Roberto L. Pettit	Roberto Luis Pettit	-25.311464	-57.643611	326	1672	Asunción	Asunción
+py-3439389-51	Mbachió II	Parques del Yatch	-25.368182	-57.624364	690	1606	Asunción	Asunción
+py-3439389-52	Villa Policial		-25.283524	-57.533051	632	1133	Asunción	Asunción
+py-3439389-53	Este de Asunción		-25.231998	-57.575713	689	1132	Asunción	Asunción
+py-3439389-54	Villa Ofelia		-25.306408	-57.531397	388	1010	Asunción	Asunción
+py-3439389-55	Puerto Falcón		-25.258404	-57.712748	895	814	Asunción	Asunción
+py-3439389-56	Suburbano Beterete Cué		-25.309738	-57.699038	1050	559	Asunción	Asunción
+py-3439389-57	San Cayetano		-25.325831	-57.654026	474	552	Asunción	Asunción
+py-3439389-58	Oriental		-25.292700	-57.696845	805	547	Asunción	Asunción
+py-3439389-59	Este de Asunción 2		-25.312808	-57.567898	354	489	Asunción	Asunción
+py-3439389-60	Oeste de Asunción		-25.319990	-57.729858	358	460	Asunción	Asunción
+py-3439389-61	Oeste de Asunción 2		-25.266027	-57.691919	473	444	Asunción	Asunción
+py-3439389-62	Oeste de Asunción 3	San Miguel	-25.271577	-57.713614	480	441	Asunción	Asunción
+py-3439389-63	Norte de Asunción		-25.177736	-57.592775	839	434	Asunción	Asunción
+py-3439389-64	Norte de Asunción 2		-25.176137	-57.610386	898	390	Asunción	Asunción
+py-3439389-65	San Felipe		-25.262696	-57.631732	1107	311	Asunción	Asunción
+py-3439389-66	Norte de Asunción 3		-25.193314	-57.600429	464	293	Asunción	Asunción
+py-3439389-67	Sur de Asunción 2		-25.365489	-57.656025	598	287	Asunción	Asunción
+py-3439389-68	Nueva Asunción		-25.252324	-57.641058	577	258	Asunción	Asunción
+py-3439389-69	Norte de Asunción 4		-25.184114	-57.613549	542	255	Asunción	Asunción
+py-3439389-70	Garcete Cue		-25.325131	-57.704266	474	247	Asunción	Asunción
+py-3439389-71	Independiente		-25.284893	-57.692302	450	246	Asunción	Asunción
+py-3439389-72	Chaco-i		-25.245535	-57.649065	616	242	Asunción	Asunción
+py-3439389-73	Norte de Asunción 5		-25.219004	-57.671120	460	240	Asunción	Asunción
+py-3439389-74	Norte de Asunción 6		-25.234112	-57.629574	415	222	Asunción	Asunción
+py-3439389-75	Oeste de Asunción 4		-25.231328	-57.690792	804	214	Asunción	Asunción
+py-3439389-76	Sur de Asunción 3		-25.353455	-57.670044	500	188	Asunción	Asunción
+py-3439389-77	Zona Río Negro		-25.239271	-57.703982	601	173	Asunción	Asunción
+py-3439389-78	Comunidad Indígena Qemkuket		-25.194039	-57.638489	411	170	Asunción	Asunción

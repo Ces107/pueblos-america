@@ -1,0 +1,384 @@
+id	name	others	lat	lon	radius	houses	city	region
+cu-3534363-1	Tejón		21.253547	-78.131083	970	1979	Vertientes	Camagüey
+cu-3534915-1	Armando Mestre	Plaza Cultural 26 de Julio	21.788472	-79.980648	982	1666	Trinidad	Sancti Spíritus
+cu-3534915-2	Este de Trinidad		21.798282	-79.966959	504	849	Trinidad	Sancti Spíritus
+cu-3534915-3	Manuel Sanguily		21.793734	-80.002008	383	162	Trinidad	Sancti Spíritus
+cu-3536729-1	Altamira	Dagnesse|Van Van|Tercer Paso Versalles|Vista Hermosa|Segundo Paso Versalles|Venceremos|Primer Paso Versalles|Mariana de la Torre|Versalles|Reparto Antonio Maceo|Bloque B|Bloque D|Bloque a|Bloque C	20.005705	-75.838531	1092	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-2	Chicharrones	Dessy|Veguita de Galo|Municipal|Mariana de la Torre|Asunción|Reparto Antonio Maceo|Bloque a|Bloque C	20.008942	-75.825284	948	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-3	La Ceiba	Jiménez|Marialina|Fomento|Altos de Quintero|Santa Rosa|Reparto Militar la Ceiba|Quintero|Ciudad Deportiva|Los Nuevos Pinos|Los Pinos|Sorribes|Los Olmos|Sueño|Deporte y Recreación|Plaza de las Banderas|Plaza Cnea	20.041412	-75.814740	1316	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-4	Nuevo Vista Alegre	Marimón|Agüero|Santa Elena|Manuel Isla Pérez|José Martí Sur|Micro 8|Micro 3|San Pedrito|Juan Gualberto Gómez|José Martí|Micro 7|Micro 2|Micro 4|Micro 5|Micro 1|Distrito José Martí	20.041988	-75.847767	1773	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-5	Portuondo	Zamorana|Flores|Asunción|Santa Bárbara|Villalón|30 de Noviembre|Centro urbano Sierra Maestra	20.018025	-75.815274	844	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-6	Sagarra	Los Olmos|Sorribes|Los Pinos|Los Hoyos|Santa Rosa|Los Nuevos Pinos|Los Maceo|San Pedrito|Marialina	20.033872	-75.825199	911	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-7	Terrazas de Vista Alegre	San Juan|Vista Alegre|Santa Bárbara|Ampliación de Terrazas|Rajayoga|Zamorana|Pastorita|30 de Noviembre|Plaza Juvenil|Plaza Mella|Plaza Cnea|Plaza de las Banderas	20.023195	-75.804119	1246	9400	Santiago de Cuba	Santiago de Cuba
+cu-3536729-8	Santa María	Cuabitas|La República|Quintero|Petrocasas|Altos de Quintero|La Risueña|Deporte y Recreación	20.058732	-75.808803	1771	8706	Santiago de Cuba	Santiago de Cuba
+cu-3536729-9	El Modelo	Ducoreaux|Las Flores|Nuevo Modelo|Reparto Militar las Flores	20.046246	-75.784606	1222	6637	Santiago de Cuba	Santiago de Cuba
+cu-3536729-10	Nuevo Modelo	Las Flores|El Modelo|Ducoreaux|Reparto Militar las Flores	20.042390	-75.776426	1096	6244	Santiago de Cuba	Santiago de Cuba
+cu-3536729-11	Mariana Grajales	José Martí Norte|José Martí|La Risueña|Micro 9|Petrocasas|José Martí Sur|Los Nuevos Pinos|Micro 1|Micro 2|Micro 5|Micro 7|Micro X|Deporte y Recreación|Distrito José Martí	20.050317	-75.828967	1309	5107	Santiago de Cuba	Santiago de Cuba
+cu-3536729-12	Abel Santamaría	Altavista|Micro 1A|Micro 2|Micro 3|Santa Elena|Petrocasas Micro 3|Petrocasas del Micro 3|Los Coquitos|8 de Marzo	20.009454	-75.774318	2065	4834	Santiago de Cuba	Santiago de Cuba
+cu-3536729-13	Boniato	El Castillo|Vereda de las Lajas|El Dajao|Prosperidad	20.082728	-75.803762	1734	3618	Santiago de Cuba	Santiago de Cuba
+cu-3536729-14	Sueño	Centro urbano Sierra Maestra	20.027510	-75.816901	482	2379	Santiago de Cuba	Santiago de Cuba
+cu-3536729-15	Este de Santiago de Cuba		20.037895	-75.766755	956	1412	Santiago de Cuba	Santiago de Cuba
+cu-3536729-16	El Castillito	El Palmar	20.066796	-75.859907	1499	1377	Santiago de Cuba	Santiago de Cuba
+cu-3536729-17	Versalles	Primer Paso Versalles|Segundo Paso Versalles|Alta Vista|Chapela	19.992382	-75.836665	841	1271	Santiago de Cuba	Santiago de Cuba
+cu-3536729-18	Pastorita		20.033967	-75.798199	696	1102	Santiago de Cuba	Santiago de Cuba
+cu-3536729-19	La Caoba	La Sabana	20.068638	-75.883386	892	996	Santiago de Cuba	Santiago de Cuba
+cu-3536729-20	Entronque de Ciudamar		19.979549	-75.858815	735	707	Santiago de Cuba	Santiago de Cuba
+cu-3536729-21	Este de Santiago de Cuba 2		20.007831	-75.806650	759	664	Santiago de Cuba	Santiago de Cuba
+cu-3536729-22	Los Cangrejitos		20.016811	-75.838650	300	659	Santiago de Cuba	Santiago de Cuba
+cu-3536729-23	El Escandel	Los Marañones	20.059535	-75.758238	1013	657	Santiago de Cuba	Santiago de Cuba
+cu-3536729-24	Sur de Santiago de Cuba		19.981673	-75.847565	634	654	Santiago de Cuba	Santiago de Cuba
+cu-3536729-25	Oeste de Santiago de Cuba		20.001670	-75.870754	1195	546	Santiago de Cuba	Santiago de Cuba
+cu-3536729-26	Santa Elena		20.014258	-75.794468	417	536	Santiago de Cuba	Santiago de Cuba
+cu-3536729-27	Este de Santiago de Cuba 3		19.986906	-75.771598	524	455	Santiago de Cuba	Santiago de Cuba
+cu-3536729-28	Prosperidad		20.088023	-75.788094	594	440	Santiago de Cuba	Santiago de Cuba
+cu-3536729-29	Este de Santiago de Cuba 4		20.010205	-75.744161	634	425	Santiago de Cuba	Santiago de Cuba
+cu-3536729-30	El Espaldillo		20.004646	-75.911937	614	423	Santiago de Cuba	Santiago de Cuba
+cu-3536729-31	El Polvorín		20.002603	-75.815668	473	357	Santiago de Cuba	Santiago de Cuba
+cu-3536729-32	Este de Santiago de Cuba 5		20.039065	-75.794939	558	299	Santiago de Cuba	Santiago de Cuba
+cu-3536729-33	Puerto Pelado		20.069689	-75.834044	550	294	Santiago de Cuba	Santiago de Cuba
+cu-3536729-34	Alta Vista		19.986841	-75.843135	452	263	Santiago de Cuba	Santiago de Cuba
+cu-3536729-35	Oeste de Santiago de Cuba 2		20.000302	-75.852302	614	256	Santiago de Cuba	Santiago de Cuba
+cu-3536729-36	Cayo Granma		19.977466	-75.875420	300	251	Santiago de Cuba	Santiago de Cuba
+cu-3536729-37	Oeste de Santiago de Cuba 3		20.011413	-75.877638	490	249	Santiago de Cuba	Santiago de Cuba
+cu-3536729-38	Puerto de Boniato		20.099931	-75.808458	828	246	Santiago de Cuba	Santiago de Cuba
+cu-3536729-39	San Vicente		20.090126	-75.779018	397	220	Santiago de Cuba	Santiago de Cuba
+cu-3536729-40	Ciudamar		19.974146	-75.867748	419	211	Santiago de Cuba	Santiago de Cuba
+cu-3536729-41	Técnico		19.983918	-75.866853	451	205	Santiago de Cuba	Santiago de Cuba
+cu-3536729-42	La Sabana		20.064271	-75.888147	339	179	Santiago de Cuba	Santiago de Cuba
+cu-3536729-43	Este de Santiago de Cuba 6		20.059407	-75.783557	438	165	Santiago de Cuba	Santiago de Cuba
+cu-3537906-1	América Latina	Chambery|Raúl Sancho - Condado|Los Sirios|Pastorita	22.394941	-79.971147	1066	9400	Santa Clara	Villa Clara
+cu-3537906-2	Vigía Sur	Escambray|Sandino|Villa Josefa|Brisas del Capiro|Ramón Ruiz del Sol|San Daniel|Bengochea|Capiro|Loma de Belén|Domínguez|Cardoso	22.398549	-79.951965	1361	9400	Santa Clara	Villa Clara
+cu-3537906-3	Virginia	Tirso Díaz|Tenería|Subplanta|Brisas del Oeste|Riviera|Gran Panel|Coco Seco|José Martí|Escuela Formadora de Maestros|África Mía	22.411927	-79.986597	1623	9400	Santa Clara	Villa Clara
+cu-3537906-4	Carretera del Acueducto	Caracatey|Domínguez|Llega y Pon|San Daniel|Loma de Belén|Caracatey 2|Cardoso	22.381970	-79.953774	1430	7124	Santa Clara	Villa Clara
+cu-3537906-5	Los Moros	Minagric|La Granjita|El Gigante|Daafar|Las Palmas|Tránsito|Brisas del Capiro|Santa Catalina|Capiro|La Popular|ESBU|IPVCE|La Vocacional|General Lázaro Cárdenas del Río	22.421698	-79.932999	2500	7018	Santa Clara	Villa Clara
+cu-3537906-6	Polipalo	Guamajal|Minerva|Km 2|Camacho - Libertad	22.431086	-79.968904	1602	4815	Santa Clara	Villa Clara
+cu-3537906-7	La Gomera	Las Minas|El Hueco|Manuelita|Sidero|Vicentica|Biplantas de los Médicos	22.411900	-80.017098	1723	4244	Santa Clara	Villa Clara
+cu-3537906-8	Vicentica		22.424041	-80.006803	662	456	Santa Clara	Villa Clara
+cu-3537906-9	Sur de Santa Clara		22.390425	-79.983920	574	413	Santa Clara	Villa Clara
+cu-3537906-10	La Estrella		22.457468	-79.985854	412	404	Santa Clara	Villa Clara
+cu-3537906-11	Coco Seco		22.427735	-79.993297	664	346	Santa Clara	Villa Clara
+cu-3537906-12	El Jardín		22.455885	-79.932633	410	315	Santa Clara	Villa Clara
+cu-3537906-13	Este de Santa Clara		22.420711	-79.953760	411	310	Santa Clara	Villa Clara
+cu-3537906-14	Boquerones		22.367033	-79.947787	480	305	Santa Clara	Villa Clara
+cu-3537906-15	Victoria de Santa Clara		22.405138	-79.910085	767	300	Santa Clara	Villa Clara
+cu-3537906-16	Ovidio Rivero		22.449631	-79.933532	318	261	Santa Clara	Villa Clara
+cu-3538803-1	Núñez	Diezmero|Altunas de San Miguel|La Cumbre|Alto del Diezmero|San Juan de los Pinos|Las Palmas|Veracruz|Reparto Tejas|El Diezmero|Residencial San Miguel|Dolores	23.084852	-82.314046	1104	9400	San Miguel del Padrón	La Habana
+cu-3538803-2	Mirta	Las Palmas|Monterrey|Altunas de San Miguel|Vista Hermosa|San Juan de los Pinos|Núñez|Alto del Diezmero|La Corea|Residencial San Miguel	23.094225	-82.306984	1327	8090	San Miguel del Padrón	La Habana
+cu-3539560-1	Las Parcelas		22.958863	-82.130061	743	1054	San José de las Lajas	Mayabeque
+cu-3539560-2	Guanaga		22.951153	-82.139516	584	235	San José de las Lajas	Mayabeque
+cu-3540667-1	Casablanca	San Luis|Los Olivos III|Pueblo Nuevo|Santo Domingo|Toyos|Kilo 12|Camino de la Habana|Escribano|Los Olivos II|Reparto Frank País|Plaza de la Revolución	21.946054	-79.444900	1752	9400	Sancti Spíritus	Sancti Spíritus
+cu-3540667-2	Las Cañas	Las Delicias	21.917880	-79.459257	1046	2052	Sancti Spíritus	Sancti Spíritus
+cu-3540667-3	Los Olivos I	Los Olivos II|Plaza Cultural Yayabo|Plaza Cultural|Plaza Olivos I	21.933413	-79.428314	1003	1839	Sancti Spíritus	Sancti Spíritus
+cu-3540667-4	Humberto Castellanos	23 de Diciembre	21.908835	-79.445464	729	1264	Sancti Spíritus	Sancti Spíritus
+cu-3540667-5	Sur de Sancti Spíritus		21.910460	-79.432734	1005	726	Sancti Spíritus	Sancti Spíritus
+cu-3540667-6	Norte de Sancti Spíritus		21.963027	-79.451171	695	544	Sancti Spíritus	Sancti Spíritus
+cu-3540667-7	Reparto 26 de Julio		21.919267	-79.427625	541	438	Sancti Spíritus	Sancti Spíritus
+cu-3540667-8	San José de las Minas		21.933904	-79.416910	463	323	Sancti Spíritus	Sancti Spíritus
+cu-3540667-9	Sur de Sancti Spíritus 2		21.898651	-79.448762	362	225	Sancti Spíritus	Sancti Spíritus
+cu-3540667-10	Norte de Sancti Spíritus 2		21.963002	-79.435407	368	175	Sancti Spíritus	Sancti Spíritus
+cu-3543961-1	Este de Placetas		22.313170	-79.640183	802	1407	Placetas	Villa Clara
+cu-3543961-2	El Copey		22.318220	-79.677234	861	868	Placetas	Villa Clara
+cu-3543961-3	Entronque de Cumbre		22.293554	-79.671855	694	480	Placetas	Villa Clara
+cu-3543961-4	Norte de Placetas		22.326642	-79.651761	440	344	Placetas	Villa Clara
+cu-3544091-1	Hermanos Cruz	Reparto 26 de Julio|Reparto 10 de Octubre|El Avioncito|Montequín|La Campana|Plaza Provisional de la Revolución	22.435831	-83.674547	1816	9400	Pinar del Río	Pinar del Río
+cu-3544091-2	Lázaro Acosta	Reparto Ciro Redondo|La Sabaneta|Cuba Libre|Celso Maragoto|El Jagüey|La Cabaña	22.424206	-83.713480	1376	9400	Pinar del Río	Pinar del Río
+cu-3544091-3	Lázaro Hernández Arroyo	Reparto Lázaro Hernández|Reparto Victoria de Girón|Reparto Ceferino Fernández|Reparto 5 de Septiembre|Reparto Raúl Sánchez|Carlos Manuel de Céspedes	22.405940	-83.688244	1570	8889	Pinar del Río	Pinar del Río
+cu-3544091-4	La Campana	Vidal|Hermanos Cruz|Reparto 26 de Julio|Reparto 10 de Octubre	22.440075	-83.688785	1789	8589	Pinar del Río	Pinar del Río
+cu-3544091-5	La Solita	Sandoval|Ibirico|Lazareto|El Vizcaíno|Reparto Mijares|Reparto Jacinto|Manga Larga|Masón	22.394257	-83.717282	2436	7011	Pinar del Río	Pinar del Río
+cu-3544091-6	Dos y Medio de Luis Lazo	Cana Alta|El Cuyují|El Jagüey|La Sabaneta|Cuatro de Luis Lazo|Reparto Ciro Redondo|Loma de Mesquía|Magüelles|El Cinco	22.424150	-83.733047	1865	5939	Pinar del Río	Pinar del Río
+cu-3544091-7	Reparto Meteorología	Cuatro de la Coloma|Tres de la Coloma	22.380884	-83.687602	1350	2732	Pinar del Río	Pinar del Río
+cu-3544091-8	Montequín		22.450764	-83.664563	550	387	Pinar del Río	Pinar del Río
+cu-3545064-1	La Grúa	Reparto la Grua|El Batey|Dos Ríos|Reparto Aterrizaje|Reparto el Chelín|Vega Honda|La Cuba|Reparto la Cuba|Reparto 28 de Septiembre|La Cuchilla|Barrio B. Manso|Los Coquitos|Sariol|19 de Julio|Reparto 19 de Julio|Reparto 13 de Marzo|Aterrizaje	20.236333	-76.004629	2276	8192	Palma Soriano	Santiago de Cuba
+cu-3545064-2	La Concepción	Nito Ortega|Reparto Esfuerzo Decisivo|Reparto 27 de Noviembre|Oscar Lucero|Reparto Oscar Lucero|Reparto 8 de Marzo|Cocalito	20.198999	-75.981280	1269	3875	Palma Soriano	Santiago de Cuba
+cu-3545064-3	Los Coquitos		20.230708	-76.017165	808	986	Palma Soriano	Santiago de Cuba
+cu-3545064-4	Los Benítez	El Pilar|Los Cocos|La Yuca|Los Hernández	20.216643	-75.977506	551	691	Palma Soriano	Santiago de Cuba
+cu-3545064-5	La Curia		20.181603	-76.000313	517	513	Palma Soriano	Santiago de Cuba
+cu-3545064-6	Comunidad Militar	Los Cocos|La Yuca|Los Guaos	20.224170	-75.975417	881	475	Palma Soriano	Santiago de Cuba
+cu-3546434-1	Villamil	Peñaranda|Loma Ciega|Reparto San Fernando	22.121390	-78.626076	1019	4072	Morón	Ciego de Ávila
+cu-3546434-2	Patria	Rincón|Carlos Leens	22.089744	-78.609408	1185	2622	Morón	Ciego de Ávila
+cu-3546434-3	Sur de Morón		22.092736	-78.630604	717	2097	Morón	Ciego de Ávila
+cu-3546434-4	Reparto el Vaquerito		22.100836	-78.642136	654	1327	Morón	Ciego de Ávila
+cu-3546434-5	Del Cartón	El Paraíso|La Uneca	22.118297	-78.611513	850	1285	Morón	Ciego de Ávila
+cu-3546434-6	Tuero		22.088284	-78.644138	413	443	Morón	Ciego de Ávila
+cu-3546434-7	El Carmen	Petrocasas	22.110543	-78.644053	456	424	Morón	Ciego de Ávila
+cu-3546434-8	Norte de Morón		22.131913	-78.625812	505	252	Morón	Ciego de Ávila
+cu-3546434-9	Dos Hermanas		22.084178	-78.631446	493	206	Morón	Ciego de Ávila
+cu-3546434-10	Sur de Morón 2		22.090254	-78.619629	300	190	Morón	Ciego de Ávila
+cu-3546434-11	Sur de Morón 3	Dos Hermanas	22.081336	-78.626033	410	162	Morón	Ciego de Ávila
+cu-3547398-1	El Naranjal	Alturas del Naranjal|Matanzas Oeste|Reparto Armando Mestre|Los Mangos|Simpson	23.043753	-81.596395	1605	9400	Matanzas	provincia de Matanzas
+cu-3547398-2	Julián Alemán	El Cocal|Pueblo Nuevo|Reparto Miret|Reparto Camilo Cienfuegos|Ciudamar|La Jaiba|La Playa|Plaza la Época|Plaza Bonifacio Byrne	23.031019	-81.575405	1807	9400	Matanzas	provincia de Matanzas
+cu-3547398-3	Cumbre	Versalles|Dubrock|La Conchita	23.059066	-81.567266	1254	5498	Matanzas	provincia de Matanzas
+cu-3547398-4	Peñas Altas	Reparto Iglesias|Reynold García|Las Cuevas	23.035230	-81.540738	1792	2969	Matanzas	provincia de Matanzas
+cu-3547398-5	San Juan	Tolón|Comején	23.006948	-81.584518	1055	941	Matanzas	provincia de Matanzas
+cu-3547398-6	Oeste de Matanzas		23.028831	-81.609978	1037	925	Matanzas	provincia de Matanzas
+cu-3547398-7	Pozo de San Juan		23.017830	-81.598649	1091	508	Matanzas	provincia de Matanzas
+cu-3547398-8	Este de Matanzas		23.065995	-81.548905	922	347	Matanzas	provincia de Matanzas
+cu-3547398-9	San Valentín		23.077761	-81.554230	604	224	Matanzas	provincia de Matanzas
+cu-3547398-10	Este de Matanzas 2		23.066616	-81.538521	417	158	Matanzas	provincia de Matanzas
+cu-3547640-1	Manuel Martínez Prieto	El Palmar|Pocito – Palmar|CAI los Ángeles|Los Ángeles|Los Pocitos|El Pie|Toledo	23.061581	-82.422586	1747	9400	Marianao	La Habana
+cu-3547640-2	Zamora	Zamora – Coco Solo|Libertad|Cubanacán|Cocosolo	23.083859	-82.439684	1326	7197	Marianao	La Habana
+cu-3547640-3	Pocito – Palmar	Los Pocitos|El Palmar|El Pie|Alturas de la Lisa	23.062270	-82.434046	736	3737	Marianao	La Habana
+cu-3547640-4	El Hueco		23.070710	-82.443884	300	860	Marianao	La Habana
+cu-3547867-1	Caymari	Gutiérrez|El Dagamal|Plaza José Martí|Plaza Mella|Plaza Jesús Menéndez	20.340036	-77.102679	1699	9400	Manzanillo	provincia de Granma
+cu-3547867-2	ICP Pesquera	San Felipe|Reparto Pérez|Pueblo Nuevo|Nuevo Manzanillo|Ciudad Pesquera|Céspedes	20.331703	-77.141375	1762	5955	Manzanillo	provincia de Granma
+cu-3547867-3	Blanquizal	La Rufina	20.340001	-77.079925	947	1252	Manzanillo	provincia de Granma
+cu-3547867-4	El Recreo		20.321237	-77.117682	1020	911	Manzanillo	provincia de Granma
+cu-3547867-5	Sur de Manzanillo		20.327382	-77.120313	471	419	Manzanillo	provincia de Granma
+cu-3547867-6	El Palmar		20.354949	-77.090293	300	160	Manzanillo	provincia de Granma
+cu-3547932-1	Vista Alegre	Reparto la Solita|Central|El Moro|Dolores|California|San Matias|El Cuervo|Residencia Primavera	23.082712	-82.336908	1430	9400	Mantilla	La Habana
+cu-3547932-2	Poey	Montejo|Porvenir|Los Pinos|Azul|Patricio Lumumba|Vieja Linda|Callejas	23.063286	-82.367773	1097	9044	Mantilla	La Habana
+cu-3547932-3	Párraga	Montejo|Porvenir|Callejas	23.060125	-82.357521	1046	8775	Mantilla	La Habana
+cu-3547932-4	Ciudad Jardín	Reparto Eléctrico|Elécrico|Parcelación Moderna|El Calvario	23.044717	-82.328787	1269	4186	Mantilla	La Habana
+cu-3547932-5	El Cuervo	Ampliación de San Matías|Las Lajas|Dolores – Veracruz|San Matias|Veracruz|Finca Bohemia	23.073838	-82.324022	758	1672	Mantilla	La Habana
+cu-3547932-6	El Calvario		23.055795	-82.331265	525	1206	Mantilla	La Habana
+cu-3547932-7	El Retiro		23.061082	-82.330397	437	489	Mantilla	La Habana
+cu-3547932-8	El Comodoro		23.049158	-82.343432	493	426	Mantilla	La Habana
+cu-3550598-1	Alturas de Buena Vista	Buena Vista	20.976456	-76.934975	1057	9400	Las Tunas	Las Tunas
+cu-3550598-2	Betancourt	Nuevo Sosa|Velázquez	20.969944	-76.948008	1083	9400	Las Tunas	Las Tunas
+cu-3550598-3	La Victoria	Aguilera	20.955629	-76.970035	1277	9400	Las Tunas	Las Tunas
+cu-3550598-4	Los Pinos	San José|Buena Vista|Alturas de Buena Vista|Río Potrero	20.966096	-76.926125	1519	9400	Las Tunas	Las Tunas
+cu-3550598-5	Nuevo Sosa	Santo Domingo|Aguilera	20.968666	-76.960752	1037	6247	Las Tunas	Las Tunas
+cu-3550598-6	Aguilera		20.968499	-76.974715	1263	3262	Las Tunas	Las Tunas
+cu-3550598-7	La Caldosa	Santa María|Catalina	20.974234	-76.993512	1759	3070	Las Tunas	Las Tunas
+cu-3550598-8	Pena		20.944539	-76.960518	844	1970	Las Tunas	Las Tunas
+cu-3550598-9	Las Margaritas		20.944882	-76.934716	940	1326	Las Tunas	Las Tunas
+cu-3550598-10	Río Potrero		20.973168	-76.910815	874	915	Las Tunas	Las Tunas
+cu-3550598-11	Oeste de Las Tunas		20.946580	-76.982173	621	635	Las Tunas	Las Tunas
+cu-3550598-12	Sur de Las Tunas		20.946670	-76.947577	455	600	Las Tunas	Las Tunas
+cu-3550598-13	Este de Las Tunas		20.930390	-76.912791	435	340	Las Tunas	Las Tunas
+cu-3550598-14	Barranca		20.908635	-76.968097	533	318	Las Tunas	Las Tunas
+cu-3550598-15	La Larga		20.929460	-76.928679	536	257	Las Tunas	Las Tunas
+cu-3550598-16	Este de Las Tunas 2		20.931852	-76.918905	405	253	Las Tunas	Las Tunas
+cu-3550598-17	Este de Las Tunas 3		20.935746	-76.925572	505	214	Las Tunas	Las Tunas
+cu-3550598-18	Norte de Las Tunas		20.979673	-76.956473	320	209	Las Tunas	Las Tunas
+cu-3550598-19	Oeste de Las Tunas 2		20.954301	-76.987750	628	199	Las Tunas	Las Tunas
+cu-3550598-20	La Piedra		20.911883	-76.929884	698	195	Las Tunas	Las Tunas
+cu-3550598-21	Sur de Las Tunas 2		20.935248	-76.964230	617	181	Las Tunas	Las Tunas
+cu-3550598-22	La Curana		20.933289	-76.983622	422	179	Las Tunas	Las Tunas
+cu-3550598-23	El Parnaso		20.926002	-76.963506	333	165	Las Tunas	Las Tunas
+cu-3553478-1	Juanelo	La Rosalía|Virgen del Camino|Jacomino|California|Rocafort|Carolina	23.099031	-82.341269	1129	9400	La Habana	La Habana
+cu-3553478-2	La Rosita	Diezmero|Las Piedras|Alto del Diezmero|Alturas del Mirador del Diezmero|María Luisa|Bellavista|El Diezmero|Reparto Tejas	23.075870	-82.303862	1385	9400	La Habana	La Habana
+cu-3553478-3	Luyanó	Jesús del Monte|Santos Suárez|Loma del Chaple|Tallapiedra	23.107677	-82.357773	1219	9400	La Habana	La Habana
+cu-3553478-4	Mañana	Martín Perez|Ciudamar|La Corea|Azotea|Rocafort|Luyanó Moderno|Habana Nueva|Modelo	23.108017	-82.320083	1379	9400	La Habana	La Habana
+cu-3553478-5	Nalón	Naranjo|La Laguna|Federal|La Jata|D'Beche|Villa María|La Jata – Naranjo|Los Naturalistas|La Lima|Ricabar|Campamento Juan F. Naranjo	23.113815	-82.288388	1725	9400	La Habana	La Habana
+cu-3553478-6	Reparto Martí	Primelles|Armada|Casino Deportivo|Reparto Antonio Maceo|El Husillo|Palatino	23.090628	-82.392219	1623	9400	La Habana	La Habana
+cu-3553478-7	Vedado Cotorro	San Pedro|Magdalena – Torriente|La Lolita|San Pedro – Centro Cotorro|Cotorro|Residencial Paraíso|Residencial América	23.051041	-82.279694	1628	9400	La Habana	La Habana
+cu-3553478-8	Reparto Juan Manuel Márquez	Santa Fe|Jaimanitas|Alameda del Siboney|El Roble|Residencial Barlovento	23.081375	-82.501171	2347	6928	La Habana	La Habana
+cu-3553478-9	Reboredo	Siboney	23.066904	-82.286087	859	3342	La Habana	La Habana
+cu-3553478-10	Bahía	El Almendro|Chibás|Reparto Chibás|Antonio Guiteras	23.140839	-82.306229	936	3155	La Habana	La Habana
+cu-3553478-11	Rampa	Vedado	23.142820	-82.384573	924	2082	La Habana	La Habana
+cu-3553478-12	Santa Fe		23.129841	-82.263753	1189	2028	La Habana	La Habana
+cu-3553478-13	Alturas de Villa María	Villa Nomar|Entronque de San Miguel|Las Granjas|Mi Gloria|Cambute|D'Beche – Nalon	23.090452	-82.282454	1381	1883	La Habana	La Habana
+cu-3553478-14	Las Guásimas		23.007406	-82.298633	1040	1690	La Habana	La Habana
+cu-3553478-15	Obrero	Virgen del Camino	23.109319	-82.337043	741	1673	La Habana	La Habana
+cu-3553478-16	Magdalena	Reparto Purísima	23.036324	-82.266866	625	1330	La Habana	La Habana
+cu-3553478-17	El Canal		23.103420	-82.381051	405	1307	La Habana	La Habana
+cu-3553478-18	Loma Barreras	Minas del Petróleo	23.154077	-82.200835	1243	1155	La Habana	La Habana
+cu-3553478-19	Barreras		23.146235	-82.214923	783	1047	La Habana	La Habana
+cu-3553478-20	Las Minas	Jesús María|Callejón San Alejandro	23.123492	-82.196161	1096	1025	La Habana	La Habana
+cu-3553478-21	Loma de Tierra		23.027397	-82.243553	827	915	La Habana	La Habana
+cu-3553478-22	Santa Ana	Hatuey	23.025795	-82.258867	823	899	La Habana	La Habana
+cu-3553478-23	Santa María del Mar	Balcón de Santa María	23.169035	-82.189267	1122	871	La Habana	La Habana
+cu-3553478-24	La Gallega		23.130551	-82.216657	1160	845	La Habana	La Habana
+cu-3553478-25	Bacuranao		23.130078	-82.242918	984	830	La Habana	La Habana
+cu-3553478-26	Prosperidad		23.060810	-82.302909	470	808	La Habana	La Habana
+cu-3553478-27	Este de La Habana	Bacuranao	23.129502	-82.233562	804	789	La Habana	La Habana
+cu-3553478-28	Balcón de Santa María		23.163711	-82.198390	796	668	La Habana	La Habana
+cu-3553478-29	Chibás – Roble	El Roble	23.131578	-82.292274	478	614	La Habana	La Habana
+cu-3553478-30	Puente Nuevo		23.071051	-82.405760	571	477	La Habana	La Habana
+cu-3553478-31	Micro X	Zona 15|Zona 18	23.172695	-82.255214	471	431	La Habana	La Habana
+cu-3553478-32	Trece de Agosto		23.046502	-82.311662	654	416	La Habana	La Habana
+cu-3553478-33	Este de La Habana 2		23.036879	-82.236627	504	403	La Habana	La Habana
+cu-3553478-34	Celimar		23.174738	-82.235978	674	398	La Habana	La Habana
+cu-3553478-35	La Yuca		23.073679	-82.275985	575	396	La Habana	La Habana
+cu-3553478-36	Este de La Habana 3		23.109052	-82.305466	566	389	La Habana	La Habana
+cu-3553478-37	Sur de La Habana		23.116001	-82.347200	621	353	La Habana	La Habana
+cu-3553478-38	Peñalver		23.091958	-82.226819	449	348	La Habana	La Habana
+cu-3553478-39	Bajurayabo		23.133686	-82.178106	492	347	La Habana	La Habana
+cu-3553478-40	Este de La Habana 4		23.088388	-82.290228	544	304	La Habana	La Habana
+cu-3553478-41	Peñalver – Bacuranao		23.107014	-82.242063	766	301	La Habana	La Habana
+cu-3553478-42	Pueblo Nuevo		23.063063	-82.238841	490	298	La Habana	La Habana
+cu-3553478-43	Diez Caballerías		23.009447	-82.311850	366	265	La Habana	La Habana
+cu-3553478-44	La Paila		23.064505	-82.227662	632	250	La Habana	La Habana
+cu-3553478-45	Alberro		23.042991	-82.234349	448	247	La Habana	La Habana
+cu-3553478-46	Arango		23.081499	-82.184149	460	234	La Habana	La Habana
+cu-3553478-47	Este de La Habana 5		23.101242	-82.301998	479	231	La Habana	La Habana
+cu-3553478-48	Minas del Petróleo		23.152027	-82.203288	327	228	La Habana	La Habana
+cu-3553478-49	Cambute		23.081889	-82.276045	564	221	La Habana	La Habana
+cu-3553478-50	Este de La Habana 6		23.167624	-82.221943	480	220	La Habana	La Habana
+cu-3553478-51	Este de La Habana 7		23.111024	-82.267675	379	219	La Habana	La Habana
+cu-3553478-52	Los Mangos		23.095453	-82.247077	500	211	La Habana	La Habana
+cu-3553478-53	Cruz de Piedra		23.108920	-82.253013	460	208	La Habana	La Habana
+cu-3553478-54	Este de La Habana 8		23.141675	-82.291981	313	196	La Habana	La Habana
+cu-3553478-55	Este de La Habana 9	Peñalver – Bacuranao	23.100565	-82.245913	357	194	La Habana	La Habana
+cu-3553478-56	Sur de La Habana 2		23.018556	-82.235607	629	194	La Habana	La Habana
+cu-3553478-57	Bachiplan		23.047827	-82.212919	341	187	La Habana	La Habana
+cu-3553478-58	Aranguito		23.094527	-82.186602	600	170	La Habana	La Habana
+cu-3553478-59	Sur de La Habana 3		23.023314	-82.274771	341	161	La Habana	La Habana
+cu-3553478-60	El Repollo		23.099626	-82.265774	368	157	La Habana	La Habana
+cu-3553478-61	Minas – Barreras		23.110617	-82.196249	372	156	La Habana	La Habana
+cu-3556969-1	Libertad	Nuevo Llano|Capitán Urbino|El Llano|Lenin|La Yabita|Matamoros	20.895401	-76.275694	1425	9400	Holguín	Holguín
+cu-3556969-2	Los Guillenes	Alcides Pino|Reparto Luz|Zayas|Reparto Zayas|Vista Alegre|Reparto Iberoamericano|Anfiteatro	20.902316	-76.256319	1025	9400	Holguín	Holguín
+cu-3556969-3	Pitaluga	Nuevo Holguín|La Aduana|Pedro Díaz Coello|Reparto la Aduana|Villanueva|Dagoberto Sanfield|Hermanos Aguilera|Hilda Torres|Reparto Dagoberto Sanfield|Villanueva 2|El Cayo|Plaza|Villanueva 3	20.880785	-76.232754	1812	9400	Holguín	Holguín
+cu-3556969-4	Pueblo Nuevo	Hilda Torres|Villanueva|Villanueva 2|26 de Julio|Reparto Dagoberto Sanfield|Villanueva 3	20.874238	-76.248240	1025	9400	Holguín	Holguín
+cu-3556969-5	Reparto Iberoamericano	Piedra Blanca|La Quinta|Las Garitas|El Paraíso|Reparto Luz|Vista Alegre|Los Guillenes	20.897887	-76.244026	1329	9400	Holguín	Holguín
+cu-3556969-6	Reparto los Lirios	Alcides Pino|Los Guillenes|Zayas|Reparto Zayas|El Lirio|Anfiteatro	20.912839	-76.260443	1704	9400	Holguín	Holguín
+cu-3556969-7	Álex Urquiola	Ramón Quintana|Emilio Bárcenas|José Díaz|Parera|26 de Julio|Plaza de Emilio Barsenas	20.870468	-76.261861	1192	9400	Holguín	Holguín
+cu-3556969-8	Harlem	Santiesteban|Ciudad Jardín|Lenin|Plaza la Central	20.880815	-76.274053	1049	6733	Holguín	Holguín
+cu-3556969-9	Salida de Mayabe	Hilda Torres	20.860940	-76.244359	1309	3468	Holguín	Holguín
+cu-3556969-10	Josué País	Edecio Pérez	20.872649	-76.301038	1384	2576	Holguín	Holguín
+cu-3556969-11	San Rafael	San Rafael las Marías|Guayabal	20.880688	-76.200266	1443	2477	Holguín	Holguín
+cu-3556969-12	Guajabalito	Piedra Picada|Aguas Claras	20.943367	-76.270380	1051	1492	Holguín	Holguín
+cu-3556969-13	Sur de Holguín		20.852341	-76.270642	1006	938	Holguín	Holguín
+cu-3556969-14	Cifuentes		20.870926	-76.323254	845	782	Holguín	Holguín
+cu-3556969-15	Oeste de Holguín		20.880117	-76.294881	784	699	Holguín	Holguín
+cu-3556969-16	Sur de Holguín 2		20.846711	-76.277846	849	577	Holguín	Holguín
+cu-3556969-17	Mayabe		20.852470	-76.226024	726	527	Holguín	Holguín
+cu-3556969-18	Cuba Sí		20.828397	-76.246829	1222	463	Holguín	Holguín
+cu-3556969-19	Güirabito		20.836546	-76.264823	636	447	Holguín	Holguín
+cu-3556969-20	Sur de Holguín 3		20.837279	-76.275804	728	388	Holguín	Holguín
+cu-3556969-21	Matamoros		20.902402	-76.290106	499	383	Holguín	Holguín
+cu-3556969-22	Sur de Holguín 4		20.849873	-76.256646	472	354	Holguín	Holguín
+cu-3556969-23	Sur de Holguín 5		20.828979	-76.281902	416	323	Holguín	Holguín
+cu-3556969-24	Oeste de Holguín 2		20.872110	-76.314435	512	272	Holguín	Holguín
+cu-3556969-25	Este de Holguín		20.913608	-76.207346	395	183	Holguín	Holguín
+cu-3556969-26	Oeste de Holguín 3		20.906201	-76.290275	400	171	Holguín	Holguín
+cu-3556969-27	Loma Batiquirí		20.841678	-76.297892	435	155	Holguín	Holguín
+cu-3557689-1	Caribe	Los Cocos|Confluentes|Pastorita|Plaza de la Revolución|Los Cocos Confluente	20.158870	-75.207373	1339	9400	Guantánamo	provincia de Guantánamo
+cu-3557689-2	Los Coquitos de Jaibo	Primero de Mayo|Sur	20.137631	-75.219635	1185	9400	Guantánamo	provincia de Guantánamo
+cu-3557689-3	San Justo	Reparto Dabul|Río Guaso|Villa Toa|Reparto Obrero|Loma del Chivo|Confluentes|Ciudad Deportiva|Montgomery|Reparto Rio Guaso	20.148565	-75.188383	1605	9400	Guantánamo	provincia de Guantánamo
+cu-3557689-4	Sur	Sur - Isleta	20.129218	-75.208724	1177	9400	Guantánamo	provincia de Guantánamo
+cu-3557689-5	Santa María	Aserrío	20.170620	-75.185661	973	1666	Guantánamo	provincia de Guantánamo
+cu-3557689-6	Sur de Guantánamo		20.124979	-75.221618	809	1592	Guantánamo	provincia de Guantánamo
+cu-3557689-7	Pastorita		20.148605	-75.215736	430	1403	Guantánamo	provincia de Guantánamo
+cu-3557689-8	Oeste de Guantánamo	Los Coquitos de Jaibo	20.135645	-75.233507	1082	1299	Guantánamo	provincia de Guantánamo
+cu-3557689-9	Norte de Guantánamo		20.169674	-75.215648	518	663	Guantánamo	provincia de Guantánamo
+cu-3557689-10	Oeste de Guantánamo 2		20.145666	-75.228812	468	571	Guantánamo	provincia de Guantánamo
+cu-3557689-11	Este de Guantánamo		20.163265	-75.175058	797	561	Guantánamo	provincia de Guantánamo
+cu-3557689-12	La Confianza		20.103930	-75.219619	843	522	Guantánamo	provincia de Guantánamo
+cu-3557689-13	San Idelfonso		20.189497	-75.226909	568	329	Guantánamo	provincia de Guantánamo
+cu-3557689-14	Cuatro Caminos		20.182306	-75.189744	558	307	Guantánamo	provincia de Guantánamo
+cu-3557689-15	San Pedro 1		20.166066	-75.222511	439	281	Guantánamo	provincia de Guantánamo
+cu-3557689-16	Los Güiros		20.114131	-75.207990	564	273	Guantánamo	provincia de Guantánamo
+cu-3557689-17	Norte de Guantánamo 2		20.191999	-75.231926	471	256	Guantánamo	provincia de Guantánamo
+cu-3557689-18	Norte de Guantánamo 3		20.174902	-75.228679	458	211	Guantánamo	provincia de Guantánamo
+cu-3557689-19	Santa Rosa		20.187614	-75.214995	325	211	Guantánamo	provincia de Guantánamo
+cu-3557689-20	San Carlos		20.156752	-75.149348	586	156	Guantánamo	provincia de Guantánamo
+cu-3557689-21	Santa Cecilia		20.139710	-75.142118	357	155	Guantánamo	provincia de Guantánamo
+cu-3558729-1	Wajay	Reparto Inav	23.001718	-82.425760	1540	3924	Fontanar	La Habana
+cu-3558729-2	Capdevila	Altahabana – Capdevila	23.050026	-82.400916	861	1271	Fontanar	La Habana
+cu-3558729-3	Julio Trigo	El Chico	23.009839	-82.445616	691	674	Fontanar	La Habana
+cu-3558729-4	Murgas		22.986991	-82.441290	446	505	Fontanar	La Habana
+cu-3558729-5	Oeste de Fontanar		23.016428	-82.437320	704	460	Fontanar	La Habana
+cu-3558729-6	Norte de Fontanar		23.039941	-82.426940	866	311	Fontanar	La Habana
+cu-3558729-7	Camilo Cienfuegos		22.998572	-82.441534	547	261	Fontanar	La Habana
+cu-3558771-1	San Emilio	Agramonte|Ibarra|La Hortaliza|Ojeda|El Naranjal|Borges|Microdistrito Florida|Residencial	21.513063	-78.233494	1450	7209	Florida	Camagüey
+cu-3558771-2	La Victoria	Batey Argentina	21.539631	-78.223648	998	3916	Florida	Camagüey
+cu-3558771-3	Curva de Herrera		21.517529	-78.208596	583	824	Florida	Camagüey
+cu-3558771-4	Las Mercedes dos	Ojeda	21.518851	-78.248206	735	516	Florida	Camagüey
+cu-3558771-5	Este de Florida		21.533730	-78.211643	577	465	Florida	Camagüey
+cu-3558771-6	Las Margaritas		21.506104	-78.203839	349	210	Florida	Camagüey
+cu-3558771-7	Oeste de Florida		21.535123	-78.238167	422	189	Florida	Camagüey
+cu-3558771-8	Sur de Florida		21.505872	-78.213883	419	174	Florida	Camagüey
+cu-3563504-1	Nito Ortega	Lumumba	20.306006	-76.231975	1065	2804	Contramaestre	Santiago de Cuba
+cu-3563504-2	Lumumba		20.310609	-76.237368	924	2747	Contramaestre	Santiago de Cuba
+cu-3563504-3	América Libre		20.290755	-76.233121	626	766	Contramaestre	Santiago de Cuba
+cu-3563504-4	La Graciana		20.278491	-76.272230	709	236	Contramaestre	Santiago de Cuba
+cu-3563504-5	Camino la Isla	Anacahuita	20.310188	-76.271618	918	220	Contramaestre	Santiago de Cuba
+cu-3563504-6	La Carolina		20.277565	-76.227826	431	205	Contramaestre	Santiago de Cuba
+cu-3564124-1	Hermanas Giralt	Junco Sur|Las Minas|Playa Alegre|La Juanita|La Gloria|Punta Gorda|Plaza de Actos	22.134931	-80.436398	1584	9400	Cienfuegos	Cienfuegos
+cu-3564124-2	Tulipán	Los Pilotos|Buenavista|La Juanita|Pueblo Griffo Viejo|Pueblo Griffo	22.153744	-80.429050	1298	9400	Cienfuegos	Cienfuegos
+cu-3564124-3	Pastorita	Cuatro Caminos|O'Bourke|Pueblo Griffo|San Lázaro|Pueblo Griffo Viejo|Pueblo Nuevo|Petrocasas|Plaza José González Guerra	22.167065	-80.453704	2284	8065	Cienfuegos	Cienfuegos
+cu-3564124-4	Paraíso	Petrocasas	22.189822	-80.456744	1023	1064	Cienfuegos	Cienfuegos
+cu-3564124-5	Este de Cienfuegos		22.162772	-80.419292	568	887	Cienfuegos	Cienfuegos
+cu-3564124-6	Punta Gorda		22.124210	-80.451026	856	763	Cienfuegos	Cienfuegos
+cu-3564124-7	La Esperanza		22.168478	-80.415104	530	548	Cienfuegos	Cienfuegos
+cu-3564124-8	Norte de Cienfuegos		22.192082	-80.438897	300	219	Cienfuegos	Cienfuegos
+cu-3564124-9	La Loma de los Mangos		22.135463	-80.416055	464	211	Cienfuegos	Cienfuegos
+cu-3564124-10	Norte de Cienfuegos 2		22.171171	-80.478323	516	197	Cienfuegos	Cienfuegos
+cu-3564178-1	Camilitos	Reparto Ortiz|La Guajira|Reparto las Yaguas|Las Palmas|La Zona|Micro Juvenil|Microdistricto Juvenil|La Calera|Nueve de Abril|Plaza Camilo Cienfuegos|Plaza Indercito	21.860734	-78.757575	1920	9400	Ciego de Ávila	Ciego de Ávila
+cu-3564178-2	Reparto Militar	Nuevo Resplandor|Crucero de Canaleta|Martinez Brito|Corea|La Piñera|Canaleta|Micro C|Canateta|Vista Alegre|Plaza Indercito	21.840449	-78.777412	1190	9400	Ciego de Ávila	Ciego de Ávila
+cu-3564178-3	Maidique	Los Ángeles|Corea|La Piñera|Nuevo Resplandor|Central|Reparto Militar	21.831685	-78.771742	1011	7736	Ciego de Ávila	Ciego de Ávila
+cu-3564178-4	Reparto Echemendía	Rivas Fraga|Reparto Chinchacoja|Díaz Pardo	21.829662	-78.755547	931	6557	Ciego de Ávila	Ciego de Ávila
+cu-3564178-5	Reparto Barbero	Microdistrito a|La Calera|Microdistricto Juvenil|Micro Juvenil|México Chiquito|Díaz Pardo|Reparto Chinchacoja|Vista Hermosa|Plaza Escolar|El Ingenito	21.840491	-78.738792	1622	6274	Ciego de Ávila	Ciego de Ávila
+cu-3564178-6	Nueve de Abril		21.874880	-78.770174	422	891	Ciego de Ávila	Ciego de Ávila
+cu-3564178-7	La Pollera		21.860218	-78.724290	731	550	Ciego de Ávila	Ciego de Ávila
+cu-3564178-8	El Vivero		21.809379	-78.775760	396	455	Ciego de Ávila	Ciego de Ávila
+cu-3564178-9	Grego		21.881125	-78.761867	485	429	Ciego de Ávila	Ciego de Ávila
+cu-3564178-10	La Quinta		21.855577	-78.777541	614	333	Ciego de Ávila	Ciego de Ávila
+cu-3564178-11	Oeste de Ciego de Ávila		21.856193	-78.787951	540	333	Ciego de Ávila	Ciego de Ávila
+cu-3564178-12	Oeste de Ciego de Ávila 2		21.838657	-78.787941	491	259	Ciego de Ávila	Ciego de Ávila
+cu-3564178-13	El Palmar		21.853779	-78.796268	329	173	Ciego de Ávila	Ciego de Ávila
+cu-3564178-14	Oeste de Ciego de Ávila 3		21.851448	-78.790624	300	166	Ciego de Ávila	Ciego de Ávila
+cu-3564178-15	Oeste de Ciego de Ávila 4		21.835354	-78.799694	462	158	Ciego de Ávila	Ciego de Ávila
+cu-3565432-1	Fructuoso Rodríguez	Versalles|Reparto Cárdenas|Pueblo Nuevo Sur|13 de Marzo	23.022304	-81.205060	1656	9400	Cárdenas	provincia de Matanzas
+cu-3565432-2	Pueblo Nuevo Norte	Henequenera|Pueblo Nuevo Sur	23.035059	-81.221095	1349	9400	Cárdenas	provincia de Matanzas
+cu-3565432-3	Brisas del Mar		23.049570	-81.218189	1054	3428	Cárdenas	provincia de Matanzas
+cu-3565432-4	Oeste de Cárdenas		23.021791	-81.226252	465	665	Cárdenas	provincia de Matanzas
+cu-3565432-5	Fines		23.013143	-81.227663	300	246	Cárdenas	provincia de Matanzas
+cu-3565432-6	Oeste de Cárdenas 2		23.057111	-81.229234	300	173	Cárdenas	provincia de Matanzas
+cu-3565432-7	Oeste de Cárdenas 3		23.015888	-81.233281	300	159	Cárdenas	provincia de Matanzas
+cu-3566067-1	Arenera	Saratoga|Edificios de los Médicos|Los Coquitos|La Zambrana|José Martí|Los Ángeles|La Norma|Puerto Príncipe|Garrido|Las Mercedes|Guernica	21.387571	-77.897296	1443	9400	Camagüey	Camagüey
+cu-3566067-2	Bella Vista	Buenos Aires|Villa Rufa|La Matanza|Vista Alegre|Caridad de Méndez|Villa Mariana	21.409382	-77.907681	1189	9400	Camagüey	Camagüey
+cu-3566067-3	Guernica	Los Ángeles|Las Mercedes|José Martí|La Vigía|Caridad de Méndez|La Norma|Beneficiencia|Saratoga|Rotonda de la Vigía|9 de Abril|Plaza San José	21.395378	-77.909204	1130	9400	Camagüey	Camagüey
+cu-3566067-4	Jayamá	Alturas de Jayamá|La Rafaelita|Reparto Militar|San Antonio|Van Horne|Montecarlo|Julio Antonio Mella|Versalles|La Mosca	21.366071	-77.884385	1665	9400	Camagüey	Camagüey
+cu-3566067-5	Juruquey	Vista Alegre|Eden|Villa Rufa|Caridad de Méndez|Villa Mariana|Florat	21.406604	-77.920480	1055	9400	Camagüey	Camagüey
+cu-3566067-6	La Belén	Ramírez|La Ceiba|Nadales|Sánchez Soto|Froilán Quirós|Reparto Prieto|Santa Rosa|Previsora|El Jardín|Plaza de los Héroes	21.371267	-77.932929	1323	9400	Camagüey	Camagüey
+cu-3566067-7	La Mosca	El Retiro|Versalles|El Diamante|Marquesado|Montecarlo|Cooperativa|Julio Antonio Mella|Plaza de la Caridad	21.367059	-77.900730	1074	9400	Camagüey	Camagüey
+cu-3566067-8	Modelo	Juanito|La Rubia|Las Flores|La Mascota|Imán|Montejo|Agramonte|El Potaje|San Rafael|Microdistrito Ignacio Agramonte	21.395351	-77.950704	1451	9400	Camagüey	Camagüey
+cu-3566067-9	Reparto Militar	La Esperanza|Camilo Cienfuegos|La Feria|Cooperativa|La Gloria|José San Mateo|El Diamante|Carbonera|Las Delicias|Nueva Esperanza|El Jardín|Salomé|Torre Blanca	21.359788	-77.913260	1201	9400	Camagüey	Camagüey
+cu-3566067-10	Simoni	Alturas del Cerro|San Rafael|Agramonte|Florat|Boves|Beneficiencia|9 de Abril|Plaza de los Héroes|Residencial Habana	21.393070	-77.930178	1203	9375	Camagüey	Camagüey
+cu-3566067-11	Porvenir	San Miguelito|Nadales|Vista Bella|Previsora|Montejo|Sánchez Soto	21.379019	-77.945645	1364	7688	Camagüey	Camagüey
+cu-3566067-12	La Yaba	Carbonera|La Georgina|La Gloria|Nueva Esperanza|Camilo Cienfuegos|La Esperanza	21.345368	-77.917666	1522	6132	Camagüey	Camagüey
+cu-3566067-13	Salomé	Marquesado|El Diamante|Julio Antonio Mella	21.355300	-77.899931	1060	5061	Camagüey	Camagüey
+cu-3566067-14	Lenin	Calzada a|Calzada C|Calzada B|El Tanque|San Francisco|Paco Borrero|Reparto Victoria de Girón|Lenin de la Paz|Victoria de Girón	21.407292	-77.874986	1809	4892	Camagüey	Camagüey
+cu-3566067-15	Nitrógeno	Comunidad Científica|Puerto Príncipe	21.402261	-77.895378	696	1667	Camagüey	Camagüey
+cu-3566067-16	Guanabaquilla	San Blas Este|Santayana	21.344810	-77.861058	1142	1137	Camagüey	Camagüey
+cu-3566067-17	La Matanza		21.424261	-77.903847	1078	935	Camagüey	Camagüey
+cu-3566067-18	Garrido	Alturas del Casino	21.375982	-77.906497	384	838	Camagüey	Camagüey
+cu-3566067-19	Las Delicias		21.358907	-77.926557	442	674	Camagüey	Camagüey
+cu-3566067-20	Isabel Hortensia		21.361330	-77.962036	615	549	Camagüey	Camagüey
+cu-3566067-21	Este de Camagüey		21.388843	-77.877271	837	492	Camagüey	Camagüey
+cu-3566067-22	Dos Pilares		21.364433	-77.952178	600	376	Camagüey	Camagüey
+cu-3566067-23	Tagarro		21.391846	-77.971863	620	355	Camagüey	Camagüey
+cu-3566067-24	Este de Camagüey 2		21.383770	-77.871329	474	246	Camagüey	Camagüey
+cu-3566067-25	Este de Camagüey 3		21.353123	-77.871759	425	227	Camagüey	Camagüey
+cu-3566067-26	La Estela		21.352593	-77.970534	537	189	Camagüey	Camagüey
+cu-3566067-27	La Fundición		21.428693	-77.922271	389	152	Camagüey	Camagüey
+cu-3567597-1	La Unión	Reparto Manopla|El Valle|Siboney	20.389137	-76.643638	1023	9400	Bayamo	provincia de Granma
+cu-3567597-2	Reparto Antonio Guiteras	Jesús Menéndez|Viviendas Campesinas|Reparto Carlos Manuel de Céspedes|Reparto Granma|Payares|Reparto Roberto Reyes|Reparto Pedro Pompa|Micro 5|San Juan|Plaza Interior|Plaza de la Revolución|Plaza de la Patria	20.362573	-76.629841	1986	9400	Bayamo	provincia de Granma
+cu-3567597-3	Rosa la Bayamesa	Reparto Ciro Redondo	20.382600	-76.633421	905	4775	Bayamo	provincia de Granma
+cu-3567597-4	Tamayito	Latinoamericano|Esplendor|Reparto Latinoamericano	20.384887	-76.664630	1160	2822	Bayamo	provincia de Granma
+cu-3567597-5	Mosquera	Siboney	20.399242	-76.649335	812	2163	Bayamo	provincia de Granma
+cu-3567597-6	El Almirante	La Cañada	20.338529	-76.638643	1301	1996	Bayamo	provincia de Granma
+cu-3567597-7	Azul	Reparto Ojeda	20.388683	-76.653832	493	1538	Bayamo	provincia de Granma
+cu-3567597-8	Este de Bayamo		20.381763	-76.619933	873	1194	Bayamo	provincia de Granma
+cu-3567597-9	La Pedrera	Vicente Quesada|La Cañada	20.357593	-76.650698	1010	855	Bayamo	provincia de Granma
+cu-3567597-10	La Pupa		20.406400	-76.660903	1160	502	Bayamo	provincia de Granma
+cu-3567597-11	Este de Bayamo 2		20.351344	-76.607601	911	448	Bayamo	provincia de Granma
+cu-3567597-12	Santa Isabel		20.362282	-76.665752	599	394	Bayamo	provincia de Granma
+cu-3567597-13	La Sabana		20.381760	-76.609033	760	330	Bayamo	provincia de Granma
+cu-3567597-14	Oeste de Bayamo		20.359761	-76.673558	475	177	Bayamo	provincia de Granma
+cu-3567597-15	Pozo Cuadrado		20.390129	-76.692142	300	177	Bayamo	provincia de Granma
+cu-3567869-1	Oeste de Banes		20.970207	-75.742398	497	429	Banes	Holguín
+cu-3567924-1	Atabey	Siboney|Coronela|Flores|Alturas de la Coronela|Cubanacán|La Coronela|Nuevo|Reparto Náutico|Alameda del Siboney|Versalles	23.078854	-82.462978	2035	9400	Balcón de la Lisa	La Habana
+cu-3567924-2	El Francés	San Agustín|Barbosa|Juan de Dios Fraga|Arroyo Arenas|La Coronela	23.053210	-82.473348	1936	9400	Balcón de la Lisa	La Habana
+cu-3567924-3	UCI-Novia del Mediodía	El Morado|Cruz de Piedra|La Concepción|Libertad|XX Aniversario del Granma|Valle Grande|El Cano|Villapol|Arroyo Arenas|XX Aniversario|Bello 26 – Cano - Valle Grande|El Chico|Comunidad Cruz de Piedra|Kukine|Piscina|Reparto XX Aniversario|Del 160	23.026455	-82.465646	2500	9006	Balcón de la Lisa	La Habana
+cu-3568312-1	Reparto Nuevo	Pastorita|CPA Ismael Ricondo|Los Médicos|La Rotunda|Reparto Hospital|Reparto 13 de Marzo	22.825689	-82.749065	1123	3747	Artemisa	Artemisa
+cu-3568312-2	El Chalet		22.818612	-82.779999	423	770	Artemisa	Artemisa
+cu-3568312-3	Eduardo García Lavandero	Lavandero	22.841242	-82.760528	594	304	Artemisa	Artemisa
+cu-3568312-4	Santa Rita	Badón|Las Mercedes	22.806774	-82.736310	1040	271	Artemisa	Artemisa
+cu-3568312-5	Pablo Torres		22.836165	-82.755871	303	197	Artemisa	Artemisa
+cu-3568312-6	El Cuartelito		22.817711	-82.786669	300	173	Artemisa	Artemisa
+cu-3568342-1	Armada – Aldabó	Los Pinos|Reparto Arday|Aldabó|Comunidad Cerro Pelado|Vieja Linda|Miraflores|Poey	23.060923	-82.378829	1353	9400	Arroyo Naranjo	La Habana
+cu-3568342-2	Las Cañas	Calabazar|Berenguer|Trébol|García|Nazareno	23.020668	-82.374520	1580	7045	Arroyo Naranjo	La Habana
+cu-3568342-3	Este de Arroyo Naranjo		23.049077	-82.349791	560	1281	Arroyo Naranjo	La Habana
+cu-3569175-1	Alturas de Miramar	La Sierra|Nicanor del Campo|Barrio el Fanguito|La Sierra – Almendares|Kohly|Miramar|Organopónico	23.120743	-82.418795	1514	9400	Almendares	La Habana
+cu-3569175-2	Santa Felicia	Pogolotti|Finlay|Alturas de Belén|Los Quemados|Libertad|Pogolotti – Belén – Finlay	23.085721	-82.419751	1391	9400	Almendares	La Habana
+cu-3569175-3	Querejeta	Ampliación de Almendares|Romerillo	23.098539	-82.442053	1721	8906	Almendares	La Habana
+cu-3569175-4	Miramar	Organopónico	23.115455	-82.434727	551	666	Almendares	La Habana
+cu-6956647-1	El Globo	La Esperanza	23.008936	-82.355805	998	1330	Boyeros	La Habana
+cu-6956647-2	Naroca	Sierra Maestra|Reparto Sierra Maestra	22.971717	-82.352161	741	546	Boyeros	La Habana
+cu-6956647-3	Santa Cecilia		22.986483	-82.425519	874	509	Boyeros	La Habana
+cu-6956647-4	Sur de Boyeros		22.968698	-82.362742	508	273	Boyeros	La Habana
+cu-6956647-5	Este de Boyeros		22.990563	-82.347256	711	229	Boyeros	La Habana

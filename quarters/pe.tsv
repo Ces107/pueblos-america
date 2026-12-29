@@ -1,0 +1,1167 @@
+id	name	others	lat	lon	radius	houses	city	region
+pe-3690654-1	Oeste de Yurimaguas		-5.905263	-76.114613	1307	9400	Yurimaguas	Loreto
+pe-3690654-2	Oeste de Yurimaguas 2		-5.891238	-76.121997	1215	7224	Yurimaguas	Loreto
+pe-3691148-1	Las Malvinas	Andrés Araujo Morán|José Lishner Tudela|Salamanca	-3.559349	-80.432865	1856	5190	Tumbes	Tumbes
+pe-3691148-2	Pampa Grande	Las Flores	-3.588884	-80.446939	826	2466	Tumbes	Tumbes
+pe-3691148-3	Pedro el Viejo		-3.588224	-80.436251	658	693	Tumbes	Tumbes
+pe-3691175-1	Asentamiento Humano San Luis	Aahh Armando Villanueva del Campo|Nuevo Golf|Palmeras del Golf	-8.131898	-79.028013	1347	9400	Trujillo	La Libertad
+pe-3691175-2	Buenos Aires	Vista Alegre|Los Rosales de San Luis|Víctor Larco Herrera|San Andres 5ta Etapa|Pueblo Joven San Vicente de Paul	-8.141563	-79.052950	1259	9400	Trujillo	La Libertad
+pe-3691175-3	La Esperanza		-8.059192	-79.055173	1029	9400	Trujillo	La Libertad
+pe-3691175-4	Las Casuarinas	Santo Dominguito|Villa del Contador|Pueblo Joven el Bosque|CUI el Prisma|Villa Santa María|Torres de Quevedo	-8.116780	-79.013962	1215	9400	Trujillo	La Libertad
+pe-3691175-5	Molino	Comercio	-8.099232	-79.016508	1020	9400	Trujillo	La Libertad
+pe-3691175-6	Norte de Trujillo	Santa Inés	-8.094428	-79.032272	1104	9400	Trujillo	La Libertad
+pe-3691175-7	Norte de Trujillo 2		-8.080762	-79.010124	952	9400	Trujillo	La Libertad
+pe-3691175-8	Norte de Trujillo 3		-8.082343	-78.999253	880	9400	Trujillo	La Libertad
+pe-3691175-9	Norte de Trujillo 4		-8.071255	-79.063130	927	9400	Trujillo	La Libertad
+pe-3691175-10	Norte de Trujillo 5		-8.071035	-79.050353	894	9400	Trujillo	La Libertad
+pe-3691175-11	Norte de Trujillo 6		-8.073318	-79.035404	887	9400	Trujillo	La Libertad
+pe-3691175-12	Norte de Trujillo 7		-8.061753	-79.044618	976	9400	Trujillo	La Libertad
+pe-3691175-13	Oeste de Trujillo		-8.065044	-79.075867	1097	9400	Trujillo	La Libertad
+pe-3691175-14	San Isidro 2ª Etapa	El Progreso|Condominio Andalucia|Residencial Sol de Villa	-8.086141	-79.052556	1269	9400	Trujillo	La Libertad
+pe-3691175-15	Santa Inés	Covicorti|San Isidro 2ª Etapa|Los Brillantes de Mansiche|Condominio María José|Condominio Puerta del Mar|Condominio Residencial los Cedros|Residencial Sol de Villa	-8.102801	-79.044314	1300	9400	Trujillo	La Libertad
+pe-3691175-16	Semi-rústico el Bosque	Pueblo Joven el Bosque|Santo Dominguito|Villa del Contador|Santa Rosa|Pesqueda|Nuevo Barraza|Urbanización el Bosque|Villa Santa María|CUI el Prisma|Los Jardines de Barraza|Torres de Quevedo	-8.110224	-79.001635	1416	9400	Trujillo	La Libertad
+pe-3691175-17	Víctor Larco Herrera	Covicorti|Super 43	-8.122974	-79.043565	1312	9400	Trujillo	La Libertad
+pe-3691175-18	Norte de Trujillo 8		-8.049961	-79.074470	1345	9373	Trujillo	La Libertad
+pe-3691175-19	Pesqueda	Libertad	-8.095491	-79.002505	1093	8893	Trujillo	La Libertad
+pe-3691175-20	Norte de Trujillo 9		-8.046264	-79.052800	1264	8304	Trujillo	La Libertad
+pe-3691175-21	Norte de Trujillo 10		-8.089547	-79.014831	944	7504	Trujillo	La Libertad
+pe-3691175-22	Norte de Trujillo 11		-8.063821	-78.982908	1014	7488	Trujillo	La Libertad
+pe-3691175-23	Norte de Trujillo 12		-8.065328	-79.033103	828	6972	Trujillo	La Libertad
+pe-3691175-24	Huanchaquito Alto	Villa los Ángeles|Sol de Chan Chan II	-8.086226	-79.084069	1732	6877	Trujillo	La Libertad
+pe-3691175-25	Curva de Sun		-8.144980	-79.007657	1727	5090	Trujillo	La Libertad
+pe-3691175-26	Norte de Trujillo 13		-8.073087	-79.016541	528	2811	Trujillo	La Libertad
+pe-3691175-27	San Francisco	Huanchaquito Bajo|Santa Julia|Sol de Huanchaco II	-8.101826	-79.104947	1170	2701	Trujillo	La Libertad
+pe-3691175-28	Libertad		-8.088386	-78.992749	455	1644	Trujillo	La Libertad
+pe-3691175-29	Sur de Trujillo		-8.151254	-79.044306	693	1447	Trujillo	La Libertad
+pe-3691175-30	Conache		-8.124166	-78.949424	1138	1266	Trujillo	La Libertad
+pe-3691175-31	Nuevo Barraza	Los Jardines de Barraza|Sauces de Barraza	-8.110393	-78.985811	1232	1236	Trujillo	La Libertad
+pe-3691175-32	Oeste de Trujillo 2		-8.059206	-79.084937	558	1092	Trujillo	La Libertad
+pe-3691175-33	Oeste de Trujillo 3		-8.057602	-79.092155	633	833	Trujillo	La Libertad
+pe-3691175-34	Sur de Trujillo 2		-8.193735	-78.980109	425	819	Trujillo	La Libertad
+pe-3691175-35	Villa del Mar		-8.099415	-79.063342	629	813	Trujillo	La Libertad
+pe-3691175-36	Este de Trujillo		-8.081104	-78.980096	790	735	Trujillo	La Libertad
+pe-3691175-37	El Reposo		-8.004553	-79.073986	541	602	Trujillo	La Libertad
+pe-3691175-38	El Sol del Tablazo		-8.047060	-79.119062	601	555	Trujillo	La Libertad
+pe-3691175-39	Oeste de Trujillo 4		-8.066990	-79.091533	762	529	Trujillo	La Libertad
+pe-3691175-40	Pampas de San Juan		-8.130479	-78.938079	458	476	Trujillo	La Libertad
+pe-3691175-41	Oeste de Trujillo 5		-8.098973	-79.056770	312	457	Trujillo	La Libertad
+pe-3691175-42	Este de Trujillo 2		-8.122063	-78.916628	662	387	Trujillo	La Libertad
+pe-3691175-43	Este de Trujillo 3		-8.132200	-78.995634	692	376	Trujillo	La Libertad
+pe-3691175-44	Norte de Trujillo 14		-8.047650	-79.023355	380	335	Trujillo	La Libertad
+pe-3691175-45	Oeste de Trujillo 6		-8.135022	-79.065770	455	325	Trujillo	La Libertad
+pe-3691175-46	Santa Victoria		-8.109831	-78.934780	490	300	Trujillo	La Libertad
+pe-3691175-47	Norte de Trujillo 15		-8.034461	-79.041929	596	294	Trujillo	La Libertad
+pe-3691175-48	Norte de Trujillo 16		-8.046977	-78.985939	498	293	Trujillo	La Libertad
+pe-3691175-49	San Pachusco		-8.105242	-78.925237	539	282	Trujillo	La Libertad
+pe-3691175-50	Santo Domingo		-8.103327	-78.912252	306	241	Trujillo	La Libertad
+pe-3691175-51	Sur de Trujillo 3		-8.205025	-78.985052	443	177	Trujillo	La Libertad
+pe-3691175-52	Barraza		-8.110447	-78.971754	300	171	Trujillo	La Libertad
+pe-3691175-53	Sur de Trujillo 4		-8.192148	-78.969036	300	166	Trujillo	La Libertad
+pe-3691348-1	9 de Octubre		-9.286656	-75.988247	1109	3311	Tingo María	Huánuco
+pe-3691348-2	Brisas del Huagalla		-9.316585	-76.001198	762	1430	Tingo María	Huánuco
+pe-3691348-3	Supte San Jorge		-9.290923	-75.976740	791	1012	Tingo María	Huánuco
+pe-3691348-4	Buenos Aires		-9.321916	-75.995189	494	570	Tingo María	Huánuco
+pe-3691674-1	Cieneguillo Centro	José Santiago Zapata Silva|Jorge Basadre|Asentamiento Humano 15 de Marzo|Nuevo Porvenir|Pilar Nores|Asentamiento Humano Santa Teresita|Asentamiento Humano Jesus Maria|Asentamiento Humano 9 de Octubre	-4.903178	-80.672426	1163	9400	Sullana	Piura
+pe-3691674-2	Francisco Bolognesi	Pilar Nores|José Carlos Mariátegui|Asentamiento Humano el Obrero|Salaverry|Fernando Belaúnde Terry|4 de Noviembre|Centro Poblado Barrio Buenos Aires|Asentamiento Humano 9 de Octubre|Enrique López Albújar 2ª Etapa	-4.910145	-80.683967	1211	9400	Sullana	Piura
+pe-3691674-3	Ventarrones	La Cola del Alacrán|Santa Rosa|Jardín|Fernando Belaúnde Terry|Francisco Bolognesi|Ramiro Prialé|José Carlos Mariátegui|Pilar Nores|Salaverry|Pedro Silva Arévalo|Hacienda Bocana|Bancaria|4 de Noviembre|Centro Poblado Barrio Leticia|Enrique López Albújar 1ª Etapa|Enrique López Albújar 2ª Etapa|Plaza Bolognesi	-4.907702	-80.699126	1419	9400	Sullana	Piura
+pe-3691674-4	Nuevo Sullana	Pedro Silva Arévalo|Ramiro Prialé|Hacienda la Capilla|Villa Monterrico	-4.906006	-80.719484	1447	7266	Sullana	Piura
+pe-3691674-5	Pilar Nores	Villa María	-4.918394	-80.664105	1235	4408	Sullana	Piura
+pe-3691674-6	Yanacones	Las Colinas del Chira|Enrique López Albújar 2ª Etapa	-4.923885	-80.694105	1191	1731	Sullana	Piura
+pe-3691674-7	Nuevo Porvenir		-4.892213	-80.667501	397	1094	Sullana	Piura
+pe-3691674-8	Este de Sullana		-4.881823	-80.671395	381	918	Sullana	Piura
+pe-3691674-9	El Cucho		-4.869143	-80.659549	904	860	Sullana	Piura
+pe-3691674-10	Las Colinas del Chira		-4.930014	-80.701971	580	676	Sullana	Piura
+pe-3692462-1	Cabo López		-3.784022	-73.273147	1503	9400	San Juan	Loreto
+pe-3692462-2	Sur de San Juan		-3.793653	-73.300072	1564	8178	San Juan	Loreto
+pe-3692462-3	Rumococha		-3.776843	-73.307430	1297	3499	San Juan	Loreto
+pe-3693345-1	José Olaya	Edwin Díaz Paredes|Nueve de Abril|Juan Pablo II	-8.364574	-74.557677	1201	9400	Pucallpa	Ucayali
+pe-3693345-2	Juan Carlos Chino Mori	Rumbo Al Futuro	-8.404356	-74.551646	1093	9400	Pucallpa	Ucayali
+pe-3693345-3	La Hoyada	Nuevo Belén|El Arenal|Santa Marta|Fray Martín	-8.367672	-74.530925	1218	9400	Pucallpa	Ucayali
+pe-3693345-4	La Perla	Bena Jema|La Paz|Asentamiento Humano John Hopkins|Las Palmeras|Corazón de Yarina|Las Lomas de la Molina|La Nueva Era	-8.363751	-74.587535	1278	9400	Pucallpa	Ucayali
+pe-3693345-5	Lagunas de Manantay	Nuevo Manantay|Brisas de Manantay|Rumbo Al Futuro|17 de Setiembre|Ángeles de Manantay|26 de Enero	-8.420743	-74.551031	1245	9400	Pucallpa	Ucayali
+pe-3693345-6	Los Frutales	Micaela Bastidas|Yarinacocha|Villa de la PNP	-8.382541	-74.555436	1129	9400	Pucallpa	Ucayali
+pe-3693345-7	Luz Divina	La Gran Vía|Ángeles de Manantay|Grimanesa Paredes de Nitzuma	-8.425171	-74.565124	1445	9400	Pucallpa	Ucayali
+pe-3693345-8	Miraflores	Nueva Esperanza|Fray Martín|Nuevo Paraíso|José Olaya	-8.370468	-74.544806	986	9400	Pucallpa	Ucayali
+pe-3693345-9	San Rafael II Etapa	Primavera	-8.405146	-74.563907	1123	9400	Pucallpa	Ucayali
+pe-3693345-10	Los Rosales	Los Jardines|Las Alamedas|San Francisco|El Bosque|Pedro Portillo|Ulises Reátegui|Seis de Julio|Flor de Lupuna|Úsares del Perú|Juan Pablo II|Edwin Díaz Paredes|Nueve de Abril|José Sanchez Carrión	-8.374070	-74.568823	1254	9169	Pucallpa	Ucayali
+pe-3693345-11	El Triunfo	Carlos Acho Mego|Shinambari	-8.382383	-74.588404	1316	7912	Pucallpa	Ucayali
+pe-3693345-12	Municipal	Isabel la Católica|La Florida|Nuevo Magdalena	-8.413263	-74.577768	1338	7434	Pucallpa	Ucayali
+pe-3693345-13	Agustín Cáuper Videyra	Federico Basadre	-8.394167	-74.570813	1238	6686	Pucallpa	Ucayali
+pe-3693345-14	Nuevo Magdalena	23 de Julio	-8.399389	-74.590474	1245	6510	Pucallpa	Ucayali
+pe-3693345-15	Las Mercedes	Micaela Bastidas	-8.393246	-74.552828	872	4652	Pucallpa	Ucayali
+pe-3693345-16	Abancay	Yarinacocha|Bellavista	-8.383809	-74.544987	663	3564	Pucallpa	Ucayali
+pe-3693345-17	Norte de Pucallpa		-8.359729	-74.541554	827	2525	Pucallpa	Ucayali
+pe-3693345-18	Nuestra Señora de Guadalupe		-8.410506	-74.541504	484	695	Pucallpa	Ucayali
+pe-3693345-19	La Nueva Era		-8.351126	-74.587651	392	515	Pucallpa	Ucayali
+pe-3693345-20	Sur de Pucallpa		-8.436747	-74.543538	331	222	Pucallpa	Ucayali
+pe-3693528-1	La Molina	AA.HH. el Rosal|Los Angeles|Los Geranios|Las Dalias|Ollanta Humala|Asentamiento Huamno el Rosal|Villa Jardín|Los Olivos|La Molina 1ª Etapa|CE Tercera Etapa|Mónica Zapata|Santa Margarita|Asentamiento Humano la Florida|Alto Sol|San Isidro|AA.HH. los Pinos|Néstor Martos Garridos|AA.HH. Manuel Seones Corrales|Asentamiento Huamno los Claveles|Asentamiento Humano las Dalias|Asentamiento Humano los Pinos|Los Jardines Ex Corp Piura|Santa Margarita 3ª Etapa	-5.159595	-80.658060	1110	9400	Piura	Piura
+pe-3693528-2	La Península	San Juan de Coscomba|Los Álamos|Los Polvorines|San José Obrero|Señor de los Milagros|7 de Junio|Granja San Gotardo|Nuevo Porvenir|Alfonso Ugarte|Javier Herauld|San Juan Bosco I|La Victoria|Susana Higushi de Fujimori|Túpac Amaru 1ª Etapa|Jorge Chávez 1ª Etapa|Túpac Amaru 2ª Etapa|31 de Enero|Túpac Amaru 3ª Etapa Sector 3|Buenos Aires	-5.209615	-80.656147	1425	9400	Piura	Piura
+pe-3693528-3	La Primavera	Señor de los Milagros|Los Naranjos|San Valentín|María Goretti|La Primavera 3ª Etapa|Tacalá Etapa I|San Antonio|Los Rosales de Miraflores|Villa del Norte|Tacalá|Tacalá 2ª Etapa|Pecuario|Cossío del Pomar|Puerta del Sol|Víctor Raúl Haya de la Torre|Upis Villa las Arenas del Triunfo|Asentamiento Humano los Almendros|Almirante Miguel Grau 1ª Etapa|Urbanización el Bosque|Felipe Cossío del Pomar 1ª Etapa|Apazco|Sol de Miraflores|Los Algarrobos|Urbanización 15 de Setiembre	-5.184477	-80.607029	1525	9400	Piura	Piura
+pe-3693528-4	Los Algarrobos	Juan Valer Sandoval|Los Avitoles|Néstor Martos Garridos|Los Bancarios|Villa Jardín|Hermanos Carcamo|Los Algarrobos 6ª Etapa|Los Jardines|Los Sauces|Los Jazmines|Los Educadores|Las Magnolias|Los Jardines Ex Corp Piura|Bello Horizonte|4 de Octubre|Los Algarrobos 5ª Etapa|AA.HH. los Pinos|Óscar Miranda|Los Olivos|Entel Perú|Upis Villa Miranda|Los Algarrobos 2ª Etapa|Las Mercedes|Los Algarrobos 4ª Etapa|AA.HH. el Rosal|AA.HH. Manuel Seones Corrales|Asentamiento Huamno los Claveles|Santa Margarita|Los Médanos del Chipe|Los Geranios|Las Lomas del Chipe|San Isidro|21 de Agosto|28 de Julio|Asentamiento Humano los Pinos|Asentamiento Humano la Florida|Las Dalias|Asentamiento Huamno el Rosal|Los Algarrobos 3ª Etapa|Los Algarrobos 1ª Etapa|La Molina 1ª Etapa|Los Jardines 2ª Etapa Avifap|Ignacio Merino 1ª Etapa|Jardines de Avifap	-5.170572	-80.652561	1282	9400	Piura	Piura
+pe-3693528-5	Los Jardines	Nuevo Amanecer|Upis Valle Sol|Upis las Palmeras|Puerta del Sol|Las Mercedes|Nuevo Castilla|Nuevo Talarita y sus Jazmines|Upis Jardines Norteños|Villa del Norte|Ciudad del Niño|San Antonio|Los Médanos|Otro Sol y Campo|Upis Villa las Arenas del Triunfo|Asentamiento Humano los Almendros|Almirante Miguel Grau 1ª Etapa|Asociación Nuevo Alto Perú	-5.198063	-80.595583	1207	9400	Piura	Piura
+pe-3693528-6	Nuestra Señora de Fatima	Ricardo Jáuregui|Urbinización Piura|Los Ficus|Enrique López Albújar|Alfonso Ugarte|Ignacio Merino|San José|Las Mercedes|César Vallejo|Consuelo de Velasco|11 de Abril|Los Heraldos|Granja San Gotardo|Santa Julia|Santa Rosa|Magisterial|Los Ficus 2ª Etapa|San José Obrero|Jorge Chávez 1ª Etapa|Los Ficus 1ª Etapa|Los Tallanes|Túpac Amaru 2ª Etapa|Túpac Amaru 1ª Etapa|Urbanizaciòn los Bancarios|31 de Enero|Túpac Amaru 3ª Etapa Sector 3|Residencial Piura|Urbanización el Chilcal|Condominio Centrika|Condominio Alameda Santa Ana	-5.193480	-80.652752	1175	9400	Piura	Piura
+pe-3693528-7	Nuevo Amanecer	San Judas Tadeo|Alto Piura - Menorca|Villa la Rinconada V|CE Tercera Etapa|Asentamiento Humano las Dalias|Paseo de la Rinconada|Asentamiento Humano la Molina II|Villa del Sol|Las Dalias|Santa Margarita|Las Colinas del Chipe|Santa Margarita 3ª Etapa|Urbanización la Planicie II|Urbanización la Planicie|Alto Sol|Urbanización la Rinconada	-5.159042	-80.671048	1367	9400	Piura	Piura
+pe-3693528-8	San Román	San Ramón|El Trebol|Ignacio Merino|Mariscal Tito|Los Jardines Avifap|Santa Ana|Las Casuarinas|Magisterial|Angamos|San Felipe|Ignacio Merino 2ª Etapa|Las Mercedes|Urbanizaciòn los Bancarios|San José|Los Algarrobos|Bello Horizonte|Clarke|Hermanos Carcamo|San Eduardo|Vicus|Ignacio Merino 1ª Etapa|Urbinización Piura|Los Algarrobos 3ª Etapa|Los Algarrobos 1ª Etapa|21 de Agosto|Urbanización el Trébol|Parque Buenos Aires|Urbanización el Chilcal|Residencial Piura|NA33|Condominio Ceibos|Condominio Centrika|Condominio las Arenas|Jardines de Avifap|Residencial Grau|Condominio Antonio Raimondi|Condominio Alameda Santa Ana	-5.183215	-80.641081	1443	9400	Piura	Piura
+pe-3693528-9	Upis San Gabriel Arcángel	Ciudad del Niño|Arenas de Triunfo|Asociación Nuevo Alto Perú|Urbanización la Campiña de Piura	-5.203006	-80.579808	1495	9400	Piura	Piura
+pe-3693528-10	Virgen del Carmen	Sol Naciente|Madre Teresa de Calcuta|Asentamiento Humano Alas Peruanas|Ciudad del Niño|Villa Universitaria|Asentamiento Humano Violeta Ruesta|Villa California|Valle de la Esperanza|Las Mercedes|Nuevo Horizonte|Ricardo Palma|Los Médanos|Asentamiento Humano Puerta del Sol|Valle de la Esperanza 1ª Etapa|Valle de la Esperanza 2ª Etapa|Felipe Cossío del Pomar 2ª Etapa|Asociación Nuevo Alto Perú	-5.189106	-80.583310	1071	9400	Piura	Piura
+pe-3693528-11	Nuevo Horizonte	Otro Quebrada del Gallo|Ricardo Palma|Otro San Isidro del Carmen|Valle de la Esperanza|Felipe Cossío del Pomar|Pecuario|Otro Vista Alegre|Quebrada el Gallo|Villa Universitaria|Tacalá|Villa California|Cossío del Pomar|Los Médanos|Madre Teresa de Calcuta|Tacalá Etapa I|Sol Naciente|Virgen del Carmen|Asentamiento Humano Violeta Ruesta|Asentamiento Humano Alas Peruanas|Valle de la Esperanza 2ª Etapa|Valle de la Esperanza 1ª Etapa|Felipe Cossío del Pomar 2ª Etapa|Felipe Cossío del Pomar 1ª Etapa	-5.178093	-80.589747	1409	9328	Piura	Piura
+pe-3693528-12	Juan Pablo II	Calixto Balarezo Ortiz|Las Brisas|Campo Ferial|Sánchez Arteaga|Chiclayito|El Indio 2ª Etapa|Villa California|Los Monteros|Campo Polo|Independencia|Upis Villa Río|El Indio|28 de Julio|San Bernardo	-5.223382	-80.619941	1661	9102	Piura	Piura
+pe-3693528-13	La Victoria	Chavín de Huántar|San Juan Bosco I|Manuel Scorza|Nuevo Porvenir|Coscomba Alta|Antonio Raymondi|San Pedro|Alberto Temple Seminario|Héroes del Cenepa|Jose Basadre|San Juan Bosco II|Javier Herauld|Andrés Avelino Cáceres|Fundo Bosco|Señor de los Milagros|José María Arguedas|La Laguna Azul|José María Escrivá de Balaguer|Las Palmeras|José Olaya|Coscomba Norte|José Joaquín Inclán|Susana Higushi de Fujimori|Almirante Miguel Grau|Víctor Raúl Haya de la Torre|Los Polvorines|Rómulo León Zaldívar|Hacienda la Unión|Consuelo de Velasco|Los Titanes|San Juan de Coscomba|Granja San Gotardo|San José Obrero|Asociación de Vivienda el Faique|1 de Agosto|31 de Enero|Los Titanes 2ª Etapa|18 de Mayo|6 de Septiembre	-5.206579	-80.642135	1181	8801	Piura	Piura
+pe-3693528-14	Las Palmeras	Chiclayito|Villa California|Upis Villa Río|Hacienda Monteverde|Los Monteros|Juan Pablo II|Campo Ferial|San Bernardo|Residencial Monteverde|Condominio Veranda	-5.224557	-80.632563	1363	7058	Piura	Piura
+pe-3693528-15	Upis Monterrico	La Nueva Providencia|Fundo Granja Sur|Los Almendros|Fundo la Victoria|Los Universitarios|Los Rosales|Las Gardenias|Hacienda Santa Isabel|Vista Alegre|La Providencia|Los Tamarindos|Los Cedros|Los Almendros Sur|Los Corales|Los Abogados|Lourdes|Los Geranios|Santa Maria del Pinar|Villa del Periodista|Rinconada del Sol|Loma Blanca|Valle Alto|Vicus|Las Dunas|San Eduardo|Asociación Loma Alta|Los Cocos del Chipe|Villa Real|Miraflores|Los Médanos del Chipe|Los Ejidos del Norte|Brisas de Miraflores|San Felipe|Los Jardines Avifap|Las Mercedes|Universitaria|Urbanización la Molina|Urbanización la Providencia|Urbanización el Golf|Urbanización la Ribera|Garden 360|Fundo San Pedro|Quinta Ana María|Condominio Ceibos|Condominio Aurora Park|Condominio Palmeras del Chipe|Condominio los Ciruelos|Condominio las Arenas|Jardines de Avifap|Condominio Antonio Raimondi|Condominio Isla del Campo|Condominio Bianco	-5.164596	-80.628416	1969	6848	Piura	Piura
+pe-3693528-16	Coscomba Sur	Los Álamos|San Juan de Coscomba|Buenos Aires|La Legua|Plaza Principal de la Legua	-5.222364	-80.659877	1624	5758	Piura	Piura
+pe-3693528-17	Ejidos de Huan	Acapulco House|Ejidos de Mariposa	-5.135799	-80.636910	1569	2362	Piura	Piura
+pe-3693528-18	San Sebastián	El Gredal	-5.282318	-80.612714	1001	1314	Piura	Piura
+pe-3693528-19	Los Altos de Castilla		-5.148082	-80.571599	376	1163	Piura	Piura
+pe-3693528-20	Upis Colinas de Castilla	Las Colinas de Piura|El Dieciocho|Asentamiento Humano Puerta del Sol	-5.180877	-80.575243	557	1096	Piura	Piura
+pe-3693528-21	Pampa Chabela	Otro Sol y Campo|San Juan de More|Upis Jardines Norteños	-5.212087	-80.593791	738	979	Piura	Piura
+pe-3693528-22	Los Robles	Praderas II Piura|Sol de Cartagena	-5.144284	-80.672982	903	948	Piura	Piura
+pe-3693528-23	Río Seco		-5.140575	-80.609425	827	790	Piura	Piura
+pe-3693528-24	Alameda las Palmeras	Villa Jerusalén|Villa Monterrico|Villa las Mercedes	-5.175280	-80.555915	547	658	Piura	Piura
+pe-3693528-25	Mi Cautivo	Villa las Mercedes	-5.173693	-80.550004	657	610	Piura	Piura
+pe-3693528-26	Santa Rosa de Cuevín		-5.229573	-80.585929	753	540	Piura	Piura
+pe-3693528-27	Miraflores	Brisas de Miraflores	-5.166667	-80.607614	674	539	Piura	Piura
+pe-3693528-28	Este de Piura		-5.217469	-80.584404	540	388	Piura	Piura
+pe-3693528-29	Señor Cautivo de Ayabaca	Puente las Monjas	-5.145905	-80.693565	870	314	Piura	Piura
+pe-3693528-30	Norte de Piura		-5.167229	-80.600396	534	293	Piura	Piura
+pe-3693528-31	Los Corales II		-5.147330	-80.647626	321	267	Piura	Piura
+pe-3693528-32	Este de Piura 2		-5.227465	-80.573561	838	254	Piura	Piura
+pe-3693528-33	Este de Piura 3		-5.188173	-80.570379	322	158	Piura	Piura
+pe-3694112-1	Marko Jara	La Molina|Ciudad Roja del Pescador|San Isidro|Los Jazmines|Las Mercedes|San Francisco|Hermanos Cárcamo|Ciudad Blanca del Pescador|Tablazo|San Martín|5 de Febrero|Hermanos Carcamos II etapa	-5.098284	-81.095034	1546	9400	Paita	Piura
+pe-3694112-2	San Martín		-5.107318	-81.113670	1369	8697	Paita	Piura
+pe-3694178-1	Sur de Pacasmayo		-7.419702	-79.561548	602	612	Pacasmayo	La Libertad
+pe-3694564-1	Los Algarrobos	Barrio de Calvario	-6.049111	-76.973239	1853	9400	Moyobamba	San Martín
+pe-3694564-2	Lluyllucucha		-6.025547	-76.987066	1227	3438	Moyobamba	San Martín
+pe-3694564-3	Santa Clara		-6.032553	-76.960464	799	1873	Moyobamba	San Martín
+pe-3694564-4	Indañe		-6.047549	-76.991977	857	645	Moyobamba	San Martín
+pe-3694564-5	Norte de Moyobamba		-6.022144	-76.970552	537	459	Moyobamba	San Martín
+pe-3694814-1	Jardines del Milagro		-8.017066	-79.068317	1219	8633	El Milagro	La Libertad
+pe-3694814-2	Este de El Milagro		-8.021078	-79.054844	932	3206	El Milagro	La Libertad
+pe-3695754-1	Oeste de Lambayeque		-6.712865	-79.922057	950	2145	Lambayeque	Lambayeque
+pe-3695754-2	Este de Lambayeque		-6.712294	-79.895827	641	1257	Lambayeque	Lambayeque
+pe-3695754-3	Mocce		-6.685940	-79.905324	594	633	Lambayeque	Lambayeque
+pe-3695754-4	Sol de la Alameda Real II	Sol de la Alameda Real|Alameda Real	-6.693940	-79.894076	538	581	Lambayeque	Lambayeque
+pe-3695754-5	Sol de Lambayeque	Sol de Lambayeque II|Urb. la Alameda Real	-6.703584	-79.892564	300	294	Lambayeque	Lambayeque
+pe-3696150-1	Monte Grande	Santa Teresita	-5.716908	-78.796189	1983	9400	Jaén	Cajamarca
+pe-3696150-2	El Arenal		-5.693104	-78.806426	1660	7005	Jaén	Cajamarca
+pe-3696150-3	Oeste de Jaén		-5.708502	-78.821377	942	2711	Jaén	Cajamarca
+pe-3696150-4	Oeste de Jaén 2		-5.715538	-78.822397	816	1039	Jaén	Cajamarca
+pe-3696183-1	Norte de Iquitos		-3.734598	-73.250727	962	9400	Iquitos	Loreto
+pe-3696183-2	Norte de Iquitos 2		-3.722707	-73.258406	1123	9400	Iquitos	Loreto
+pe-3696183-3	Oeste de Iquitos		-3.733862	-73.263254	1045	9400	Iquitos	Loreto
+pe-3696183-4	Punchana		-3.723415	-73.246210	973	9400	Iquitos	Loreto
+pe-3696183-5	Oeste de Iquitos 2		-3.758730	-73.273875	1221	8565	Iquitos	Loreto
+pe-3696183-6	Bellavista Nanay		-3.713004	-73.244337	1218	8387	Iquitos	Loreto
+pe-3696183-7	Oeste de Iquitos 3		-3.748464	-73.262593	1035	7981	Iquitos	Loreto
+pe-3696183-8	Cabo López	Nuevo Campeón|San Andrés	-3.772419	-73.265938	1236	7617	Iquitos	Loreto
+pe-3696183-9	Norte de Iquitos 3		-3.734060	-73.241021	611	1636	Iquitos	Loreto
+pe-3696183-10	Padre Cocha		-3.699640	-73.280153	804	1053	Iquitos	Loreto
+pe-3696183-11	Santo Tomás	Lupunillo	-3.692267	-73.253570	1091	684	Iquitos	Loreto
+pe-3696183-12	Oeste de Iquitos 4		-3.730276	-73.272782	351	592	Iquitos	Loreto
+pe-3696183-13	Isla Iquitos	Progreso	-3.732031	-73.231506	888	362	Iquitos	Loreto
+pe-3696183-14	San José		-3.769728	-73.242290	470	330	Iquitos	Loreto
+pe-3696183-15	Manacamiri		-3.716918	-73.284846	486	284	Iquitos	Loreto
+pe-3696183-16	Sur de Iquitos		-3.787852	-73.255957	458	245	Iquitos	Loreto
+pe-3696378-1	Marian	Huanchac|Cantú|Nuevo Pinar|Nueva Florida|San Miguel|Nicrupampa|Bellapampa|Shancayan|Condominio el Pinar|Urbanización el Mirador	-9.518101	-77.512463	1568	9400	Huaraz	Ancash
+pe-3696378-2	Tacllan	Huacapampa|Villón Alto|Río Seco|Challhua|Makanaquipampa|Belén|Villasol|8 de Diciembre|Urbanización la Soledad|Urbanización el Pedregal	-9.541437	-77.528169	1379	9400	Huaraz	Ancash
+pe-3696378-3	Buena Vista	Nuevo Paraíso|Cochac|Los Olivos|Vista Alegre|Chua Bajo|Parque San Gerónimo|Patay	-9.523361	-77.541476	1053	4411	Huaraz	Ancash
+pe-3696378-4	Jinua	Huanchac	-9.498483	-77.512600	963	1248	Huaraz	Ancash
+pe-3696378-5	Ichoca	Cantú	-9.528308	-77.499187	815	688	Huaraz	Ancash
+pe-3696378-6	Bellapampa		-9.532201	-77.517943	322	646	Huaraz	Ancash
+pe-3696378-7	Paccha		-9.515486	-77.554427	621	561	Huaraz	Ancash
+pe-3696378-8	Unchus		-9.522108	-77.494982	613	526	Huaraz	Ancash
+pe-3696378-9	Sur de Huaraz		-9.550471	-77.538810	488	485	Huaraz	Ancash
+pe-3696378-10	Atipayan	Huauyahuillca|Urpay	-9.535523	-77.561767	659	448	Huaraz	Ancash
+pe-3696378-11	Eslabon	Urpay	-9.536074	-77.554672	576	412	Huaraz	Ancash
+pe-3696378-12	Pongor		-9.506662	-77.550220	784	393	Huaraz	Ancash
+pe-3696378-13	Quenuayoc		-9.524220	-77.555821	496	344	Huaraz	Ancash
+pe-3696378-14	Sur de Huaraz 2		-9.557540	-77.540419	473	266	Huaraz	Ancash
+pe-3696378-15	Oeste de Huaraz		-9.529490	-77.549008	447	264	Huaraz	Ancash
+pe-3696378-16	Sur de Huaraz 3		-9.565691	-77.538457	558	179	Huaraz	Ancash
+pe-3696417-1	Fonavi 3	Residencial San Fransisco II	-9.911619	-76.238584	1152	9400	Huánuco	Huánuco
+pe-3696417-2	Los Carrizales	Fonavi I|Plazuela San Sebastián|Residencial Templo|Loma Blanca|Conjunto Habitacional Fonavi I	-9.936929	-76.251061	992	9400	Huánuco	Huánuco
+pe-3696417-3	Los Jazmines	Fonavi 3|Conjunto Habitacional Fonavi II|Torres Templo 2|Residencial San Fransisco II	-9.920230	-76.229473	1193	9400	Huánuco	Huánuco
+pe-3696417-4	Marabamba	Los Carrizales|Pilcomozo|Heroes del Cenepa|Pichipampa Grande|Residencial Templo	-9.946394	-76.259252	1532	9400	Huánuco	Huánuco
+pe-3696417-5	Paucarbamba	Fonavi I|Plaza Mayor de Amarilis|Amarilís|Plazuela San Sebastián|Conjunto Habitacional Fonavi I|Conjunto Habitacional Fonavi 4	-9.944304	-76.240625	1034	9400	Huánuco	Huánuco
+pe-3696417-6	La Esperanza	Jancao|La Pedrosa|San Andrés|Chunapampa|Ayajamana	-9.897370	-76.216466	1706	9050	Huánuco	Huánuco
+pe-3696417-7	Loma Blanca	Sector C	-9.922586	-76.249637	984	8371	Huánuco	Huánuco
+pe-3696417-8	Cayhuayna	Potracancha|Killa Rumi	-9.970392	-76.249146	1269	6513	Huánuco	Huánuco
+pe-3696417-9	Este de Huánuco		-9.932382	-76.228994	365	593	Huánuco	Huánuco
+pe-3696417-10	Matamarca		-9.911380	-76.198276	904	445	Huánuco	Huánuco
+pe-3696417-11	Kotosh		-9.926588	-76.285182	874	324	Huánuco	Huánuco
+pe-3696417-12	El Tingo	Yacutoma	-9.935740	-76.269778	346	209	Huánuco	Huánuco
+pe-3696417-13	Cachuna		-9.920222	-76.193204	425	174	Huánuco	Huánuco
+pe-3696509-1	Chochoconda		-7.818425	-78.030082	1314	3987	Huamachuco	La Libertad
+pe-3697033-1	Campoverde		-6.626210	-79.784914	986	3740	Ferreñafe	Lambayeque
+pe-3697033-2	Pueblo Nuevo		-6.638883	-79.801591	668	1691	Ferreñafe	Lambayeque
+pe-3698105-1	Oeste de Chulucanas		-5.106079	-80.172812	403	477	Chulucanas	Piura
+pe-3698105-2	Norte de Chulucanas		-5.084052	-80.154650	307	460	Chulucanas	Piura
+pe-3698105-3	Cruz de Campanas		-5.115424	-80.146647	692	181	Chulucanas	Piura
+pe-3698105-4	Norte de Chulucanas 2		-5.078905	-80.152396	364	162	Chulucanas	Piura
+pe-3698304-1	2 de Mayo	Santo Domingo|21 de Abril	-9.064101	-78.576808	1029	9400	Chimbote	Ancash
+pe-3698304-2	Bella Santa Rosa		-9.078078	-78.566800	1240	9400	Chimbote	Ancash
+pe-3698304-3	Este de Chimbote		-9.091120	-78.566646	1077	9400	Chimbote	Ancash
+pe-3698304-4	Este de Chimbote 2		-9.079811	-78.576451	1025	9400	Chimbote	Ancash
+pe-3698304-5	La Unión	Sol de la Campina	-9.049847	-78.575773	1269	9400	Chimbote	Ancash
+pe-3698304-6	Lomas de San Pedro	Ciudad del Pescador	-9.040686	-78.588964	1331	9400	Chimbote	Ancash
+pe-3698304-7	Este de Chimbote 3		-9.104049	-78.562033	1797	9157	Chimbote	Ancash
+pe-3698304-8	Norte de Chimbote		-9.053108	-78.586518	1057	9113	Chimbote	Ancash
+pe-3698304-9	Santo Domingo		-9.061471	-78.566061	804	963	Chimbote	Ancash
+pe-3698304-10	Alto Chimbote II	Los Jardines de Chimbote|San José	-9.030577	-78.559811	479	259	Chimbote	Ancash
+pe-3698304-11	Norte de Chimbote 2		-9.058623	-78.602518	478	177	Chimbote	Ancash
+pe-3698304-12	Norte de Chimbote 3		-9.048854	-78.602579	359	161	Chimbote	Ancash
+pe-3698304-13	Alto Chimbote I		-9.037435	-78.565143	300	159	Chimbote	Ancash
+pe-3698350-1	Arturo Cabrejos Falla	Federico Villareal|Santa Victoria|Urbanización el Jockey|Parque San José Obrero|Paseo de las Musas	-6.787790	-79.838609	979	9400	Chiclayo	Lambayeque
+pe-3698350-2	Ciudad el Chofer	Fernando Belaúnde Terry|Ingeniero 2|DM Vivienda Chiclayo|Villas de Chiclayo Oeste|Praderas del Sol|Residencial Derrama Magisterial|Los Olivos|Ovalo Cruz de la Esperanza|Residencial Leguía	-6.755535	-79.870773	1475	9400	Chiclayo	Lambayeque
+pe-3698350-3	Condominio Colibrí	Las Viñas|Residencial José Balta	-6.768128	-79.854734	1127	9400	Chiclayo	Lambayeque
+pe-3698350-4	Fernando Belaúnde Terry	Ciudad el Chofer|Ovalo Cruz de la Esperanza|Urb. el Ingeniero I|Residencial José Balta|Las Viñas|Urb. el Ingeniero III|Urbanización el Ingeniero I	-6.768874	-79.869718	1087	9400	Chiclayo	Lambayeque
+pe-3698350-5	Ingeniero 2	Residencial Leguía	-6.751806	-79.857052	1226	9400	Chiclayo	Lambayeque
+pe-3698350-6	José Leonardo Ortiz	San Juan de Dios	-6.748370	-79.837246	1291	9400	Chiclayo	Lambayeque
+pe-3698350-7	La Florida	Las Delicias|Villa del Norte|Monterrico I|San Felipe|Los Jazmines|Hipólito Unanue|Monterrico II|Monterrico III|Los Robles|Cuarzo|Real Felipe|Los Mangos|Monterrico V|Monterrico VI|Habilitación Urbana los Mangos|Urbanización el Amauta|Urbanización la Florida|Condominio los Rosales|Villa Luisa|Residencial Pinos de la Plata|Residencial Parque la Floresta	-6.785289	-79.850838	1094	9400	Chiclayo	Lambayeque
+pe-3698350-8	Parque San José Obrero	San Sebastián|Los Álamos|Residencial los Jardines	-6.801048	-79.836036	1091	9400	Chiclayo	Lambayeque
+pe-3698350-9	Virgen de la Paz	San Julio|Asociación Cristo Redentor|Aahh Erwin Rommel|Edwin Romel|Aahh Santa Rita de Casia|Santuario|Villa María|Monterrico V|Pueblo Joven Nuevo Progreso|Urbanización la Purisima	-6.782775	-79.866284	1002	9400	Chiclayo	Lambayeque
+pe-3698350-10	Sol de las Lomas		-6.769031	-79.799197	2029	6363	Chiclayo	Lambayeque
+pe-3698350-11	Santa Lucía	Sol de las Lomas|Casablanca|Urb. la Estancia del Valle	-6.749068	-79.814818	1076	4831	Chiclayo	Lambayeque
+pe-3698350-12	La Ensenada IX	Sol de Chiclayo|La Ensenada XII|Los Sauces|Garza Blanca|Habilitación Urbana las Acacias II|La Ensenada II|Alameda los Sauces|Las Villas de Chiclayo|Las Garzas|La Ensenada XI|Alameda San Agustin|La Aurora de Pimentel|San Isidro|Las Lomas de San Agustin|La Ensenada III|Algarrobos de Pimentel|Los Nogales|La Ensenada I|Salamanca|Las Lomas de Pimentel II|La Ensenada X|Campoverde II|La Ensenada XIII|Villas de la Ensenada II Etapa|La Ribera Condominio|La Portada de San Agustín|Habilitación Urbana las Acacias|Campoverde I|Sol de Pimentel II|La Estancia de Pimentel|Santa Cecilia|Los Algarrobos|AA.HH. María Augusta de la Oliva|P.J. los Mangos|Alameda II|Condominio Real|Condominio la Joyita|Urbanización la Ensenada IX Etapa|Condominio los Prados|Urb. la Arboleda de Chiclayo|Villas de la Ensenada I Etapa|Villa Monterrico|Villas de la Ensenada III Etapa|Urbanización la Ensenada XI Etapa|Urb. la Ensenada XIII Etapa|Condominio los Lumbreras|Residencial San Agustín|Condominio Santa Monica|Urbanización la Ensenada|Urbanización la Ensenada X Etapa	-6.800461	-79.889501	1668	4258	Chiclayo	Lambayeque
+pe-3698350-13	Los Álamos	Las Begonias|Puertas del Sol II|El Cisne|San Sebastián|Valle Hermoso II|Las Villas de Chosica|Proyecto Inmobiliario Villa la Paz|Residencial los Jardines|Puertas del Sol|Condominio el Golf	-6.809177	-79.829576	1046	4136	Chiclayo	Lambayeque
+pe-3698350-14	Santuario	Villa los Sauces|Avientel|Las Lomas de Pimentel II|Campo Real|Pueblo Joven Nuevo Progreso|AA.HH. María Augusta de la Oliva|Condominio Villa los Sauces|Condominio los Lumbreras	-6.791108	-79.873619	973	3972	Chiclayo	Lambayeque
+pe-3698350-15	Los Ceibos	Ciudad de Dios|Villa Paredones|Lotización el Prado 9|Lotización la Granja	-6.769428	-79.914316	1988	3929	Chiclayo	Lambayeque
+pe-3698350-16	Los Jardines de Chosica	Villa Ensueño|Altos de Chosica|Lotización Vida Chosica|Villa Premium|Proyecto Nuevo Chacupe V|Las Palmeras de Chosica|Lotización la Floresta|Las Villas de Chosica|Lotización Sol de Chosica|Las Moras|San Antonio|Lotización la Floresta II|San Antonio de Chiclayo|La Castellana la Victoria|Lotización Palmeras del Sol|Condominio Villa Fe|Condominio el Golf|Condominio los Ingenieros|Residencial Villa Victoria	-6.829923	-79.830319	1936	3316	Chiclayo	Lambayeque
+pe-3698350-17	Norte de Chiclayo		-6.759518	-79.845167	716	3045	Chiclayo	Lambayeque
+pe-3698350-18	Lotización Mis Dominios	Invernillo|Lotización la Castellana Pomalca|Sol de Pomalca	-6.754879	-79.778788	1091	2168	Chiclayo	Lambayeque
+pe-3698350-19	Fermín Ávila Morón	La Riviera de Pimentel|Villa del Ingeniero|Los Ficus II|Vista Florida|La Palmera de Pimentel|Trebol House|El Eden II|Las Perlas de Pimentel|Los Ficus de Pimentel|Roma City|Condominio San Marino|Condominio Costas de Pimentel|Condominio Roma City	-6.818340	-79.908825	837	1789	Chiclayo	Lambayeque
+pe-3698350-20	Callanca		-6.838567	-79.808530	1787	1587	Chiclayo	Lambayeque
+pe-3698350-21	Proyecto Santa Trinidad		-6.738998	-79.859473	876	1527	Chiclayo	Lambayeque
+pe-3698350-22	La Castellana Chiclayo	Los Olivos	-6.761391	-79.884623	971	1401	Chiclayo	Lambayeque
+pe-3698350-23	La Victoria	Plaza de Armas de la Victoria	-6.795962	-79.846811	419	1333	Chiclayo	Lambayeque
+pe-3698350-24	El Chorro		-6.758516	-79.766743	948	1299	Chiclayo	Lambayeque
+pe-3698350-25	Oeste de Chiclayo		-6.730466	-79.890342	921	1126	Chiclayo	Lambayeque
+pe-3698350-26	Sol de Pimentel	La Palmera de Pimentel	-6.810022	-79.911710	532	1092	Chiclayo	Lambayeque
+pe-3698350-27	Este de Chiclayo		-6.765655	-79.817199	442	1042	Chiclayo	Lambayeque
+pe-3698350-28	Sur de Chiclayo		-6.855071	-79.839714	899	768	Chiclayo	Lambayeque
+pe-3698350-29	Capote	Proyecto Villa Dulce	-6.715066	-79.812749	784	733	Chiclayo	Lambayeque
+pe-3698350-30	Este de Chiclayo 2		-6.768941	-79.768926	353	699	Chiclayo	Lambayeque
+pe-3698350-31	Oeste de Chiclayo 2		-6.737347	-79.881475	737	625	Chiclayo	Lambayeque
+pe-3698350-32	Oeste de Chiclayo 3		-6.722106	-79.893424	680	601	Chiclayo	Lambayeque
+pe-3698350-33	San Antonio	Las Palmeras	-6.778329	-79.777566	571	488	Chiclayo	Lambayeque
+pe-3698350-34	San Juan de Dios	Andalucia	-6.735832	-79.838408	524	436	Chiclayo	Lambayeque
+pe-3698350-35	Los Faiques	San Isidro|Villa Guardia Peruana|Los Laureles|Villa Chorrillos|Los Lirios de Pimentel|La Rinconada|Campoverde I|Campoverde II|Los Faisanes de Pimentel|Urbanización la Rinconada	-6.819336	-79.895850	897	385	Chiclayo	Lambayeque
+pe-3698350-36	Vista Alegre		-6.740545	-79.798055	351	343	Chiclayo	Lambayeque
+pe-3698350-37	Habilitación Urbana Nuevo Amanecer		-6.737715	-79.876478	451	267	Chiclayo	Lambayeque
+pe-3698350-38	Norte de Chiclayo 2		-6.736802	-79.850017	370	242	Chiclayo	Lambayeque
+pe-3698350-39	Sur de Chiclayo 2		-6.846117	-79.850808	314	223	Chiclayo	Lambayeque
+pe-3698350-40	San Pablo		-6.829196	-79.792277	406	209	Chiclayo	Lambayeque
+pe-3698350-41	Norte de Chiclayo 3	Habilitación Urbana Nuevo Amanecer	-6.736541	-79.869745	494	171	Chiclayo	Lambayeque
+pe-3698350-42	Este de Chiclayo 3		-6.775607	-79.821864	439	169	Chiclayo	Lambayeque
+pe-3698350-43	Larán		-6.850832	-79.827220	371	166	Chiclayo	Lambayeque
+pe-3698350-44	Norte de Chiclayo 4		-6.730259	-79.853161	372	151	Chiclayo	Lambayeque
+pe-3698390-1	Villa los Martires		-7.227421	-79.411377	1074	2496	Chepén	La Libertad
+pe-3698390-2	Norte de Chepén		-7.207858	-79.427427	446	322	Chepén	La Libertad
+pe-3698540-1	Norte de Chachapoyas		-6.213732	-77.858881	342	501	Chachapoyas	Amazonas
+pe-3698658-1	Rinconada		-5.280853	-80.687557	561	988	Catacaos	Piura
+pe-3698658-2	San Jacinto		-5.246562	-80.671716	606	635	Catacaos	Piura
+pe-3698658-3	Este de Catacaos		-5.261146	-80.660017	375	454	Catacaos	Piura
+pe-3698658-4	Viduque		-5.252021	-80.663497	436	268	Catacaos	Piura
+pe-3699088-1	Este de Cajamarca	Mollepampa	-7.172942	-78.499970	931	9400	Cajamarca	Cajamarca
+pe-3699088-2	Este de Cajamarca 2	Mollepampa	-7.178877	-78.487235	1350	9400	Cajamarca	Cajamarca
+pe-3699088-3	Horacio Zeballos	Ramon Castilla|Las Praderas Park|Villa Universitaria|Fonavi 2	-7.155636	-78.502942	1165	9400	Cajamarca	Cajamarca
+pe-3699088-4	Mollepampa		-7.189462	-78.494172	1324	9400	Cajamarca	Cajamarca
+pe-3699088-5	Moyococha Shilla	Santa Maria	-7.143165	-78.519195	1026	9400	Cajamarca	Cajamarca
+pe-3699088-6	Plazuela José Gálvez	Plazuela San José	-7.156843	-78.528793	1179	9400	Cajamarca	Cajamarca
+pe-3699088-7	Rosa Mayopata	Moyococha Shilla|Santa Maria|Shicuana|Hualanga Alta|Santa Barbara	-7.125479	-78.524476	2082	9400	Cajamarca	Cajamarca
+pe-3699088-8	Santa Barbara	Horacio Zeballos|Moyococha Shilla|Fonavi 2	-7.136966	-78.500759	1719	9400	Cajamarca	Cajamarca
+pe-3699088-9	Sur de Cajamarca		-7.169070	-78.511313	866	9400	Cajamarca	Cajamarca
+pe-3699088-10	Sur de Cajamarca 2		-7.183474	-78.507080	1164	9400	Cajamarca	Cajamarca
+pe-3699088-11	Sur de Cajamarca 3		-7.171412	-78.529216	1773	9400	Cajamarca	Cajamarca
+pe-3699088-12	Tartar Chico	Residencial Sierra Verde|Condominio Privado la Ensenada	-7.142683	-78.475295	1889	4165	Cajamarca	Cajamarca
+pe-3699088-13	El Cerrillo		-7.125770	-78.487051	1071	1549	Cajamarca	Cajamarca
+pe-3699088-14	Este de Cajamarca 3		-7.189651	-78.479738	816	1331	Cajamarca	Cajamarca
+pe-3699088-15	Condominio Privado la Ensenada	Residencial Sierra Verde	-7.160561	-78.479917	1022	1324	Cajamarca	Cajamarca
+pe-3699088-16	Sur de Cajamarca 4		-7.201206	-78.502395	956	990	Cajamarca	Cajamarca
+pe-3699088-17	Este de Cajamarca 4		-7.164439	-78.491933	650	747	Cajamarca	Cajamarca
+pe-3699088-18	Oeste de Cajamarca		-7.148506	-78.540563	840	630	Cajamarca	Cajamarca
+pe-3699088-19	Norte de Cajamarca		-7.116452	-78.498621	875	616	Cajamarca	Cajamarca
+pe-3699088-20	Chinchimarca		-7.189040	-78.518904	724	615	Cajamarca	Cajamarca
+pe-3699088-21	Urubamba Alta		-7.189995	-78.543498	1079	416	Cajamarca	Cajamarca
+pe-3699088-22	Oeste de Cajamarca 2		-7.137256	-78.545327	862	408	Cajamarca	Cajamarca
+pe-3699088-23	Norte de Cajamarca 2		-7.113787	-78.506063	778	352	Cajamarca	Cajamarca
+pe-3699088-24	Oeste de Cajamarca 3		-7.131506	-78.557350	555	200	Cajamarca	Cajamarca
+pe-3699088-25	Aylambo		-7.196777	-78.518408	426	199	Cajamarca	Cajamarca
+pe-3699484-1	Sur de Bagua Grande		-5.767595	-78.453512	1270	4075	Bagua Grande	Amazonas
+pe-3699484-2	Este de Bagua Grande		-5.765204	-78.426659	868	2633	Bagua Grande	Amazonas
+pe-3699484-3	Norte de Bagua Grande		-5.739867	-78.456407	530	177	Bagua Grande	Amazonas
+pe-3925590-1	Atalaya Huarca	Huarcacanto|Tucsamayo	-14.803461	-71.416223	1201	9400	Yauri	Cusco
+pe-3925590-2	Obrero	Cruz Cunca|Magisterio|Suero Canto	-14.787105	-71.402765	1238	9400	Yauri	Cusco
+pe-3925590-3	Magisterio	Residentes Pichiguanos|Suero Canto|Villa Versalles	-14.780415	-71.412829	834	3641	Yauri	Cusco
+pe-3925590-4	Este de Yauri		-14.799589	-71.404126	335	657	Yauri	Cusco
+pe-3925590-5	Sur de Yauri		-14.806042	-71.400561	662	492	Yauri	Cusco
+pe-3925590-6	Este de Yauri 2		-14.799604	-71.394431	537	220	Yauri	Cusco
+pe-3926123-1	Asociación de Vivienda la Granja	El Paraíso	-12.144246	-76.932766	1061	9400	Villa María del Triunfo	Lima
+pe-3926123-2	El Paraíso		-12.155305	-76.932408	961	9400	Villa María del Triunfo	Lima
+pe-3926123-3	Héroes del Cenepa	Santa María	-12.154127	-76.911304	1494	9400	Villa María del Triunfo	Lima
+pe-3926123-4	Nueva Esperanza		-12.170839	-76.930058	969	9400	Villa María del Triunfo	Lima
+pe-3926123-5	Tablada de Lurín		-12.191016	-76.926254	1022	9400	Villa María del Triunfo	Lima
+pe-3926123-6	Vallecito	San Gabriel Alto	-12.144614	-76.944476	964	9400	Villa María del Triunfo	Lima
+pe-3926123-7	Virgen de Lourdes	Santa María	-12.167396	-76.919963	1095	9400	Villa María del Triunfo	Lima
+pe-3926123-8	Mariano Melgar	Comité Vecinal 15A|Nueva Esperanza	-12.179424	-76.938682	1090	8626	Villa María del Triunfo	Lima
+pe-3926123-9	Norte de Villa María del Triunfo		-12.154575	-76.949123	669	5131	Villa María del Triunfo	Lima
+pe-3926123-10	San Gabriel Alto		-12.134412	-76.946649	458	2337	Villa María del Triunfo	Lima
+pe-3926123-11	Este de Villa María del Triunfo		-12.180005	-76.925239	539	2259	Villa María del Triunfo	Lima
+pe-3926123-12	Este de Villa María del Triunfo 2		-12.167493	-76.900157	406	187	Villa María del Triunfo	Lima
+pe-3927758-1	Hualhuas		-11.399307	-75.685583	697	1199	Tarma	Junín
+pe-3927758-2	Huanuquillo		-11.439086	-75.692441	637	514	Tarma	Junín
+pe-3927758-3	Huinco	Sacsamarca	-11.419097	-75.709499	546	351	Tarma	Junín
+pe-3928128-1	Asociación los Granados	Asociación Cecoavi|Cecoavi|Augusto B. Leguía|Promuvi Señor de Locumba|Pueblo Libre|Asociación los Cipreses|Asociación de Vivienda el Litoral|Asociación las Palmeras|Cooperativa Alborada|Villa Universitaria|Villa Cristo Rey|Hijos de Leguía|Villa Inclán|Litoral|Leguía|Asociación Guillermo Auza|Villa Alto Leguía|Villa Golden|Asociación Hipólito Hunanue|Los Pinos|Asociación Vivienda los Nardos|Asociación Guillermo Auza Arce|Cooperativa 1 de Septiembre|Para|Asociación los Girasoles Leguía|Sector Agrario	-18.034977	-70.282630	1410	9400	Tacna	Tacna
+pe-3928128-2	El Mirador	Los Alamos|Los Milagros|Manco Capac|Las Viñas|Alto Pocollay|Chorrillos|Las Colinas|Vilauta|Alto Vilauta|Asociación 1 de Mayo|Ocho de Octubre	-17.975228	-70.216357	1351	9400	Tacna	Tacna
+pe-3928128-3	Héroes Alto Ciudad Nueva	Sol Andino|El Trebol|Intiorko|Nueva Tarata|El Molino|Asociación Altiplano|Asociación Ciudad Alta|Asociación Ciudad Blanca|Asociación Cesar Vallejo|Asociación Alto Horizonte|Asociación 24 Febrero|Asociación 2 de Febrero	-17.968460	-70.248423	1543	9400	Tacna	Tacna
+pe-3928128-4	Los Olivos	Santa Teresa|Olivares|Asociación San Pablo|Villa Militar las Vilcas|Jesús María|Agrupación las Vilcas|Villa María del Triunfo|Villa Corazon de Jesús|Villa Claridad|Vallecito|Barrientos|Sotomayor|Agrupación Santa Rosa|Ramos|Levano|Santa Beatriz|Humos|Asociación San Judas Tadeo|Bady|Las Vilcas|Patty|Los Damascos I|Hidalgo|Señorial|Villa Municipal|Kris|Monterrico|Santa Helena|Los Ciruelos|Pescaseroli|Mesina|Bella Aurora|Residencial Villa del Sol|Residencial Billingurst|Urbanización el Ciclista|Urbanización la Arboleda|Urbanización el Naranjo|Urbanización la Molina|Urbanización el Rosario|Quinta Harrison	-18.018503	-70.235429	1286	9400	Tacna	Tacna
+pe-3928128-5	Los Perales	Santa Cecilia|Paul Harris|Nieto|Las Gardenias|Aurora|Caplina|Los Sauces|Bella Aurora|Pescaseroli|Los Ciruelos|San Francisco|Kris|Capanique|Villa Ramon Copaja|Las Américas|Bady|100 Casas|Los Angeles|Señorial|Los Rosales|Miguel Grau|Hidalgo|Jorge Chavez|Villa Jesús|Viacava|Junta Vecinal Francisco Bolognesi|Agrupación Santa Rosa|Alto Bolognesi|Asociación Villa las Palmeras|Asociación Federico Barreto|7 de Junio|Bolognesi|San Martín de Porres|Urbanización el Rosario|Urbanización la Molina	-18.003594	-70.234245	928	9400	Tacna	Tacna
+pe-3928128-6	Miguel Grau	Jorge Chavez|Alto de la Alianza|La Victoria|Las Américas|San Martin|Viacava|La Viña|La Esperanza|Junta Vecinal Francisco Bolognesi|7 de Junio|Asociación Federico Barreto|Pueblo Joven Alto de Alianza|Pueblo Joven Alto de la Alianza|100 Casas|Plaza San Martín|Bolognesi|Vigil|Plaza Mayor José Quiñones	-17.995982	-70.239918	920	9400	Tacna	Tacna
+pe-3928128-7	Señor de los Milagros	Asociación San Pedro|La Florida|Ramon Copaja|Asociación Corazon de Jesús|Asociación Virgen de la Asunta|Santa Anita|Grifo Internacional|Virgen del Carmen|Asociación Ricardo O'donovan|Justo Arias Aragüez|Cooperativa Jorge Basadre|Túpac Amaru|Cooperativa Gregorio Albarracín|San Pedro M a|Junta Vecinal 19 de Noviembre|Leoncio Prado	-17.999500	-70.260895	1176	9400	Tacna	Tacna
+pe-3928128-8	Urba Villa el Sol	San Roque|Para|Real Felipe|Villa del Triunfo|Platanal|Los Álamos|Andrés Avelino Cáceres|Asociación Vallecito|Teodoro Rodríguez|Los Laureles|Nuevo Horizonte|Ciudad Perdida|Villa Cromalda|Villa Santa Catalina|Las Palmeras|Aquino|Villa Magisterial|Las Retamas|Santa Catalina|Asociación Bella Vista|Los Plebicitarios|Villa Belen|Asociación Vivienda los Ángeles|Fundo Izarza|La Victoria|Almara|Leguía|Augusto B. Leguía|Villa Cristo Rey|Para Grande|Para Chico|MonteBello 2|MonteBello 1|Silpay|La Toscana|Jardines de Tacna|Urbanización el Mirador|Sector Agrario|Condominio Albarracín	-18.023866	-70.267626	1244	9400	Tacna	Tacna
+pe-3928128-9	Villa los Portales	Asociación Intiorko|Asociación Buena Vista|Manuel Odría|San Pedro y San Pablo|Asociación José Abelardo Quiñones|San Juan de Dios|Asociación José Gálvez|Asociación Alto Bella Vista|Asociación Mariscal Miller|Juan Velasco Alvarado|San Martin|Túpac Amaru|Asociación 27 de Agosto|Asociación Alto Horizonte|Plaza San Martín	-17.984084	-70.250623	994	9400	Tacna	Tacna
+pe-3928128-10	Javier Noriega	Los Parques|Santa Lucia|Tarapacá|Arunta|Villa Jorge Basadre|El Morro|Asociación Javier Noriega|San Carlos|Las Vilcas|Asociación Bella Unión|El Sauzal|Las Frecias|Villa el Periodista|Los Valientes|Portada del Sol|Humos|Eduardo Perez Gamboa|Villa la Agronómica|3 de Deciembre|3 de Diciembre|Los Damascos I|Villa Municipal|Santa María|Silpay|Asociación los Ediles|Fortunato Zora Carbajal|5 Noviembre|5 de Noviembre|Morro 2|Los Sauces 1|Asociacón la Rinconada|Morro 3|Alfonso Ugarte Segunda Etapa|Asociación 5 de Diciembre|Los Sauces 2|San Pedro|Villa el Solar|Levano|Monte Verde 1|Monte Verde 2|1 de Marzo|Alfonso Ugarte Tercera Etapa|Asociación de Vivienda las Viñas 2|Asociación 1 de Mayo|Monte Verde 3|Urbanización el Ciclista|Residencial Billingurst|Urbanización la Rueda|Urbanización la Virreina|Condominio Paseo de la Alameda	-18.031295	-70.246316	1210	8991	Tacna	Tacna
+pe-3928128-11	Viñales	Frontera Sur|San Judas Tadeo|San Antonio	-18.060315	-70.226153	1488	8501	Tacna	Tacna
+pe-3928128-12	San Judas Tadeo	Arunta|Frontera Sur	-18.048415	-70.217561	1575	5894	Tacna	Tacna
+pe-3928128-13	Asociación los Damascos	Villa Capanique|Villa el Salvador|Asociación las Américas|Los Guayabos|Villa Universitaria|Capanique|Villa Jesús|Los Angeles|Asociación las Casuarinas|Villa Ramon Copaja|Señorial|Asociación las Peañas|Los Ciruelos|Asociación Villa las Palmeras|Los Sauces|Bady|Las Peañas|Urbanización el Roble|Quinta Tito|Urbanización la Molina	-18.009891	-70.223385	1136	5806	Tacna	Tacna
+pe-3928128-14	Nueva Santa Rita	Fortaleza del Rey|San Agustín|Alto Pocollay|Las Viñas|Montesol|Manco Capac|Villa Pacífico|Tococa 2|Sobraya|Los Milagros|6 de Julio|Vilauta|Las Colinas|Asociación Virgen del Rosario	-17.987685	-70.204483	1334	4191	Tacna	Tacna
+pe-3928128-15	Los Milagros II	Caplina|Señor Huanta	-17.960085	-70.224681	1078	2740	Tacna	Tacna
+pe-3928128-16	Para		-18.025575	-70.291807	1108	2284	Tacna	Tacna
+pe-3928128-17	Asociación las Peañas	Peschay|Las Peañas	-18.003542	-70.211596	912	1226	Tacna	Tacna
+pe-3928128-18	Los Álamos	Los Capulies|Los Cedros|Villa Golden|Asociación los Girasoles Leguía	-18.049638	-70.292468	892	994	Tacna	Tacna
+pe-3928128-19	Norte de Tacna		-17.984981	-70.264103	664	836	Tacna	Tacna
+pe-3928128-20	Norte de Tacna 2		-17.957513	-70.237049	889	797	Tacna	Tacna
+pe-3928128-21	Oeste de Tacna		-18.039721	-70.301025	803	520	Tacna	Tacna
+pe-3928128-22	Los Pedregales		-18.004079	-70.190433	650	436	Tacna	Tacna
+pe-3928128-23	Villa Gold		-18.059826	-70.290535	558	248	Tacna	Tacna
+pe-3928128-24	Norte de Tacna 3		-17.976278	-70.265097	473	194	Tacna	Tacna
+pe-3928231-1	Los Sauces I	Jorge Chávez|Los Sauces II|Las Orquídeas|La Calera de Monterrico|Los Jazmines|Alicia|Aprovissop|El Pedregal|Aurora Este II Etapa|La Calera de la Merced|Capebco|Aurora Este I Etapa|Alexander Von Humboldt|Yarasca|Trabajadores Telefónicos|Suc. Kiey Sueyoshi|El Carmen|Aurora|Fernando Munayco|Los Jardines de Higuereta|Los Tulipanes|A. H. San Atanacio de Pedregal|Chama|El Rancho|Benavides|Obrero|Canupus|Vipep|Primavera de Monterrico|Médico|Reducto Ltda. 508|Reducto N° 3|Condominio Doña Tomasita|Higuereta|Residencial los Sauces|Residencial la Aurora|Urb. la Calera de la Merced|El Nuevo Rancho Miraflores	-12.120486	-77.003963	1268	9400	Surquillo	Lima
+pe-3928245-1	Prolongación Benavides	La Virreyna|La Bolichera|Vista Alegre|San Roque|Jesús Poderoso|Los Próceres|Virreynas|Jorge Chávez|AA.HH. San Roque|El Totoral|Los Morochucos|Ciudad Santiago de Surco|El Totoral I|Los Rosales|San Ignacio de Monterrico|Manzana S|Conjunto Habitacional Fonavi	-12.140973	-76.986431	1325	9400	Santiago de Surco	Lima
+pe-3928245-2	Villa Militar las Palmas	Condominio las Torres de Matellini	-12.164826	-77.008227	857	978	Santiago de Surco	Lima
+pe-3928245-3	Liguria		-12.131646	-76.996867	405	928	Santiago de Surco	Lima
+pe-3928679-1	Cuncapata	Techo Obrero	-14.282306	-71.229661	1044	9400	Sicuani	Cusco
+pe-3928679-2	Norte de Sicuani		-14.257818	-71.224459	1245	6964	Sicuani	Cusco
+pe-3928679-3	Chumo Qocha Pampa / Chumo	Manuel Padro	-14.272644	-71.239255	1224	6631	Sicuani	Cusco
+pe-3928679-4	Sur de Sicuani		-14.290901	-71.221463	636	1378	Sicuani	Cusco
+pe-3928679-5	Sur de Sicuani 2		-14.282474	-71.218993	338	718	Sicuani	Cusco
+pe-3928679-6	Sur de Sicuani 3		-14.288881	-71.214150	569	415	Sicuani	Cusco
+pe-3928679-7	Mocconsuyo / Mojon Suyo		-14.286981	-71.240465	554	353	Sicuani	Cusco
+pe-3929608-1	Casuarinas Norte	Lucerinas|Villa Rinconada|Uvima V|Altiva Canas|Casuarinas Sur|Procasa|Túpac Amaru	-13.546540	-71.909800	1016	9400	San Jerónimo	Cusco
+pe-3929608-2	Ccahuancosqo	Huiracocha|Oropesa Huaylla|Angostura|Pampa Chacra|Pata Pata|Collana	-13.550608	-71.866865	1798	9400	San Jerónimo	Cusco
+pe-3929608-3	Picol Orcconpujjo	Aprovite|Los Constructores|Los Retamales|Versalles|Los Triunfadores|El Tingo|30 de Setiembre|Casuarinas Sur|Altiva Canas	-13.546283	-71.897528	986	9400	San Jerónimo	Cusco
+pe-3929608-4	Túpac Amaru	La Arboleda|El Tingo|Villa Rinconada|Casuarinas Sur|Versalles|Larapita	-13.536221	-71.906508	913	9400	San Jerónimo	Cusco
+pe-3929608-5	Picol	Larapita|La Arboleda	-13.527110	-71.900531	1309	8232	San Jerónimo	Cusco
+pe-3929608-6	Villa el Sol	Virgen del Rosario|Picol Orcconpujjo|Chimpahuaylla|30 de Setiembre	-13.556133	-71.893190	1220	5592	San Jerónimo	Cusco
+pe-3929608-7	Collparo Pampa		-13.567819	-71.880546	991	593	San Jerónimo	Cusco
+pe-3929768-1	Vista Alegre	Miraflores|El Paraiso	-13.666851	-76.150657	944	4019	San Clemente	Ica
+pe-3929768-2	Este de San Clemente		-13.674540	-76.142791	402	244	San Clemente	Ica
+pe-3930835-1	Barrial Alta	Jaramilluyoc	-12.878729	-72.696639	1477	9400	Quillabamba	Cusco
+pe-3930835-2	Sambaray	Pintobamba	-12.849451	-72.705998	784	1099	Quillabamba	Cusco
+pe-3931276-1	Chanu Chanu II Etapa	Chanu Chanu I Etapa|Villa del Lago|San Martín|Simón Bolívar|Manto Norte|Cerro Colorado|Chanu Chanu|Santa Rosa|Selva Alegre|Manto Chico|Los Andes|Progreso|Nueva Esperanza	-15.858925	-70.013153	1106	9400	Puno	Puno
+pe-3931276-2	El Mirador	Carabaya|San Pedro de Yanamayo|Virgen de Copacabana|Ciudad del Alto|Llavini Huerta|Machallata|Los Ángeles Yanamayo|Aprovi Unta|Bellavista Noreste|4 de Noviembre|Alto Puno|27 de Junio|Llavini Quintanilla Chacon|Vista Alegre|Alto Llavini Comite 3|Aprovi Alan García Yanamayo|Mirador San Felipe|Nuestra Señora de Guadalupe|3er Centenario|Alto Llavini Comite 2|Unión Llavini 1|Alto Bellavista 2|Hipólito Unanue	-15.820691	-70.030819	1327	9400	Puno	Puno
+pe-3931276-3	Los Andes	Laykakota|Santa Rosa|Chacarilla del Lago|Selva Alegre|Progreso|Los Pinos|San Martín|Ricardo Palma|Cerro Colorado|Tercer Mundo|Chanu Chanu I Etapa	-15.852245	-70.019905	950	9400	Puno	Puno
+pe-3931276-4	Vallecito	Aprovi Unta|La Unión|Villa Zuñiga|Bellavista Noreste|Pampilla del Lago|Bellavista|Virgen de Copacabana|Vista Alegre|Unión Llavini 1|San Juan|Machallata|Carabaya|Llavini Quintanilla Chacon|Alto Llavini Comite 2|Alto Bellavista 2|Alto Llavini Comite 3|4 de Noviembre|Hipólito Unanue	-15.825981	-70.016324	1503	9400	Puno	Puno
+pe-3931276-5	El Bosque	Salcedo|Simón Bolívar|Nueva Esperanza|Flor de Sankayo|Chanu Chanu II Etapa|Villa del Lago|Aziruni I Etapa|Aziruni II Etapa|Santiago de Chejoña I Etapa	-15.867772	-70.006125	1283	7093	Puno	Puno
+pe-3931276-6	Oeste de Puno		-15.843280	-70.039827	728	1835	Puno	Puno
+pe-3931276-7	Totorani	Ciudad la Humanidad|San Francisco de Asis|Magisterial|San Antonio	-15.819459	-70.050023	1144	1658	Puno	Puno
+pe-3931276-8	Alto Puno	Los Ángeles Yanamayo|Mirador San Felipe	-15.807167	-70.030149	730	1361	Puno	Puno
+pe-3931276-9	Nueva Esperanza		-15.822766	-69.998008	845	510	Puno	Puno
+pe-3931276-10	Sur de Puno		-15.873432	-70.025206	511	400	Puno	Puno
+pe-3931509-1	Las Torres de Copacabana	Los Álamos|San Pedro 4ta Etapa	-11.849089	-77.068904	1214	9400	Puente Piedra	Lima
+pe-3931509-2	Maria Reyna	Las Viñas|San Pedro de Choque	-11.877986	-77.060058	1293	9400	Puente Piedra	Lima
+pe-3931509-3	Norte de Puente Piedra		-11.839910	-77.099480	1094	9400	Puente Piedra	Lima
+pe-3931509-4	Norte de Puente Piedra 2		-11.852712	-77.086679	1059	9400	Puente Piedra	Lima
+pe-3931509-5	Oeste de Puente Piedra		-11.855227	-77.103848	1101	9400	Puente Piedra	Lima
+pe-3931509-6	Oeste de Puente Piedra 2		-11.868097	-77.092813	951	9400	Puente Piedra	Lima
+pe-3931509-7	San Isidro	Los Cedros de San Pedro|Santa Ines|San Pedro de Choque|Las Casuarinas|Los Sauces|El Pino de San Pedro|San Antonio|La Alameda|La Arboleda 2da Etapa|Sol de Carabayllo 1era Etapa|Sol de Carabayllo 3era Etapa|Sol de Carabayllo 2da Etapa|Sol de Carabayllo 6ta Etapa|Condominio Real|Condominio San Juan|Condominio Tambo Verde|Condominio Casas del Valle	-11.864333	-77.052173	1509	9400	Puente Piedra	Lima
+pe-3931509-8	San José	Valle Hermoso el Mirador|El Mirador 2|Santa Rosa de Villa|Las Piedritas|Los Girasoles|Nueva Jerusalen II	-11.826625	-77.083321	1469	9400	Puente Piedra	Lima
+pe-3931509-9	Los Girasoles	Alameda del Norte|Santa Rosa de Villa|San José|San Pedro 5ta Etapa	-11.838914	-77.084748	1186	9152	Puente Piedra	Lima
+pe-3931509-10	Oeste de Puente Piedra 3		-11.878123	-77.100845	1381	8471	Puente Piedra	Lima
+pe-3931509-11	Sur de Puente Piedra		-11.879464	-77.075988	1215	8441	Puente Piedra	Lima
+pe-3931509-12	Sur de Puente Piedra 2		-11.889789	-77.068049	1118	7630	Puente Piedra	Lima
+pe-3931509-13	Boulevard Santa María	Santa María 3ra Etapa|Santa María 10ma Etapa|Residancial las Cascadas|Santa María 2da Etapa|Santa María 4ta Etapa|Santa María 5ta Etapa|Santa María 7ma Etapa|Santa María 1era Etapa|Santa María|Santa María 6ta Etapa|Santa María 11ra Etapa|Santa María 8va Etapa	-11.839024	-77.049496	1381	6723	Puente Piedra	Lima
+pe-3931509-14	Juan Pablo II	Valle Sagrado|Nueva Jerusalen II|Valle Hermoso el Mirador	-11.829628	-77.066815	1283	6589	Puente Piedra	Lima
+pe-3931509-15	Las Viñas	Los Sauces|Maria Reyna|La Alameda|La Arboleda 1era Etapa|La Arboleda 2da Etapa|Sol de Carabayllo 1era Etapa	-11.879364	-77.045291	1195	4695	Puente Piedra	Lima
+pe-3931509-16	Oeste de Puente Piedra 4		-11.875788	-77.087093	337	1385	Puente Piedra	Lima
+pe-3931509-17	Sur de Puente Piedra 3		-11.890481	-77.083708	374	158	Puente Piedra	Lima
+pe-3932145-1	Los Bancarios	Nueva Ameica|Fundo Vista Alegre|Santa Rosa|Carlos Medrano Vásquez|Abraham Valdelomar|5 de Diciembre|La Esperanza|La Alborada|Plaza de Armas de Pisco|Sports Court	-13.718089	-76.210130	1215	9400	Pisco	Ica
+pe-3932145-2	Alto de Luna	Pachinga|San Pedro|Los Granados|San Andrés del Valle|Vista al Mar|La Yesera|Alto el Molino|Nueva Alameda|La Huaca|San Eusebio|Pachinga Baja|Sports Court	-13.710879	-76.183526	2000	8408	Pisco	Ica
+pe-3932145-3	Leticia	Miguel Grau|La Alborada|Manuel Gonzales Prada	-13.703166	-76.215706	1049	2961	Pisco	Ica
+pe-3932145-4	Keiko Sofía Fujimori Higuchi	Dios Te Ama|La Esperanza|Abraham Valdelomar	-13.727982	-76.201094	774	1775	Pisco	Ica
+pe-3933733-1	Huertos de Lurin	Villa Laureles|Vista Alegre Zona C|Villa Libertad Casica|Huertos de Villena|La Unión	-12.249332	-76.875016	1517	9400	Pachacámac	Lima
+pe-3933733-2	Quebrada Verde	Guayabo|Matamoros|Pampa Limay|Tomina|Las Riberas del Valle Río Lurín|Alameda de Pachacámac|Alameda de Pachacámac III|El Golf de Pachacámac|Estancia Cuatro Tiempos|La Venturosa|Las Terrazas de Pachacámac|Condominio las Lomas de Tomina	-12.210710	-76.868639	1995	9400	Pachacámac	Lima
+pe-3933733-3	Villa Jardín Cucuya	El Manzano|Santa Anita|Condominio Terrazas de Amancaes|Condominio Pachacámac|Condominio las Colinas de Jatosisa|Condominio Lomas de Jatosisa	-12.220603	-76.837499	1401	4640	Pachacámac	Lima
+pe-3933733-4	Condominio Paraíso Pachacámac	Condominio el Refugio de Jatosisa|Condominio Lomas de Jatosisa|Condominio las Colinas de Jatosisa|Condominio Terrazas de Amancaes	-12.208710	-76.848928	1142	1926	Pachacámac	Lima
+pe-3933733-5	Oeste de Pachacámac		-12.233241	-76.878083	553	621	Pachacámac	Lima
+pe-3933733-6	Sur de Pachacámac		-12.249128	-76.853138	540	468	Pachacámac	Lima
+pe-3933733-7	Condominio Finca María	Fundo Pradera II	-12.244050	-76.846713	591	353	Pachacámac	Lima
+pe-3933733-8	Condominio el Refugio de Jatosisa	Condominio Paraíso Pachacámac|Condominio Lomas de Jatosisa	-12.208213	-76.844032	437	227	Pachacámac	Lima
+pe-3933733-9	Condominio Pachacámac	Fundo Pradera II	-12.238782	-76.840253	502	194	Pachacámac	Lima
+pe-3933733-10	Las Palmeras de Lurín		-12.253270	-76.841210	420	193	Pachacámac	Lima
+pe-3934356-1	Buena Fe	Cajuca|La Gobernadora	-14.837847	-74.920166	784	2065	Provincia de Nazca	Ica
+pe-3934608-1	APV Vimcoop	Asociación la Victoria|Alto Selva Alegre|San Cristobal|Hipolito Palao|Ejercito de Salvación|San Valentín|El Porvenir|Damascos|Pampas de Chenchen|El Huayco|César Vizcarra|Santa Helena|Primavera|El Pedregal|Trabajadores MTC|Gallito|Leoncio Prado|Belén|Los Cipreses|Los Jardines|La Floresta|Villaa Francia|Santa Catalina|Los Pozos|Hebert de la Flor|San Martín de Porres|29 de Enero|Mariscal Nieto|Plaza Chen Chen	-17.191627	-70.920609	1165	9400	Moquegua	Moquegua
+pe-3934608-2	José Olaya	Inmaculada Concepción|Villa Hermosa|Campiña Moqueguana|Vera Vera|Los Olivos|Villa Ichuña|Virgen de las Mercedes|Inquilinos Damnificados|Roma Aymara|Virgen de Fátima|Ramiro Prialé|Pequeña Roma|Cruz del Portillo|La Hacienda|Los Naranjos|Alto Tiwinza|Yaravico|Yaracachi|San Francisco	-17.195318	-70.952995	1203	9400	Moquegua	Moquegua
+pe-3934608-3	Las Casuarinas	Cruz del Siglo|Apemipe|Taller Binacional|Las Torres|Pedro Paulet|Los Tunales|Nueva Vida|Sol Eterno|Villaa Francia|Villa Chen Chen|Alto Andino|Leoncio Prado|Vicente Zeballos|César Vizcarra|Hebert de la Flor|Quebrada de San Antonio|El Siglo|Sector A7	-17.207239	-70.928150	1242	9400	Moquegua	Moquegua
+pe-3934608-4	Los Jardines	Santa Helena|Hebert de la Flor|Pampas de Chenchen|Las Torres|Hipolito Palao|San Martín de Porres|Vicente Zeballos|Alto Andino|Los Cipreses|Villa Chen Chen|Trabajadores MTC|Villaa Francia|Sol Eterno|César Vizcarra|APV Vimcoop|Alto Selva Alegre|Leoncio Prado|San Cristobal|29 de Enero|Ejercito de Salvación|Los Tunales|San Valentín|Pedro Paulet|Taller Binacional|Nueva Vida|Apemipe|Santa Rosa de Lima|Internacional|Plaza Chen Chen	-17.200089	-70.912546	1403	9400	Moquegua	Moquegua
+pe-3934608-5	Mercedes Cabello	San Bernabé|Santa Fortunata|El Naranjal|Rayo|La Floresta|Santa Catalina|Los Pozos|Belén|Gallito|El Pedregal|Los Naranjos|Alto de la Villa|Buena Vista|Samatelo|Loma Quemada|Hacienda la Chimba|Urbanización la Victoria	-17.180887	-70.937376	1382	5302	Moquegua	Moquegua
+pe-3934608-6	Quebrada de San Antonio		-17.217736	-70.937909	766	1263	Moquegua	Moquegua
+pe-3934608-7	Internacional	Himalaya|Santa Rosa de Lima|Belén de Samegua|Pedregal	-17.186919	-70.907388	589	941	Moquegua	Moquegua
+pe-3934608-8	Hacienda Lucumbilla		-17.202549	-70.963567	557	936	Moquegua	Moquegua
+pe-3934608-9	Aguas Muertas	Sol de los Ángeles|Charsagua|Los Ángeles	-17.171375	-70.916787	1029	549	Moquegua	Moquegua
+pe-3934608-10	Norte de Moquegua		-17.178695	-70.919131	492	245	Moquegua	Moquegua
+pe-3934608-11	Buena Vista		-17.176574	-70.930132	411	217	Moquegua	Moquegua
+pe-3934707-1	Villa Lourdes	Alto Inclán|Plaza San Martín|Plaza Mariscal Castilla|La Costanera	-17.011963	-72.008165	1428	9400	Mollendo	Arequipa
+pe-3934707-2	Este de Mollendo		-17.022753	-71.995116	477	440	Mollendo	Arequipa
+pe-3935720-1	Villa Estancia		-12.294649	-76.852857	1286	5980	Lurín	Lima
+pe-3935720-2	Nuevo Lurín	Santo Domingo de Huarangal|Los Jardines de Huarangal|Fundo Paso Chico|Villa Estancia|Fundo la Querencia	-12.283044	-76.850359	1310	5667	Lurín	Lima
+pe-3935720-3	Oeste de Lurín		-12.272003	-76.887074	751	1122	Lurín	Lima
+pe-3935720-4	La Estancia de Lurín	La Encantada de Lurín	-12.275979	-76.837846	686	929	Lurín	Lima
+pe-3935720-5	Oeste de Lurín 2		-12.274312	-76.896043	618	334	Lurín	Lima
+pe-3935720-6	Este de Lurín		-12.288265	-76.839822	571	329	Lurín	Lima
+pe-3935720-7	Norte de Lurín		-12.260873	-76.856204	422	301	Lurín	Lima
+pe-3935720-8	Asociación las Lomas de Lurín		-12.263446	-76.842066	435	244	Lurín	Lima
+pe-3935720-9	Cilcay		-12.283251	-76.888735	483	222	Lurín	Lima
+pe-3935720-10	Oeste de Lurín 3		-12.271420	-76.892131	300	190	Lurín	Lima
+pe-3935724-1	Ayacucho	Casuarinas de Mártires|Mártires del Periodismo|Villa Nazareth|Cruz del Calvario|Santa Elizabeth|Ganímedes|San Ignacio|Asociación Canadá|Josué|San Hilarión|Vista Alegre|Manos Unidas|Los Ángeles	-11.986951	-77.018114	1053	9400	San Juan de Lurigancho	Lima
+pe-3935724-2	Santa Fe de Totoritas	El Sauce	-12.000643	-76.989214	1221	9400	San Juan de Lurigancho	Lima
+pe-3935724-3	San Carlos	Los Ángeles|Agrupación Nueva Esperanza|Asentamiento Humano San Pedro	-11.984229	-76.999808	1220	9302	San Juan de Lurigancho	Lima
+pe-3935724-4	Oeste de San Juan de Lurigancho		-11.996181	-77.022774	472	1317	San Juan de Lurigancho	Lima
+pe-3935724-5	Este de San Juan de Lurigancho		-11.988247	-76.988450	349	427	San Juan de Lurigancho	Lima
+pe-3936456-1	9 de Febrero	Su Santidad Juan Pablo II|10 de Octubre	-11.947083	-76.993709	857	9400	Lima	Lima
+pe-3936456-2	AA.HH. Tupac Amaru II	San Juan de Lurigancho|Asentamiento Humano 27 de Marzo	-11.955652	-76.975598	864	9400	Lima	Lima
+pe-3936456-3	AH el Mirador	AH las Malvinas|La Flor|AH la Flor II Etapa|AH Chavín de Huántar|La Paz|Ampliación Ciro Alegría|Villa Polvorin II|Raúl Porras Barrenechea|Asentamiento Humano 14 de Febrero	-11.893780	-77.021390	965	9400	Lima	Lima
+pe-3936456-4	Alameda de Huachipa	Las Moras|Las Brisas de Huachipa	-12.010926	-76.915558	1575	9400	Lima	Lima
+pe-3936456-5	Ampliación el Condor	Ampliación la Cumbre|Los Ficus|Alto Perú|Ampliación los Florales|Buena Vista|Ampliación Ciro Alegría|Pedro Labarte|Asentamiento Humano el Condor|AH el Paraiso|AH el Dorado|San Gabriel|Asentamiento Humano Santa Rosa|Asentamiento Humano Nuevo Pacífico|La Paz|Asentamiento Humano la Cumbre|Asentamiento Humano los Ficus|Asentamiento Humano los Ángeles|Ampliación Nuevo Pacífico|Asentamiento Humano Buena Vista|Brisas del Norte|Asentamiento Humano Santa Ana|Asentamiento Humano Nuevo Porvenir|Asentamiento Humano Nuevo Progreso|Ampliación 3 de Octubre|AH Nueva Estrella|Asentamiento Humano Vista Alegre|Comite 82|Asentamiento Humano Nuevo Milenio|Comite 79|Asentamiento Humano 3 de Octubre|Asentamiento Humano 28 de Julio|Asentamiento Humano 14 de Febrero|El Progreso	-11.881422	-77.017084	970	9400	Lima	Lima
+pe-3936456-6	Arriba Perú	Huáscar|Bayóvar	-11.954695	-76.998772	844	9400	Lima	Lima
+pe-3936456-7	Asentamiento Humano Alfonso Ugarte	Pedro Cueva|Pedro Cueva Vásquez|Defensores de la Patria|Asentamiento Humano Susana Higushi|Ventanilla|Angamos|Naval|Mz 17|Mz 18	-11.884163	-77.132520	1359	9400	Lima	Lima
+pe-3936456-8	Asentamiento Humano Balnearios		-11.853803	-77.143825	1146	9400	Lima	Lima
+pe-3936456-9	Asentamiento Humano las Galeras	10 de Octubre	-11.939420	-76.985645	863	9400	Lima	Lima
+pe-3936456-10	Ate		-12.044687	-76.895763	1000	9400	Lima	Lima
+pe-3936456-11	Atusparia	Jesús Alberto Páez|Proyecto Especiales|Jaime Zubieta|5 de Noviembre|AA.HH. Tupac Amaru II|Bayóvar|Asentamiento Humano 27 de Marzo	-11.956302	-76.985079	1034	9400	Lima	Lima
+pe-3936456-12	Bellatrix	San Jorge|El Eucalipto|Bella Luz|Panedia de Monterrico|El Mirador|Tuqui Urco|Polo Sur|Valle Hermoso Oeste|Aldebaran|Valle Hermoso|Santa Teresa|El Derby de Monterrico|San Demetrio|Parque Primavera|Chacarilla del Estanque|San Pablo|Pancho Fierro|Juan Pablo 2do|Las Casuarinas|MicLabHouse|Concominio Rocío del Golf|Condominio Magna Haus|Condominio Saint Tropez	-12.113042	-76.972910	1531	9400	Lima	Lima
+pe-3936456-13	Canto Grande	Huáscar	-11.962634	-77.008011	918	9400	Lima	Lima
+pe-3936456-14	Carapongo	San Germán	-11.997991	-76.863823	1518	9400	Lima	Lima
+pe-3936456-15	Cerro la Regla	Cenizal|Union Progreso|Piedra Liza|San Remo|Alameda Portuaria|Las Fresas|Las Garzas|La Quilla|200 Millas|Praderas del Sol|Los Nobles|Santa Beatriz|Las Gardenias|El Alamo|Taboada|Ciudad Nueva|Residencial Paz Centenario	-11.995045	-77.120027	1381	9400	Lima	Lima
+pe-3936456-16	Chacarilla de Otero	Caja de Agua|El Pueblito	-12.020095	-77.012748	1281	9400	Lima	Lima
+pe-3936456-17	Chacra Ríos Norte	Chacra Ríos Sur|Huerta la Virreyna|José Pablo|Breña|Cata|Nosiglia Etapa dos|Chacra Colorada|Puertas de Tingo Maria|Las Magnolias|Fernando Belaunde Terry|Azcona|Patio Unión|Residencial la Salle II|Condominio Lomas de Tingo María|Urbanización la Flor|Jardines de Venezuela|Condominio Parque Central	-12.051904	-77.054734	1363	9400	Lima	Lima
+pe-3936456-18	Chuquitanta	San Diego de Alcalá|Vipol de Naranjal	-11.956280	-77.097117	1254	9400	Lima	Lima
+pe-3936456-19	Chávez Alto		-12.082979	-76.873068	1273	9400	Lima	Lima
+pe-3936456-20	Ciudad y Campo	Rímac|Leoncio Prado|Plazuela Revólver|Condominio Nuevo Alcázar|Unidad Vecinal del Rimac|Urbanización la Floresta|Condominio Alameda Alcázar	-12.026197	-77.025223	1058	9400	Lima	Lima
+pe-3936456-21	Condevilla Señor Etapa 2	El Establo|El Rosario|Asociación San Francisco|Amakella Etapa 1|Mirones Bajo|Perú 2da Zona|Condevilla Señor|Perú 3ra Zona	-12.028573	-77.073482	1226	9400	Lima	Lima
+pe-3936456-22	Condominio Valle Alto	Condominio Valle Verde	-11.918893	-77.088118	1272	9400	Lima	Lima
+pe-3936456-23	Condominio el Bosque	Condominio Kampu	-12.025159	-76.874198	1182	9400	Lima	Lima
+pe-3936456-24	Cooperativa Manilsa	El Remanso|Ate	-12.032754	-76.893650	1156	9400	Lima	Lima
+pe-3936456-25	Coopic	Los Cipreses|Los Nisperos|Los Nogales|Los Jardines|Las Colinas|Las Gardenias|Los Nobles|Praderas del Sol|El Álamo|Los Nardos|Las Garzas|Los Lirios|Los Jazmines|Los Estibadores|Los Jasmines|San Martín de Porres|Santa Rosa	-11.996781	-77.101785	1174	9400	Lima	Lima
+pe-3936456-26	Cristo Rey	Saúl Cantoral	-11.939636	-77.009018	966	9400	Lima	Lima
+pe-3936456-27	Cruz de Motupe	San Juan de Lurigancho	-11.943484	-76.974768	871	9400	Lima	Lima
+pe-3936456-28	El Nazareno	Ollantay|Pamplona Alta|5 de Mayo|Pamplona|La Panpa de Invasión|1ro de Mayo	-12.134217	-76.957857	990	9400	Lima	Lima
+pe-3936456-29	El Progreso	Virgen de las Mercedes|Sol de Oro|Montecarlo 2da Etapa	-11.868698	-77.010276	1079	9400	Lima	Lima
+pe-3936456-30	El Volante	San Camilo|El Volante II|El Milagro|Villa el Ángel|El Ermitaño	-12.005345	-77.047561	1006	9400	Lima	Lima
+pe-3936456-31	Enrique Montenegro		-11.940208	-76.964508	943	9400	Lima	Lima
+pe-3936456-32	Este de Lima		-12.037120	-76.910726	1059	9400	Lima	Lima
+pe-3936456-33	Este de Lima 2		-12.025052	-76.814684	1033	9400	Lima	Lima
+pe-3936456-34	Este de Lima 3		-11.970179	-76.938615	1143	9400	Lima	Lima
+pe-3936456-35	Fundo Marquez	Marquez	-11.943105	-77.116870	1835	9400	Lima	Lima
+pe-3936456-36	Huaycán	El Lucumo|Rosario|Ninive	-12.009115	-76.819155	1100	9400	Lima	Lima
+pe-3936456-37	Huertos de Villena	Santa Rosa de Lurín|Huertos de Lurin|Julio Cesar Tello II|Siempre Azul|Poses Agroforestal|Julio César Tello	-12.252127	-76.890819	1669	9400	Lima	Lima
+pe-3936456-38	Jicamarca Anexo 22		-11.922203	-76.965024	1123	9400	Lima	Lima
+pe-3936456-39	Jicamarca Anexo 8		-11.986187	-76.945698	1065	9400	Lima	Lima
+pe-3936456-40	Jorge Chavez	El Olivar|Previ|Bocanegra|El Condor|Perú 7ma Zona|Condevilla Señor Etapa 1|Ciudad Satélite Santa Rosa|Perú 4ta Zona|Mz A45	-12.023313	-77.095683	1247	9400	Lima	Lima
+pe-3936456-41	Juan Pablo II		-11.983598	-76.977299	1251	9400	Lima	Lima
+pe-3936456-42	La Cumbres	Estrellitas de Cieneguilla|Chávez Alto|Asociación Altos de Cieneguilla	-12.086237	-76.850978	2124	9400	Lima	Lima
+pe-3936456-43	La Ensenada		-11.933097	-77.090919	1077	9400	Lima	Lima
+pe-3936456-44	La Primavera	Lomas de San Felipe|AH la Voz de Israel|AH los Angeles del Naranjal|Asentamiento Humano las Casuarinas|Carabayllo|Federico Villareal|Villa Polvorín|Belén|Villa Polvorin II|AH las Delicias Carabayllo|AH Chavín de Huántar|Ampliación Lomas de San Felipe|AH la Flor II Etapa|Asentamiento Humano los Robles|San Felipe 1|AH 16 de Abril|Asentamiento Humano 16 de abril	-11.905425	-77.030595	1001	9400	Lima	Lima
+pe-3936456-45	La Vizcachera	Santa Rosa de Huachipa	-12.011401	-76.958598	1259	9400	Lima	Lima
+pe-3936456-46	Las Antillas	Virgen de la Candelaria|Señor de Lampa|Villa Limatambo|Las Praderas de la Molina	-12.128905	-76.933616	1330	9400	Lima	Lima
+pe-3936456-47	Las Brisas	Las Brisas Etapa Uno|Jardínes de la Católica|Las Brisas Etapa dos|Pando Etapa 3|Chacra Ríos Sur|Esmeralda|Cata|Pueblo Libre|Plaza de la Bandera|Bancarios|Conjunto Habitacional Palomino	-12.066188	-77.071410	1448	9400	Lima	Lima
+pe-3936456-48	Las Gardenias	Eduardo de la Pinella|Juan Pablo II	-11.976035	-76.985560	995	9400	Lima	Lima
+pe-3936456-49	Las Palmeras de Oquendo	Oquendo	-11.972310	-77.122730	1471	9400	Lima	Lima
+pe-3936456-50	Lomas de Zapallal		-11.818602	-77.098322	1302	9400	Lima	Lima
+pe-3936456-51	Los Cipreses	Cata|Las Brisas Etapa dos|Las Brisas|Chacra Ríos Norte|Chacra Ríos Sur|Las Brisas Etapa Uno|Primero de Setiembre|Pando Etapa 3|Mirones|Bancarios|Unidad Vecinal de Mirones|Unidad Vecinal 3|Conjunto Habitacional Palomino	-12.054209	-77.073115	1563	9400	Lima	Lima
+pe-3936456-52	Los Claveles Parte Alta	Upis las Mercedes|Portada II Sector a	-12.096248	-76.877594	930	9400	Lima	Lima
+pe-3936456-53	Los Geranios	2 de Agosto|Los Rosales de San Felipe|San Felipe 3|San Felipe 2	-11.895696	-77.044444	1168	9400	Lima	Lima
+pe-3936456-54	Los Jardines de Ventanilla	Asociación los Carrizales|Defensores de la Patria|Ventanilla|Mz B|Mz 17|Mz 18|Mz 19|Mz 20|Mz 23|Mz V27|Mz 28|Mz V40|Mz 29|Mz 30|Mz 41|Mz 32	-11.868407	-77.131911	1391	9400	Lima	Lima
+pe-3936456-55	Los Jasmines	Los Nardos|Vipol|Los Estibadores|El Álamo|Monterey|Sesquincentenario|Las Flores de Santa Rosa|Las Colinas|Los Jazmines|Los Nogales|Los Jardines|Los Cipreses|Ciudad Satélite Santa Rosa|El Condor|Bocanegra	-12.009090	-77.099694	1296	9400	Lima	Lima
+pe-3936456-56	Los Jazmines	Virgen de Fatima|Santa Catalina|Montecarlo|La Planicie|El Olivar IV|Sol de Oro|San Judas Tadeo|La Florida|Virgen de las Mercedes|California|El Paraiso de San Pedro|Chavín de Carabayllo|El Nazareno|San Felipe|Montecarlo 2da Etapa	-11.854828	-77.018385	1396	9400	Lima	Lima
+pe-3936456-57	Los Olivos	Los Jazmines del Naranjal|Naranjal|Vipol de Naranjal	-11.969196	-77.081153	1184	9400	Lima	Lima
+pe-3936456-58	Mangomarca	El Pueblito|Zárate|El Sauce	-12.015662	-76.992470	1362	9400	Lima	Lima
+pe-3936456-59	Manzanilla	San Cayetano|Cinco Esquinas|Cocharcas|San Cosme|Los Incas|Barrios Altos|Plazuela Buenos Aires|Quinta Victoria|Quinta Corazón de Jesús|Quinta Olavide|Quinta las Nieves|Quinta Heren|Conjunto Habitacional los Incas	-12.055222	-77.010525	1100	9400	Lima	Lima
+pe-3936456-60	Matazango	Parques de Monterrico|Camacho|Olimpo|Neptuno|Villa FAP José Quiñones|Golf Colony|Condominio los Inkas Golf|Residencial Cumbres de la Molina	-12.071561	-76.966494	1615	9400	Lima	Lima
+pe-3936456-61	Micaela Bastidas	PREVI|Panamericana Norte|Villa los Ángeles|Los Olivos|Carlos Cueto Fernandini|12 de Agosto|Urbanización el Naranjal|Condominio el Buen Pastor	-11.985961	-77.064587	1232	9400	Lima	Lima
+pe-3936456-62	Micaela Bastidas 1	Santa Ana	-12.049405	-76.928026	1398	9400	Lima	Lima
+pe-3936456-63	Milagro de Jesús	Vista Alegre de Collique|Los Sauces|Buenos Aires|Año Nuevo Zona C|Collique Zona 2|Collique Zona 1|Buenos Aires 3|Collique Zona 3|Asentamiento Humano Comite 65|Collique	-11.920191	-77.030244	930	9400	Lima	Lima
+pe-3936456-64	Musa	El Sol de la Molina|Los Huertos de la Molina|Portada II Sector a|Los Claveles Parte Alta	-12.088599	-76.892740	1377	9400	Lima	Lima
+pe-3936456-65	Norte de Lima		-12.011326	-77.025245	1164	9400	Lima	Lima
+pe-3936456-66	Norte de Lima 10		-11.902201	-76.946322	1482	9400	Lima	Lima
+pe-3936456-67	Norte de Lima 2		-11.912306	-77.047846	1260	9400	Lima	Lima
+pe-3936456-68	Norte de Lima 3		-11.927001	-76.992383	971	9400	Lima	Lima
+pe-3936456-69	Norte de Lima 4		-11.953368	-76.964952	1097	9400	Lima	Lima
+pe-3936456-70	Norte de Lima 5		-11.930265	-76.980334	973	9400	Lima	Lima
+pe-3936456-71	Norte de Lima 6		-11.908955	-76.969765	1196	9400	Lima	Lima
+pe-3936456-72	Norte de Lima 7		-11.941370	-76.950765	1238	9400	Lima	Lima
+pe-3936456-73	Norte de Lima 8	Jicamarca Anexo 22	-11.930736	-76.952950	1159	9400	Lima	Lima
+pe-3936456-74	Norte de Lima 9		-11.914567	-76.947069	1231	9400	Lima	Lima
+pe-3936456-75	Obrero	4to Barrio Obrero|Miguel Grau|Villacampa|Raúl Porras Barrenechea|Conde de la Vega Alta|Pedregal Alto|Huascarán|A.H. Chabuca Granda|Acomayo|Casineli|Ventura Rossi|Conde de la Vega Baja|Zarumilla Alta|Urbanización la Perricholi|Residencial Daniel Alcides Carrión	-12.032354	-77.044821	1124	9400	Lima	Lima
+pe-3936456-76	Oeste de Lima		-11.968684	-77.108993	1186	9400	Lima	Lima
+pe-3936456-77	Pachacútec	Asentamiento Humano Balnearios	-11.845948	-77.147828	1127	9400	Lima	Lima
+pe-3936456-78	Palao	Fiori|Ingeniería|Residencial Villa Salud	-12.020036	-77.059650	1135	9400	Lima	Lima
+pe-3936456-79	Pampa los Olivares Villa Leticia	Las Praderas de Huachipa|Hubert Lanssiers|Los Aviadores	-11.983913	-76.905264	1364	9400	Lima	Lima
+pe-3936456-80	Pamplona Alta		-12.124699	-76.951713	986	9400	Lima	Lima
+pe-3936456-81	Pancho Fierro	Santa Tereza|Santiago de Surco|Ciudad Santa María|Santa Teresa|Valle Hermoso Oeste|Ciudad Santiago de Surco|Tambo de Monterrico|San Pablo|Gardenias|El Dorado|Ciudad Surco|Las Gardenias|Chama|Prolongación Benavides|Bella Luz|Juan Pablo 2do|A. H. San Atanacio de Pedregal|Higuereta|Urb. la Alborada|Chacarilla del Estanque	-12.122335	-76.987054	1258	9400	Lima	Lima
+pe-3936456-82	Pariachi	Villa Rica Baja|Villa Rica Alta|El Lucumo|Villa Mercedes|Villa María|Villa Rica|Ninive|Rosario	-12.000006	-76.832935	1449	9400	Lima	Lima
+pe-3936456-83	Parques del Agustino	El Agustino|Residencial Primavera|Zárate|Ancieta Alta	-12.032124	-77.000075	1399	9400	Lima	Lima
+pe-3936456-84	Pedregal Bajo	Cooperativa Policial|Zarumilla Derecha|Pedregal Alto|Conde de la Vega Baja|A.H. Chabuca Granda|Casineli|Raúl Porras Barrenechea|Acomayo|1 de Octubre|Asociación San Francisco|Primero de Setiembre|Conde de la Vega Alta|Zarumilla Alta|Patio Unión|Ingeniería|Urbanización la Flor|Perú 1ra Zona	-12.036523	-77.057805	1233	9400	Lima	Lima
+pe-3936456-85	Plaza de Armas Villa los Reyes		-11.829064	-77.124319	1080	9400	Lima	Lima
+pe-3936456-86	Rosario del Norte	San Martín de Porres|Virgen del Rosario ll Etapa|Los Jazmines del Naranjal|Santa Rosa|Naranjal	-11.984217	-77.088295	1212	9400	Lima	Lima
+pe-3936456-87	Rímac	Altos del Rímac|Lomas del Rímac|Pradera del Rímac|San Lázaro|Urbanización la Floresta|Altos del Rímac Etapa 5|Altos del Rímac Etapa 4|Altos del Rímac Etapa 3|Altos del Rímac Etapa 1|Altos del Rímac Etapa 2|Alameda del Rímac Etapa 1|Alameda del Rímac Etapa 2	-12.014554	-77.034441	1166	9400	Lima	Lima
+pe-3936456-88	San Benito	Urbanización la Planicie 1	-11.821400	-77.044710	1189	9400	Lima	Lima
+pe-3936456-89	San Borja	Betelgeuse|Juan XXIII|Las Begonias|Santo Tomás|Todos los Santos|El Bosque Etapa Uno|El Bosque Etapa dos|La Merced|Vipep|Trabajadores Telefónicos|Primavera de Monterrico|La Calera de la Merced|Popular Villa Victoria|Plaza Marquina|Reducto N° 3|Reducto Ltda. 508|Urb. la Calera de la Merced	-12.103608	-77.000551	1391	9400	Lima	Lima
+pe-3936456-90	San Demetrio	Valle Hermoso|Ollantay|Gardenias|San Pablo|Pamplona Alta|Las Gardenias|Bellatrix|5 de Mayo|San Ignacio de Monterrico|Juan Pablo 2do|Las Casuarinas|Pamplona	-12.128269	-76.968949	1334	9400	Lima	Lima
+pe-3936456-91	San Juan	Condominio Kampu|Residencial Alcántara	-12.011852	-76.873416	1211	9400	Lima	Lima
+pe-3936456-92	San Rafael	Canto Grande	-11.971748	-77.014415	1027	9400	Lima	Lima
+pe-3936456-93	Santa Anita		-12.033196	-76.955895	1615	9400	Lima	Lima
+pe-3936456-94	Santa Catalina	Virgen de las Mercedes|AH Nueva Estrella|Montecarlo 2da Etapa|El Progreso	-11.866594	-77.024469	1240	9400	Lima	Lima
+pe-3936456-95	Santa Constanza	Neptuno|Monterrico Norte|Los Granados|Javier Prado|Jacaranda Etapa dos|Camacho|Olimpo|Alameda Jockey Plaza|Mariscal Ramón Castilla|Salamanca|Golf Colony	-12.083226	-76.978625	1480	9400	Lima	Lima
+pe-3936456-96	Santa María		-11.967172	-76.970300	1081	9400	Lima	Lima
+pe-3936456-97	Santa Patricia 3ra Etapa	Mayorazgo|Santa Patricia 2da Etapa|Santa Patricia 1era Etapa|Alpamayo|El Molinero|Residencial Santa Patricia|Condominio Puerta de Hierro|Residencial Cumbres de la Molina	-12.064238	-76.944973	1733	9400	Lima	Lima
+pe-3936456-98	Santa Rosa de Manchay	Valle Hermoso|Pampa Chica|Manchay Bajo Lote B|Manchay Bajo|Local Comunal Llanavilla|Retamal|Condominio San Antonio	-12.161527	-76.868851	1864	9400	Lima	Lima
+pe-3936456-99	Santo Domingo	La Flor	-11.889961	-77.033662	1116	9400	Lima	Lima
+pe-3936456-100	Saúl Cantoral	Su Santidad Juan Pablo II|9 de Febrero	-11.937357	-76.998306	822	9400	Lima	Lima
+pe-3936456-101	Tarapacá	Villalba|Dulanto|Villa Bonita 4|Villa Bonita 3|16 de Agosto|22 de Octubre|Condominio Nuevavista|Residencial Callao	-12.053624	-77.097878	1265	9400	Lima	Lima
+pe-3936456-102	Torreblanca 1era Etapa	11 de Noviembre|Torreblanca 2da Etapa|Torreblanca 3era Etapa|Los Portales de Carabayllo|Torre Blanca	-11.852747	-76.997429	1233	9400	Lima	Lima
+pe-3936456-103	Torreblanca 3era Etapa	Torreblanca 2da Etapa|11 de Noviembre|Punchauca|Torre Blanca	-11.840050	-77.000921	1301	9400	Lima	Lima
+pe-3936456-104	Tradiciones Peruanas	Santo Domingo|La Pólvora|La Libertad|Las Culturas|Apolo|San German|Lincoln|Monte Carmelo|Túpac Amaru|Los Reyes|Balconcillo|La Victoria|Fortis|Mariscal Ramón Castilla|Matute|Pueblo Joven Matute|Santa Catalina|San Pablo|Residencial Abtao|Unidad Vecinal Matute	-12.076869	-77.013979	1254	9400	Lima	Lima
+pe-3936456-105	Túpac Amaru		-11.980855	-77.042684	913	9400	Lima	Lima
+pe-3936456-106	Upis las Mercedes		-12.105742	-76.885553	1091	9400	Lima	Lima
+pe-3936456-107	Valdiviezo	Nocheto|Urbanización el Pino|Condominio Nuevo Nogales	-12.057905	-76.986103	1421	9400	Lima	Lima
+pe-3936456-108	Villa de Collique	El Mirador de Collique|Villa Florida|Los Claveles|Santa Rosa de Collique|Las Rocas de Collique|Lomas de Santa Rosa|Virgen de las Mercedes|Las Gardenias|Las Primaveras|Lomas de Collique|Villa la Paz|Luis Castañeda Lossio|César Vallejo|Villa Hermosa|Nueva Generación|Asentamiento Humano las Casuarinas|Collique Zona 5|Horacio Zevallos Gámez|Las Rocas de Jesús|Húsares de Junín|Villa de Jesús|Las Casuarinas de Collique|Señor Cautivo de Ayabaca|Asentamiento Humano de Diciembre|Nuevo Porvenir|Cristo Rey|Nueva Unión|Asentamiento Humano 28 de Julio|Asentamiento Humano 4ª Zona|Collique Zona 4	-11.911920	-77.007204	1529	9400	Lima	Lima
+pe-3936456-109	Villasol	Cristo Rey|Nuevo Porvenir|Húsares de Junín|Mayo|Collique Zona 4|Nueva Unión|Villa de Jesús|Horacio Zevallos Gámez|Los Sauces|Las Rocas de Jesús|Comite 6|Las Brisas|Asentamiento Humano de Diciembre|Buenos Aires 3|Collique Zona 3|Las Casuarinas de Collique|Collique|Asentamiento Humano 4ª Zona|Asentamiento Humano Comite 65|Asentamiento Humano 28 de Julio	-11.912931	-77.019033	996	9400	Lima	Lima
+pe-3936456-110	Vitarte	Antiguo Mercado Ceres|Las Cascadas de Javier Prado	-12.029069	-76.920005	1163	9400	Lima	Lima
+pe-3936456-111	Viñas de Media Luna	Mirador de Niveria|Las Brisas de Huachipa|Los Geranios de Huachipa	-11.987790	-76.923751	1364	9400	Lima	Lima
+pe-3936456-112	Zona 24 de Noviembre		-12.033402	-76.823977	1195	9400	Lima	Lima
+pe-3936456-113	AH el Paraiso	Buena Vista|Asentamiento Humano Buena Vista	-11.879938	-77.000463	1367	9352	Lima	Lima
+pe-3936456-114	Campoy	Plaza de armas de Campoy|Residencial Campoy|Condominio Fortaleza de Campoy	-12.016713	-76.971364	1463	9314	Lima	Lima
+pe-3936456-115	El Lucumo	Huaycán|San Sebastián|Cruz de Mayo|Horacio Zeballos|Asociación Paraíso de Huaycán|Zona D|Ampliacion C|Ampliacion F|Ampliacion G|Ninive|Zona B|Zona C|Zona G|Zona K|Zona a|Zona e|Zona L|Zona H	-12.014325	-76.830683	1153	9282	Lima	Lima
+pe-3936456-116	Este de Lima 4		-12.014686	-76.805059	1334	9278	Lima	Lima
+pe-3936456-117	Oeste de Lima 2		-11.983066	-77.108830	1146	9277	Lima	Lima
+pe-3936456-118	Norte de Lima 11		-11.897937	-77.057601	1218	9143	Lima	Lima
+pe-3936456-119	Local Comunal Collanac		-12.136906	-76.871190	1899	9121	Lima	Lima
+pe-3936456-120	Santa María de Huachipa	Tilda	-12.021970	-76.941200	1547	9073	Lima	Lima
+pe-3936456-121	Retamal		-12.155134	-76.890346	1560	9005	Lima	Lima
+pe-3936456-122	Norte de Lima 12		-11.895321	-76.962265	1227	8942	Lima	Lima
+pe-3936456-123	Daniel Alcides Carrión	Familias Unidas|Cooperativa la Unión|César Vallejo|Tomás Valle|San Alberto|San Pedro de Garagay|Antares|Garagay Bajo|El Rosario|San Amadeo de Garay|Santa Rosa|Amakella Etapa 2|Carrizal del Carmen|El Establo|Francisco Malaspina Bryson|Primavera|10 de Febrero|Virgen de la Puerta|Previ|Villa Mercedes|San Germán Etapa 2|5 de Agosto|Amakella Etapa 1|Garagay|Condevilla Señor Etapa 1|5 Estrellas|Condevilla Señor|San Germán Etapa 1|Gran Tomás Valle|Condominio Residencial Tomás Valle	-12.015654	-77.079902	1234	8881	Lima	Lima
+pe-3936456-124	Vipol de Naranjal	Naranjal	-11.970497	-77.096141	1066	8864	Lima	Lima
+pe-3936456-125	Cruz de Mayo	San Sebastián|Horacio Zeballos|Asociación Paraíso de Huaycán|Ampliacion G|Abraham Valdelomar|Ampliacion F|Zona L|Zona K|Zona J|Ampliacion C|Servidores de Ate|Zona I|Zona G|Zona H|Zona e|Zona C|Zona las Lomas|Zona D|Zona I2|Zona 30 Mayo|Zona 24 de Noviembre|Zona B|Zona a	-12.023631	-76.835081	1229	8845	Lima	Lima
+pe-3936456-126	San Diego de Alcalá		-11.949778	-77.084880	1187	8820	Lima	Lima
+pe-3936456-127	La Planicie Zona Este	La Molina|El Sol de la Molina|Portada de la Planicie|La Planicie	-12.079521	-76.908043	1739	8720	Lima	Lima
+pe-3936456-128	Condominio Paseo del Sol	Condominio Villa Santa Clara|Condominio Prados del Sol	-12.024859	-76.903686	1108	8664	Lima	Lima
+pe-3936456-129	La Libertad	Cerro del Pacifico|Sarita Colonia|Martires del Sutep|Villa Mercedes|Juan Pablo II Peregrino|Iguain|Iguan|Santa Rosa|San Antonio de Padua|28 de Julio|Garagay Bajo|6 de Noviembre|Primavera|5 Estrellas|Chavarría|Garagay	-11.999184	-77.079974	1265	8580	Lima	Lima
+pe-3936456-130	Zapallal	Bella Aurora Etapa 2|Bella Aurora Etapa 1	-11.828630	-77.109364	1066	8530	Lima	Lima
+pe-3936456-131	Norte de Lima 13		-11.951188	-77.007246	840	8493	Lima	Lima
+pe-3936456-132	Los Aviadores		-11.972444	-76.894595	1489	8432	Lima	Lima
+pe-3936456-133	Los Artesanos	Buenos Aires|Eduardo de la Pinella|Los Alamos de Canto Grande|Cooperativa Huancaray|Horacio Zeballos Gámez|Ramón Castilla|Las Gardenias|Los Jazmines|Jaime Zubieta|5 de Noviembre	-11.968045	-76.995448	1086	8413	Lima	Lima
+pe-3936456-134	Condomino Privado Feliciti	El Retablo 3|El Retablo 4|Villa Jacarandá|Los Girasoles|Mambo Tress|Mambo Doss|Villa los Molles|Mambo Unno|Condomino Sol del Retablo Bloque G|Acacias Villa Residencial|Conjunto Residencial los Geranios|Condominio Alameda Buganvillas|Condominio Alameda Cipreses	-11.923855	-77.067246	1391	8374	Lima	Lima
+pe-3936456-135	Molicentro	La Estancia|La Pradera|Rinconada del Lago Etapa I|Portada de la Planicie|Haras de la Molina|La Molina|Cerro la Molina Alta|AA. HH. Viña Alta|Rinconada del Lago Etapa II|Rinconada del Lago|La Portada del Haras	-12.086303	-76.928897	1850	8268	Lima	Lima
+pe-3936456-136	Gloria Grande	Gloria Baja|Asociación Paraíso|San Germán|Pariachi|Fundo Rodolfo|San Francisco	-12.007395	-76.850068	1285	8101	Lima	Lima
+pe-3936456-137	Sol de Oro	El Trébol|Mesa Redonda|Los Nogales|San Antonio de Padua|Nuestra Señora de Guadalupe|Iguan|Panamericana Norte|Iguain|Fiori|Villa los Ángeles|Sarita Colonia|Juan Pablo II Peregrino|Condominio las Palmeras|Condominio el Buen Pastor	-12.002484	-77.063655	1247	7818	Lima	Lima
+pe-3936456-138	Santa Rosa de Collanac		-12.103966	-76.861227	1268	7802	Lima	Lima
+pe-3936456-139	Asentamiento Humano Kenji Fujimori	Asentamiento Humano Susana Higushi|Pedro Cueva|Ventanilla|Angamos|Antonia Moreno de Cáceres|Naval	-11.894518	-77.123243	1537	7646	Lima	Lima
+pe-3936456-140	Norte de Lima 14		-11.906954	-77.106696	1483	7480	Lima	Lima
+pe-3936456-141	Shangri-La	Condominio Valle Alto|Condominio Valle Verde	-11.907911	-77.072808	1349	7413	Lima	Lima
+pe-3936456-142	La Floresta	Los Jardínes de Ñaña|Mirasol de Huampaní|Villa María|Villa Rica Baja|Villa Rica Alta|Villa Mercedes|Ñaña|Huascata|Mirador del Golf|Golf de los Andes|Villa Rica|Urbanización el Cuadro	-11.983800	-76.814573	1938	7329	Lima	Lima
+pe-3936456-143	Virgen del Carmen la Era	Villa Migdal Shalom|Alameda de Ñaña	-11.978642	-76.837696	1383	7296	Lima	Lima
+pe-3936456-144	Este de Lima 5	Viñas de Media Luna	-11.977699	-76.920643	1144	7219	Lima	Lima
+pe-3936456-145	Parque Porcino		-11.926903	-77.110880	1438	7203	Lima	Lima
+pe-3936456-146	Tradiciones Monterrico	Monterrico|El Cortijo|Villa Libertad|Parque Primavera|Polo Sur|Aldebaran|El Derby de Monterrico|Asentamiento Humano Diente de Oro|Los Granados|El Eucalipto|Tuqui Urco|MicLabHouse|Concominio Rocío del Golf|Puerta de Hierro Condominium|Condominio Saint Tropez|Condominio Magna Haus	-12.098619	-76.967715	1549	7058	Lima	Lima
+pe-3936456-147	Sagitario	Miramar|Alegre|Santa Modesta|Los Heraldos|La Libertad|Santa Rosa|Los Jardines|San Pedro|Las Praderas de Surco|Las Viñas de San Antonio|Viñedos de Surco|Santa Rosa de Surco|San Francisco de Asís|Los Portales de Surco|Bayer Surco|Villa el Contador|San Juan Grande|Victoria|Telefónica del Perú|Las Flores de San Gerónimo|Santa Rosa de Surco Etapa I|Los Precursores|La Floresta|José Olaya|Felipe de las Casas|José Joaquin Inclan|Villa Elba|Los Jazmines|Héroes de San Juan|Santa Rosa de Surco 4 Etapa|Los Parques de Surco II|Los Parques de Surco I|Las Terrazas de Surco|Los Parques de Surco V|Proyecto|Los Parques de Surco III|Los Libertadores de Surco|Conjunto Habitacional Crucetas III|Residencial Arco Iris|Residencial Telefónica del Perú|Condominio el Pilar|La Plazuela de Chorrillos|Los Balcones de Chorrillos|Residencial los Pinos|Condominio la Guardia|Conjunto Residencial la Cruceta|Condominio Villa San Pedro|Condominio Guardia Civil II	-12.165625	-76.993887	1371	6867	Lima	Lima
+pe-3936456-148	Santa Rosa	Campo de Polo|San Felipe|Santa Mónica|Orrantia|Santa Teresita|Santa Inés|Orrantia del Mar|Ágora|Felipe|Santa Cruz|Marbella|Residencial San Felipe	-12.098908	-77.053597	1302	6853	Lima	Lima
+pe-3936456-149	Corpac	El Palomar|Santa Catalina|Santa Ana|Plaza 30 de Agosto	-12.094261	-77.013687	1159	6828	Lima	Lima
+pe-3936456-150	El Cascajal	Sitramun|Valle de la Molina|Los Robles de la Molina|Las Colinas de la Molina|Portada del Sol|La Ensenada|Coop. Viv. Constructores|Portada del Sol 1 Etapa|Sol de Monterrico|Las Lomas de Molina Vieja|AA. HH. Viña Alta|Isla del Sol|Portada del Sol 2 Etapa|El Corregidor|La Capilla Supermanzana U-2|La Capilla Supermanzana U-4|La Capilla Supermanzana U-3|La Capilla Supermanzana U-1|Las Praderas de la Molina|Portada del Sol 3 Etapa|Las Lomas de Molina Vieja 2 Etapa|Sirius 3 Etapa|El Remanso 2 Etapa|Condominio FAP	-12.105730	-76.942204	1585	6550	Lima	Lima
+pe-3936456-151	Vista Alegre	Manos Unidas|Josué|Asociación Canadá|Cruz del Calvario|Villa Nazareth	-11.977056	-77.025040	1044	6453	Lima	Lima
+pe-3936456-152	Piedra Liza	Santa Rosa|Cantagallo|Ancieta Baja|Fundo Quinta Francia|Los Incas|Jardín Rosa de Santa María|Plaza Maravillas|Conjunto Residencial Martinetti|Conjunto Habitacional los Incas	-12.038966	-77.012856	1000	6398	Lima	Lima
+pe-3936456-153	Las Flores de Jicamarca		-11.880288	-76.953775	1416	6335	Lima	Lima
+pe-3936456-154	Las Moras	Los Geranios de Huachipa|Santa María de Huachipa|Las Brisas de Huachipa|Alameda de Huachipa	-12.003569	-76.927376	1416	5788	Lima	Lima
+pe-3936456-155	San Cosme	San Pablo	-12.064604	-77.003748	772	5639	Lima	Lima
+pe-3936456-156	San Manuelito de Muruta	Chavín de Carabayllo|Los Maestros|Virgen de la Puerta|San Diego	-11.838380	-77.023782	1497	5301	Lima	Lima
+pe-3936456-157	Norte de Lima 15		-11.951652	-76.940836	1440	4899	Lima	Lima
+pe-3936456-158	Santa Teresita	Santa Isabel|Santa Cruz|Santa Mónica|América|Plazuela Václav Havel	-12.110728	-77.044699	1134	4678	Lima	Lima
+pe-3936456-159	Este de Lima 6		-12.040601	-76.877183	1091	4305	Lima	Lima
+pe-3936456-160	Nocheto	El Agustino	-12.040059	-76.985988	1128	4212	Lima	Lima
+pe-3936456-161	Asentamiento Humano Keiko Sofía II		-11.833071	-77.136288	796	4068	Lima	Lima
+pe-3936456-162	El Olivar	Santa Rosa del Olivar|Carlos Cueto Fernandini|Rosario del Norte|12 de Agosto|Los Jazmines del Naranjal	-11.981747	-77.075648	854	3981	Lima	Lima
+pe-3936456-163	Tahuantinsuyo		-11.981692	-77.053238	609	3746	Lima	Lima
+pe-3936456-164	Norte de Lima 16		-11.973583	-77.036824	637	3350	Lima	Lima
+pe-3936456-165	Este de Lima 7		-11.993856	-76.954288	986	3326	Lima	Lima
+pe-3936456-166	Santa Clara	Condominio el Bosque|Condominio 10.5 Besco	-12.021447	-76.887362	721	3241	Lima	Lima
+pe-3936456-167	Ventura Rossi	Rímac|Villacampa|Unidad Vecinal del Rimac|Urbanización la Floresta	-12.027296	-77.035457	622	3060	Lima	Lima
+pe-3936456-168	Santa Carmela	Santa Rita|El Doral|El Rosedal|Las Lilas|El Rosal	-12.130847	-77.014946	748	2987	Lima	Lima
+pe-3936456-169	Norte de Lima 17		-12.001070	-77.038039	678	2692	Lima	Lima
+pe-3936456-170	Norte de Lima 18		-11.911854	-76.958638	496	2691	Lima	Lima
+pe-3936456-171	Oeste de Lima 3	Los Jazmines	-12.013412	-77.112054	1130	2691	Lima	Lima
+pe-3936456-172	Este de Lima 8		-12.029368	-76.804358	837	2464	Lima	Lima
+pe-3936456-173	Las Leyendas	Condominio Nuevavista	-12.064372	-77.086367	914	2419	Lima	Lima
+pe-3936456-174	Este de Lima 9		-12.125741	-76.880722	871	2232	Lima	Lima
+pe-3936456-175	Marquez		-11.940288	-77.133214	847	2206	Lima	Lima
+pe-3936456-176	Ampliación Zona a	San Juan|Villa Esperanza|Curva Zapata|Tambo Inga|Rivera del Campo|Condominio Bosques del Molle	-12.147293	-76.840968	1205	2202	Lima	Lima
+pe-3936456-177	Villa el Carmen	Villa el Ángel|Pradera del Rímac|El Milagro|Lomas del Rímac|Altos del Rímac|Altos del Rímac Etapa 2|Altos del Rímac Etapa 1|Altos del Rímac Etapa 3|Altos del Rímac Etapa 4	-12.016885	-77.047753	740	2180	Lima	Lima
+pe-3936456-178	Este de Lima 10		-12.049114	-76.886297	740	2179	Lima	Lima
+pe-3936456-179	Nuevo Amanecer	Las Lomas|Nueva Esperanza|Las Brisas|Santa Rosa|Buenos Aires|Vista Alegre de Collique|1 de Julio|12 de Agosto	-11.924387	-77.020118	677	2096	Lima	Lima
+pe-3936456-180	Manchay Bajo	Cardal|Manchay Bajo Lote B|Local Comunal Llanavilla|Condominio las Palmeras	-12.176196	-76.857212	1210	2040	Lima	Lima
+pe-3936456-181	Norte de Lima 19		-11.966227	-76.981763	447	1943	Lima	Lima
+pe-3936456-182	Norte de Lima 20		-11.901471	-76.981402	1036	1896	Lima	Lima
+pe-3936456-183	Norte de Lima 21	Enrique Montenegro	-11.933105	-76.971068	459	1815	Lima	Lima
+pe-3936456-184	Este de Lima 11		-11.981674	-76.935740	403	1812	Lima	Lima
+pe-3936456-185	Todos Unidos	Jose Olaya|Dulanto|Santa Rosa|16 de Agosto|25 de Febrero	-12.042003	-77.104240	609	1801	Lima	Lima
+pe-3936456-186	Sol de Carabayllo 6ta Etapa	Sol de Carabayllo 4ta Etapa|Sol de Carabayllo 2da Etapa|Sol de Carabayllo 5ta Etapa|Urbanización la Esmeralda 2|Urbanización la Esmeralda	-11.864061	-77.036827	640	1616	Lima	Lima
+pe-3936456-187	Oeste de Lima 4	Fundo Marquez	-11.956740	-77.130430	954	1604	Lima	Lima
+pe-3936456-188	Norte de Lima 22		-11.962390	-77.020414	721	1561	Lima	Lima
+pe-3936456-189	Los Huertos de Cieneguilla	La Libertad|Condominio Alkimia|La Morada|Condominio Eucaliptos|Condominio Bouganville|Condominio las Fincas|Condominio las Terrazas del Valle	-12.136285	-76.820689	1170	1508	Lima	Lima
+pe-3936456-190	Norte de Lima 23		-11.917065	-76.932907	782	1500	Lima	Lima
+pe-3936456-191	Norte de Lima 24		-11.827915	-77.008041	938	1484	Lima	Lima
+pe-3936456-192	Norte de Lima 25		-11.854993	-77.159116	874	1327	Lima	Lima
+pe-3936456-193	Este de Lima 12		-11.992881	-76.937132	531	1276	Lima	Lima
+pe-3936456-194	Santa Beatriz		-11.987470	-77.132720	872	1215	Lima	Lima
+pe-3936456-195	Este de Lima 13		-12.046717	-76.946184	720	1159	Lima	Lima
+pe-3936456-196	Sol de Chambala	Haras el Huayco	-11.996736	-76.909778	480	1109	Lima	Lima
+pe-3936456-197	Norte de Lima 26		-11.818852	-77.120482	543	1088	Lima	Lima
+pe-3936456-198	Oeste de Lima 5		-12.077153	-77.081602	527	1085	Lima	Lima
+pe-3936456-199	Este de Lima 14		-12.124066	-76.920054	643	1054	Lima	Lima
+pe-3936456-200	Este de Lima 15		-11.975651	-76.957475	802	1036	Lima	Lima
+pe-3936456-201	El Rincón de la Planicie	Alameda de la Planicie	-12.071751	-76.884825	1025	997	Lima	Lima
+pe-3936456-202	Este de Lima 16		-12.039188	-76.939617	548	980	Lima	Lima
+pe-3936456-203	Nuevo Progreso	Rumi Wasi|Condominio San Antonio	-12.156679	-76.853484	754	955	Lima	Lima
+pe-3936456-204	Este de Lima 17		-12.119312	-76.883716	517	924	Lima	Lima
+pe-3936456-205	Picapiedra		-12.186886	-76.867370	642	924	Lima	Lima
+pe-3936456-206	Este de Lima 18		-12.031876	-76.864564	592	911	Lima	Lima
+pe-3936456-207	Villa Toledo		-12.101783	-76.801584	657	875	Lima	Lima
+pe-3936456-208	Norte de Lima 27		-11.929685	-77.080261	370	854	Lima	Lima
+pe-3936456-209	Norte de Lima 28		-11.967580	-76.959195	482	722	Lima	Lima
+pe-3936456-210	Santa Rosa de Huachipa		-12.005094	-76.949380	519	720	Lima	Lima
+pe-3936456-211	Este de Lima 19		-12.135121	-76.901665	791	717	Lima	Lima
+pe-3936456-212	Norte de Lima 29		-11.809600	-77.047533	482	715	Lima	Lima
+pe-3936456-213	Este de Lima 20		-12.026566	-76.984495	486	708	Lima	Lima
+pe-3936456-214	Norte de Lima 30		-11.933912	-76.940662	467	684	Lima	Lima
+pe-3936456-215	Oeste de Lima 6	Santa Beatriz	-12.000592	-77.134890	750	662	Lima	Lima
+pe-3936456-216	La Planicie	Las Praderas de San Lorenzo|San Lorenzo	-11.847138	-76.983930	617	659	Lima	Lima
+pe-3936456-217	Urbanización la Planice 2	Urbanización la Planice 3	-11.823386	-77.032889	457	651	Lima	Lima
+pe-3936456-218	Este de Lima 21		-11.974741	-76.948915	381	606	Lima	Lima
+pe-3936456-219	Norte de Lima 31		-11.883323	-77.113124	537	591	Lima	Lima
+pe-3936456-220	Norte de Lima 32		-11.930626	-77.003361	349	573	Lima	Lima
+pe-3936456-221	Norte de Lima 33		-11.943458	-77.095122	347	553	Lima	Lima
+pe-3936456-222	Este de Lima 22		-12.062211	-76.923093	435	537	Lima	Lima
+pe-3936456-223	Norte de Lima 34		-11.827533	-76.991752	491	471	Lima	Lima
+pe-3936456-224	Norte de Lima 35		-11.822119	-77.000631	601	467	Lima	Lima
+pe-3936456-225	Norte de Lima 36		-11.827061	-76.983215	656	414	Lima	Lima
+pe-3936456-226	Este de Lima 23		-12.080797	-76.818050	937	396	Lima	Lima
+pe-3936456-227	Cardal		-12.184193	-76.851412	724	389	Lima	Lima
+pe-3936456-228	Este de Lima 24		-12.101460	-76.835155	367	368	Lima	Lima
+pe-3936456-229	Cerro Puquio		-11.814975	-76.994567	770	342	Lima	Lima
+pe-3936456-230	Tomina		-12.192335	-76.856613	575	316	Lima	Lima
+pe-3936456-231	Oeste de Lima 7		-12.032183	-77.104670	523	288	Lima	Lima
+pe-3936456-232	Este de Lima 25		-11.940568	-76.883526	601	286	Lima	Lima
+pe-3936456-233	Norte de Lima 37		-11.917774	-77.131279	587	283	Lima	Lima
+pe-3936456-234	Este de Lima 26		-12.034654	-76.797526	398	262	Lima	Lima
+pe-3936456-235	Este de Lima 27		-12.070281	-76.872212	401	262	Lima	Lima
+pe-3936456-236	Este de Lima 28		-12.096009	-76.806948	300	238	Lima	Lima
+pe-3936456-237	Condominio Bosques del Molle		-12.146221	-76.853908	522	227	Lima	Lima
+pe-3936456-238	Este de Lima 29		-12.031865	-76.852842	453	218	Lima	Lima
+pe-3936456-239	Norte de Lima 38		-11.900864	-77.084957	312	215	Lima	Lima
+pe-3936456-240	Norte de Lima 39		-11.884468	-76.935975	952	201	Lima	Lima
+pe-3936456-241	Este de Lima 30		-11.994901	-76.965015	453	183	Lima	Lima
+pe-3936456-242	Este de Lima 31		-12.032487	-76.843707	407	156	Lima	Lima
+pe-3937513-1	Alexander	Anexo Alexander|Asociación Apiraj|Don Emilio|3 de Agosto|Miguel Ramos Zela|12 de Diciembre|Taparachi|San Juan|20 de Enero|Miguel Grau	-15.517962	-70.111897	1462	9400	Juliaca	Puno
+pe-3937513-2	Chilla	9 de Octubre	-15.500833	-70.113299	1006	9400	Juliaca	Puno
+pe-3937513-3	César Vallejo	Selva Alegre|Anexo los Choferes|Santa Ana|María Luisa|Los Geranios|Espinal|Vallecito|Los Geranios II Etapa|Los Choferes|Saúl Cantoral|Bellavista|Santa Mónica II Etapa|Santa Mónica|Víctor Haya de la Torre|San Julián|Alto Huaynaroque	-15.497430	-70.148720	1017	9400	Juliaca	Puno
+pe-3937513-4	Derrama Magisterial	Villa Paraiso|Enace|San Juan|Miguel Ramos Zela|Santa Marcela|Asociación Apiraj|Don Emilio|Néstor Cáceres Velásquez|Urbanización el Pacifico	-15.538764	-70.113034	1950	9400	Juliaca	Puno
+pe-3937513-5	Este de Juliaca		-15.481909	-70.103023	1146	9400	Juliaca	Puno
+pe-3937513-6	Ingeniería	Copacabana|Las Torres Enace	-15.479162	-70.157750	1075	9400	Juliaca	Puno
+pe-3937513-7	Las Gardenias	Santa Asunción|Escuri	-15.468180	-70.138673	1044	9400	Juliaca	Puno
+pe-3937513-8	San Isidro	Cerro Colorado|9 de Octubre|Plaza Zarumilla	-15.497761	-70.122560	850	9400	Juliaca	Puno
+pe-3937513-9	San José I	Manco Cápac|Pedro Vilcapaza|Túpac Amaru	-15.484782	-70.130525	788	9400	Juliaca	Puno
+pe-3937513-10	San Miguel de Aporoma		-15.460737	-70.105112	1391	9400	Juliaca	Puno
+pe-3937513-11	San Paulino	Santa Valeriana|Hábitat|Las Torres Enace|San Julián|La Capilla|Anexo la Capilla|Nueva Salud|Ingeniería|Los Geranios II Etapa|Santa Mónica|Copacabana|Santa Mónica II Etapa|Santa Ana|Los Geranios|Residencial Villa Medica	-15.491977	-70.159730	1155	9400	Juliaca	Puno
+pe-3937513-12	Santa María III Etapa	Jorge Chávez II Etapa|Las Mercedes|Santa Catalina|Jorge Chávez|Santa María I Etapa|Santa María II Etapa	-15.481486	-70.142923	962	9400	Juliaca	Puno
+pe-3937513-13	Tahuantinsuyo	Florida|Bolognesi|Floral Vista Alegre|Miguel Grau|Amauta|28 de Julio|Cerro Colorado|San Apolinar|Rinconada II Etapa	-15.507781	-70.127630	1016	9400	Juliaca	Puno
+pe-3937513-14	Taparachi	Amauta|Los Pinos|20 de Enero	-15.523602	-70.127350	1515	9400	Juliaca	Puno
+pe-3937513-15	Taza	Magisterial|Nuevo Amanecer|Santo Tomás|La Huayrana|Escuri Ccorihuata	-15.456682	-70.148941	1430	9400	Juliaca	Puno
+pe-3937513-16	Villa Hermosa del Misti		-15.487082	-70.117977	828	9400	Juliaca	Puno
+pe-3937513-17	Anexo Alexander	Chilla|3 de Agosto	-15.506398	-70.096317	1890	8066	Juliaca	Puno
+pe-3937513-18	Centro Jaran		-15.469264	-70.170992	1736	7505	Juliaca	Puno
+pe-3937513-19	Este de Juliaca 2		-15.481770	-70.088782	1537	3443	Juliaca	Puno
+pe-3937513-20	Esquén	Central Esquén|Tariachi	-15.514288	-70.172544	1766	2208	Juliaca	Puno
+pe-3937513-21	Los Keñuales	Sol de Rinconada|Floral|San Apolinar|Anexo los Keñuales|Rinconada III Etapa|Sol de Rinconada II Etapa|California|Saúl Cantoral|Alto Huaynaroque|Alto la Rinconada|Rinconada II Etapa	-15.504846	-70.138985	661	2088	Juliaca	Puno
+pe-3937513-22	La Perla		-15.484884	-70.183526	941	1906	Juliaca	Puno
+pe-3937513-23	Escuri Ccorihuata	Tepro Escuri|Escuri	-15.454656	-70.132746	745	1491	Juliaca	Puno
+pe-3937513-24	Oeste de Juliaca		-15.488168	-70.172395	693	964	Juliaca	Puno
+pe-3937513-25	Norte de Juliaca		-15.473213	-70.148517	300	492	Juliaca	Puno
+pe-3937513-26	San Hilarión	San Miguel de Aporoma	-15.447552	-70.105203	786	484	Juliaca	Puno
+pe-3937513-27	Tariachi		-15.498289	-70.172805	520	374	Juliaca	Puno
+pe-3937513-28	Norte de Juliaca 2		-15.442299	-70.142074	396	200	Juliaca	Puno
+pe-3937547-1	Las Palmas de Belén	Estrella Andina|Las Palmas|Villa Verde|Santísimo Salvador|Las Brisas de las Palmas|Villa las Palmas IV Etapa|Las Laderas de Pachacámac|Villa las Palmas|Valle las Higueras|Villa el Sol de Pachacámac|Pampa Limay|Condominio Villa Riviera|Residencial los Pinos|El Golf de Pachacámac|La Venturosa	-12.226450	-76.890230	1316	9400	Villa Poeta José Gálvez Barrenechea	Lima
+pe-3937547-2	Oeste de Villa Poeta José Gálvez Barrenechea		-12.219713	-76.915495	400	1246	Villa Poeta José Gálvez Barrenechea	Lima
+pe-3937547-3	Este de Villa Poeta José Gálvez Barrenechea		-12.213472	-76.890728	507	954	Villa Poeta José Gálvez Barrenechea	Lima
+pe-3938396-1	Cerro Candela	El Mirador|Cerro Cuete	-13.044916	-76.365891	1174	2313	Imperial	Lima
+pe-3938396-2	Oeste de Imperial		-13.056733	-76.373404	533	535	Imperial	Lima
+pe-3938396-3	Cerro Alegre		-13.039777	-76.352506	474	403	Imperial	Lima
+pe-3938415-1	Pampa Inalambrica	Pacocha|José Olaya|Ciudad del Pescador|Villa el Edén|Amauta|Luis Valcárcel|Luis E. Varcárcel|La Primavera|Promuvi VIII|Regional del Sur|Los Olivares|Villa Municipal|Villa el Porteño|Villa Marina|Plaza de la Bandera	-17.652132	-71.324663	1414	9400	Ilo	Moquegua
+pe-3938415-2	Ciudad EnerSur	Bellavista|Villa los Arenales|Mirador el Pacífico|Vista Azul|Vista al Mar|La Primavera|Los Olivares|Promuvi VIII|Villa el Edén|Villa Municipal|Miramar	-17.636468	-71.324535	1131	7624	Ilo	Moquegua
+pe-3938415-3	Miramar	San Gerónimo|Villa del Mar|Boca del Río|Garibaldi|Túpac Amaru|Vista al Mar	-17.628374	-71.335490	912	3488	Ilo	Moquegua
+pe-3938415-4	Villa Primavera		-17.664776	-71.341446	321	290	Ilo	Moquegua
+pe-3938415-5	Sur de Ilo		-17.661865	-71.335566	300	273	Ilo	Moquegua
+pe-3938451-1	Norte de Ilave		-16.075484	-69.641312	1192	9400	Ilave	Puno
+pe-3938451-2	Oeste de Ilave		-16.082607	-69.653464	1364	6867	Ilave	Puno
+pe-3938451-3	Norte de Ilave 2		-16.071275	-69.628263	1222	3766	Ilave	Puno
+pe-3938451-4	San Cristobal de Balsabe		-16.094034	-69.625337	626	801	Ilave	Puno
+pe-3938451-5	Cararaca	Pueblo Libre	-16.101788	-69.632159	591	364	Ilave	Puno
+pe-3938451-6	Oeste de Ilave 2		-16.094616	-69.658067	383	156	Ilave	Puno
+pe-3938527-1	Comatrana	Los Ficus de Huacachina|El Remanso|Santa Margarita|San Vicente|Divino Maestro|El Alto de Comatrana|Puente Blanco|Condominio Casalaguna	-14.077113	-75.748580	1319	9400	Ica	Ica
+pe-3938527-2	La Moderna	Sol de Ica|Santa Elena|San Antonio|La Palma|Los Ficus|Luren|Raúl Porras Barrenechea|Los Ficus - Jardines del Sur|Villa Huasaquiche|Divino Maestro|Santa Rosa del Palmar|Santo Domingo de Marcona|San Isidro|Santo Domingo de Guzman|CCHH Abraham Valdelomar|CCHH José Matías Manzanilla|Jardines del Sur|Villa Valverde|Condominio las Flores|Botijería Angulo Sur|Residencial Luren|Villa de Valverde|Residencial San Martín	-14.080399	-75.726708	1212	9400	Ica	Ica
+pe-3938527-3	La Tinguiña	Los Lunas|Anamia|Hacienda López|Cercado de la Tingiña|El Olivar|San Ildefonso|Los Escates|Hacienda Bambaren|La López|Santa Elena|Fundo María|Hacienda San Miguel|Fundo San Antonio	-14.042048	-75.714628	1466	9400	Ica	Ica
+pe-3938527-4	Parcona	Santa Isabel|El Olivar|Miraflores|Hacienda Juan Santo|Las Torres de Parcona|Zona Nueva|28 de Julio	-14.052360	-75.697108	1223	9400	Ica	Ica
+pe-3938527-5	San Joaquin	San Joaquín III Etapa|San Joaquín IV Etapa|San Vicente|Santa María|Campo Alegre	-14.062518	-75.743559	1025	9400	Ica	Ica
+pe-3938527-6	Señor de Luren	León de Vivero|La Angostura|César Vallejo|Carlos Ramos Loyza|Villa los Educadores|Fonavi - la Angostura|Las Colinas de la Angostura	-14.044293	-75.745396	991	9400	Ica	Ica
+pe-3938527-7	Sol de Ica	Huacachina|Cachiche|Rincón de Cachiche|Puente Blanco	-14.091487	-75.742964	1443	9400	Ica	Ica
+pe-3938527-8	Tierra Prometida - Comatrana	Upis el Huarango	-14.075107	-75.777849	1567	9400	Ica	Ica
+pe-3938527-9	Villa los Educadores	San Joaquín IV Etapa|San Joaquín III Etapa|San Joaquin|Residencial la Angostura	-14.054532	-75.751317	1200	9400	Ica	Ica
+pe-3938527-10	Este de Ica		-14.033511	-75.687255	1254	7559	Ica	Ica
+pe-3938527-11	La Estancia	Las Arenas|Villa Saraja II|Santa María|San Ildefonso|Unidad Vecinal	-14.050953	-75.734193	1045	7430	Ica	Ica
+pe-3938527-12	Yaurilla	Villa García|San Martín|La Perla|Las Viñas|Hacienda la Rivera|Buenavista|La Piedras de Buenavista|El Espinal|Hacienda los Angeles|Yauria|Huamanguilla|12 de Marzo|28 de Julio	-14.068210	-75.683817	1457	6923	Ica	Ica
+pe-3938527-13	Fundo Huayaba		-14.065629	-75.763912	1576	6673	Ica	Ica
+pe-3938527-14	Lovera	Garganto|Los Mayuri|Santa Rosa del Palmar|Las Casuarinas|Poruma|Los Eucaliptos|Valle Esmeralda|Los Baldeón|El Haras	-14.100278	-75.722041	1418	5807	Ica	Ica
+pe-3938527-15	Fonavi - la Angostura	La Angostura|León de Vivero|César Vallejo|Las Colinas de la Angostura|Arrabales	-14.037898	-75.753869	1027	4876	Ica	Ica
+pe-3938527-16	El Arenal	Los Matta|Los Mejía|La Salcedo|Los Gomez|Los Eucaliptos|Los Vasquez|Garganto|Los Baldeón|Jauranga Grande|Sunampe|Los Aquijes|Tayamana	-14.094800	-75.704756	1471	4660	Ica	Ica
+pe-3938527-17	La Florida de Ica	Urbanización la Florida|Urbanización la Florida 1era Etapa|Condominio Hacienda Macacona	-14.037432	-75.768377	1269	1953	Ica	Ica
+pe-3938527-18	Los Ficus	Villa Valverde|Villa Huasaquiche|Los Eucaliptos|Santa Elena|Los Ficus - Jardines del Sur|Villa de Valverde|Jardines del Sur	-14.083136	-75.715082	786	1064	Ica	Ica
+pe-3938527-19	Oeste de Ica		-14.062754	-75.788991	696	1054	Ica	Ica
+pe-3938527-20	San Rafael de Aguaguana	Camino Chico|Primavera|Valle Esmeralda	-14.116135	-75.713515	908	1041	Ica	Ica
+pe-3938527-21	Sanchez Cerro	Quijandria|Villa la Florida|Las Monjas|Los Acuaches|Falcón|Santa Isabel	-14.060381	-75.707777	734	1006	Ica	Ica
+pe-3938527-22	Norte de Ica		-14.027977	-75.709015	484	882	Ica	Ica
+pe-3938527-23	Oeste de Ica 2		-14.080583	-75.763151	390	690	Ica	Ica
+pe-3938527-24	Chanchajalla		-14.029458	-75.722095	463	318	Ica	Ica
+pe-3938527-25	San Camilo		-14.069455	-75.711841	300	289	Ica	Ica
+pe-3938527-26	Pariña Grande		-14.109697	-75.702448	400	231	Ica	Ica
+pe-3938527-27	La Huega		-14.100743	-75.757214	452	202	Ica	Ica
+pe-3939285-1	San Martín de Retes	San Valentín|Las Flores|San Isidro|Casuarinas del Norte|Los Naturales	-11.483197	-77.216438	1580	9400	Huaral	Lima
+pe-3939285-2	San Valentín	Santa Úrsula|Rinconada de Huaral|Las Flores de Esquivel|Urbanización el Trébol	-11.500352	-77.225137	1295	5330	Huaral	Lima
+pe-3939285-3	Antonio Graña		-11.502074	-77.195020	947	2076	Huaral	Lima
+pe-3939285-4	Valle de los Ángeles	Jesús del Valle|Finca Hermosa	-11.509957	-77.200910	1010	1758	Huaral	Lima
+pe-3939285-5	Huando	Santísima Cruz de Sacachispas|San Gabriel|Condominio Huando|La Macarena|Los Pecanos|Condominio Milagro Alto	-11.488529	-77.187371	1154	1666	Huaral	Lima
+pe-3939285-6	Santísima Cruz de Sacachispas	Los Pecanos	-11.478420	-77.189706	425	432	Huaral	Lima
+pe-3939285-7	San Isidro		-11.469111	-77.211464	358	431	Huaral	Lima
+pe-3939386-1	Chancaray	Castro Pampa|Nueva Jerusalen|Hospital|Seccllas|Palmayoc|Nahuinpuquio|Cedropata|Ichpico	-12.927855	-74.255579	1407	9400	Huanta	Ayacucho
+pe-3939386-2	Occochaca	Huantachaca|Tablachaca|Huintuloy	-12.948070	-74.235616	1083	3112	Huanta	Ayacucho
+pe-3939386-3	Callqui	Pucaraqay|Nispirosniocc	-12.926143	-74.238860	910	1452	Huanta	Ayacucho
+pe-3939386-4	Soccosccocha	Huancayocc	-12.934936	-74.231715	729	992	Huanta	Ayacucho
+pe-3939386-5	San Luis	Piscotuna|Caballocancha|Durazno Pata	-12.942759	-74.262082	714	782	Huanta	Ayacucho
+pe-3939386-6	Maynay		-12.954439	-74.251701	602	569	Huanta	Ayacucho
+pe-3939386-7	Quinrapa		-12.942108	-74.269554	384	346	Huanta	Ayacucho
+pe-3939459-1	Auquimarca	Llamus|Cajas Chico	-12.086889	-75.220386	1242	9400	Huancayo	Junín
+pe-3939459-2	Azapampa Este	Azapampa Oeste|Ancalá|Progreso|Pishupyacun|Azapampa|Señor de los Milagros|9 de Octubre	-12.090217	-75.194992	1040	9400	Huancayo	Junín
+pe-3939459-3	Azapampa Oeste	Azapampa Este|Huancán|Azapampa	-12.105899	-75.196525	1441	9400	Huancayo	Junín
+pe-3939459-4	El Tambo	Plaza Bolognesi	-12.051309	-75.222188	949	9400	Huancayo	Junín
+pe-3939459-5	La Esperanza	Cooperativa Túpac Amaru|San José|Ocopilla|Santísima Cruz de Chilca	-12.071944	-75.197483	920	9400	Huancayo	Junín
+pe-3939459-6	La Ribera	Cajas Chico|Millotingo	-12.071583	-75.229040	1206	9400	Huancayo	Junín
+pe-3939459-7	Norte de Huancayo		-12.040628	-75.228490	1119	9400	Huancayo	Junín
+pe-3939459-8	Norte de Huancayo 2		-12.025017	-75.229781	1279	9400	Huancayo	Junín
+pe-3939459-9	Norte de Huancayo 3		-12.037256	-75.214812	1271	9400	Huancayo	Junín
+pe-3939459-10	Oeste de Huancayo		-12.057395	-75.234003	1099	9400	Huancayo	Junín
+pe-3939459-11	Panchito	San José|Los Trigales|El Lino|Soto Valle|Ramiro Prialé Prialé|Los Libertadores|Túpac Amaru|San Carlos|Hualmitá|Pultuquia Alta|Santa Isabel|Jardines	-12.057142	-75.191812	1085	9400	Huancayo	Junín
+pe-3939459-12	Salcedo	El Tambo|Tres Esquinas|Acocancha|Plaza Bolognesi	-12.052789	-75.211002	955	9400	Huancayo	Junín
+pe-3939459-13	San José	Cooperativa Túpac Amaru|Chilca|La Esperanza|Ocopilla	-12.075417	-75.189481	1146	9400	Huancayo	Junín
+pe-3939459-14	San Antonio	Santa Beatriz|San Carlos|Ramiro Prialé Prialé|El Lino|San Juan de Chorrillos|Incho|Acocancha|Hualmitá|Tres Esquinas|Coop. de Vivienda Centenario|Jardines|Condominio del Prado	-12.048549	-75.202011	1153	9282	Huancayo	Junín
+pe-3939459-15	Huamanmarca	Huancán	-12.119465	-75.213157	1754	9022	Huancayo	Junín
+pe-3939459-16	La Punta	Miluchaca|Saputia|Cocharcas|Sapallanga	-12.128793	-75.173706	2212	8723	Huancayo	Junín
+pe-3939459-17	Predio Osores	San Luis|Las Retamas de San Luis|Uñas|Los Portales|San Cristobal|Cullpa Baja|Cullpa Alta|Vilcacoto	-12.023307	-75.188217	1506	6693	Huancayo	Junín
+pe-3939459-18	Oeste de Huancayo 2		-12.054685	-75.270345	1519	6649	Huancayo	Junín
+pe-3939459-19	Cochas Chico	Cullpa Alta|San Luis|Predio Osores|Vilcacoto|Cochas Grande|Cullpa Baja	-12.008368	-75.190251	1802	5536	Huancayo	Junín
+pe-3939459-20	Norte de Huancayo 4		-12.009265	-75.245732	1363	4187	Huancayo	Junín
+pe-3939459-21	Este de Huancayo		-12.061047	-75.201806	507	2468	Huancayo	Junín
+pe-3939459-22	Oeste de Huancayo 3		-12.091512	-75.243903	1138	2437	Huancayo	Junín
+pe-3939459-23	Oeste de Huancayo 4		-12.066859	-75.245656	900	2170	Huancayo	Junín
+pe-3939459-24	Sur de Huancayo		-12.102678	-75.224973	909	2100	Huancayo	Junín
+pe-3939459-25	Oeste de Huancayo 5		-12.072204	-75.273127	1015	1732	Huancayo	Junín
+pe-3939459-26	Norte de Huancayo 5		-12.020613	-75.215427	927	1673	Huancayo	Junín
+pe-3939459-27	Norte de Huancayo 6		-12.029751	-75.240977	669	1630	Huancayo	Junín
+pe-3939459-28	Oeste de Huancayo 6		-12.036067	-75.256983	747	1207	Huancayo	Junín
+pe-3939459-29	Sur de Huancayo 2		-12.108636	-75.234808	792	907	Huancayo	Junín
+pe-3939459-30	Norte de Huancayo 7		-11.997552	-75.223100	851	819	Huancayo	Junín
+pe-3939459-31	Oeste de Huancayo 7		-12.096647	-75.276484	1350	710	Huancayo	Junín
+pe-3939459-32	Norte de Huancayo 8		-11.994512	-75.207415	714	645	Huancayo	Junín
+pe-3939459-33	Oeste de Huancayo 8		-12.078619	-75.255012	661	638	Huancayo	Junín
+pe-3939459-34	Sur de Huancayo 3		-12.121245	-75.246276	657	539	Huancayo	Junín
+pe-3939459-35	Sur de Huancayo 4		-12.122025	-75.195143	500	530	Huancayo	Junín
+pe-3939459-36	Oeste de Huancayo 9		-12.084448	-75.284118	622	414	Huancayo	Junín
+pe-3939459-37	Oeste de Huancayo 10		-12.043612	-75.239818	300	391	Huancayo	Junín
+pe-3939459-38	Chorrillos		-12.046516	-75.187912	440	386	Huancayo	Junín
+pe-3939459-39	Sur de Huancayo 5		-12.129347	-75.231964	463	383	Huancayo	Junín
+pe-3939459-40	Norte de Huancayo 9		-12.033592	-75.201216	391	381	Huancayo	Junín
+pe-3939459-41	Norte de Huancayo 10		-12.027630	-75.205822	528	350	Huancayo	Junín
+pe-3939459-42	Norte de Huancayo 11		-12.004552	-75.228361	494	291	Huancayo	Junín
+pe-3939459-43	Oeste de Huancayo 11		-12.078080	-75.282941	397	188	Huancayo	Junín
+pe-3940002-1	Valdiviezo	Los Pinos|San Bartolomé|Los Cipreses|San Lorenzo	-11.112363	-77.588760	1441	8542	Huacho	Lima
+pe-3940002-2	Alfonso Ugarte	Atalaya|San José de Manzanares|Las Brisas del Pacífico	-11.128885	-77.611256	969	5267	Huacho	Lima
+pe-3940002-3	Los Cipreses	Costa Azul|La Ponderosa|San Judas Tadeo	-11.125448	-77.598050	1070	4923	Huacho	Lima
+pe-3940002-4	Norte de Huacho		-11.089069	-77.593013	425	765	Huacho	Lima
+pe-3941584-1	Cruz Verde de Quehuepay	Huarahuaylla|Sencca Quispihura|Huampar|Asociación Pro Vivienda las Rocas|Huasahuara|Titicaca|Chinchaysuyo|Iscaychaca|Senja	-13.505255	-72.012390	1778	9400	Cuzco	Cusco
+pe-3941584-2	Diego Quispe Tito	Santa Rosa|Señor de Exehomo|Los Sauces de la Pradera|San Sebastián|Vallecito	-13.529981	-71.924279	932	9400	Cuzco	Cusco
+pe-3941584-3	Este de Cuzco		-13.517226	-71.929113	1272	9400	Cuzco	Cusco
+pe-3941584-4	Hermanos Ayar	Dignidad Nacional|Independencia|Francisco Bolognesi|Oscahuayjo	-13.528515	-71.997573	1230	9400	Cuzco	Cusco
+pe-3941584-5	Huasahuara	Titicaca|Callanca|Los Huertos|Los Rosales|Picchu la Rinconada|Asociación Pro Vivienda las Rocas	-13.510232	-71.997315	1121	9400	Cuzco	Cusco
+pe-3941584-6	Luis Vallejo Santoni	Ccachona|Kuychiro|Manahuanunca 2|Huancaro|Ramiro Prialé	-13.544183	-71.986059	1312	9400	Cuzco	Cusco
+pe-3941584-7	Manuel Prado	Magisterial|Santa Beatriz|Marcavalle|Wanchaq|Huaracpunco|Fam. Mendoza	-13.520900	-71.951550	1131	9400	Cuzco	Cusco
+pe-3941584-8	Santa Rosa	Vallecito	-13.524909	-71.915954	1043	9400	Cuzco	Cusco
+pe-3941584-9	Uvima VII	Paraiso de Fatima|Procasa|Uvima V|Los Sauces de la Pradera|Surihuaylla Alta|Surihuaylla Grande	-13.545593	-71.922165	1146	9400	Cuzco	Cusco
+pe-3941584-10	Viva el Perú		-13.537353	-71.961115	1007	9400	Cuzco	Cusco
+pe-3941584-11	Wimpillay	Velasco Astete|Agua Buena	-13.542116	-71.951602	1166	9400	Cuzco	Cusco
+pe-3941584-12	Mollecito	Fedetrac|Patrón San Sebastián|Agua Buena|Paraiso de Fatima|Ayarmaca|Surihuaylla Grande|Apv Surihuaylla Grande|Surihuaylla Alta	-13.542154	-71.935561	1099	7629	Cuzco	Cusco
+pe-3941584-13	Arahuay	Banco Pata|Huancaro	-13.536701	-71.972967	971	6690	Cuzco	Cusco
+pe-3941584-14	Santa Beatriz	Marcavalle|Los Sauces|Kennedy Sur|Velasco Astete|Magisterial|Fam. Mendoza	-13.531543	-71.947998	778	3824	Cuzco	Cusco
+pe-3941584-15	Corao		-13.478218	-71.923066	1070	2040	Cuzco	Cusco
+pe-3941584-16	Este de Cuzco 2		-13.510707	-71.961050	606	1948	Cuzco	Cusco
+pe-3941584-17	Pillao Matao		-13.557694	-71.918911	926	1609	Cuzco	Cusco
+pe-3941584-18	Ticapata		-13.514076	-71.910438	952	1607	Cuzco	Cusco
+pe-3941584-19	Este de Cuzco 3		-13.555926	-71.938381	766	976	Cuzco	Cusco
+pe-3941584-20	Ccocha Ccochayoc	Rocacancha|Chaconayoc|Amache	-13.539537	-72.007232	886	975	Cuzco	Cusco
+pe-3941584-21	Huilcarpay		-13.567207	-71.935007	695	973	Cuzco	Cusco
+pe-3941584-22	Pumamarca		-13.504332	-71.922365	744	958	Cuzco	Cusco
+pe-3941584-23	Sur de Cuzco		-13.557125	-71.991769	643	889	Cuzco	Cusco
+pe-3941584-24	Mollococha		-13.500958	-71.982779	1054	751	Cuzco	Cusco
+pe-3941584-25	Quillahuata		-13.506267	-71.934845	529	625	Cuzco	Cusco
+pe-3941584-26	Quispiquilla	Santa Rosa / Naciones Unidas	-13.536071	-71.916240	300	542	Cuzco	Cusco
+pe-3941584-27	Sur de Cuzco 2		-13.553485	-71.943529	559	526	Cuzco	Cusco
+pe-3941584-28	Huayllarccocha		-13.489931	-71.965769	682	502	Cuzco	Cusco
+pe-3941584-29	Oeste de Cuzco		-13.486012	-72.020302	616	381	Cuzco	Cusco
+pe-3941584-30	Comunidad Campesina Chocco		-13.558381	-71.978085	695	337	Cuzco	Cusco
+pe-3941584-31	Oeste de Cuzco 2		-13.499554	-72.029313	396	287	Cuzco	Cusco
+pe-3941584-32	Sequeracay		-13.462510	-71.936922	432	282	Cuzco	Cusco
+pe-3941584-33	Sur de Cuzco 3		-13.550019	-71.959446	419	281	Cuzco	Cusco
+pe-3941584-34	Sur de Cuzco 4		-13.556255	-71.963157	403	276	Cuzco	Cusco
+pe-3941584-35	Este de Cuzco 4		-13.507030	-71.945691	750	265	Cuzco	Cusco
+pe-3941584-36	Yuncaypata		-13.490074	-71.945871	300	253	Cuzco	Cusco
+pe-3941584-37	Este de Cuzco 5		-13.508153	-71.968548	300	202	Cuzco	Cusco
+pe-3941584-38	Qorimarca	Ccorimarca	-13.468430	-71.940342	499	196	Cuzco	Cusco
+pe-3941584-39	Este de Cuzco 6		-13.498447	-71.934107	381	191	Cuzco	Cusco
+pe-3941584-40	Huamancharpa		-13.574135	-71.998077	350	187	Cuzco	Cusco
+pe-3941584-41	Sur de Cuzco 5		-13.574430	-71.943168	405	182	Cuzco	Cusco
+pe-3941584-42	Hacienda Quesallay		-13.561901	-71.945509	456	160	Cuzco	Cusco
+pe-3941584-43	Sur de Cuzco 6		-13.554964	-71.958776	300	160	Cuzco	Cusco
+pe-3942597-1	Año Nuevo Zona B	Villa Oropeza|Marginal Carmen Bajo|Dios Amor|Dios es Amor|Villa Collique|Año Nuevo Zona a|Nuevo San José|Almirante Miguel Grau|La Pascana|Año Nuevo Zona C|San Augstín 2|Año Nuevo	-11.928291	-77.042490	1032	9400	Comas	Lima
+pe-3942597-2	El Retablo 1	Repartición|Santa Luzmila|Viñedos de Carabayllo|Huaquillay 2|El Retablo 2|La Pascana|Uchumayo|El Retablo 3|San Augstín 1|El Retablo 4|Villa los Molles|Villa Jacarandá|Mambo Tress|Mambo Unno|Mambo Doss|Acacias Villa Residencial|Condominio Alameda Cipreses|Condominio Alameda Buganvillas	-11.939691	-77.055958	1217	9400	Comas	Lima
+pe-3942597-3	Señor de los Milagros	Virgen de las Nieves|Villa Melchorita|Los Ángeles|La Pascana|Pasamayo Señor de los Milagros|Uchumayo|Repartición|Almirante Miguel Grau|Nuevo San José|Dios Amor|Dios es Amor|Marginal Carmen Bajo|Vista Alegre|El Carmen|Proyecto Integral 200	-11.940849	-77.042662	932	9400	Comas	Lima
+pe-3942597-4	Túpac Amaru	Tahuantinsuyo	-11.974181	-77.047552	914	9400	Comas	Lima
+pe-3942597-5	Vista Alegre del Carmen	Nuevo Carmen Alto|Virgen del Carmen|Santiago Apostol|San Gabriel|Manco Inca Huaral|Los Angeles|Inca Huasi|El Madrigal|San Martín de Porres|Cerro San Francisco|La Juventud|Miguel Saldaña|Monte Calvario|Las Casuarinas|Virgen de Guadalupe|El Madrigal 2	-11.962010	-77.036338	1037	9400	Comas	Lima
+pe-3942597-6	Villa Hiper	Carabayllo 1|San Eulogio|Carabayllo 2	-11.970249	-77.062375	1191	9120	Comas	Lima
+pe-3942597-7	El Misti	Vista Alegre|Los Ángeles|Proyecto Integral 200|Señor de los Milagros|Señor de los Milagros 2	-11.943263	-77.032478	1082	8345	Comas	Lima
+pe-3942597-8	Infantas	Alameda Algarrobos|Santa Luzmila|Santa Luisa|El Retablo 3|Pro|Mambo Unno|Mambo Doss|Mambo Tress|Condomino Privado Feliciti|Condominio Alameda Cipreses|Condominio Torres de los Olivos|Condominio Alameda Buganvillas|Conjunto Residencial los Geranios	-11.940360	-77.071500	1280	8319	Comas	Lima
+pe-3942597-9	Santa Luisa	Las Vegas|San Eulogio|Santa Isolina 1|Infantas|Santa Isolina 3|Santa Isolina 2|Condominio Torres de los Olivos	-11.955548	-77.069255	1200	7945	Comas	Lima
+pe-3942597-10	Los Girasoles		-11.925959	-77.053505	561	1525	Comas	Lima
+pe-3943423-1	Nicolás de Piérola	La Esperanza|Sierra Limeña|El Jardín|Emilio del Solar|San Antonio	-11.936071	-76.715958	1541	9400	Chosica	Lima
+pe-3943423-2	Vista Alegre	Ricardo Palma|Juan Velasco Alvarado	-11.925222	-76.678719	1987	9400	Chosica	Lima
+pe-3943423-3	California	Yanacoto|Sierra Limeña|Brisas de California|Emilio del Solar|Nicolás de Piérola|El Jardín|La Cantuta	-11.951168	-76.718536	1857	8915	Chosica	Lima
+pe-3943423-4	Norte de Chosica		-11.922167	-76.702101	432	328	Chosica	Lima
+pe-3943437-1	Bello Horizonte	San Genaro|Los Cedros|Residencial Enatru a|Condominio Santa Rosa|Condominio Alameda Magistral	-12.197884	-77.024695	1356	9400	Chorrillos	Lima
+pe-3943437-2	La Encantada de Villa	Los Huertos de Villa|Las Brisas de Villa|Bello Horizonte|Los Cedros|Sede Administrativa-SERNANP|Condominio Alameda Magistral	-12.210373	-77.005728	1804	9400	Chorrillos	Lima
+pe-3943437-3	Los Balcones de Chorrillos	La Libertad|Los Heraldos|Santa Rosa de Surco 4 Etapa|Condominio las Palmas|La Plazuela de Chorrillos|Condominio la Guardia|Condominio el Remanso|Condominio Guardia Civil II|Residencial Arco Iris|Condominio el Pilar|Condominio las Gaviotas|Condominio Villa San Pedro|Condominio Sol de Matellini	-12.179231	-76.998764	1251	9400	Chorrillos	Lima
+pe-3943437-4	Túpac Amaru de Villa	Delicias de Villa	-12.195868	-76.990167	1008	9400	Chorrillos	Lima
+pe-3943437-5	Alameda Huaylas	Villa Militar Matellini|Condominio las Torres de Matellini	-12.174261	-77.021726	1544	8230	Chorrillos	Lima
+pe-3943437-6	Este de Chorrillos		-12.205744	-76.988893	314	570	Chorrillos	Lima
+pe-3943437-7	Las Brisas de Villa		-12.221509	-76.991923	375	285	Chorrillos	Lima
+pe-3943789-1	Antarica	El Cipres|Cruz de la Molina|Condorillo Bajo|Cinco Esquinas	-13.432082	-76.131890	1102	9400	Chincha Alta	Ica
+pe-3943789-2	Beata	Upis Húsares de Junín|Upis Keiko Sofía|Nueva Melchorita|Melchorita|San Benito|Keiko Sofia	-13.390959	-76.147167	1216	9400	Chincha Alta	Ica
+pe-3943789-3	Cruz Blanca	Condorillo|Fundo Casfama|Condorillo Alto	-13.427251	-76.115949	1403	9400	Chincha Alta	Ica
+pe-3943789-4	Este de Chincha Alta		-13.409041	-76.116969	1103	9400	Chincha Alta	Ica
+pe-3943789-5	Keiko Sofia		-13.400585	-76.139247	941	9400	Chincha Alta	Ica
+pe-3943789-6	Panamericana	Chucuta|Canaveral|Castellano|Balconcito|San Ignacio|Fundo Chumbiauca	-13.410914	-76.147606	1091	9400	Chincha Alta	Ica
+pe-3943789-7	Pueblo Nuevo		-13.399728	-76.127031	1008	9400	Chincha Alta	Ica
+pe-3943789-8	San Pedro de Pilpa	Atuncar|Huarote|Santa Rosa|Durazno|San Antonio|Paso de Gómez|Rancho César|Fundo Chumbiauca|Canaveral|Lomo Largo	-13.414512	-76.163798	1305	9400	Chincha Alta	Ica
+pe-3943789-9	Los Sauces	Pilpa|Julve|Mina de Oro|San Agustín|El Cipres|Las Magnolias|Chucuta|Huaca Grande|Castellano|Guayabo|Huaca de los Sotelo|Cinco Esquinas|San Martín|San Ignacio	-13.426454	-76.145254	1242	8929	Chincha Alta	Ica
+pe-3943789-10	Juan Velasco Alvarado	Cruz de la Molina|Antarica|Alfonso Ugarte|Vía Valle|Altamira Chincha Alta|San Pablito|El Pedregal|Fundo San Antonio|Huaca de los Sotelo|Field|Hijaya|San Martín|Condorillo Bajo	-13.442313	-76.136252	1444	7788	Chincha Alta	Ica
+pe-3943789-11	Este de Chincha Alta 2		-13.390788	-76.102567	1171	6525	Chincha Alta	Ica
+pe-3943789-12	Yataco	Villa Hortencia|La Punta|San Antonio|Castilla|La Palma|San Benito	-13.394160	-76.165463	1090	4340	Chincha Alta	Ica
+pe-3943789-13	Este de Chincha Alta 3		-13.400587	-76.101549	956	2915	Chincha Alta	Ica
+pe-3943789-14	Norte de Chincha Alta		-13.386036	-76.118479	1058	2605	Chincha Alta	Ica
+pe-3943789-15	Santa Teresa	La Victoria|Durazno|Santa Fe|Toma de Sauce|Chefecalavera|Lomo Largo	-13.425090	-76.173940	963	2432	Chincha Alta	Ica
+pe-3943789-16	Este de Chincha Alta 4		-13.430383	-76.095536	671	979	Chincha Alta	Ica
+pe-3943789-17	Fundo Casfama	Fundo San Antonio|Fundo Cuartilla	-13.437031	-76.105540	727	603	Chincha Alta	Ica
+pe-3943789-18	Norte de Chincha Alta 2		-13.397596	-76.116645	313	547	Chincha Alta	Ica
+pe-3943789-19	Norte de Chincha Alta 3		-13.390558	-76.133161	427	468	Chincha Alta	Ica
+pe-3943789-20	La Palma	Santa Catalina|Granja la Floresta|Santa Teresa	-13.434989	-76.169967	650	448	Chincha Alta	Ica
+pe-3943789-21	El Colorado	Nueva Jerusalén del Sur	-13.381301	-76.155542	415	388	Chincha Alta	Ica
+pe-3943789-22	Huaca Grande		-13.435997	-76.157028	450	344	Chincha Alta	Ica
+pe-3943789-23	Víctor Matías		-13.423624	-76.100951	529	223	Chincha Alta	Ica
+pe-3943789-24	Norte de Chincha Alta 4		-13.377133	-76.127201	389	207	Chincha Alta	Ica
+pe-3943789-25	San Fernando		-13.460232	-76.133205	588	190	Chincha Alta	Ica
+pe-3943789-26	San Francisco		-13.443920	-76.167882	374	181	Chincha Alta	Ica
+pe-3944797-1	Este de Cerro de Pasco		-10.685431	-76.239387	338	466	Cerro de Pasco	Pasco
+pe-3946083-1	Santa Cruz	Bella Union|Nestor Gambeta Alta|Gambetta Baja|Jose Boterin|Alfonso Aguilar|Centenario|Ramon Castilla|Santa Fe|Alfredo Palacios|Renovacion Palomino|Santa Rosa|Virgen de Fatima|Primavera|Consuelo de Velasco|Tupac Amaru|Constanzo|Stella Maris|Andres Avelino Caceres|Condominio Villanova 2|Conjunto Residencial Iquique	-12.047571	-77.117656	1315	9400	El Callao	Callao
+pe-3946083-2	Acapulco	Francisco Bolognesi|Tiwinza|Daniel Alcides Carrión|Villa Mercedes|Sarita Colonia	-12.019905	-77.135546	1551	4473	El Callao	Callao
+pe-3946083-3	La Perla	La Huaca	-12.073693	-77.117490	893	3928	El Callao	Callao
+pe-3946083-4	Santa Marina	San Juan Bosco	-12.047741	-77.130763	423	1254	El Callao	Callao
+pe-3946083-5	Obrero Frigorífico	Puerto Nuevo	-12.042231	-77.136736	478	856	El Callao	Callao
+pe-3946083-6	La Punta		-12.072079	-77.163540	578	817	El Callao	Callao
+pe-3946083-7	Andres Avelino Caceres		-12.039973	-77.129115	514	459	El Callao	Callao
+pe-3946083-8	Norte de El Callao		-12.031589	-77.127317	488	309	El Callao	Callao
+pe-3946083-9	Norte de El Callao 2		-12.035971	-77.140813	391	212	El Callao	Callao
+pe-3946806-1	Este de Vista Alegre		-14.857487	-74.930874	657	1629	Vista Alegre	Ica
+pe-3946806-2	El Inca		-14.852145	-74.961770	452	379	Vista Alegre	Ica
+pe-3946820-1	Las Palmeras		-10.741137	-77.771268	1682	5790	Barranca	Lima
+pe-3946820-2	San Valentín		-10.744561	-77.748874	889	3211	Barranca	Lima
+pe-3946820-3	Sur de Barranca		-10.769778	-77.747452	782	578	Barranca	Lima
+pe-3946820-4	Este de Barranca		-10.743337	-77.739764	333	175	Barranca	Lima
+pe-3946985-1	Vilapata	Pueblo Libre / Balsa Pata	-14.898913	-70.587640	734	797	Ayaviri	Puno
+pe-3946985-2	Nueva Esperanza		-14.867433	-70.598288	505	562	Ayaviri	Puno
+pe-3947019-1	Aprovisa	Asociación las Américas|Santa Victoria|Asociación Javier Heraud|Asociación de Vivienda Santa Rosa|Asociación Congachi|Asociación de Vivienda Santa Elena|Asociación de Vivienda San Melchor|Miraflores|Asociación de Vivienda 9 Diciembre|Origen Residencial	-13.174351	-74.202702	1067	9400	Ayacucho	Ayacucho
+pe-3947019-2	Asentamiento Humano la Paz	Programa de Vivienda Vista Alegre|Asentamiento Humano la Florida|Aproviña|Pueblo Joven Vista Alegre|Yanamá	-13.193046	-74.220232	1246	9400	Ayacucho	Ayacucho
+pe-3947019-3	Asociación Porvenir	Los Olivos|Asociación de Vivienda Francisco M|Aproviña|Asociación Señor de los Milagros|Asociación los Pokras|Asociación las Américas|Asentamiento Ñawinpuquio|Asociación la Victoria|C. U. I Garcilazo de la V|Asociación Álvaro Quijandria|Pueblo Joven Vista Alegre|Asociación de Vivienda 9 Diciembre|Miraflores	-13.179477	-74.212890	940	9400	Ayacucho	Ayacucho
+pe-3947019-4	Asociación el Edén	Asociación Quijano Mendivil|Asociación Sector Educación|Asociación Santa Teresa|Asociación Basilio Auqui|Asociación los Laureles|Asociación Luis Carranza|Asociación el Arco|Asociación Sector Público|Asociación los Olivos|Asentamiento Señor de la Picota|María Parado de Bellido|Asociación Unsch|Mariscal Cáceres|Asociación Santa Lucía|Asociación los Licenciados|Banco de la Nación|Asentamiento Humano Tupac Amaru|Asociación la Florida|Asociación Rosa Yañes|Los Vencedores|Asociación las Dunas|Pueblo Joven el Calvario|Asociación Pampa Hermosa|Asentamiento Humano los Pinos|Asociación Nueva Esperanza|Asociación 20 de Abril|Asociación Jesús Nazareno|Asentamiento Humano 11 de Junio|Asociación Santa Teresita|Asociación 16 de Abril|Asentamiento Humano San Felipe|Asociación Villa Esperanza|Manzana X|Manzana y|Manzana Z|Manzana W|Manzana U|Manzana V|Manzana LL|Manzana T|Manzana S|Manzana M|Manzana L|Manzana N|Manzana Q|Manzana a|Manzana R|Manzana O|Manzana P|Manzana E1|Manzana L1|Manzana A1|Manzana K1|Manzana N1|Manzana R1|Manzana P1	-13.146468	-74.231876	1067	9400	Ayacucho	Ayacucho
+pe-3947019-5	Pueblo Joven Belén	Centro Poblado Barrio Pilacucho|Chamanapata|Centro Poblado Barrio Cuchipampa|C. C. Santa Ana|Pueblo Joven Yuracc Yuracc|Centro Poblado Barrio de Santa Ana|Centro Poblado Barrio de Puca Cruz|Pueblo Joven la Libertad|Pueblo Joven Barrios Altos|Centro Poblado de Huascahura	-13.165972	-74.237846	1153	9400	Ayacucho	Ayacucho
+pe-3947019-6	Asociación Inmaculada	Asociación Santa Rosa|Asociación Vrae|Asociación Nigeria|Asociación San Carlos|Asociación las Flores|Asociación Pampa Hermosa|Asociación Guamán Poma de Ayala|Asentamiento Humano los Ángeles|Asociación de Vivienda Totora|Asociación Unsch|Huichccana|Pampa del Arco II|Asociación Luis Carranza|Asentamiento Humano Inti Rayme|Asentamiento Humano Illa Cruz|Pampa del Arco I|Asociación el Arco|Asociación el Mirador|Hacienda Totorilla|Asentamiento Humano Covadonga|Asentamiento Humano las Rosas|Asociación los Licenciados|Asociación Sarita Colonia|Asociación José María Arguedas|Asociación Santa Teresita|Totora|Manzana Ll|Manzana L|Manzana M|Manzana N|Manzana K	-13.138517	-74.216128	1471	7950	Ayacucho	Ayacucho
+pe-3947019-7	Mollepata	Asociación los Forestales|Asociación las Dunas|Los Vencedores|Asociación Rosa Yañes|Asentamiento Humano las Rosas|Asociación Santa Lucía|Asociación la Florida|Asociación los Olivos|Asentamiento Humano Covadonga|Asociación Villa Esperanza|Asentamiento Humano San Felipe|Asociación Santa Teresita|Asociación Jesús Nazareno|Huichccana|Asociación Nueva Esperanza|Manzana X|Manzana y|Manzana W|Manzana Z|Manzana V|Manzana P|Manzana Q|Manzana R|Manzana O|Manzana S|Manzana M|Manzana N|Manzana Ã|Manzana T|Manzana K|Manzana J|Manzana U|Manzana e|Manzana D|Manzana F|Manzana G|Manzana H|Manzana B|Manzana C|Manzana I1|Manzana H1|Manzana I'|Manzana G1|Manzana A1|Manzana F1|Manzana J1|Manzana K1|Manzana B1|Manzana E1|Manzana L1|Manzana S1|Manzana D1|Manzana M1|Manzana N1|Manzana R1|Manzana C1|Manzana Q1|Manzana P1|Manzana T1|Manzana O1	-13.127400	-74.229673	1441	7738	Ayacucho	Ayacucho
+pe-3947019-8	Asentamiento Ñawinpuquio	Asentamiento Sector Militar|Asentamiento Humano de Arica|Asentamiento Humano Cruz Rosales|Asentamiento Humano Pedregal|Asociación Álvaro Quijandria|Asentamiento Mártires de la Paz|Aproviña|Asociación Propietarios la Unión|Miraflores	-13.186873	-74.203913	1127	7206	Ayacucho	Ayacucho
+pe-3947019-9	Centro Poblado Barrio de Andamarca	Carmen Alto|C. C. Santa Ana|Centro Poblado Barrio de Santa Ana	-13.175392	-74.231107	725	3657	Ayacucho	Ayacucho
+pe-3947019-10	Urubamba	Accoycasa|Chamanapata|Huascahura|Centro Poblado de Huascahura|Quinuapata|Agoycasa|Pillaccata|Chocan	-13.167947	-74.251218	1439	2625	Ayacucho	Ayacucho
+pe-3947019-11	Huatalillas		-13.166134	-74.184168	919	1710	Ayacucho	Ayacucho
+pe-3947019-12	Sur de Ayacucho		-13.186058	-74.230653	648	1228	Ayacucho	Ayacucho
+pe-3947019-13	Este de Ayacucho		-13.136936	-74.199651	440	597	Ayacucho	Ayacucho
+pe-3947019-14	Norte de Ayacucho		-13.137319	-74.241879	613	530	Ayacucho	Ayacucho
+pe-3947019-15	Centro Rancha	Rancha|Chachococha|Urubamba	-13.181168	-74.260542	997	427	Ayacucho	Ayacucho
+pe-3947019-16	Este de Ayacucho 2		-13.135816	-74.190540	510	306	Ayacucho	Ayacucho
+pe-3947019-17	Oeste de Ayacucho		-13.141482	-74.245235	300	290	Ayacucho	Ayacucho
+pe-3947019-18	San Juan de la Frontera	Dianpampa	-13.148745	-74.180375	451	190	Ayacucho	Ayacucho
+pe-3947019-19	Chilcapuquio		-13.156869	-74.259162	587	171	Ayacucho	Ayacucho
+pe-3947322-1	Apima	Progresista|José Carlos Mariátegui|Parque artesanal Arequipa Apima|Francisco Mostajo|Cesar Vallejo|Alameda Santa Rosa|Meliton Carbajal|Manco Capac|Jesús María|Manuel Prado|Viña del Mar|Villa María del Triunfo|15 de Enero|Los jardines de Porongoche|15 de Agosto|9 de Diciembre	-16.414679	-71.506397	831	9400	Arequipa	Arequipa
+pe-3947322-2	Apipa	Apipa Sector 4|Apipa Sector 9	-16.328512	-71.618144	1151	9400	Arequipa	Arequipa
+pe-3947322-3	Asoc. Amifiv		-16.367755	-71.646276	1657	9400	Arequipa	Arequipa
+pe-3947322-4	Aurora	La Cantuta|Santa Rosa|San Lorenzo|Santo Domingo|San Juan|Manuel Prado|Francisco Mostajo|Valle Chili|Banco Sur|Cooperativa 58|Camino Real|Aproviord|Corazon de María|El Moral|Santa María de Lambramani|15 de Enero	-16.407706	-71.516527	976	9400	Arequipa	Arequipa
+pe-3947322-5	Bella Esperanza	Mateo Pumacahua|Javier Heraud|Villa Unión|El Salvador	-16.365276	-71.500371	1136	9400	Arequipa	Arequipa
+pe-3947322-6	Bustamante Sector 8	Apipa Sector 11|Apipa Sector 10|Bustamante Sector 9	-16.346118	-71.619524	1015	9400	Arequipa	Arequipa
+pe-3947322-7	Bustamante Sector V	Bustamante Sector 7|Bustamante Sector 9|Perú Sector 1|Bolivia Sector 1|Bustamante Sector 4|Peruarboo|Perú Sector 2|Apipa Sector 10|José Luis Bustamante y Rivero	-16.343021	-71.607286	954	9400	Arequipa	Arequipa
+pe-3947322-8	Cahuaya Rosaspata	Buena Vista III|Santa María II|Buena Vista II|Taller Buena Vista|Santa María|La Quebrada|Santo Domingo|La Fabela|La Ramosa|Los Girasoles|Naciones Unidas|Cerrito Huacsapata Zona B|Villa los Pinos|Nueva Alborada|Campo Marte Zona C|Valle Encatado|Cerrito Huacsapata Zona a|Taller el Nazareno|Pedro Vilcapaza|Las 3 Marías	-16.430199	-71.484256	1050	9400	Arequipa	Arequipa
+pe-3947322-9	Chilina	Alto Selva Alegre	-16.364414	-71.525482	1054	9400	Arequipa	Arequipa
+pe-3947322-10	Conquistadores	Los Ángeles|San Jerónimo|La Pampilla|Los Conquistadores|La Melgar|Cabaña María|Rosales|Los Rosales|Villa Gloria|Cooperativa Ferroviario|Primavera|Adepa|John Kennedy|Campiña|Juventud|Bancarios|Fundo el Peral|Casapia|Los Naranjos|Las Orquídeas|Los Laureles|Quinta Santa María|Urbanización el Bueno|Urbanización la Esperanza|Quinta Tristán|Condominio el Greco	-16.415696	-71.533592	1043	9400	Arequipa	Arequipa
+pe-3947322-11	Eduardo de la Piniella	Bustamante Sector V|Bustamante Sector 2|Apipa Sector 9|Asociación Villa Aviación|Bustamante Sector 6|Apipa Sector 4|Apipa Sector 2|Bustamante Sector 4|Villa Aviacion|José Luis Bustamante y Rivero	-16.330543	-71.603555	976	9400	Arequipa	Arequipa
+pe-3947322-12	El Azufral	Villa Continental|Juan Velasco Alvarado|Casimiro Cuadros 2|Upis Deán Valdivia|Casimiro Cuadros 1|José Olaya|Casimiro Cuadros|César Vallejo|Buenos Aires|Las Malvinas|Monte Verde|Francisco Bolognesi	-16.349038	-71.550448	964	9400	Arequipa	Arequipa
+pe-3947322-13	El Edén	Javier Luna Pizarro|Chávez Bedoya|Benigno Ballón Farfán|Las Mercedes|Los Astros|Guillermo Mercado|Asociación Amazonas|Villa Chachani|Asociación Nuevo Horizonte|Santa María|Las Gardenias|El Nazareno|Villa Paraíso|Las Torres|Anclas del Sur|Hernan Bedoya Forga Zona a|Las Flores Zona 6|Asociación Bosques del Getzemani|Villa Santa María|Las Flores Zona 8|Flora Tristán	-16.326294	-71.557569	993	9400	Arequipa	Arequipa
+pe-3947322-14	El Estanco	San Salvador|Alas del Sur|Villa Continental|Mi Perú|La Alborada|San Agustín|Los Alamos|Paucarpata|Alameda del Sol|Las Terrazas|La Encalada|La Colonial|Cristo Rey|Las Cucardas|Jabirú|Guardia Civil II|Las Marías|La Florida|Jesus Nazareno|Guardia Civil I|Los Pinos|La Estrella|Ampliación Paucarpata|Guardia Civil IV Etapa|Coviseal|Los Naranjps|Los Cristales|Campo de Marte zona C|Solar del Bosque|Colonial 1ª Etapa MZ.D|200 Millas|Guardia Civil|Santa Catalina|Condominio Pizarro	-16.432726	-71.508896	1250	9400	Arequipa	Arequipa
+pe-3947322-15	El Porvenir	Ulrich Neisser|Francisco Paulet Mostajo|Los Claveles|Alto Misti|Villa Esperanza|Villa Unión|Mateo Pumacahua|Las Peñas|Villa Goyoneche	-16.373856	-71.506802	870	9400	Arequipa	Arequipa
+pe-3947322-16	Fuerte Arica	Tahuantinsuyo|Edificadores Misti|Buen Amanecer|Señor de Coyllorite|Villa Goyoneche|Alameda Salaverry|El Peñon Alfonso Ugarte|Chapi Chico|Las Peñas|Villa Esperanza|Los Claveles|Alto Misti|Francisco Paulet Mostajo|Las Palmeras|Juan XXII Zona a|Ulrich Neisser|Mirador de la Alameda	-16.386419	-71.510642	1010	9400	Arequipa	Arequipa
+pe-3947322-17	Guillermo Torreblanca	Fátima|José Santos Atahualpa|Cooperativa Guillermo Torreblanca|Villa el Prado|Huaranguillo|Pampa de Camarones|Residencial Huaranguillo	-16.407961	-71.578629	1476	9400	Arequipa	Arequipa
+pe-3947322-18	Heroes del Cenepa	Los Olivos	-16.391161	-71.477778	1329	9400	Arequipa	Arequipa
+pe-3947322-19	Jerusalen	María Arguedas|Señor de Huanca|Las Dalias|Virgen de Chapi|Cerrito Belen|La Rinconada|Virgen del Rosario|Los Olivos|Revolución Peruana|Los Rosales|Buena Vista|Pueblo Libre|Miguel Grau Zona a|Heroes del Cenepa	-16.399572	-71.489488	870	9400	Arequipa	Arequipa
+pe-3947322-20	Jose María Arguedas	Ciudad Blanca Zona D|Asentamiento Humano Contisuyo|Nicaragua|Ampliacion Ciudad Blanca|Comite 19|Ciudad Blanca|Villa Belen|Pedro Vilcapaza|Villa Miguel Grau|Cerrito Verde|Juventud Ciudad Blanca|La Posada de Cristo|Miguel Grau IV Etapa Zona B|Plaza Manco Cápac|Miguel Grau IV Etapa Zona C|Israel|Miguel Grau	-16.414498	-71.483829	930	9400	Arequipa	Arequipa
+pe-3947322-21	Las Señoritas	Tahuaycani|Magisterial Amauta|Monte Bello II|Independencia Americana|Los Sauces de Fernandini|Magisterial|Graña y Montero|Villa el Prado|Entel|La Arboleada|Víctor Andrés Belaúnde|San Isidro|Piedra Santa|Umacollo|Valencia|Los Ángeles|Pachacutec Viejo|Araqueros|Panteón Nuevo|Pampa de Camarones	-16.407085	-71.555267	1497	9400	Arequipa	Arequipa
+pe-3947322-22	Los Naranjps	Dunas del Sur|Coviseal|Guardia Civil I|Sor Ana de los Ángeles|Guardia Civil II|El Rosario|La Estrella|Daniel Alcides Carrión|La Encalada|Las Terrazas|Guardia Civil III|Las Cucardas|Clisa|Alameda del Sol|Las Marías|San Agustín|Monterrey|Los Alamos|La Castro|Guardia Civil IV Etapa|Villa Continental|Dunker la Valle|Santa Elsa|Villa María del Triunfo|Villa Dolores|La Alborada|Juan Manuel Polar|La Colonial|San Salvador|Los Portales|Monterrico|Villa Alejandros|Los Jacintos|San Aurelio|Jesús María|El Moral|Los Cristales|Corazon de María|Jabirú|Cooperativa 19|Colonial 1ª Etapa MZ.D|Mi Perú|Santa Catalina|Santa María II|Alas del Sur|Killari|Banco Sur|Guardia Civil|José Luis Bustamante y Rivero|200 Millas|Condominio Pizarro|El Olivo|Urbanización la Melgariana|Conjunto Habitacional Villa Médica	-16.424615	-71.516065	1045	9400	Arequipa	Arequipa
+pe-3947322-23	Miguel Grau IV Etapa	Miguel Grau V Etapa|Von Humboldt|La Posada de Cristo|Miguel Grau IV Etapa Zona D|Miguel Grau IV Etapa Zona C|San Bernardo de Chiguata	-16.403132	-71.473492	1153	9400	Arequipa	Arequipa
+pe-3947322-24	Norte de Arequipa		-16.346962	-71.517973	1148	9400	Arequipa	Arequipa
+pe-3947322-25	Nueva Arequipa	Bolivia Sector 3|Villa San Juan|Bolivia Sector 2|Villa Arequipa|Asoc 20 de Enero|Bustamante Sector 3|Bolivia Sector 1|Peruarbo	-16.343140	-71.590572	1172	9400	Arequipa	Arequipa
+pe-3947322-26	Oeste de Arequipa		-16.357582	-71.629240	1169	9400	Arequipa	Arequipa
+pe-3947322-27	Pachacutec	Pueblo Joven Túpac Amaru|José Santos Atahualpa|Ángeles ibarcena|Pueblo Joven Mariscal Castilla|Mariscal Castilla	-16.394689	-71.573614	1023	9400	Arequipa	Arequipa
+pe-3947322-28	Pasos del Señor	Alata|Pampatay|Santa María de Guadalupe|Tio Chico|Corazon de Jesus|Chirihuana|San Pedro|José María Arguedas|Victor Maldonado|Tio Grande|Santa Rita|Marcarani|La Catedral|8 de Diciembre|7 de Junio|El Palacio|28 de Julio|Sachaca|Junin	-16.435825	-71.583390	1555	9400	Arequipa	Arequipa
+pe-3947322-29	Perú Sector 3	Peruarboo|Perú Sector 2|Perú Sector 1|Peruarbo|Villa Arapa|Bolivia Sector 3|Bolivia Sector 2	-16.354586	-71.599951	1373	9400	Arequipa	Arequipa
+pe-3947322-30	Pueblo Joven Cerro July	San Basilio|Cooperativa Riego Chili|Villa Manuelito|Pueblo Joven Ampliaión Cerro July|San ignacio|Alfonso Quiroz|Pueblo Joven Santa Teresa|Fundo el Peral|Vista Hermoza|Campiña|Puerta Verde|Villa Eléctrica|Los Balcones de Arequipa|San Isidro|Apacheta|Juventud|Los Ángeles|Pueblo Joven 1 de Mayo|Bellavista|Salaverry	-16.426463	-71.545185	1353	9400	Arequipa	Arequipa
+pe-3947322-31	Rafael Belaúnde Zona a	Micaela Bastidas|José Olaya|Asociación la Estrella|Upis Deán Valdivia|Maria Parado de Bellido|Deán Valdivia Sector 4|Deán Valdivia Sector 2|Asociación Bosques del Getzemani|Deán Valdivia Sector 5|Santa Teresa de Calcuta|Casimiro Cuadros 1|ENACE|Rafael Belaúnde|César Vallejo	-16.337914	-71.546833	944	9400	Arequipa	Arequipa
+pe-3947322-32	San Martín de Socabaya	Lara	-16.448468	-71.533728	1018	9400	Arequipa	Arequipa
+pe-3947322-33	Santa Luisa	Vista Alegre|Villa el Mirador|Magnopata|Javier Heraud|José Antonio de Sucre|Los Sauces|Ramiro prihale Zona a|Carmen Alto|Alto Selva Alegre|Quinta Wasi	-16.375018	-71.533899	1324	9400	Arequipa	Arequipa
+pe-3947322-34	Señor de los Milagros	Villa Belén|Virgen del Carmen|Villa Jesús|Balneario de Jesús|Cerrito Verde|Villa Santa Rosa|La Posada de Cristo|Von Humboldt|Nicaragua|Ciudad Blanca Zona D|Paucarpata|Miguel Grau IV Etapa Zona D|Baños de Jesús|San Bernardo de Chiguata	-16.415183	-71.469258	1132	9400	Arequipa	Arequipa
+pe-3947322-35	Simon Bolivar	Virgencita de Chapi|Pueblo Joven la Breña|San Agustín|Santa Mónica|La Unión|Los Cisnes|Las Esmeraldas, A.P.I.S|Villa los Francos|Pueblo Joven Ricardo Palma|Asentamiento Humano Jorge Basadre|Buena Vista|Amauta|Villa las Esmeraldas|Los Huertos|Asentamiento Humano Betania|Sol y Luna|Dolores|La Florida|Asociación de Vivienda San José|Urbanización la Breña|Tasahuayo|Urbanización 3 de Octubre	-16.445118	-71.516303	1086	9400	Arequipa	Arequipa
+pe-3947322-36	Upis Paisajista	Bella Pampa|Cooperativa Andrés Avelino Cáceres|Jacobo Hunter|La Mansión	-16.457327	-71.551879	1184	9400	Arequipa	Arequipa
+pe-3947322-37	Villa Cerrillos	Villa los Próceres|Villa Progreso|José María Arguedas|Asociación Vivienda los Montoneros|Asociación Mario Vargas Llosa|Los Ángeles del Sur Zona B|Asociación los Montoneros|Los Ángeles del Sur Zona a|Villa Cerrilos|Santa María|Asociación Jardines de Chachani|Residencia Roselin|Villa Fontana|Fundo Cabrerías	-16.312692	-71.549045	1135	9400	Arequipa	Arequipa
+pe-3947322-38	Villa Unión		-16.361795	-71.514642	1054	9400	Arequipa	Arequipa
+pe-3947322-39	Virgen de Chapi	Villa Fortaleza|Coopinsur|San Isidro|Pueblo Viejo|1 de Mayo|Pampa Pajonal|La Pampa|Machahuaya	-16.493283	-71.509299	1524	9400	Arequipa	Arequipa
+pe-3947322-40	Virgen de Copacabana	Virgen de Copacabana 2|Virgen de Copacabana 1|Virgen de Copacabana 3|Morro Negro|Río Seco	-16.364719	-71.616276	1422	9400	Arequipa	Arequipa
+pe-3947322-41	Ángeles Negros	Pedro P. Díaz|Viña del Mar|Ampliacion Ciudad Blanca|Juventud Ciudad Blanca|Jorge Chávez|California|Ampliacion Ciudad Blanca II|Cooperativa Villa Porongoche|15 de Agosto|Villa Belen	-16.413529	-71.494711	809	9400	Arequipa	Arequipa
+pe-3947322-42	Norte de Arequipa 2		-16.308560	-71.529640	1071	9357	Arequipa	Arequipa
+pe-3947322-43	Norte de Arequipa 3		-16.297853	-71.524026	1395	9207	Arequipa	Arequipa
+pe-3947322-44	La Galaxia	Tomasa Tito Condemayta|Juan XXIII Zona B|El Salvador|Juan XXII Zona a	-16.381297	-71.492818	1299	9183	Arequipa	Arequipa
+pe-3947322-45	La Fonda	Fundo la Tejeda|La Libertad|El Rosario|La Castellana|Los Alamos|Santa Elisa|Vera Cruz|El Rosario II|Mirasol de Cayma|Monte Bello|Santa Sofía|Colegio de Ingenieros|Pueblo Viejo|Cerro Colorado|La Tomilla|Prolongación Sosa Ruiz 094|Urbanización la Molina|Quinta Luisa	-16.372665	-71.560029	1359	8903	Arequipa	Arequipa
+pe-3947322-46	Piedra Santa	Cooperativa de Abogados|Pachacutec Viejo|Challapampa|Víctor Andrés Belaúnde|Entel|Valle Blanco|Ángeles ibarcena|Valencia|Las Bugambillas|Avidge|Monte Bello II|Los Sauces|Cerro Colorado|Independencia Americana|El Remanso|Senor de la Caña|Leon XIII|Las Bungavillas|Mariscal Castilla|Las Caléndulas|Señorial|Las Buganvillas de Challapampa	-16.392458	-71.556329	1197	8817	Arequipa	Arequipa
+pe-3947322-47	Ampliación Santa Ana	Gustavo Mohme|Zona 10, Sector D, H. Z. G	-16.484639	-71.490510	1377	8755	Arequipa	Arequipa
+pe-3947322-48	Villa Santa Rosa	Balneario de Jesús|Virgen del Carmen|Taller el Nazareno|Villa Jesús|Villa Belén|Paucarpata|Cerrito Huacsapata Zona a|Baños de Jesús	-16.426011	-71.470240	1167	8577	Arequipa	Arequipa
+pe-3947322-49	Tercer Sector	La Pradera|Laya|Villa las Esmeraldas|Pueblo Joven la Breña|San Agustín|La Unión|La Campiña|Asentamiento Humano Betania|El Naranjal|Chuca	-16.456278	-71.521582	1116	8168	Arequipa	Arequipa
+pe-3947322-50	Zamácola	Víctor Andrés Belaúnde	-16.351762	-71.569869	1543	8004	Arequipa	Arequipa
+pe-3947322-51	Villa los Milagros	Residentes de Salamanca|Villa Hermosa|Upis los Milagros Zona 2|Piedra Grande|Sinai|La Perla|Upis los Milagros Zona 1|Upis los Milagros Zona 3|El Altiplano, Sector 3|Comite 36, zona 4, ciudad de Dios|El Altiplano, Sector 1|Comite 21, zona 4, ciudad de Dios|Las Lomas de Yura|Comité 2, zona 4, ciudad de Dios|Comite 15, Zona 3|Comite 3, zona 3, ciudad de Dios|Comite 6, zona 3, ciudad de Dios|Comite 7, zona 4, ciudad de Dios|Comite 11, zona 3, ciudad de Dios|Comite 22, Ciudad de Dios	-16.295456	-71.632409	1369	8003	Arequipa	Arequipa
+pe-3947322-52	Asociación Jardines de Chachani	1 de Junio	-16.318078	-71.536937	959	7963	Arequipa	Arequipa
+pe-3947322-53	Deán Valdivia Sector 7	Asociación Jorge Chávez|Deán Valdivia Sector 8|El Nazareno|1 de Junio|Deán Valdivia Sector 5|Deán Valdivia Sector 4|Santa Teresa de Calcuta|Rafael Belaúnde	-16.327158	-71.542894	920	7428	Arequipa	Arequipa
+pe-3947322-54	La Perla Escondida	Residentes de Puno|Profam Sector 1|El Chaparral|Residentes de Salamanca|Virgen de la Asunción|Villa Hermosa|Profam Sector 2|El Altiplano, Sector 1|El Altiplano, Sector 2|Profam Sector 3|El Altiplano, Sector 3	-16.311757	-71.634436	1324	7142	Arequipa	Arequipa
+pe-3947322-55	La Tomilla	Villa el Mirador|Los Sauces|Juan Velasco Alvarado|Acequia Alta|Buenos Aires|Francisco Bolognesi|Carmen Alto	-16.362112	-71.544312	1318	7000	Arequipa	Arequipa
+pe-3947322-56	Oeste de Arequipa 2	Pachacutec	-16.388722	-71.582734	1224	5893	Arequipa	Arequipa
+pe-3947322-57	El Naranjal	Tercer Sector|Laya|Villa las Esmeraldas|Chuca|Umapalca|La Cortadera|La Campiña|Jardines de Umapalca	-16.463540	-71.514301	1212	5698	Arequipa	Arequipa
+pe-3947322-58	Morro Negro	Río Seco	-16.381386	-71.623960	1488	5467	Arequipa	Arequipa
+pe-3947322-59	Alto San Jose	San Jose|Santa Teresa|Perales|Santa Rita|Tio Grande|Patasagua Alto|San Pedro|Pampas Nuevas|Micaela Bastidas|Santa María de Guadalupe|Patasagua Bajo	-16.438321	-71.598580	1145	5154	Arequipa	Arequipa
+pe-3947322-60	Jardín del Colca	Villa Tambo	-16.345875	-71.645352	1381	5090	Arequipa	Arequipa
+pe-3947322-61	Upis Deán Valdivia	Maria Parado de Bellido|José Olaya|Juan Velasco Alvarado|El Progreso|Villa el Mirador|Monte Verde|Las Malvinas|Francisco Bolognesi	-16.346444	-71.540395	831	4624	Arequipa	Arequipa
+pe-3947322-62	Francisco Mostajo	Nueva Delhi|Nuevo Amanecer|Nicolás de Piérola|Las Américas|Jorge Chávez|Arturo Villegas|San Andrés	-16.406937	-71.498253	531	4106	Arequipa	Arequipa
+pe-3947322-63	Buena Vista	Sabandía|El Molino|Isla|San Francisco|Huamapalca|Coripata|Yumina Chico	-16.452782	-71.492595	1211	4095	Arequipa	Arequipa
+pe-3947322-64	Oeste de Arequipa 3		-16.342800	-71.628925	857	3077	Arequipa	Arequipa
+pe-3947322-65	Santa Lucía	Cooperativa Lambramani|Los Naranjos|Bancarios|Las Begonias|Los Laureles|John Kennedy|Villa Dolores|Casapia|Adepa|Los Jacintos|Quinta Tristán Z|Condominio el Greco|El Olivo|Quinta Tristán|Urbanización la Esperanza	-16.422903	-71.526468	575	2918	Arequipa	Arequipa
+pe-3947322-66	Aproviord		-16.406572	-71.526622	596	2825	Arequipa	Arequipa
+pe-3947322-67	28 de Julio B	Villa Real Chumbivilcas B|Sumac Llaqta|28 de Julio C|Cabrerias B Sector 2|28 de Julio a|Cabrerias B Sector 4	-16.290846	-71.545309	1215	2576	Arequipa	Arequipa
+pe-3947322-68	Congata		-16.442438	-71.623747	738	2326	Arequipa	Arequipa
+pe-3947322-69	Quebrada Honda	Señor de los Milagros|Virgen de Chapi	-16.510961	-71.491876	1243	2272	Arequipa	Arequipa
+pe-3947322-70	Norte de Arequipa 4		-16.387404	-71.529300	526	1938	Arequipa	Arequipa
+pe-3947322-71	Este de Arequipa		-16.394079	-71.461658	1007	1851	Arequipa	Arequipa
+pe-3947322-72	Pueblo Libre	Los Rosales	-16.393006	-71.496857	422	1831	Arequipa	Arequipa
+pe-3947322-73	Cacahuara	Las Torres de San Isidro|Pueblo Viejo	-16.481634	-71.523177	904	1782	Arequipa	Arequipa
+pe-3947322-74	La Mansión	Pillu	-16.467618	-71.552066	595	1664	Arequipa	Arequipa
+pe-3947322-75	Bella Pampa		-16.458083	-71.539031	625	1633	Arequipa	Arequipa
+pe-3947322-76	Santa Rita de Casia		-16.397648	-71.512135	444	1631	Arequipa	Arequipa
+pe-3947322-77	Luz y Alegría		-16.421241	-71.490674	322	1570	Arequipa	Arequipa
+pe-3947322-78	Mirador las Peñas	Villa Sevilla	-16.439873	-71.541681	632	1556	Arequipa	Arequipa
+pe-3947322-79	Apipa Sector 2		-16.319766	-71.608635	516	1441	Arequipa	Arequipa
+pe-3947322-80	Villa el Triunfo	23 de Junio	-16.414695	-71.595119	628	1346	Arequipa	Arequipa
+pe-3947322-81	Las Caseras	La Cuchilla	-16.497932	-71.528473	981	1164	Arequipa	Arequipa
+pe-3947322-82	Nuevo Jerusalen		-16.471078	-71.559189	762	1095	Arequipa	Arequipa
+pe-3947322-83	Tingo	Morro de Arica	-16.429524	-71.558762	639	1070	Arequipa	Arequipa
+pe-3947322-84	Virgen de las Peñas		-16.458050	-71.599849	724	1066	Arequipa	Arequipa
+pe-3947322-85	Caripata	Buena Vista|Cerrillo|Cacapata|Cancahuane	-16.473661	-71.469866	809	1010	Arequipa	Arequipa
+pe-3947322-86	Norte de Arequipa 5		-16.353251	-71.528402	505	989	Arequipa	Arequipa
+pe-3947322-87	Este de Arequipa 2		-16.392779	-71.441645	780	972	Arequipa	Arequipa
+pe-3947322-88	Morro de Arica		-16.435714	-71.563677	349	827	Arequipa	Arequipa
+pe-3947322-89	Norte de Arequipa 6		-16.336335	-71.512177	509	797	Arequipa	Arequipa
+pe-3947322-90	Oeste de Arequipa 4		-16.324007	-71.633577	593	780	Arequipa	Arequipa
+pe-3947322-91	Cacapata	Buena Vista|La Huaylla	-16.477409	-71.474268	618	689	Arequipa	Arequipa
+pe-3947322-92	Oeste de Arequipa 5		-16.460752	-71.610675	492	650	Arequipa	Arequipa
+pe-3947322-93	Este de Arequipa 3		-16.408470	-71.460321	682	644	Arequipa	Arequipa
+pe-3947322-94	Este de Arequipa 4		-16.380723	-71.463204	1074	625	Arequipa	Arequipa
+pe-3947322-95	El Pasto	Centro poblado el Pasto|Socabaya|Las Peñas	-16.467191	-71.541964	780	621	Arequipa	Arequipa
+pe-3947322-96	Norte de Arequipa 7		-16.352386	-71.507389	408	592	Arequipa	Arequipa
+pe-3947322-97	Huayco	Estacion Huayco	-16.425317	-71.634376	844	590	Arequipa	Arequipa
+pe-3947322-98	Oeste de Arequipa 6		-16.404948	-71.597444	762	577	Arequipa	Arequipa
+pe-3947322-99	Giriguaya		-16.492295	-71.455144	569	560	Arequipa	Arequipa
+pe-3947322-100	Oeste de Arequipa 7		-16.367750	-71.576706	727	549	Arequipa	Arequipa
+pe-3947322-101	Granjeros Santa Martha		-16.480158	-71.542503	464	519	Arequipa	Arequipa
+pe-3947322-102	Virgen del Carmen		-16.407322	-71.444585	840	508	Arequipa	Arequipa
+pe-3947322-103	Oeste de Arequipa 8		-16.406999	-71.635465	941	505	Arequipa	Arequipa
+pe-3947322-104	Oeste de Arequipa 9		-16.409987	-71.620207	866	468	Arequipa	Arequipa
+pe-3947322-105	Yumina	El Pasto los Pinto	-16.444052	-71.483900	455	461	Arequipa	Arequipa
+pe-3947322-106	Granjeros Santa Marta	La Cuchilla	-16.486374	-71.534430	788	408	Arequipa	Arequipa
+pe-3947322-107	Sur de Arequipa		-16.458916	-71.581483	416	407	Arequipa	Arequipa
+pe-3947322-108	Sur de Arequipa 2		-16.445145	-71.504029	378	399	Arequipa	Arequipa
+pe-3947322-109	Yanayaco		-16.479612	-71.458863	653	378	Arequipa	Arequipa
+pe-3947322-110	Tinajones		-16.436509	-71.658145	835	321	Arequipa	Arequipa
+pe-3947322-111	Sur de Arequipa 3		-16.504773	-71.477607	575	307	Arequipa	Arequipa
+pe-3947322-112	Oeste de Arequipa 10		-16.384958	-71.590582	388	306	Arequipa	Arequipa
+pe-3947322-113	Este de Arequipa 5		-16.367544	-71.489309	300	299	Arequipa	Arequipa
+pe-3947322-114	Este de Arequipa 6		-16.406589	-71.415029	568	295	Arequipa	Arequipa
+pe-3947322-115	Este de Arequipa 7		-16.417992	-71.457324	465	283	Arequipa	Arequipa
+pe-3947322-116	Sur de Arequipa 4	Virgen de Chapi	-16.513599	-71.501877	408	239	Arequipa	Arequipa
+pe-3947322-117	Tingo Grande		-16.457416	-71.575109	339	236	Arequipa	Arequipa
+pe-3947322-118	Este de Arequipa 8		-16.374487	-71.476813	540	226	Arequipa	Arequipa
+pe-3947322-119	Este de Arequipa 9		-16.403968	-71.427089	692	188	Arequipa	Arequipa
+pe-3947322-120	Los Tunales		-16.441931	-71.610804	312	175	Arequipa	Arequipa
+pe-3947740-1	Cuncataca	Santa Rosa|Los Angeles|Curibamba	-13.662835	-73.406948	1155	4369	Andahuaylas	Apurímac
+pe-3947740-2	San José	Escorial	-13.660879	-73.372169	589	1564	Andahuaylas	Apurímac
+pe-3947740-3	Rumirumi		-13.670184	-73.397267	471	753	Andahuaylas	Apurímac
+pe-3947740-4	Marcarinccayo	Tapaya	-13.671599	-73.376639	520	283	Andahuaylas	Apurímac
+pe-3947740-5	Panpanza Sahuaca		-13.673451	-73.388156	377	279	Andahuaylas	Apurímac
+pe-3947740-6	Puiso	Chuspi|Puysa Huichay	-13.645616	-73.375081	454	269	Andahuaylas	Apurímac
+pe-3947740-7	Ccarancalla		-13.647484	-73.403903	422	237	Andahuaylas	Apurímac
+pe-3947775-1	Santa Rosa	La Arboleda|Ubarnización Sana Rosa Norte|Terrazas de Lima Norte|Condominio la Alameda	-11.793896	-77.163439	1758	6964	Ancón	Lima
+pe-3947775-2	San Pedro de Ancón		-11.756782	-77.156528	892	1098	Ancón	Lima
+pe-3947775-3	Ciudad Pyme		-11.767241	-77.152048	497	848	Ancón	Lima
+pe-3947775-4	Norte de Ancón		-11.749096	-77.167406	467	160	Ancón	Lima
+pe-3948642-1	Centenario	Juan Pablo II|Puca Puca|Leonpampa|Los Rosales|Miraflores|Tinyarumi|Tamburco|Las Americas|Maucacalle|Peras Pata|Umaccata|Pantillay	-13.623942	-72.883750	1221	9400	Abancay	Apurímac
+pe-3948642-2	Huertapampa	Bellavista|San Valentin|Limapata|Patibamba|Las Americas|Tierra Nueva|Lipia|Illanya	-13.639768	-72.897348	1290	9400	Abancay	Apurímac
+pe-3948642-3	Ranrayoc	Muyoc Corral|Lipia|Tierra Nueva	-13.625456	-72.899317	896	1058	Abancay	Apurímac
+pe-3948642-4	Puruchaja	Santa Isabel	-13.633067	-72.864414	632	1023	Abancay	Apurímac
+pe-3948642-5	Norte de Abancay		-13.625970	-72.871620	300	819	Abancay	Apurímac
+pe-3948642-6	Norte de Abancay 2		-13.609591	-72.876900	671	701	Abancay	Apurímac
+pe-3948642-7	Aymas		-13.641124	-72.863620	701	657	Abancay	Apurímac
+pe-3948642-8	Illanya		-13.652733	-72.902361	513	398	Abancay	Apurímac
+pe-3948642-9	Asillo Bajo	Tarajasa|Accopampa|Marcahuasi	-13.625831	-72.856217	641	361	Abancay	Apurímac
+pe-6309720-1	Asociación la Frontera	Asociación la Unión|Asociación Neiser Llacsa|Señor Huanta|Asociación 26 de Enero|Asociación 1 de Mayo|Asociación Mariscal Nieto|López Albújar|Asociación Villa el Triunfo|Asociación 2 de Febrero	-17.970562	-70.227546	1149	9400	Ciudad Nueva	Tacna
+pe-6309720-2	Asociación la Colina	Villa Takana|Asociación Primavera|Asociación Vista Alegre|Virgen de las Mercedes|Asociación Virgen de las Mercedes|Chorrillos|Asociación Tacna Heroica|Intiorco|Plaza Cívica de Primavera|Zona B|Zona a	-17.987628	-70.225203	589	2098	Ciudad Nueva	Tacna
+pe-6400536-1	Asociación Santa María	Satelite del Sur|Asociación Satélite|Asociación Tacna Heroica|Asociación las Begonias|Asociación Eben Ezer|Asociación Vivienda Taller Atmat|Asociación Jorge Chávez|Asociación Habitat|Asociación Jaime Joshiyama|Los Robles|Asociación las Bugambillas|Asociación los Claveles|Los Próceres|Las Dalias|Las Begonias|Jaime Yoshillama 3|Asociación Jovenes Unidos|Plaza Eben Ezer	-18.049069	-70.265872	1203	9400	Alfonso Ugarte	Tacna
+pe-6400536-2	Nuevo	La Perla|Los Geranios|Villa el Nazareno|Villa del Transportista|Villa del Norte|Los Florales|El Comerciante|La Joya|23 de Junio a|Ciudad Futura|Cuatro Suyos|Ex Combatientes del Cenepa|Villa Viñani|Villa Colonial|Villa los Independientes 1|Campo Marte|Villa del Transportista 1|Independientes 2|1 de Febrero|Viñani I|Viñani I Etapa|26 de Octubre|Viñani II|Viñani II Etapa|Jardines de Viñani|Villa del Transportista 3	-18.065604	-70.242624	1037	9400	Alfonso Ugarte	Tacna
+pe-6400536-3	Pedregal	Villa Caplina|Abelardo Quiñones|Las Magnolias|César Faucheaux|Villa Río Seco|La Molina|Villa Caplina 2|Villa las Rocas|Asociación las Américas|Las Américas|Inade|Vista Alegre|8 de Diciembre|Plaza las Américas	-18.049596	-70.240122	990	9400	Alfonso Ugarte	Tacna
+pe-6400536-4	San Juan Bautista	Río Azul|Jubilados|Monterrey a|Los Molles|Villa Tacna|Eliane Karp|Villa los Angeles|La Unión|Cuatro Pozos|Nueva Colonia|Campo Marte|Roca Eterna|Los Libertadores|Viñani|Callito|Nueva Tacna|Monterrey B|Villa los Arenales|29 de Mayo|El Graduado Basadrino|Villa la Cantuta|Local Comunal Villa la Unión|Villa Internacional|Villa Viñani|Albert Einstein|6 de Enero|Citroën|Santísima Trinidad|Cuatro Suyos|Villa del Norte|Viñani III|Viñani III Etapa|1 de Febrero|Transportistas Sector 7|Villa del Transportista 4|Independientes 2|Villa del Transportista 3|15 de Julio|Viñani II|Viñani II Etapa	-18.073909	-70.252717	1195	9400	Alfonso Ugarte	Tacna
+pe-6400536-5	Virgen de la Candelaria	Los Rosales|Ciudad de Paz|Asociación Habitat|Villa Colonial|Cielo Azul|Asocación 24 de Junio|Villa Paseo de los Heroes|Pedro Huillca|Ciudad Futura|Asociación 24 de Junio|24 de Junio|Cuatro Suyos|Vista Alegre|Los Próceres|El Comerciante|Paraiso Azul|La Joya|Asociación Heroes del Cenepa|Asociación las Bugambillas|Ampliación Viñani I|28 de Agosto 2|22 de Julio|Fam Quispe|Ampliación Viñani I Etapa|Asociación 28 de Agosto 2|Lote15|Lote21|Villa Colonial Manzana 558|Asoc. Villa Colonial Mz. 553|Lote 18|Lote 16|Lote 20|Lote 14|Lote 22|Lote 13|Lote 23|Lote 12|Lote 24|Lote 11|Manzana 550|Lote 10|Lote 25|Lote 09|Lote 26|Lote 08|Lote 27|Lote 07|Lote 28|Lote 06|Lote 05|Lote 19|Lote 17|Lote 15	-18.058041	-70.254981	1018	9217	Alfonso Ugarte	Tacna
+pe-6400536-6	Villa Ciudad Jardín	El Manantial|Corazón de María|Villa el Reservista|Aero Azul|Paraiso Azul|Santísima Trinidad|Pedro Huillca|Asociación Jovenes Unidos|23 de Junio B|22 de Julio|Viñani IV|Viñani IV Etapa	-18.067017	-70.269947	1143	8188	Alfonso Ugarte	Tacna
+pe-6400536-7	Los Pinos		-18.037089	-70.266909	602	1406	Alfonso Ugarte	Tacna
+pe-6400536-8	Miramar Ite	26 de Octubre|Villa del Transportista	-18.074755	-70.236818	747	1313	Alfonso Ugarte	Tacna
+pe-6400536-9	Copare		-18.049549	-70.281697	645	308	Alfonso Ugarte	Tacna
+pe-9863491-1	Oeste de Mi Perú		-11.841232	-77.132743	962	9400	Mi Perú	Callao
+pe-9863491-2	Zapallal	Bella Aurora Etapa 1	-11.840242	-77.113419	1059	9400	Mi Perú	Callao
+pe-9863491-3	Oeste de Mi Perú 2		-11.852495	-77.131239	574	2241	Mi Perú	Callao
+pe-9863491-4	Santa Rosa		-11.863131	-77.112947	399	792	Mi Perú	Callao
+pe-9880143-1	Las Palmeras	Asociación Inmaculada Concepción|Asociación Villa Jesús|Asociación Ollaraya|Asociación Virgen de Cocharcas|Santa Beatriz de Surco|Buenos Aires|Villa Flores|José Carlos Mariátegui|Cooperativa José María Arguedas|Asociación Unión de Colonizadores|Asociación San Juan de Miraflores|Residencial Unicachi|Villa Panamericana de Lima|Sector 1 Grupo 23A|Sector 1 Grupo 22A|Sector 1 Grupo 26|Sector 1 Grupo 23|Sector 1 Grupo 22|Sector 1 Grupo 24|Los Parques de Villa el Salvador|Sector 1 Grupo 25A|Sector 1 Grupo 21A|Sector 1 Grupo 21|Sector 1 Grupo 18|Sector 1 Grupo 25|Sector 1 Grupo 17|Sector 1 Grupo 19|Sector 1 Grupo 16|Sector 6 Grupo 1A|Sector 1 Grupo 20|Sector 6 Grupo 1|Sector 2 Grupo 21A|Sector 1 Grupo 13|Sector 2 Grupo 21|Sector 1 Grupo 12|Sector 1 Grupo 14|Sector 5|Sector 1 Grupo 11|Sector 1 Grupo 15|Sector 1	-12.199999	-76.958046	1275	9400	Villa El Salvador	Lima
+pe-9880143-2	Max Uhle	Ampliación Max Uhle|Los Aires de Pachacámac|Víctor Chero Ramos|Villa Unión|Virgen de la Candelaria|Las Brisas de Pachacámac|Lomas de Mamacona|Ampliación los Aires de Pachacámac|Ampliación Virgen de la Candelaria|Santuario de Pachacámac|Quebradas del Nuevo Horizonte|Ampliación Brisas de Pachacámac|Villa de la Paz|Mamacona Alta|Portada de Mamacona|20 de Octubre|Ida Lossio|Valle de Jesús|Los Portales de Mamacona Alta|Cristo de Pachacamilla|Santa María de Villa|Upis San José|Villa Alejandro|Jaime Yoshiyama|Héroes del Cenepa|Los Portales de Pachacámac|Edilberto Ramos Grupo 3|Edilberto Ramos Grupo 2|Los Jardines de Pachacámac|Los Ficus de Monte Carmelo|Edilberto Ramos Grupo 1|Ampliación Edilberto Ramos Grupo 3|Sector 10	-12.244872	-76.918206	1388	9400	Villa El Salvador	Lima
+pe-9880143-3	Pachacámac III Etapa	El Rosal|Las Malvinas|Pachacámac I Etapa|Hoyada Alta|6 de Agosto|Agrupación Pachacámac Parcela 3A|Sector 3 Grupo 11|Sector 3 Grupo 10|Sector 3 Grupo 12|Sector 3 Grupo 3|Sector 3 Grupo 17|Sector 3 Grupo 16|Sector 3 Grupo 9|Sector 3 Grupo 18|Sector 3 Grupo 15|Sector 3 Grupo 2|Sector 3 Grupo 23|Sector 3 Grupo 22|Sector 3 Grupo 8|Sector 3 Grupo 24|Sector 3 Grupo 14|Sector 3 Grupo 21|Sector 3 Grupo 23A|Sector 3|Sector 3 Grupo 22A	-12.221976	-76.926732	1167	9400	Villa El Salvador	Lima
+pe-9880143-4	San Camilo	Señor de los Milagros|Santa María de Villa|Príncipe de Asturias Grupo F|Villa Alejandro|Príncipe de Asturias Grupo D|Cristo de Pachacamilla|Martha Milagros Baja|Villa de la Paz|Upis San José|Santuario de Pachacámac|Los Portales de Pachacámac|Residencial Zarumilla|Sector 4	-12.231592	-76.911054	1138	9400	Villa El Salvador	Lima
+pe-9880143-5	San Ignacio de Loyola	Primero de Mayo|Chavín de Huántar|Mirador de Villa|La Encantada Grupo 1|La Encantada Grupo 2|Collasuyo 28 de Octubre|Los Damnificados de Cocaya|11 de Diciembre|Ampliación Oasis Grupo 1|Ampliación Sector 9 Grupo 6|Mirador de Villa 200 Millas|Sector 7 Grupo 2A|Sector 9 Grupo 2|Sector 7 Grupo 1A|Sector 7 Grupo 2|Sector 9 Grupo 1|Sector 7 Grupo 1|Sector 7 Grupo 3A|Sector 9 Grupo 3|Sector 7 Grupo 3|Sector 7|Sector 9 Grupo 3A|Sector 3 Grupo 30|Sector 9|Sector 6 Grupo 8|Sector 6 Grupo 11|Sector 3 Grupo 29|Sector 9 Grupo 4|Sector 3 Grupo 31|Sector 6 Grupo 8A|Sector 7 Grupo 4|Sector 9 Grupo 5|Sector 3 Grupo 27A|Sector 3 Grupo 23A|Sector 3 Grupo 22A|Sector 3 Grupo 24A|Sector 6 Grupo 7A|Sector 6 Grupo 10|Sector 6 Grupo 7|Sector 3 Grupo 27|Sector 10 Grupo 1|Sector 10 Grupo 4|Sector 3 Grupo 23|Sector 3 Grupo 22|Sector X Grupo 4A|Sector 3 Grupo 28|Sector 3 Grupo 24	-12.231607	-76.942354	1216	9400	Villa El Salvador	Lima
+pe-9880143-6	Santa Isabel de Villa	Asociación California|Las Brisas de Villa|Villa Flores|Palmeras de Villa|Santa Beatriz de Surco|Villa Lago|Jesús de Belén|Rinconada de Villa|Villa del Sur|Asociación Unión de Colonizadores|Asociación Villa los Algarrobos|Cooperativa José María Arguedas|15 de Septiembre|Los Parques de Villa el Salvador	-12.204169	-76.975987	1289	9400	Villa El Salvador	Lima
+pe-9880143-7	Sector 2 Grupo 3	Sector 2 Grupo 8|Sector 2 Grupo 2|Sector 2 Grupo 7|Sector 2 Grupo 4|Sector 2 Grupo 9|Sector 2 Grupo 13|Sector 2 Grupo 1|Sector 2 Grupo 12|Sector 2 Grupo 6|Comisaría PNP Villa el Salvador|Sector 2 Grupo 14|Sector 2 Grupo 5|Sector 2 Grupo 11|Sector 2 Grupo 10|Sector 2 Grupo 18|Sector 2 Grupo 17|Sector 2|Sector 2 Grupo 15|Sector 2 Grupo 19|Sector 1 Grupo 5|Sector 1 Grupo 10|Sector 2 Grupo 16|Sector 1 Grupo 15|Sector 3 Grupo 1|Sector 2 Grupo 22|Sector 3 Grupo 7|Sector 2 Grupo 20|Sector 2 Grupo 23|Sector 3 Grupo 13	-12.204728	-76.938100	1185	9400	Villa El Salvador	Lima
+pe-9880143-8	Lomo de Corvina	Sector 12|Sector 6 Grupo 12|Sector 6 Grupo 13|Sector 6 Grupo 11|Sector 6 Grupo 9|Sector 13	-12.223821	-76.963144	1474	8590	Villa El Salvador	Lima
+pe-9880143-9	Jaime Yoshiyama	Ida Lossio|Las Palmeras|Héroes del Cenepa|Los Jardines de Pachacámac|Valle de Jesús|Edilberto Ramos Grupo 2|Edilberto Ramos Grupo 1|Virgen de la Candelaria|Ampliación Oasis Grupo 3|Los Aires de Pachacámac|Edilberto Ramos Grupo 3|Los Ficus de Monte Carmelo|Max Uhle|Ampliación Oasis Grupo 2|Villa Unión|Ampliación Edilberto Ramos Grupo 3|20 de Octubre|Quebradas del Nuevo Horizonte|Ampliación Oasis Grupo 1|Ampliación Virgen de la Candelaria|Ampliación los Aires de Pachacámac|Mirador de Villa 200 Millas|Sector 10 Grupo 3|Sector 10 Grupo 3A|Sector 10 Grupo 2A|Sector 10|Sector 10 Grupo 2|Sector 10 Grupo 4|Sector X Grupo 4A|Sector 10 Grupo 1|Sector 7 Grupo 4|Sector 9 Grupo 4|Sector 9 Grupo 5	-12.242989	-76.929710	1296	8512	Villa El Salvador	Lima
+pe-9880143-10	Ciudad de Gosen	Hoyada Alta|Santa Rosa de las Conchitas|Las Malvinas|El Rosal|6 de Agosto|Agrupación Pachacámac Parcela 3A	-12.208211	-76.922104	1150	8093	Villa El Salvador	Lima
+pe-9880143-11	Sector 1 Grupo 3	Sector 1 Grupo 8|Sector 1 Grupo 4|Sector 1 Grupo 9|Sector 1 Grupo 2|Sector 1 Grupo 7|Sector 1 Grupo 13|Sector 1 Grupo 5|Sector 1 Grupo 14|Sector 1 Grupo 10|Sector 1 Grupo 12|Sector 1 Grupo 1|Sector 8|Sector 1 Grupo 6|Sector 1 Grupo 15|Sector 1 Grupo 18|Sector 1|Sector 1 Grupo 11|Sector 1 Grupo 19|Sector 1 Grupo 17|Sector 2 Grupo 1|Sector 2 Grupo 6|Sector 1 Grupo 20	-12.192975	-76.944816	1061	7975	Villa El Salvador	Lima
+pe-9880143-12	Comunidad Campesina de Llanavilla	Mirador de Villa 200 Millas|Ampliación Sector 9 Grupo 6|Sector X Grupo 4A|Sector 9 Grupo 5|Sector 9 Grupo 3A|Sector 9 Grupo 4|Sector 10 Grupo 4	-12.244295	-76.942408	916	1922	Villa El Salvador	Lima
+pe-9880143-13	Sector 13		-12.237356	-76.956872	884	1329	Villa El Salvador	Lima
+pe-9880143-14	Campamento Unacem	José Gálvez Barrenechea	-12.198334	-76.908626	1001	1226	Villa El Salvador	Lima
+pe-9880143-15	Sur de Villa El Salvador		-12.264146	-76.912574	1011	922	Villa El Salvador	Lima
+pe-9880143-16	Martha Milagros Baja		-12.235415	-76.900744	373	794	Villa El Salvador	Lima
+pe-9880143-17	Oeste de Villa El Salvador		-12.223541	-76.979166	664	688	Villa El Salvador	Lima
+pe-9880165-1	Cooperativa América	Los Arbolitos|Las Dunas|José María Arguedas|El Inti|Los Eucaliptos|Néstor Batanero|Villa Primavera|Umamarca|Los Jardines 1|Mateo Pumacahua|15 de Agosto|1 de Abril|Los Ángeles 2|Los Jardines 2|Los Ángeles 1|Villa del Sur|Mateo Pumacahua 2|Paraíso de San Juan|Villa Lago|Mateo Pumacahua 3|Jesús de Belén|Las Flores de Villa 2|Túpac Amaru de Villa|Las Brisas de Villa|Alva y Alva|Indoamerica|Santa Ursula|Las Flores de Villa 1|15 de Septiembre|Anexo 5 Bosque Intihuatana	-12.185314	-76.977306	1400	9400	San Juan de Miraflores	Lima
+pe-9880165-2	El Brillante	Plampona Baja|Nuevo Horizonte|Buenos Milagros|Los Laureles|Ciudad de Dios|28 de Julio|Pamplona	-12.142964	-76.971629	1096	9400	San Juan de Miraflores	Lima
+pe-9880165-3	El Pacífico	Manuel Scorza|Sarita Colonia|El Pacífico 2|Villa Solidaridad|Los Cedros del Sur|La Merced de Lima|Sol del los Milagros|Villa Solidaridad 3|Mártires de San Juan|San Miguel de Apuri|El Sol|Trebol Azul|Portales|El Universo|20 de Mayo	-12.175716	-76.956238	1144	9400	San Juan de Miraflores	Lima
+pe-9880165-4	El Universo	Uranmarca|Buenos Aires|La Merced de Lima|1 de Junio|José Carlos Mariátegui|Ricardo Palma|San Miguel de Apuri|Manuel Scorza|20 de Mayo|Portales|Santa Ursula|Asociación Virgen de Cocharcas|Sector 1 Grupo 16|Sector 1 Grupo 11|Sector 1 Grupo 21|Sector 1 Grupo 21A|Sector 1 Grupo 6|Sector 1 Grupo 17|Sector 1 Grupo 12|Sector 1 Grupo 22|Sector 1 Grupo 22A|Sector 1 Grupo 7|Sector 1 Grupo 1|Sector 1	-12.187011	-76.957014	1131	9400	San Juan de Miraflores	Lima
+pe-9880165-5	Magisterial Amauta	José Olaya|La Floresta|Felipe de las Casas|Villa Elba|Los Precursores|José Joaquin Inclan|Héroes de San Juan|Entel|Viñedos de Surco|Telefónica del Perú|Los Jardines|San Juan Grande|Zona a|Asosiación Magisterial Amauta|Zona B|Zona e|Residencial Telefónica del Perú|Conjunto Habitacional Fonavi	-12.162292	-76.978859	1327	9400	San Juan de Miraflores	Lima
+pe-9880165-6	San Francisco de la Cruz	Los Laureles|Buenos Milagros|El Arenal|San Juancito|Nuevo Horizonte|28 de Julio|La Panpa de Invasión	-12.149306	-76.957503	1027	9400	San Juan de Miraflores	Lima
+pe-9880165-7	Indoamerica	Alva y Alva|República Federal Alemana|Valle de Sharon|Trebol Azul	-12.174262	-76.968802	577	1844	San Juan de Miraflores	Lima
+pe-12157008-1	AA.HH. Villa los Rosales	Upis Bicentenario|Upis la Flor de Piura|Luis Paredes Maceda|Villa Ciudad del Sol|San Sebastián|Villa Perú Canadá|Luis Alberto Sánchez Sánchez|Aa.hh. Villa Caritas|Ciudad de Dios|Villa Monterrico|Condominios los Parques de Piura	-5.187829	-80.686313	1322	9400	San Martin	Piura
+pe-12157008-2	Micaela Bastidas	Villa Hermosa|Luis Paredes Maceda|Villa Ciudad del Sol|Villa Monterrico|San Sebastián|Villa la Rinconada V|Upis Bicentenario|Paseo de la Rinconada|AA.HH. Villa los Rosales|Las Colinas del Chipe|Villa del Sol|Las Capullanas|Condominios los Parques de Piura|Luis Alberto Sánchez Sánchez|26 de Octubre	-5.173586	-80.683352	1472	9400	San Martin	Piura
+pe-12157008-3	Planta de la I.P.C	Las Colinas del Chipe|Villa del Sol|Residencial Alameda del Chipe|Condominio Parques del Chipe	-5.173067	-80.666676	703	1729	San Martin	Piura
+pe-12157008-4	Sur de San Martin		-5.198357	-80.665348	628	1558	San Martin	Piura
+pe-12157008-5	Los Tallanes		-5.182718	-80.657987	477	709	San Martin	Piura
+pe-12157008-6	Sur de San Martin 2		-5.200695	-80.673049	371	493	San Martin	Piura
+pe-12157008-7	Oeste de San Martin		-5.167471	-80.694454	626	364	San Martin	Piura
+pe-12157008-8	Oeste de San Martin 2		-5.171411	-80.700870	499	263	San Martin	Piura
+pe-12157030-1	Auray	Coto-Coto	-12.097856	-75.211158	752	3301	Chilca	Junín
+pe-12157064-1	Curhuas	Palmira|Acovichay|Santa Rosa|Picup|Vichay|Cochapampa|Pongor|Sierra Hermosa|Las Lomas|Quinuacocha|Shancayan|Urbanización el Milagro|Urbanización el Mirador	-9.501573	-77.531551	1724	9400	Centenario	Ancash
+pe-12157065-1	Asociación Jorge Basadre	Guardia Repúblicana|Monserrat|Asociación Marlene C. C|Nueva Juventud|Ciudad Municipal Zona 3|Eduardo de la Piniella|Camineros Empleados|Ciudad Municipal Zona 7|Asociación. Héroes de la Breña|Ciudad Municipal Zona 8|Virgen de Chapi|Ciudad Municipal Zona 2|Ciudad Municipal Zona 6|Victor Raul Haya de la Torre|Ciudad Municipal Zona 1|Ciudad Municipal Zona 5|Ciudad Municipal|Nueva juventud F12	-16.316937	-71.595387	1215	9400	Cono Norte	Arequipa
+pe-12157065-2	Aldo Moro	Goyeneche|Cooperativa Judicial|Anclas del Sur|Las Gardenias|Las Torres|Alipio Ponce|Villa Chachani|Guillermo Mercado|Las Flores Zona 5|Las Flores Zona 2|Las Mercedes|Andrés Avelino Cáceres|Hernán Bedoya Forga Zona B|Las Flores Zona 1|Las Flores Zona 6|Chávez Bedoya|Villa Magisterial Zona 4|Las Flores Zona 4|Las Flores Zona 7|Las Flores Zona 3|Villa Magisterial Zona 3|Las Flores|Las Flores Zona 8|Villa Magisterial Zona 2|Francisco García Calderón Zona 4	-16.325068	-71.567801	993	7915	Cono Norte	Arequipa
+pe-12157065-3	Asociación Pedro Huilca Tecse	Virgen de Chapi	-16.312635	-71.582251	475	1271	Cono Norte	Arequipa
+pe-12157065-4	Norte de Cono Norte		-16.311159	-71.575241	545	574	Cono Norte	Arequipa
+pe-12157074-1	Los Pinos		-6.492708	-76.341710	1305	9400	La Banda	San Martín
+pe-12157074-2	Narco Pollo		-6.476118	-76.363009	1299	9400	La Banda	San Martín
+pe-12157074-3	Oeste de La Banda	Narco Pollo	-6.487303	-76.372153	1053	7581	La Banda	San Martín
+pe-12157074-4	Tarapoto		-6.499672	-76.367591	1187	7492	La Banda	San Martín
+pe-12157074-5	Norte de La Banda		-6.477826	-76.343600	1037	2797	La Banda	San Martín
+pe-12157074-6	San Borja		-6.506365	-76.346511	990	2343	La Banda	San Martín
+pe-12157074-7	Chontamuyo		-6.510880	-76.357206	413	287	La Banda	San Martín
+pe-12157074-8	Norte de La Banda 2		-6.472169	-76.348443	368	235	La Banda	San Martín
+pe-12157093-1	Bajo Pichanaqui	Pichanaqui	-10.925253	-74.866718	887	2414	Santa Rosa	Junín
+pe-12157093-2	Este de Santa Rosa		-10.935214	-74.868595	418	684	Santa Rosa	Junín
+pe-12157093-3	Sur de Santa Rosa		-10.935098	-74.881441	300	356	Santa Rosa	Junín
+pe-12157093-4	Bajo Aldea		-10.906388	-74.899328	498	193	Santa Rosa	Junín
+pe-12157094-1	Calaluna	Montalvo	-17.216701	-70.965429	989	569	San Antonio	Moquegua
+pe-13132929-1	Ciudad Nueva	Tepro Escuri|Escuri	-15.463969	-70.125239	1113	9400	San Miguel	Puno
+pe-13132929-2	Este de San Miguel		-15.472404	-70.111462	899	9400	San Miguel	Puno
+pe-13457919-1	A. H. Jesus Maria	A. H. Vista al Mar II|A. H. San Juan Bautista|A. H. Santa Rosa del Sur|A. H. Houston|A. H. Idelsa Aguilar|A. H. Puertas del Cielo|A. H. Jose Sanchez|A. H. Jardines de Nuevo Chimbote|A. H. Bello Sur|A. H. los Portales del Sur	-9.119244	-78.488868	1082	9400	Nuevo Chimbote	Ancash
+pe-13457919-2	A. H. Villa del Salvador	A. H. los Constructores|Lomas del Mar|Villa del Ingeniero|Laderas del Sur|A. H. Jerusalen|Union del Sur|A. H. el Mirador|Villa San Antonio|A. H. Nueva Esperanza	-9.140972	-78.491288	944	9400	Nuevo Chimbote	Ancash
+pe-13457919-3	A. H. los Cedros	A. H. Villa Magisterial|A. H. San Felipe|A. H. Teresa de Calcuta|A. H. Vista Alegre|A. H. Independencia|Las Quintanas|A. H. la Molina|Las Dunas del Sur|A. H. las Delicias I|A. H. los Ángeles|A. H. las Palmas|Villa del Ingeniero|A.H. 19 de Marzo|A. H. Nueva Esperanza|A. H. Nuevo Horizonte|A. H. las Delicias II|Plaza Mayor de San Luis|Residencia de Colombianos	-9.141440	-78.505072	1110	9400	Nuevo Chimbote	Ancash
+pe-13457919-4	A. H. los Pinos del Sur	Nuevo Paraiso|A. H. America del Sur|A. H. Praderas del Sur|A. H. Jose Sanchez|A. H. el Mirador|A. H. Villa Don Victor|A. H. los Constructores|Villa del Universitario|A. H. los Conquistadores|A. H. Jerusalen|A. H. Jardines de Nuevo Chimbote	-9.132089	-78.487734	903	9400	Nuevo Chimbote	Ancash
+pe-13457919-5	Plaza Mayor de San Luis	Las Casuarinas|Residencia de Colombianos	-9.131517	-78.514724	1159	9400	Nuevo Chimbote	Ancash
+pe-13457919-6	El Pescador	California|A. H. las Flores|A. H. Tawantinsuyo|Bellamar|Garatea|Plaza Mayor de Garatea|San Rafael|Proyecto Condominio San Antonio	-9.115595	-78.510586	1307	8502	Nuevo Chimbote	Ancash
+pe-13457919-7	A. H. Atahualpa	A. H. las Delicias II|A. H. Mirador de las Lomas|Union del Sur|A. H. las Brisas|Laderas del Sur|Brisas del Mar|A. H. Colinas de Jesus|A. H. las Delicias I|Lomas del Mar|A. H. Villa Municipal|Las Dunas del Sur|Villa del Ingeniero	-9.150084	-78.497027	974	7555	Nuevo Chimbote	Ancash
+pe-13457919-8	Villa Maria	1 de Mayo	-9.118702	-78.546246	953	5418	Nuevo Chimbote	Ancash
+pe-13457919-9	Norte de Nuevo Chimbote		-9.105799	-78.533556	1035	5064	Nuevo Chimbote	Ancash
+pe-13457919-10	Riviera del Sol	Paseo del Mar	-9.130423	-78.540804	578	1332	Nuevo Chimbote	Ancash
+pe-13457919-11	A. H. Nuevo Horizonte	A. H. los Conquistadores|A. H. los Jazmines|A. H. Nueva Esperanza	-9.132736	-78.497515	314	1025	Nuevo Chimbote	Ancash
+pe-13457919-12	A. H. Idelsa Aguilar	Proyecto Condominio San Antonio	-9.113827	-78.498206	360	790	Nuevo Chimbote	Ancash
+pe-13457919-13	Las Praderas	La Floresta	-9.102886	-78.521724	578	536	Nuevo Chimbote	Ancash
+pe-13458369-1	Oeste de Tambopata		-12.604844	-69.198560	1396	9400	Tambopata	Madre de Dios
+pe-13458369-2	Oeste de Tambopata 2		-12.594961	-69.205692	1315	9400	Tambopata	Madre de Dios
+pe-13458369-3	Oeste de Tambopata 3		-12.584462	-69.198824	1131	9400	Tambopata	Madre de Dios
+pe-13458369-4	Norte de Tambopata		-12.572125	-69.197284	1584	8159	Tambopata	Madre de Dios
+pe-13458369-5	Este de Tambopata		-12.581174	-69.160382	1032	2846	Tambopata	Madre de Dios
+pe-13458369-6	Norte de Tambopata 2		-12.573479	-69.174434	931	1414	Tambopata	Madre de Dios
+pe-13458369-7	Oeste de Tambopata 4		-12.606094	-69.212765	484	761	Tambopata	Madre de Dios
+pe-13458369-8	Oeste de Tambopata 5		-12.584059	-69.211854	424	555	Tambopata	Madre de Dios
+pe-13458369-9	Este de Tambopata 2		-12.590371	-69.153916	524	248	Tambopata	Madre de Dios
+pe-13458369-10	Este de Tambopata 3		-12.592008	-69.142000	602	196	Tambopata	Madre de Dios
+pe-13562177-1	Este de Alto Trujillo		-8.057870	-78.994671	1183	9400	Alto Trujillo	La Libertad
+pe-13562177-2	Norte de Alto Trujillo		-8.048238	-79.008081	1132	9400	Alto Trujillo	La Libertad
+pe-13562177-3	Oeste de Alto Trujillo		-8.064592	-79.022363	972	9400	Alto Trujillo	La Libertad
+pe-13562177-4	Sur de Alto Trujillo		-8.071772	-79.003092	717	5441	Alto Trujillo	La Libertad
+pe-13562177-5	Oeste de Alto Trujillo 2		-8.053301	-79.020621	749	3258	Alto Trujillo	La Libertad
