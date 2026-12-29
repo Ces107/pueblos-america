@@ -46,14 +46,14 @@ def outline(g):
     return P
 
 
-def write(path, head, P):
+def write(path, head, P, homes=None):
     n = len(P); rings = []; Q = []
     for polys in P:
         rings.append(len(polys))
         for L in polys: rings.append(len(L)); rings += [len(c) for c in L]; Q += L
-    D = np.diff(np.concatenate(Q), axis=0, prepend=[[0, 0]]); one = np.ones(n, np.int64); no = np.zeros(n, np.int64); d = one.copy(); d[0] = 0
+    D = np.diff(np.concatenate(Q), axis=0, prepend=[[0, 0]]); one = np.ones(n, np.int64); can = one if homes is None else homes.astype(np.int64); no = np.zeros(n, np.int64); d = one.copy(); d[0] = 0
     head['sheets'] = head['id']; head['odd'] = {}
-    h = json.dumps(head, ensure_ascii=False, separators=(',', ':')).encode(); raw = b''.join((b'T3', len(h).to_bytes(4, 'little'), h, varint(no), varint(no), varint(one), varint(one * 3), varint(no), varint(zig(d)), varint(no), varint(rings), varint(zig(D[:, 0])), varint(zig(D[:, 1]))))
+    h = json.dumps(head, ensure_ascii=False, separators=(',', ':')).encode(); raw = b''.join((b'T3', len(h).to_bytes(4, 'little'), h, varint(no), varint(no), varint(can), varint(one * 3), varint(no), varint(zig(d)), varint(no), varint(rings), varint(zig(D[:, 0])), varint(zig(D[:, 1]))))
     c = zlib.compressobj(9, zlib.DEFLATED, 31, 9); b = c.compress(raw) + c.flush(); path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(b); return len(b)
 
 
@@ -135,7 +135,8 @@ def street(nm):
 
 
 # ---------- a town
-def town(t, f, got):
+def town(t, f, got, whose=None):
+    """whose(x, y) -> which houses can be lit in this file; without it, all"""
     lat, lon, r = f['lat'], f['lon'], f['r']; k = kx(lat); m = lambda a: (a - [lon, lat]) * [k, KY]; geo = lambda b: shapely.transform(shapely.from_wkb(b), m)
     B = sorted(got['building'], key=lambda b: b[0]); R = houses([geo(b[1]) for b in B])
     if not R: return None
@@ -184,8 +185,10 @@ def town(t, f, got):
             c = np.rint(shapely.get_coordinates(shapely.get_exterior_ring(q))).astype(int); water.append((q.area, nm, c.ravel().tolist()))
     water = [[nm, c] for _, nm, c in sorted(water, key=lambda a: (-a[0], a[1]))]
     head = dict(id=t['id'], name=t['name'], lat=lat, lon=lon, r=int(r), n=len(P), mon=mon, marks=marks, streets=streets, water=water)
-    b = write(ROOT / 'pack' / t['cc'] / (t['id'] + '.bin'), head, P); src = collections.Counter(v[5] for v in B)
-    return dict(id=t['id'], n=len(P), r=int(r), cut=cut, bytes=b, raw=len(B), names=len({s[0] for s in streets if s[0]}), marks=len(mon) + len(marks), water=len(head['water']), src=dict(src), med=round(float(np.median(big))), big=int((big > 2500).sum()))
+    can = None
+    if whose: a = [np.concatenate([L[0] for L in p]) for p in P]; can = whose(np.array([(v[:, 0].min() + v[:, 0].max()) / 10 for v in a]), np.array([(v[:, 1].min() + v[:, 1].max()) / 10 for v in a]))
+    b = write(ROOT / 'pack' / t['cc'] / (t['id'] + '.bin'), head, P, can); src = collections.Counter(v[5] for v in B)
+    return dict(id=t['id'], n=len(P), can=len(P) if can is None else int(can.sum()), r=int(r), cut=cut, bytes=b, raw=len(B), names=len({s[0] for s in streets if s[0]}), marks=len(mon) + len(marks), water=len(head['water']), src=dict(src), med=round(float(np.median(big))), big=int((big > 2500).sum()))
 
 
 def frames(countries):
@@ -197,8 +200,8 @@ def frames(countries):
     return F
 
 
-def run(T, out):
-    O = Overture(); F = frames(sorted({t['cc'] for t in T})); T = [t for t in T if t['id'] in F and not F[t['id']]['note'].startswith('left out')]; t0 = time.time(); n = 0; out.parent.mkdir(exist_ok=True)
+def run(T, out, F=None, whose=None):
+    O = Overture(); F = F or frames(sorted({t['cc'] for t in T})); T = [t for t in T if t['id'] in F and not F[t['id']]['note'].startswith('left out')]; t0 = time.time(); n = 0; out.parent.mkdir(exist_ok=True)
     ASK = dict(building=("b.id, ST_AsWKB(b.geometry), b.names.primary, b.subtype, b.class, b.sources[1].dataset", 'true'), place=('b.names.primary, b.basic_category, b.taxonomy.primary, b.confidence, ST_X(b.geometry), ST_Y(b.geometry), b.operating_status, b.sources[1].dataset', 'true'),
                segment=('b.names.primary, b.class, b.subclass, ST_AsWKB(b.geometry), b.sources[1].dataset', "subtype = 'road'"), water=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', 'true'), land_use=('b.names.primary, b.subtype, b.class, ST_AsWKB(b.geometry)', "(names.primary IS NOT NULL AND subtype IN ('park', 'education', 'medical', 'recreation', 'pedestrian') OR class IN ('cemetery', 'grave_yard'))"))
     with open(out, 'w', encoding='utf8', newline='\n') as o:
@@ -209,7 +212,7 @@ def run(T, out):
                     if kd in ('place', 'segment'): FROM[row[0]][kd + ' ' + str(row[-1])] += 1; row = row[:-1]
                     got[row[0]][kd].append(row[1:])
             for t in B:
-                try: s = town(t, F[t['id']], got.pop(t['id']))
+                try: s = town(t, F[t['id']], got.pop(t['id']), whose and whose(t['id']))
                 except Exception as x: s = dict(id=t['id'], error='%s: %s' % (type(x).__name__, x)); print(t['id'], t['name'], s['error'], flush=True)
                 s = {**(s or dict(id=t['id'], n=0)), 'from': FROM[t['id']]}; o.write(json.dumps(s, ensure_ascii=False) + '\n'); n += 1
             o.flush(); print(n, 'of', len(T), '%.0f s' % (time.time() - t0), flush=True)
