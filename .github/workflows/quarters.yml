@@ -1,0 +1,47 @@
+name: quarters
+on:
+  workflow_dispatch:
+    inputs:
+      parts: { description: 'how many machines', required: true, default: '1' }
+      who: { description: 'countries, or nothing for all', required: false, default: '' }
+      keep: { description: 'yes: write quarters/ in main', required: false, default: '' }
+permissions: { contents: write }
+concurrency: { group: make, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { parts: '${{ steps.p.outputs.parts }}' }
+    steps:
+      - id: p
+        env: { N: '${{ inputs.parts }}' }
+        run: echo "parts=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
+  part:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { k: '${{ fromJSON(needs.plan.outputs.parts) }}' } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: pip install -q duckdb==2.0.1 shapely==2.1.2 numpy scipy
+      - run: |
+          mkdir -p pack; for c in mx gt sv co ar ec pe hn ni cr pa ve bo py uy cl cu do pr; do curl -sf --retry 4 -o pack/$c.json https://raw.githubusercontent.com/Ces107/pueblos-america/site/pack/$c.json; done
+      - env: { WHO: '${{ inputs.who }}', K: '${{ matrix.k }}', N: '${{ inputs.parts }}' }
+        run: python -u tools/quarters.py "$K" "$N" $WHO 2>&1 | tee "quarters-log-$K.txt"; exit ${PIPESTATUS[0]}
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with: { name: 'q-${{ matrix.k }}', path: "quarters\nquarters-log-*.txt", retention-days: 5 }
+  join:
+    needs: part
+    if: ${{ inputs.keep == 'yes' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v6
+        with: { path: ., merge-multiple: true }
+      - run: |
+          for c in mx gt sv co ar ec pe hn ni cr pa ve bo py uy cl cu do pr; do { printf 'id\tname\tothers\tlat\tlon\tradius\thouses\tcity\tregion\n'; cat quarters/part-*.tsv | grep "^$c-" | sort -t- -k2,2n -k3,3n; } > quarters/$c.tsv; done
+          rm quarters/part-*.tsv; wc -l quarters/*.tsv; cat quarters-log-*.txt | grep -c covered; rm quarters-log-*.txt
+          git config user.name Ces107; git config user.email 145301084+Ces107@users.noreply.github.com
+          git add quarters; git commit -qm "The quarters of the cities: where each file goes"; for i in 1 2 3; do git push -q && break; git pull -q --rebase; done
